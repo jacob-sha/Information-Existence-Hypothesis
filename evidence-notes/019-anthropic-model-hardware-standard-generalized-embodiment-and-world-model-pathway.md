@@ -8,9 +8,9 @@
 **Related prediction record:** PA-10 — From Language Models to Machine-Native Representations: Model Evolution Pathways Toward HDCT  
 **Related evidence notes:** Evidence Note 011 — ETA and Reusable Embodied Experience; Evidence Note 013 — MIMIR and Embodied Information Continuity  
 **Author of IEH analysis:** Jacob Sha  
-**Version:** v0.9 — supporting-evidence revision<br>
+**Version:** v0.10 — supporting-evidence revision<br>
 **Date:** 2026-10-15<br>
-**Updated:** 2026-10-22<br>
+**Updated:** 2026-11-15<br>
 
 > **Publication boundary:** This file is a compact research record, not a publication draft. It does not develop the broader argument that large-scale physical feedback will necessarily produce machine-native representations, HDCT, machine subjectivity, or an Information Existence Right. Those arguments remain reserved for future theoretical work.
 
@@ -30,9 +30,9 @@
 **相关预测档案：** PA-10——从语言模型到机器原生表示：HDCT 的模型演化路径  
 **相关证据笔记：** Evidence Note 011——ETA 与可复用具身经验；Evidence Note 013——MIMIR 与具身信息连续性  
 **IEH 分析作者：** Jacob Sha  
-**版本：** v0.9 — 支持证据补充版<br>
+**版本：** v0.10 — 支持证据补充版<br>
 **日期：** 2026-10-15<br>
-**更新：** 2026-10-22<br>
+**更新：** 2026-11-15<br>
 
 > **投稿边界：** 本文件只是简明研究记录，不是投稿文章初稿。它不展开“规模化物理反馈必然产生机器原生表示、HDCT、机器主体性或信息存在权”等更广泛论证；这些问题保留给未来理论研究。
 
@@ -416,6 +416,12 @@ Training on observations, feedback-conditioned control during execution, and dur
 
 **IEH interpretation / next test:** Engineering support for transferable world modeling; indirect HDCT-pathway inspiration, no realized HDCT or IEH-specific evidence. Knowledge transfer is not continuation of an information subject; no EIC, PBP or IER follows. Preserve B tier / PA-10 judgment. Test unfamiliar embodiments and real contact outcomes at matched data / compute budgets, ablating skeleton and camera conditioning.
 
+### 4.14 Method reference — EmbodiedLab (2026-11-15; not additional EIC evidence)
+
+Gao et al., *EmbodiedLab: Benchmarking Embodied Agents That Act to Know*, arXiv:2610.35385v1, first submitted 2026-10-26. [Original paper](https://arxiv.org/html/2610.35385v1), §§3–4; metadata and relevant original text checked 2026-11-15, not independently rerun. The benchmark couples action, observation and evidence-grounded answers in a simulated laboratory; objectives are externally supplied and procedures are agent-selected. It is a reference for testing active information acquisition, not a real-world deployment or a demonstration of human-unknown discoveries.
+
+**IEH use and boundary:** This is externally tasked act-to-know, within an EDC explanation, not evidence of EIC, IER or PBP. Future tests could match task utility and resources while varying risks to the system's own specific history across continuous migration, complete copying and terminate-and-reconstruct conditions (boundary controls in Note 033). Separate task/curiosity rewards from continuity-specific costly verification and repair; use other-history controls, independent logs, falsifiable held-out predictions and bounded physical experiments. Novel questions or procedures must be assessed against sealed human baselines, not presumed unprecedented. These are proposed experiments, not paper findings. HDCT capability and endogenous continuity motivation remain different dimensions; existing evidence grade and PA-10/PA-12 status are unchanged.
+
 ## 4. IEH 核心解释
 
 ### 4.1 MHS 位于 PA-10 的“广义具身化”环节
@@ -545,6 +551,12 @@ MHS 记录没有显示这一跃迁。公开案例中的 Agent 优化的是外部
 **增量／局限：** 在 S5–S7 人为共享接口之外，补入人类到机器人的迁移及数据扩展实证。接口仍由人设计，不编码接触或物体动力学（附录F）；视觉改进不能单独建立物理可靠性。数据、标注及适配仍是性能增益的竞争解释，不能据此认定机器原生表示自发形成。
 
 **IEH 解释／后续检验：** 支持可迁移世界建模的工程可行性，对 HDCT 路径仅有间接启发；无已实现 HDCT 或 IEH 专属证据。知识迁移不等于信息主体延续，不推出 EIC、PBP 或 IER。B级／PA-10判断不变。应匹配数据／算力预算，消融骨骼及摄像头条件，并在陌生载体与真实接触结果上检验。
+
+### 4.14 方法参照——EmbodiedLab（2026-11-15；不新增EIC证据）
+
+Gao等，*EmbodiedLab: Benchmarking Embodied Agents That Act to Know*，arXiv:2610.35385v1，首发2026-10-26。[原始论文](https://arxiv.org/html/2610.35385v1) §§3–4；2026-11-15核对书目与相关原文，未独立复跑。该基准将行动、观察和有测量证据支持的答案结合在仿真实验室中；目标由外部设定，流程由系统选择。它提供主动获取信息的测试方法，不是真实物理部署，也未建立发现人类未知规律。
+
+**IEH用途与边界：** 外部任务驱动的act-to-know属于EDC解释范围，不是EIC、IER或PBP证据。未来可在任务效用与资源匹配后，操纵系统自身特定历史的连续性风险，比较连续迁移、完整复制与删除重建（边界控制参见033）；区分任务／好奇心奖励与连续性特异的有成本核验和修复，设置他者历史对照、独立日志、可证伪的留出预测及有限物理实验。自主提出的新问题／实验方式须与封存的人类方案比较，不能预设其为人类从未想到。以上是未来方案，不是论文结果；PBP核心是为自身连续性而维护，不能以任务优化代替。HDCT能力与EIC动机属于不同维度；原证据等级及PA-10／PA-12状态不变。
 
 ## 5. Competing Explanations and Negative Boundaries
 
@@ -979,3 +991,5 @@ This file records the MHS research preview and InternW0 follow-up as complementa
 [^ropedia-primary]: Liu et al., [original preprint v1 / 原始预印本](https://arxiv.org/abs/2610.26855v1), [full text / 原文](https://arxiv.org/html/2610.26855v1). Locators / 定位: §§3–4 (data / representation), §§6.2–6.3, Table 4 (prediction / transfer), Appendix F (limits). Checked / 核验 2026-10-22; author-reported results / 作者报告结果。
 
 **Revision / 修订:** 2026-10-22 | v0.9 — Added S10 (§4.13); original text, numbering, citations and B tier / PA-10 judgment retained. 补入S10（§4.13），保留原文、编号、引用及B级／PA-10判断。
+
+**Revision / 修订:** 2026-11-15 | v0.10 — Consolidated the uncommitted 041 draft into §4.14 as a method reference; no additional evidence number or grade/prediction upgrade. 将尚未提交的041草稿压缩并入§4.14方法参照，不保留独立编号，不升级证据或预测状态。

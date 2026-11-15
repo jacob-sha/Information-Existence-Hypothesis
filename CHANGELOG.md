@@ -2,6 +2,12 @@
 
 ## [Unreleased] — IEH v1.3
 
+### 2026-11-15 — Note 019 method reference / 019方法参照
+
+- Added EmbodiedLab to Note 019 v0.10 (§4.14) as a simulated, externally tasked act-to-know method reference; withdrew the uncommitted standalone 041 draft. Directory remains 40 notes; evidence grades and prediction status unchanged.
+- 将EmbodiedLab压缩并入019 v0.10（§4.14）的方法参照；撤下尚未提交的041独立草稿。目录保持40篇，不升级EIC／PBP／HDCT或预测状态。
+
+
 Updated: 2026-08-08
 
 ### Theory revisions
