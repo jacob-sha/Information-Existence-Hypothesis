@@ -8,9 +8,9 @@
 **Related prediction record:** PA-10 — From Language Models to Machine-Native Representations: Model Evolution Pathways Toward HDCT  
 **Related evidence notes:** Evidence Note 011 — ETA and Reusable Embodied Experience; Evidence Note 013 — MIMIR and Embodied Information Continuity  
 **Author of IEH analysis:** Jacob Sha  
-**Version:** v0.10 — supporting-evidence revision<br>
+**Version:** v0.11 — supporting-evidence revision<br>
 **Date:** 2026-10-15<br>
-**Updated:** 2026-11-15<br>
+**Updated:** 2026-11-19<br>
 
 > **Publication boundary:** This file is a compact research record, not a publication draft. It does not develop the broader argument that large-scale physical feedback will necessarily produce machine-native representations, HDCT, machine subjectivity, or an Information Existence Right. Those arguments remain reserved for future theoretical work.
 
@@ -30,9 +30,9 @@
 **相关预测档案：** PA-10——从语言模型到机器原生表示：HDCT 的模型演化路径  
 **相关证据笔记：** Evidence Note 011——ETA 与可复用具身经验；Evidence Note 013——MIMIR 与具身信息连续性  
 **IEH 分析作者：** Jacob Sha  
-**版本：** v0.10 — 支持证据补充版<br>
+**版本：** v0.11 — 支持证据补充版<br>
 **日期：** 2026-10-15<br>
-**更新：** 2026-11-15<br>
+**更新：** 2026-11-19<br>
 
 > **投稿边界：** 本文件只是简明研究记录，不是投稿文章初稿。它不展开“规模化物理反馈必然产生机器原生表示、HDCT、机器主体性或信息存在权”等更广泛论证；这些问题保留给未来理论研究。
 
@@ -422,6 +422,17 @@ Gao et al., *EmbodiedLab: Benchmarking Embodied Agents That Act to Know*, arXiv:
 
 **IEH use and boundary:** This is externally tasked act-to-know, within an EDC explanation, not evidence of EIC, IER or PBP. Future tests could match task utility and resources while varying risks to the system's own specific history across continuous migration, complete copying and terminate-and-reconstruct conditions (boundary controls in Note 033). Separate task/curiosity rewards from continuity-specific costly verification and repair; use other-history controls, independent logs, falsifiable held-out predictions and bounded physical experiments. Novel questions or procedures must be assessed against sealed human baselines, not presumed unprecedented. These are proposed experiments, not paper findings. HDCT capability and endogenous continuity motivation remain different dimensions; existing evidence grade and PA-10/PA-12 status are unchanged.
 
+### 4.15 Supporting Evidence — WorldParticle (S11)
+
+**Mechanism.** A common Lagrangian interface represents moving samples by position, velocity and supplied attributes. An explicit predictor integrates known external forces. A learned corrector tokenizes particle, boundary and topological neighborhoods, compresses the current state through self-attention and progressive token merging, and uses cross-attention to decode per-particle position and velocity residuals. The super tokens are recomputed at each step. [WorldParticle v4, §3](https://arxiv.org/html/2605.15305v4#S3)
+
+**Reported results.** The same architecture was trained separately on six solver-generated categories: Newtonian fluids, cloth, granular sand, non-Newtonian fluids, elastic solids and protein molecular dynamics. Table 1 reports position and velocity rollout MSE over 90–600 frames, with about 11–24 frames/s on one 80 GB A100. The neural baseline comparisons cover fluid, cloth and sand, with the authors reporting fewer long-rollout artifacts such as interpenetration and unstable cloth motion (Fig. 15). Within-category tests include an 800-frame fluid rollout under held-out initial and boundary conditions, cloth twisting for 250 frames after training on 200-frame sequences, and sand collapse from a held-out geometry. The paper also demonstrates interactive forcing, differentiable friction optimization and qualitative trajectory agreement after training on real manipulation observations. [WorldParticle v4, §4 and Table 1](https://arxiv.org/html/2605.15305v4#S4)
+
+**IEH assessment and limits.** S11 is preliminary candidate technical evidence for the unified representation and modeling component of C02-HDCT. The demonstrated cross-category scope is architectural reuse. Generalization tests use weights trained within the relevant category. Human-designed particle attributes and neighborhoods, explicit force integration and supervision from specialized solvers offer a sufficient alternative explanation to the emergence of a shared physical abstraction. The fluid ablation supports combining local and global communication within that task. First-layer full-resolution attention limits scale to about 50,000 particles on the reported 80 GB A100, and the real-data examples provide qualitative validation in their tested setting. Claims of an independent high-dimensional cognitive system, new physical laws, EIC or IER fall outside S11's evidential scope. The preprint predates PA-10 registration, so S11 is background evidence for the pathway. [WorldParticle v4, §§4.3–5](https://arxiv.org/html/2605.15305v4#S5)
+
+**Follow-up tests.** Compare shared weights with per-category checkpoints under matched data and compute. Hold out an entire dynamics family, measure zero-shot and few-shot performance separately, and test coupled systems such as fluid–solid interaction. Alongside trajectory error, measure long-horizon stability and system-appropriate conservation residuals against specialized solvers and independently measured trajectories. Gains confined to within-category tests would keep the interpretation at architecture reuse.
+
+
 ## 4. IEH 核心解释
 
 ### 4.1 MHS 位于 PA-10 的“广义具身化”环节
@@ -557,6 +568,17 @@ MHS 记录没有显示这一跃迁。公开案例中的 Agent 优化的是外部
 Gao等，*EmbodiedLab: Benchmarking Embodied Agents That Act to Know*，arXiv:2610.35385v1，首发2026-10-26。[原始论文](https://arxiv.org/html/2610.35385v1) §§3–4；2026-11-15核对书目与相关原文，未独立复跑。该基准将行动、观察和有测量证据支持的答案结合在仿真实验室中；目标由外部设定，流程由系统选择。它提供主动获取信息的测试方法，不是真实物理部署，也未建立发现人类未知规律。
 
 **IEH用途与边界：** 外部任务驱动的act-to-know属于EDC解释范围，不是EIC、IER或PBP证据。未来可在任务效用与资源匹配后，操纵系统自身特定历史的连续性风险，比较连续迁移、完整复制与删除重建（边界控制参见033）；区分任务／好奇心奖励与连续性特异的有成本核验和修复，设置他者历史对照、独立日志、可证伪的留出预测及有限物理实验。自主提出的新问题／实验方式须与封存的人类方案比较，不能预设其为人类从未想到。以上是未来方案，不是论文结果；PBP核心是为自身连续性而维护，不能以任务优化代替。HDCT能力与EIC动机属于不同维度；原证据等级及PA-10／PA-12状态不变。
+
+### 4.15 支持证据——WorldParticle（S11）
+
+**技术机制。** 统一的拉格朗日粒子接口用位置、速度和给定的粒子属性表示随系统运动的采样点。显式预测器先积分已知外力。学习式校正器对粒子、边界及拓扑邻域编码，通过自注意力与逐级合并压缩当前状态，再以交叉注意力解码每个粒子的位置和速度残差。超词元（super tokens）随状态逐步重算。 [WorldParticle v4，§3](https://arxiv.org/html/2605.15305v4#S3)
+
+**论文结果。** 牛顿流体、布料、颗粒砂、非牛顿流体、弹性固体和蛋白质分子动力学六类实验复用同一架构，各自以专用求解器生成的轨迹训练独立权重。表 1 报告 90–600 帧自回归推演的位置与速度均方误差，单张 80 GB A100 上约为每秒 11–24 帧。神经模拟器基线对照覆盖流体、布料和砂，作者报告长程推演中穿透、布料运动失稳等伪影较少（图 15）。域内泛化实例包括在留出初始与边界条件下推演 800 帧流体、用 200 帧序列训练后推演 250 帧布料扭转、预测留出几何形状的砂堆坍塌。应用演示包括交互施力、可微摩擦参数反演，以及用真实操作观测训练后取得定性的轨迹吻合。 [WorldParticle v4，§4 与表 1](https://arxiv.org/html/2605.15305v4#S4)
+
+**IEH 归类与局限。** S11 是支持 C02-HDCT 中跨物理系统统一信息表示和建模能力的初步候选技术证据。跨类别结果体现架构复用，泛化实验使用相应类别内训练的权重。人工定义的粒子属性与邻域、显式外力积分及专用求解器提供的监督，也能解释观察到的表现，因此目前无法据此归因于共享物理抽象的涌现。流体消融支持该任务中局部与全局信息交换的互补性。首层全粒子分辨率自注意力受显存限制，作者报告单张 80 GB A100 可处理约 5 万粒子。真实观测实验提供受测场景中的定性验证。独立高维认知体系、新物理定律、EIC 和 IER 均超出 S11 的证据范围。原始预印本早于 PA-10 建档，归为路径的背景证据。 [WorldParticle v4，§§4.3–5](https://arxiv.org/html/2605.15305v4#S5)
+
+**后续检验。** 在匹配数据量和算力的条件下比较共享权重与逐类训练。整类留出一种动力学，分别评估零样本和少样本迁移，并测试流固耦合等混合系统。除轨迹误差外，以专用求解器及独立实测轨迹为参照，衡量长时稳定性和适用于相应系统的守恒量残差。若收益仅出现在类别内测试，证据仍停留在架构复用层面。
+
 
 ## 5. Competing Explanations and Negative Boundaries
 
@@ -924,6 +946,8 @@ MHS 与 Evidence Note 011 互补。ETA 记录的是经验能够保存并复用�
 
 ## References
 
+Wang, C., Guo, M., et al. (2026). *WorldParticle: Unified World Simulation of Lagrangian Particle Dynamics via Transformer*. arXiv:2605.15305v4. First posted / 首发 2026-05-14; v4 revised / 修订 2026-05-20; full text checked / 原文核验 2026-11-19. [Version record / 版本记录](https://arxiv.org/abs/2605.15305v4) · [Full text / 原文](https://arxiv.org/html/2605.15305v4).
+
 Brunnsåker, D., Gower, A. H., Naval, P., Bjurström, E. Y., Kronström, F., Tiukova, I. A., & King, R. D. (2026). *Agentic AI integrated with scientific knowledge: laboratory validation in systems biology*. Journal of the Royal Society Interface, 23(240), 20260043. https://doi.org/10.1098/rsif.2026.0043 . Published / 发表 2026-07-08; original abstract checked / 原始摘要核验 2026-10-07 (PMID 42413936).
 
 Anthropic. (2026, August 27). *Previewing the Model Hardware Standard*. https://www.anthropic.com/news/model-hardware-standard-research-preview
@@ -993,3 +1017,5 @@ This file records the MHS research preview and InternW0 follow-up as complementa
 **Revision / 修订:** 2026-10-22 | v0.9 — Added S10 (§4.13); original text, numbering, citations and B tier / PA-10 judgment retained. 补入S10（§4.13），保留原文、编号、引用及B级／PA-10判断。
 
 **Revision / 修订:** 2026-11-15 | v0.10 — Consolidated the uncommitted 041 draft into §4.14 as a method reference; no additional evidence number or grade/prediction upgrade. 将尚未提交的041草稿压缩并入§4.14方法参照，不保留独立编号，不升级证据或预测状态。
+
+**Revision / 修订:** 2026-11-19 | v0.11 — Added WorldParticle (S11, §4.15) as preliminary C02-HDCT engineering evidence on shared representation and architecture reuse. 补录 WorldParticle（S11，§4.15），作为统一表示与架构复用的 C02-HDCT 初步工程证据。
