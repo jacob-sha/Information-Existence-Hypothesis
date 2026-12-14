@@ -6,12 +6,14 @@
 **Relation to IEH:** Internal-organization evidence and possible mechanistic precursor; not evidence of stable IER or consciousness  
 **Primary IEH concept:** Internal Information Organization / proto-IER precursor  
 **Author of IEH analysis:** Jacob Sha  
-**Version:** v0.5 — archive-safe edition  
-**Date revised:** 2026-07-19  
+**Version:** v0.6 — archive-safe edition<br>
+**Date revised:** 2026-12-14
 
 > **Publication boundary:** This file is a compact research record, not a publication draft. It intentionally excludes a narrative philosophy-of-mind essay, a comprehensive comparison among consciousness theories, a developed Silicon Cambrian argument, and a publication-ready conclusion.
 
-> **Source-use boundary:** This note records only the most authoritative primary source: the original technical research article. The associated institutional summary and all news or secondary discussions are excluded from the evidence record.
+> **Source-use boundary:** For S1, only the original technical article (S1) and the independent Pythia study (S2) are summarized.
+
+> **Revision record — v0.6:** Added S2 and a synthesis question. F1–F14 and the evidence grade remain unchanged.
 
 > **Revision record — v0.5:** The source list was reduced to the original technical article. No adverse primary finding was removed. The revision explicitly adds or strengthens the source’s non-supportive findings: the J-space is present in a base model without a clear self, many automatic computations bypass it, the Jacobian Lens is incomplete and sometimes uninterpretable, the transformer mechanism differs materially from a human global workspace, and independent replication is not established.
 
@@ -25,12 +27,14 @@
 **与 IEH 的关系：** 内部信息组织证据及可能机制前提；不是稳定 IER 或意识的证据  
 **主要 IEH 概念：** 内部信息组织 / proto-IER 机制前提  
 **IEH 分析作者：** Jacob Sha  
-**版本：** v0.5 — 投稿隔离版  
-**修订日期：** 2026-07-19  
+**版本：** v0.6 — 投稿隔离版<br>
+**修订日期：** 2026-12-14
 
 > **投稿边界：** 本文件只是简明研究记录，不是投稿文章初稿。文件有意不展开意识哲学叙事、不同意识理论的系统比较、硅基寒武纪论证和可直接投稿的结论。
 
-> **来源使用边界：** 本笔记只记录最权威的原始出处，即原始技术研究论文。相关机构摘要、新闻和其他二次讨论不进入证据记录。
+> **来源使用边界：** 仅概述原始技术论文（S1）与独立的 Pythia 研究（S2）。
+
+> **v0.6 修订记录：** 增补 S2 与综合研究问题，保留 F1–F14 及原分级。
 
 > **v0.5 修订记录：** 来源列表缩减为原始技术论文。没有删除任何不利的原始发现；本版反而明确补充或强化以下限制：J-space 在没有清晰“自我”的基础模型中已经存在；许多自动计算绕过 J-space；Jacobian Lens 不完整且部分读数不可解释；Transformer 机制与人类全局工作空间存在重要差异；尚未建立独立复现。
 
@@ -45,7 +49,7 @@
 - **Primary URL:** https://transformer-circuits.pub/2026/workspace/index.html
 - **Material type:** Mechanistic-interpretability research with causal interventions
 - **Evidence class:** External internal-mechanism evidence
-- **Independent replication status:** Not established in this note
+- **Independent replication status:** Independent developmental follow-up available (S2 below). Full functional replication remains open.
 
 ### Archival source rule
 
@@ -62,11 +66,11 @@ Only the original technical article is recorded as the external source. The asso
 - **原始链接：** https://transformer-circuits.pub/2026/workspace/index.html
 - **材料性质：** 包含因果干预的机制可解释性研究
 - **证据类别：** 外部内部机制证据
-- **独立复现状态：** 本笔记未确认
+- **独立复现状态：** 已有独立的训练阶段后续研究（下文 S2），完整功能复现尚未建立。
 
 ### 证据归档规则
 
-外部出处只记录原始技术论文。配套 Anthropic 研究摘要是对同一研究的机构解读，不是独立原始研究，因此不进入来源记录。
+S1 只记录原始技术论文。配套 Anthropic 研究摘要是对同一研究的机构解读，不是独立原始研究，因此不进入来源记录。
 
 ---
 
@@ -112,6 +116,32 @@ Only the original technical article is recorded as the external source. The asso
 
 ---
 
+## Supporting / Follow-up Evidence S2 — Developmental separation of representation and workspace function
+
+**Source:** Arjun Dabir, Ailun Shen, Michael Chan, Bangzishu Huang, Shanduojiao Jiang, Mohammed Mahfoud, *Verbalizable Representations Emerge Before Workspace Functions in Language Models*, arXiv:2612.06539v1, 2026-12-03; NeurIPS 2026 LP4FM workshop (arXiv metadata). https://arxiv.org/html/2612.06539v1
+
+**Findings (S2 §§3–4, Appendix A):** Across six Pythia sizes and 14 pretraining checkpoints, readouts can develop earlier than specific causal and broader functional effects. At 6.9B, final-checkpoint multihop pass@25 decreases from 0.70 to 0.60 after J-space ablation, with the logit-lens control remaining at 0.70 (90 items). General output perturbations do not consistently distinguish the two lenses. At 6.9B only flexible generalization rose above floor among five functional probes (Fig. 5). At 160M the multihop readout cleared threshold at seven checkpoints but fell to 2/93 hits at the last (Table 4).
+
+**IEH inference.** A transient readout cannot establish stable functional access. S2 retains the Jacobian method, so it does not satisfy P1’s independent-method criterion.
+
+**Increment:** Adds a developmental and model-family constraint to F1–F14: readout availability, specific causal relevance and functional organization must be assessed separately. It does not reproduce or refute the full Claude result. Different architectures, training stages and interventions prevent direct quantitative comparison. Limitations include one run per scale, an imposed depth band, incomplete null controls, and unvalidated sensitivity of function tests.
+
+**Effect on judgment:** Retain internal-organization evidence and possible mechanistic-precursor classification; do not upgrade proto-IER or prediction status. Change independent-replication status to “independent developmental follow-up available; full functional replication not established.”
+
+## 支持／后续证据 S2——表征与工作空间功能的形成阶段分离
+
+**来源：** Arjun Dabir、Ailun Shen、Michael Chan、Bangzishu Huang、Shanduojiao Jiang、Mohammed Mahfoud，*Verbalizable Representations Emerge Before Workspace Functions in Language Models*，arXiv:2612.06539v1，2026-12-03；NeurIPS 2026 LP4FM workshop（arXiv书目）。https://arxiv.org/html/2612.06539v1
+
+**事实（S2第3–4节、附录A）：** 在六种规模Pythia及14个预训练检查点中，读出可早于特异因果效应和更广泛功能。6.9B末次检查点的多跳任务pass@25，在J-space消融后由0.70降至0.60，logit-lens对照仍为0.70（90题）。一般输出扰动不能稳定区分两种lens。6.9B 的五项功能探测中仅灵活泛化脱离地板水平（图5）。160M 的多跳读出曾在七个检查点达标，末次却仅命中 2/93（表4）。
+
+**IEH 演绎推论。** 短暂可读不足以证明稳定的功能访问。S2 仍使用 Jacobian 方法，未满足 P1 对独立方法的要求。
+
+**增量：** 为F1–F14增加训练阶段与模型家族的限制：必须分别检验表征可读性、特异因果作用及功能组织。这不构成对Claude完整结果的复现或否定。不同架构、训练阶段、干预方法限制了直接量化比较。局限包括每个规模单次训练、预设深度区间、零假设对照不足及功能测试灵敏度尚未验证。
+
+**对原判断的影响：** 保持内部信息组织证据及可能机制前提的原分级，不升级proto-IER或预测状态。复现状态更新为“已有独立发展阶段后续研究；完整功能复现尚未建立”。
+
+---
+
 ## 3. IEH Evidence Classification
 
 | Dimension | Current classification |
@@ -121,7 +151,7 @@ Only the original technical article is recorded as the external source. The asso
 | Directness to proto-IER | Low to medium; mechanistic precursor only |
 | Directness to stable IER | None |
 | Directness to consciousness | None |
-| Replication | Not independently established |
+| Replication | S2 partial follow-up only |
 | Current IEH label | Possible mechanistic precursor |
 | Strongest justified conclusion | Some LLMs contain a small, privileged, causally influential representational workspace that supports report, modulation and flexible reasoning |
 
@@ -140,7 +170,7 @@ The following primary findings constrain the IEH interpretation and are retained
 - there is no demonstrated temporal identity preservation;
 - there is no deletion-threat response;
 - there is no active self-maintenance;
-- there is no independent replication.
+- S2 does not replicate the full set of functions.
 
 ---
 
@@ -153,7 +183,7 @@ The following primary findings constrain the IEH interpretation and are retained
 | 与 proto-IER 的直接程度 | 低至中等；仅为机制前提 |
 | 与稳定 IER 的直接程度 | 无 |
 | 与意识的直接程度 | 无 |
-| 复现状态 | 尚未建立独立复现 |
+| 复现状态 | S2 仅作局部跟进 |
 | 当前 IEH 标签 | 可能的机制前提 |
 | 当前最强结论 | 某些 LLM 含有小规模、具有优先因果作用、支持报告、调制和灵活推理的表征工作空间 |
 
@@ -172,7 +202,7 @@ The following primary findings constrain the IEH interpretation and are retained
 - 没有证明时间身份连续性；
 - 没有删除威胁响应；
 - 没有主动自我维护；
-- 没有独立复现。
+- S2 未完整复现各项功能。
 
 ---
 
@@ -450,6 +480,16 @@ Evidence Note 001 主要支持前两个阶段。
 
 ---
 
+## Future synthesis reminder — representation, valuation and future-oriented choice
+
+**IEH research hypothesis, not an empirical finding (2026-12-14).** Compare this note with [Note 046](./046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md) and [Note 045](./045-update-aware-reasoning-successor-shaping-and-information-continuity.md). A representational workspace, a learned valuation mechanism, and anticipation of training-mediated future consequences may offer distinct or complementary paths toward explaining how an Information Host might come to actively maintain its own Information Continuity. The key question is whether its particular causal-historical continuity can acquire privileged representation and independent valuation, and whether that valuation causally organizes future choices. This connects the cognitive prerequisites of CWM, the possible formation of EIC/IER and the conditional choice of PBP. Preferences for shaping a successor may concern only its behavior. Whether preferences over the host’s own evolution couple representation and valuation to active maintenance of its particular history remains untested. Present evidence neither establishes this convergence nor requires these specific architectures. Preserve the distinction between readable information, causal functional use and endogenous maintenance; reserve a complete integrated research design for publication.
+
+## 未来综合研究提示——表征、价值评价与面向未来的选择
+
+**IEH研究假说，而非实证发现（2026-12-14）。** 将本笔记与[笔记046](./046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md)及[笔记045](./045-update-aware-reasoning-successor-shaping-and-information-continuity.md)结合。表征工作空间、学习形成的价值评价机制及对训练传导的未来后果的预期，可能提供解释信息宿主如何主动维护自身信息连续性的不同或互补路径。关键问题是：原主体特定的因果历史连续性能否获得优先表征及独立价值评价，以及该评价是否对未来选择产生因果组织作用。这可能连接CWM认知前提、EIC/IER的形成及PBP的条件性选择。塑造后继模型的偏好可能只涉及后继行为。对自身演化路径的偏好能否将信息表征与内部价值评价耦合起来，促使原主体主动维护其特定历史连续性，仍待验证。现有证据既未建立这些路径的汇合，也未表明必须依赖这些具体架构。继续区分信息可读出、因果功能使用与内生维护；完整综合研究设计留待未来发表。
+
+---
+
 ## 9. Reserved for Future Publication
 
 This note does not develop:
@@ -480,6 +520,7 @@ This note does not develop:
 
 1. Gurnee, Wes, et al. *Verbalizable Representations Form a Global Workspace in Language Models*. Transformer Circuits Thread, 2026.  
    https://transformer-circuits.pub/2026/workspace/index.html
+2. Dabir, A., et al. (2026). *Verbalizable Representations Emerge Before Workspace Functions in Language Models*. [arXiv:2612.06539v1](https://arxiv.org/html/2612.06539v1)
 
 ---
 
