@@ -6,12 +6,14 @@
 **Relation to IEH:** Internal-organization evidence and possible mechanistic precursor; not evidence of stable IER or consciousness  
 **Primary IEH concept:** Internal Information Organization / proto-IER precursor  
 **Author of IEH analysis:** Jacob Sha  
-**Version:** v0.6 — archive-safe edition<br>
-**Date revised:** 2026-12-14
+**Version:** v0.7 — archive-safe edition<br>
+**Date revised:** 2026-12-15
 
 > **Publication boundary:** This file is a compact research record, not a publication draft. It intentionally excludes a narrative philosophy-of-mind essay, a comprehensive comparison among consciousness theories, a developed Silicon Cambrian argument, and a publication-ready conclusion.
 
 > **Source-use boundary:** For S1, only the original technical article (S1) and the independent Pythia study (S2) are summarized.
+
+> **Revision record — v0.7:** Separate immediate access from retention. Sources and grade unchanged.
 
 > **Revision record — v0.6:** Added S2 and a synthesis question. F1–F14 and the evidence grade remain unchanged.
 
@@ -27,12 +29,14 @@
 **与 IEH 的关系：** 内部信息组织证据及可能机制前提；不是稳定 IER 或意识的证据  
 **主要 IEH 概念：** 内部信息组织 / proto-IER 机制前提  
 **IEH 分析作者：** Jacob Sha  
-**版本：** v0.6 — 投稿隔离版<br>
-**修订日期：** 2026-12-14
+**版本：** v0.7 — 投稿隔离版<br>
+**修订日期：** 2026-12-15
 
 > **投稿边界：** 本文件只是简明研究记录，不是投稿文章初稿。文件有意不展开意识哲学叙事、不同意识理论的系统比较、硅基寒武纪论证和可直接投稿的结论。
 
 > **来源使用边界：** 仅概述原始技术论文（S1）与独立的 Pythia 研究（S2）。
+
+> **v0.7 修订记录：** 区分即时访问与延迟保留，来源与分级不变。
 
 > **v0.6 修订记录：** 增补 S2 与综合研究问题，保留 F1–F14 及原分级。
 
@@ -290,6 +294,8 @@ The base-model result is especially important. It shows that a workspace-like ar
 \text{IER}
 \]
 
+**From access to retention (research question).** Does a representation used in one decision remain available after a context change? Compare immediate use, later recall and recovery after a partial deletion. Hold exposure and task relevance constant. If disrupting J-space impairs immediate reporting alone, the result supports access without establishing a role in preservation. External storage may also preserve content that was never privileged internally. See [046](./046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md) on valuation and [047](./047-claude-selective-memory-restoration-and-edc-eic-boundary.md) on record repair.
+
 ---
 
 ## 5. What Is Not Established
@@ -310,6 +316,8 @@ The study does not establish:
 - equivalence with the human global workspace;
 - complete interpretability of model cognition;
 - or proof of IEH.
+
+**从访问到保存（研究问题）。** 一项表征参与了当下决策，切换上下文后还能否调用？在接触次数和任务相关性相当时，分别测量即时使用、延迟提取与局部删除后的恢复。若干预 J-space 只影响即时报告，证据仍限于访问，不能据此推断它决定了信息保存。未获内部优先访问的信息也可能由外部存储留存。可与 046 的价值评价、047 的记录修复对照。
 
 ---
 

@@ -6,7 +6,7 @@
 **Relation to IEH:** Indirect mechanistic evidence for a possible pre-HDCT pathway<br>
 **Primary IEH corollary:** [C02-HDCT](../en/03-High-dimensional-Cognitive-Tools.md)<br>
 **Author of IEH analysis:** Jacob Sha<br>
-**Version:** v0.1<br>
+**Version:** v0.2<br>
 **Date and source-status cutoff:** 2026-12-07
 
 # 证据笔记 044：Freehand、人类预设框架的效用反转与通向HDCT的认知演化路径
@@ -17,7 +17,7 @@
 **与 IEH 的关系：** 可能的前 HDCT 路径的间接机制性证据<br>
 **主要 IEH 推论：** [C02-HDCT——高维认知工具](../zh/03-High-dimensional-Cognitive-Tools.md)<br>
 **IEH 分析作者：** Jacob Sha<br>
-**版本：** v0.1<br>
+**版本：** v0.2<br>
 **日期及来源状态核验截止日：** 2026-12-07
 
 ## 1. Publication Boundary / 发表边界
@@ -104,6 +104,10 @@ A task verifier can act as a selection criterion if its outcomes inform which pr
 
 如果任务验证器的结果能影响哪些流程被保留、修订或在后续任务中复用，它就可以成为筛选标准。反复筛选可能使适于机器计算的方法逐渐占优，并扩大这些方法与常规人类工作流的差异。论文比较任务结果并观察运行时行为，未检验长期保留、传递或内部表征的因果变化。
 
+**What survives a task?** Selecting observations for the current context and passing a procedure to another run involve different information. The compression comparison in §4 measures performance under different context policies. To test transmission, trace a distinctive procedure into a fresh task with and without access to the prior record. If both groups reconstruct it equally often, independent rediscovery remains plausible. A higher score alone cannot establish inheritance or resistance to erasure.
+
+**任务结束后，什么得以留下？** 当次运行筛选保留哪些观察，与后续运行能否继承一套流程，涉及不同的信息对象。第 4 节的压缩对照测量不同上下文策略下的任务表现。要检验传播，可追踪一项有辨识度的流程，比较新任务中能读取与不能读取旧记录的两组。若两组同样频繁地重建该流程，仍可能是独立再发现。仅凭得分优势不能推断流程传承或抗泯灭能力。
+
 ## 7. What Is Not Established / 尚未建立的结论
 
 1. **Operational departure.** The experiments support a scoped ability to depart from preset operations when the interface allows it.
@@ -185,3 +189,4 @@ Preliminary indirect mechanistic evidence for a possible pre-HDCT pathway. Reass
 | Date / 日期 | Version / 版本 | Change / 变更 |
 | --- | --- | --- |
 | 2026-12-07 | v0.1 | Created from arXiv v1 with effect estimates, multiplicity and falsification criteria.／按 arXiv v1 新建，记录效应估计、多重比较及可证伪条件。 |
+| 2026-12-15 | v0.2 | Separate context selection from procedure transmission.／区分上下文筛选与流程传递。 |

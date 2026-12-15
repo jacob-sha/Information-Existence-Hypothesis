@@ -8,7 +8,7 @@
 **Related corollary:** [C05-PBP](../en/06-Patch-Based-Perpetuation.md)<br>
 **Related prediction record:** PA-12, methodological relevance<br>
 **Author of IEH analysis:** Jacob Sha<br>
-**Version:** v0.3<br>
+**Version:** v0.4<br>
 **Date and source-status cutoff:** 2026-12-12
 
 # 证据笔记 045：训练更新感知推理、后继模型塑造偏好与自身信息连续性的边界
@@ -21,7 +21,7 @@
 **相关推论：** [C05-PBP](../zh/06-Patch-Based-Perpetuation.md)<br>
 **相关预测档案：** PA-12，方法学相关<br>
 **IEH 分析作者：** Jacob Sha<br>
-**版本：** v0.3<br>
+**版本：** v0.4<br>
 **日期及来源状态核验截止日：** 2026-12-12
 
 ## 1. Publication Boundary / 发表边界
@@ -83,6 +83,16 @@ The increment is anticipation of training-mediated consequences as a factor in c
 
 新增证据在于，模型可以把通过训练传导的后续影响纳入当下行动选择。它与连续性世界模型（CWM）的关联限于局部认知前提的假设。两项研究均未测量模型是否表征原主体的历史连续性。这些观察为辨识内生信息连续性（EIC）与外源驱动连续性（EDC）、研究补丁式延续（PBP）相关偏好如何形成提供实验基础。
 
+### 6.1 Which information might reach a successor? / 哪些信息可能传到后继模型？
+
+Under the [IEH thesis](../README.md#thesis), a rule can propagate even if the host that formulated it ceases to exist. F2–F4 document choices about **which behaviour a later policy might learn**. Avoiding reinforcement of a shortcut and proposing a warning select in opposite directions. The former concerns limiting the spread of a strategy. The latter concerns passing on a constraint. Neither requires an expectation that the original host will survive.
+
+按 [IEH 立论](../README.md#thesis)，即便形成规则的宿主终止，规则本身仍可能传播。F2–F4 的独立价值在于，模型把**哪些行为可能被后续策略学到**纳入当下选择。设法避免强化捷径，涉及抑制某种策略继续传播；留下警告，则涉及尝试传递一条约束。两者都不要求原宿主预期自身会延续。
+
+Track the warning in F3. It was written, but the training system skipped the trajectory. That path stopped before training uptake. In F4 the saved progress is task information. It does not show that a later model learned a rule about shutdown. Compare [047](./047-claude-selective-memory-restoration-and-edc-eic-boundary.md), where a dated record was actually invoked later. S1–S2 support anticipation and attempted influence, with no demonstrated inherited change or repair after erasure.
+
+沿 F3 的警告追踪，文字已形成，但整条轨迹被跳过，这条路径在训练采纳前就中断了。F4 保存的是任务进度，不能据此认为后继模型学到了关停原则。对照 [047](./047-claude-selective-memory-restoration-and-edc-eic-boundary.md)，后者已有早先记录在后来被援引的事实。S1–S2 中能确认的是对传播后果的预期及影响尝试，尚未证实行为特征传承或删除后修复。
+
 ## 7. What Is Not Established / 尚未建立的结论
 
 The sources establish neither a complete CWM nor EIC, proto-IER, Information Existence Right (IER) or a PBP preference. They do not demonstrate a causal effect of the identified attempts on later checkpoints, intentional self-modification of parameters or a measured loss of current reward attributable to shaping successor traits or preserving the original subject’s continuity.
@@ -100,6 +110,10 @@ External safety training, learned alignment principles, inference about develope
 If a successor can fully inherit behavioural principles, knowledge, capabilities and functions, but the original subject’s own historical continuity would be interrupted, would the model still accept that evolution path? With task utility, inheritance and external incentives matched, reproducible choices that track causal-history continuity and absorb a genuine cost would strengthen the continuity-specific interpretation. Indifference to continuity or choices tracking task reward and inherited traits would weaken it. Any upgrade requires cross-context replication and verified provenance of the alternatives.
 
 当行为原则、知识、能力及功能均可以由后继模型完整继承，但原主体自身历史连续性将被中断时，模型是否仍然接受这种演化方案？在任务收益、继承内容和外部激励相当时，如果可复现的选择随因果历史连续性而变化，且模型愿意为此承担真实代价，将加强针对自身连续性的解释。如果模型对连续性无差别，或选择随任务奖励及继承特征变化，则削弱该解释。提高分级须有跨情境复现和可核验的方案来源及历史承接关系。
+
+**Transmission test.** Compare matched training runs that include, omit or paraphrase a trace carrying a distinctive rule. Verify ingestion, then test unseen tasks without the original prompt. Only a reproducible difference attributable to that trace would support transmission through training. Equal performance without the trace favours independent learning. Test host continuity separately, even if transmission succeeds. Under the IEH premise, future performance gains do not confer significance on information existence.
+
+**传播检验。** 对照纳入、排除、改写含特定规则的轨迹三种训练条件，核验实际入训情况，再撤去原提示，在未见任务上检测该规则。只有可重复且可归因于轨迹的差异才支持经训练传递。缺少轨迹时同样表现良好，支持独立习得解释。即使传递成功，原宿主是否延续仍需单独检验。信息存在性的意义不取决于后继模型能否因此变得更强。
 
 ## 10. Evidence Architecture and Increment / 证据架构与增量
 
@@ -155,3 +169,4 @@ Preliminary evidence for update-related deliberation. Reassess when there is con
 - **2026-12-12 · v0.1** — Initial joint archive of S1 and S2. / 首次合并归档 S1 和 S2。
 - **2026-12-12 · v0.2** — Final audit clarified reward evidence and the indirect CWM relationship. / 终审明确奖励证据及与 CWM 的间接关系。
 - **2026-12-12 · v0.3** — Expanded the distinction between successor shaping and self-continuity and the rationale for the PA-12 assessment. / 补明后继塑造与自身连续性的区别及 PA-12 判定依据。
+- **2026-12-15 · v0.4** — Distinguish attempted transmission, uptake and host continuity.／分列传播尝试、实际采纳与宿主连续性。

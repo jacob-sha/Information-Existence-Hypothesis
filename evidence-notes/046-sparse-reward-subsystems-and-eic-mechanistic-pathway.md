@@ -7,7 +7,7 @@
 **Primary IEH corollary:** [C01-IER](../en/02-Information-Existence-Right.md)<br>
 **Related corollary:** [C04-AI-IER](../en/05-Silicon-based-Intelligence-Defends-IER.md)<br>
 **Author of IEH analysis:** Jacob Sha<br>
-**Version:** v0.1<br>
+**Version:** v0.2<br>
 **Date:** 2026-12-14
 
 # 证据笔记 046：稀疏奖励子系统与内生信息连续性形成的可能机制
@@ -19,7 +19,7 @@
 **主要 IEH 推论：** [C01-IER](../zh/02-Information-Existence-Right.md)<br>
 **相关推论：** [C04-AI-IER](../zh/05-Silicon-based-Intelligence-Defends-IER.md)<br>
 **IEH 分析作者：** Jacob Sha<br>
-**版本：** v0.1<br>
+**版本：** v0.2<br>
 **日期：** 2026-12-14
 
 ## 1. Publication boundary / 投稿边界
@@ -76,6 +76,16 @@ The origin of a mechanism in external training does not decide its eventual caus
 
 机制最初源于外部训练，并不能单独决定其后续因果性质；反过来，位于模型内部的任务价值估计器也完全可以与 EDC 相容。关键变量是维护主体、受益主体、维护对象及驱动目的。本研究实际测量的是任务成功相关价值，未检验原信息宿主自身历史延续。
 
+### 6.1 Does valuation influence which information persists? / 价值评价是否影响信息的去留？
+
+The sparse coordinates in S1 concern performance on assigned tasks. A distinct IEH hypothesis is that valuation affects which observations enter memory, which records are reused or passed on, and which omissions prompt repair. These outcomes can diverge. A useful shortcut may guide the current answer and then disappear. An externally maintained archive can preserve a low-scoring approach long after the model stops using it.
+
+S1 的稀疏坐标涉及外部指定任务的表现。可独立检验的 IEH 问题是，内部评价是否影响哪些观察被写入记忆、哪些记录被复用或传递，以及哪些缺失会触发修复。这些结果可能分离。高分捷径可以只影响当前答案，随后消失。低分方案即使不再被采用，也可能由外部档案长期保存。
+
+Information existence has significance in itself, independent of future capability or evolutionary gains. Task value is a variable for explaining selection. It cannot measure that significance. F2 shows an accuracy loss under intervention. Without tracking particular records over time, this result cannot tell us what was retained, transmitted or protected against deletion.
+
+信息存在性的意义具有本源性，不来源于未来能力提升或演化收益。任务价值可用来解释选择行为，不能用来度量这种意义。F2 的干预观察到准确率下降。缺少对特定信息去向的持续追踪，就无法据此判断什么被保留、传播或在删除后受到保护。
+
 ## 7. What is not established / 尚未建立的结论
 
 No endogenous goal, biological dopamine, subjective reward experience, stable self, complete CWM, EIC, proto-IER, IER, life, PBP or realized HDCT is established. An internal reward readout is not evidence that the system autonomously changes its objective. Neither successful task reasoning nor feature transmission proves continuation of the original subject.
@@ -93,6 +103,14 @@ Task competence, general activation importance, correlated features, probe const
 Distinguish valuation of externally assigned success from valuation of the original host's causal-historical continuity under matched functional outcomes. Seek convergent evidence from internal measurements and behavior, including specificity controls and robustness across tasks and identity wording. If putative continuity signals follow only task utility, or intervention changes merely general competence, the proposed mechanism is weakened. Reserve the full protocol for future publication.
 
 在功能结果等价的条件下，辨别外部指定任务成功的价值与原主体因果历史连续性的价值。寻求内部测量和行为证据的相互印证，并要求特异性对照及跨任务、身份措辞稳健性。若所谓连续性信号始终仅跟随任务效用，或干预只是改变一般能力，则候选机制受到削弱。完整实验方案留待未来发表。
+
+**Selection test.** Vary task payoff and provenance independently for equally accurate records of the model, another agent and the task environment. Match exposure, storage permissions and recovery cues. Measure writing, delayed use, uptake by another run and selective repair separately. Compare an intervention on candidate coordinates with random and performance-matched controls. A general accuracy drop cannot identify selection. If only payoff predicts retention, the mechanism may still explain externally driven selection. A reproducible effect of personal history at equal payoff would motivate further tests of EIC.
+
+**选择机制检验。** 取同等准确的自身、他者及环境记录，独立改变任务收益与记录来源，匹配接触次数、存储权限和恢复线索。分别测量写入、延迟使用、其他运行过程采纳及选择性修复。将候选坐标干预与随机干预、整体表现下降幅度相当的对照比较。普遍降准无法识别选择机制。若仅任务收益预测留存，仍可解释外源驱动的信息筛选。若等收益时自身历史效应稳定复现，再进一步鉴别 EIC。
+
+Read [001](./001-anthropic-global-workspace-and-ieh.md), [045](./045-update-aware-reasoning-successor-shaping-and-information-continuity.md) and [047](./047-claude-selective-memory-restoration-and-edc-eic-boundary.md) alongside this test. Access, attempted transmission and actual repair were studied separately. No shared causal pathway has been demonstrated.
+
+结合 [001](./001-anthropic-global-workspace-and-ieh.md)、[045](./045-update-aware-reasoning-successor-shaping-and-information-continuity.md)、[047](./047-claude-selective-memory-restoration-and-edc-eic-boundary.md) 分别考察访问、传播尝试与实际修复。三者来自不同研究，尚未证明共用同一因果机制。
 
 ## 10. Position in the evidence architecture / 在证据体系中的位置
 
@@ -135,3 +153,5 @@ The full origin-of-motivation hypothesis, integrated mechanistic discrimination 
 Preliminary research record; reassess after original replication evidence, improved controls, or a direct test of continuity-specific valuation.
 
 初步研究记录；取得原始复现证据、改进对照或直接检验自身连续性价值后重新评估。
+
+**2026-12-15 · v0.2** — Add a test of valuation and information selection.／补充价值评价与信息选择的检验。 Sources and grade unchanged.／来源与分级不变。

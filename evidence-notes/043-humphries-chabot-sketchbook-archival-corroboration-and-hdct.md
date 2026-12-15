@@ -8,7 +8,7 @@
 **Related prediction record:** PA-10 (methodological relevance)<br>
 **Related evidence notes:** [007](./007-jacobian-counterexample-ai-assisted-verification-and-hdct.md), [024](./024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md), [040](./040-ai-generated-eth-refutation-formal-verification-and-hdct.md), [042](./042-alpoge-claude-riemann-hypothesis-and-hdct.md)<br>
 **Author of IEH analysis:** Jacob Sha<br>
-**Version:** v0.1<br>
+**Version:** v0.2<br>
 **Date and source-status cutoff:** 2026-11-30
 
 # 证据笔记 043：Chabot 素描册归属、历史档案互证与 HDCT
@@ -21,7 +21,7 @@
 **相关预测档案：** PA-10（方法论关联）<br>
 **相关证据笔记：** 007、024、040、042<br>
 **IEH 分析作者：** Jacob Sha<br>
-**版本：** v0.1<br>
+**版本：** v0.2<br>
 **日期及来源状态核验截止日：** 2026-11-30
 
 ## 1. Source Record / 来源记录
@@ -61,6 +61,10 @@ Type: reported single-case research workflow with contemporaneous archival corro
 At the workflow level, dates and places constrain a search from the sketchbook outward, while names, travel records and catalog references constrain it from candidate travelers back toward the drawings. The useful output is both a candidate and a retrievable record that can distinguish a sketcher from fellow travelers. Humphries supplied domain context, obtained restricted material and evaluated the source comparisons. His account suggests that tool-assisted pairing of scattered clues can make an unfamiliar connection practical without the historian having to recall each reference in advance.
 
 在可观察的工作流程中，日期和地点从画册一侧约束检索，人名、旅行记录和档案引文从候选旅人一侧反向约束画册归属。产出同时包括候选人与可调取的判别材料，后者有助于区分画者和同行人员。Humphries 提供领域背景、调取限阅材料并判断档案吻合程度。他的记录表明，工具辅助关联散落的线索，可以在研究者无须事先想起每条文献的情况下，找出可实际检验的陌生关联。
+
+**Historical information across carriers.** In S1 and S4–S5 the sketchbook, journal and archival references preserve different clues. The researcher could test a proposed attribution because the records survived and could be linked again. Preservation, transmission through reproductions and recovery of a relationship are distinct. A correct attribution would restore an identifiable link between a person and a work. It would establish neither the artist’s continued existence nor recovery of a destroyed original. The name discrepancy still limits that inference.
+
+**历史信息的跨载体延续。** S1、S4–S5 中，画册、日记和档案引文分别保存不同线索。材料留存且能够重新关联，研究者才有条件检验归属假说。原件保存、借助复制载体传递内容、重新辨认人物与作品的联系，三者应分别评价。即使归属最终成立，重新获得的也是可辨认的历史关联，不能由此推出原作者自身延续或已毁原件复原。姓名差异仍待件级核对。
 
 ## 5. What Is Not Established / 尚未建立的结论
 
@@ -121,3 +125,4 @@ Preliminary as of 2026-11-30. The publicly documented workflow supports a probab
 | Date / 日期 | Version / 版本 | Change / 变更 |
 | --- | --- | --- |
 | 2026-11-30 | v0.1 | Created with the archival chain, functional evidence grade and test conditions.／新建，记录档案验证链、功能性证据分级及检验条件。 |
+| 2026-12-15 | v0.2 | Distinguish preservation from rediscovery.／区分档案留存与历史关联再发现。 |
