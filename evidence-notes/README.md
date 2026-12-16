@@ -24,6 +24,8 @@
 <a id="directory-guide"></a>
 ## Directory Guide / 目录导览
 
+[中文实证矩阵](../IEH_EVIDENCE_MATRIX_ZH.md) · [Evidence matrix](../IEH_EVIDENCE_MATRIX_EN.md)
+
 This directory currently contains **48 bilingual Evidence Notes (001–048)**. This README serves as both the directory entry point and the writing / archiving standard. Use the topic guide below to find related notes, or the complete bilingual index for each note's title, evidence level and current version. Supporting / Follow-up Evidence remains inside its parent note and does not receive a separate number.
 
 本目录现有 **48 篇中英双语证据笔记（001–048）**。本 README 同时承担目录入口与写作／入库规范两项功能。可按下列主题寻找相关笔记，或在完整双语索引中查看标题、证据层级与当前版本。Supporting / Follow-up Evidence 保留在所属笔记内，不另占编号。

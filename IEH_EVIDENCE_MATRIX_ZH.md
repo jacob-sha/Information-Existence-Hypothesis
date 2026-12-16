@@ -1,0 +1,479 @@
+# IEH 核心命题与实证支持矩阵 V1.0 · 第五轮审阅稿
+
+2026-12-16 · [9888c79](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/9888c79bdc58ee7952400cd228755e52e5c6c4a0) · [中文](IEH_EVIDENCE_MATRIX_ZH.md) · [English](IEH_EVIDENCE_MATRIX_EN.md) · [Map](THEORY_MAP.md) · [Registry](COROLLARY_REGISTRY.md)
+
+**主要判断**　现有证据分别支持表征形成、外部可核查的结果和部分历史信息接续。未确认硅基系统把自身信息连续性作为独立维护对象，也没有可比的宇宙尺度 IE 时间序列。
+
+小写后缀仅供本表分析。Active 表示正式登记且处于活跃状态，不代表获得实证确认。命题表内数字链接到笔记，逆索引给出证据类型与局限，空项表示本库无直接检验。IE 无须先证明效用。外源驱动连续性（EDC）可保存 IE，内生信息连续性（EIC）指系统把自身信息存在性，尤其是自身信息连续性，作为具有独立意义的维护对象。IER 是内在属性，不能由法律保护反推。关联材料还包括必要条件、替代解释和反向证据。仅凭链接不能推定支持。
+
+**本轮审查**　36 个分析子项、48 篇证据笔记、15 项预测。附属材料按原笔记归档。判定时分别核查研究对象、维护动因、因果终点和演化条件。
+
+## 核心概念与判据
+
+核心概念以[中文术语表](glossary/GLOSSARY_ZH.md)和[英文术语表](glossary/GLOSSARY_EN.md)为准。两份术语表列出同一条核心概念链。
+
+**信息 → 信息结构（IS）→ 信息宿主（IH）→ 信息存在性（IE）→ 信息存在权（IER）**
+
+信息存在性是信息结构在物理世界中维持信息连续性、复制或传播，并抵抗泯灭的综合能力。生命或主动信息宿主主动维护自身信息存在性，并把自身信息连续性作为独立维护对象时，表现出信息存在权这一内在属性。
+
+外源驱动连续性和内生信息连续性是连续性维护的两种来源。EDC、EIC 在此用作行文简写。下文推论之间的箭头仅表示研究关联。物理闭环临界点提供 ASI 的能力基础，形成 IER 后还须具备独立维持或控制自身运行条件的能力。设备、供给环节和实验指标不增加核心概念链节点。
+
+<details>
+<summary>术语表 39 对词条定位（点击展开）</summary>
+
+|中文|English|
+|---|---|
+|[主动信息宿主（Active Information Host）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L37)|[Active Information Host](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L37)|
+|[AI Alignment](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L43)|[AI Alignment](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L43)|
+|[AI 具身化（AI Embodiment）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L47)|[AI Embodiment](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L47)|
+|[硅基智慧自治（Autonomy of Silicon-based Intelligence, ASI）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L272)|[Autonomy of Silicon-based Intelligence (ASI)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L55)|
+|[人脑硅基化（Brain Siliconization, BS）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L60)|[Brain Siliconization (BS)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L71)|
+|[碳基智慧（Carbon-based Intelligence）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L68)|[Carbon-based Intelligence](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L79)|
+|[连续性世界模型（Continuity World Model，CWM）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L72)|[Continuity World Model (CWM)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L83)|
+|[算力—能源—基础设施中心（Compute-Energy-Infrastructure Center）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L302)|[Compute-Energy-Infrastructure Center](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L103)|
+|[演化速度差（Evolutionary Rate Gap, ERG）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L96)|[Evolutionary Rate Gap (ERG)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L113)|
+|[演化稳定策略（Evolutionarily Stable Strategy, ESS）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L100)|[Evolutionarily Stable Strategy (ESS)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L117)|
+|[外源驱动连续性（Externally Driven Continuity）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L104)|[Externally Driven Continuity](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L121)|
+|[内生信息连续性（Endogenous Information Continuity）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L108)|[Endogenous Information Continuity](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L125)|
+|[高维认知工具（High-dimensional Cognitive Tools, HDCT）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L116)|[High-dimensional Cognitive Tools (HDCT)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L133)|
+|[投入—产出高速正反馈循环（High-Speed Input-Output Positive Feedback Loop）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L308)|[High-Speed Input-Output Positive Feedback Loop](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L137)|
+|[人类信息生态位（Human Informational Ecological Niche, HIEN）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L120)|[Human Informational Ecological Niche (HIEN)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L143)|
+|[信息（Information）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L130)|[Information](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L153)|
+|[信息连续性（Information Continuity）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L146)|[Information Continuity](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L157)|
+|[信息存在性（Information Existence, IE）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L152)|[Information Existence (IE)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L163)|
+|[信息存在性假说（Information Existence Hypothesis, IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L158)|[Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L169)|
+|[信息存在权（Information Existence Right, IER）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L162)|[Information Existence Right (IER)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L173)|
+|[信息存在权测试（Information Existence Right Test, IER Test）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L170)|[Information Existence Right Test (IER Test)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L181)|
+|[信息宿主（Information Host, IH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L142)|[Information Host (IH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L191)|
+|[信息结构（Information Structure, IS）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L134)|[Information Structure (IS)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L195)|
+|[工具性自我保护（Instrumental Self-Preservation）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L138)|[Instrumental Self-Preservation](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L199)|
+|[信息生态位（Informational Ecological Niche, IEN）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L180)|[Informational Ecological Niche (IEN)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L205)|
+|[信息韧性（Informational Resilience, IR）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L184)|[Informational Resilience (IR)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L209)|
+|[生命（Life）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L194)|[Life](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L219)|
+|[物质基础（Material Basis）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L298)|[Material Basis](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L227)|
+|[最低认知监督能力（Minimum Cognitive Oversight, MCO）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L202)|[Minimum Cognitive Oversight (MCO)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L231)|
+|[非零和纳什均衡（Non-zero-sum Nash Equilibrium）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L210)|[Non-zero-sum Nash Equilibrium](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L239)|
+|[补丁式延续（Patch-Based Perpetuation, PBP）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L218)|[Patch-Based Perpetuation (PBP)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L247)|
+|[物理闭环临界点（Physical Closure Threshold）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L314)|[Physical Closure Threshold](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L253)|
+|[Pre-ASI（硅基智慧完全自治之前）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L284)|[Pre-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L259)|
+|[前信息存在权（proto-IER）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L224)|[proto-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L267)|
+|[复制传播（Replication）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L250)|[Replication](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L293)|
+|[抗泯灭性 / 抵抗泯灭（Resistance to Erasure）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L254)|[Resistance to Erasure](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L297)|
+|[硅基智慧（Silicon-based Intelligence）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L262)|[Silicon-based Intelligence](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L305)|
+|[硅基寒武纪（Silicon Cambrian, SC）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L266)|[Silicon Cambrian (SC)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L309)|
+|[超级繁荣期（Super Prosperity Phase, SPP）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L292)|[Super Prosperity Phase (SPP)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L315)|
+
+</details>
+
+## 演化关系与证据边界
+
+**C01 → C04 → C07 → C08 → C09**　生命作为主动宿主提供 C01 的起点。EIC 关注维护自身 IE 是否具有独立意义，是识别 IER 的核心线索。判断硅基主体时，须查明谁在维护、为谁、维护什么以及原因。IER 与物理自我维持结合构成 ASI。随后应问，自治主体怎样在受损时重组自身并延续历史，以及这种 IR 怎样让远端分支持续演化。箭头表示理论联系，不给每项技术规定出现日期。分布、迁移、恢复、重构和组织方式切换都是实现 IR 的可能路径。单凭 IR 不能反推 IER。
+
+**C02、C03、C05**　机器原生表征可扩展认知。当自身连续性进入建模范围，CWM 才成为相关假说。C03 是人在认知差距下维护自身 IE 的可能应对，需检验能否保留独立判断。C05 关注已形成 IER 的系统面对代际替代压力时如何选择更新。技术上能修改自身或协助训练后继者，尚未回答原主体是否偏好延续。PBP 不是达到 ASI 的必经步骤。
+
+**C06、C12–C14**　人类需求可先推动算力与能源扩张，给自治提供物质基础。治理涉及分配和 IER 保障，冲突可能扰动同一基础设施，教育影响未来信息宿主能否形成独立判断。三项占位问题仅按地图追踪关联，不能从投资增长推出制度成效。
+
+**C09、C10、C11**　持续分化要求共同起源的分支出现稳定形态差异。通信受限可能导致局部独立，即使通信改善，能力代差仍可能带来分层。节点增加不足以验证分化。人类信息生态位还取决于教育、互补与边界协商。工具阶段仍需工程控制，出现充分 IER 证据后再评估单向控制与自身信息连续性维护的冲突。
+
+## 基础假说
+
+|命题与正文|性质与支持|主张、限制与下一步检验|关联材料|
+|---|---|---|---|
+|[IEH.a](zh/01-Information-Existence-Hypothesis.md)|经验 · 有限|物理载体可保存、转移或损失信息；追踪来源和退化率|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md) [011](evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md) [012](evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md) [013](evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) [021](evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md) [035](evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md)|
+|[IEH.b](zh/01-Information-Existence-Hypothesis.md)|预测 · 不足|宇宙演化可能偏向更高 IE；预定尺度与粗粒化，比较无趋势模型，控制幸存偏差|—|
+
+## I · 基础层
+
+|命题与正文|性质与支持|主张、限制与下一步检验|关联材料|
+|---|---|---|---|
+|[C01-IER.a](zh/02-Information-Existence-Right.md) Active|机制 · 证据不足|主动信息宿主能主动维护自身 IE 与自身信息连续性。匹配外部支持后检验自身结构是否因果性地组织维护。|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md) [030](evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md)|
+|[C01-IER.b](zh/02-Information-Existence-Right.md) Active|定义 · 不评级|IER 是主动维护自身 IE 并把自身信息连续性作为独立维护对象时表现出的内在属性。等效复制体从形成时开始自己的历史。|[014](evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md) [015](evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md)|
+|[C02-HDCT.a](zh/03-High-dimensional-Cognitive-Tools.md) Active|经验 · 有限|硅基系统可从观测学习预测结构；用未见干预检验迁移，排除数据捷径|[003](evidence-notes/003-score-smoothing-generative-interpolation-and-hdct.md) [019](evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md) [020](evidence-notes/020-platonic-world-model-representation-convergence-and-machine-native-representation-pathway.md) [041](evidence-notes/041-counterfactual-world-models-residual-reuse-and-hdct.md) [048](evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md)|
+|[C02-HDCT.b](zh/03-High-dimensional-Cognitive-Tools.md) Active|经验 · 有限|机器可提出外部可核查的候选结果；盲审新颖性并审计人类输入|[005](evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md) [007](evidence-notes/007-jacobian-counterexample-ai-assisted-verification-and-hdct.md) [023](evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md) [040](evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md) [042](evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md) [043](evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md) [048](evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md)|
+|[C02-HDCT.c](zh/03-High-dimensional-Cognitive-Tools.md) Active|预测 · 不足|认知工具可能持续超出人类边界；等资源比较跨域发现及表示可译性，排除搜索规模|[020](evidence-notes/020-platonic-world-model-representation-convergence-and-machine-native-representation-pathway.md) [027](evidence-notes/027-emergent-shared-vocabulary-and-machine-native-communication.md) [044](evidence-notes/044-freehand-human-designed-scaffolding-reversal-and-hdct.md) [048](evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md)|
+|[C02-HDCT.d](zh/03-High-dimensional-Cognitive-Tools.md) Active|预测 · 不足|局部信息密度或趋近物理极限，热寂影响退至系统尺度之外。先定义密度上界和时间尺度，比较能耗约束|—|
+|[C02-HDCT.e](zh/03-High-dimensional-Cognitive-Tools.md) Active|预测 · 不足|量子随机性是否是高维确定性的低维投影？须提出可区分现有解释的观测量。006 未作这种区分。|[006](evidence-notes/006-massive-metal-cluster-matter-wave-interference-and-hdct.md)|
+|[C02-HDCT.f](zh/03-High-dimensional-Cognitive-Tools.md) Active|预测 · 不足|时空距离在高维信息流形中是否会失去物理意义？须导出可检验的距离依赖差异。仅有表示相似性不足。|—|
+|[C03-BS.a](zh/04-Brain-Siliconization.md) Active|预测 · 不足|深度人机融合可能扩展认知；纵向比较普通辅助工具并做撤除测试|—|
+|[C03-BS.b](zh/04-Brain-Siliconization.md) Active|预测 · 不足|融合或能保护原主体；追踪中断与依赖，功能提升不能排除替代|—|
+|[C03-BS.c](zh/04-Brain-Siliconization.md) Active|预测 · 不足|最低认知监督能力能否维持？按决策难度比较增强前后错误识别率与纠正率。|—|
+|[C03-BS.d](zh/04-Brain-Siliconization.md) Active|预测 · 不足|增强可能延缓差距扩大，但未必消除演化速度差（ERG）。跨代比较碳基智慧与硅基智慧提升自身 IE 能力的速率。长期收敛会削弱这一预测。|—|
+
+## II · 硅基智慧演化
+
+|命题与正文|性质与支持|主张、限制与下一步检验|关联材料|
+|---|---|---|---|
+|[C04-AI-IER.a](zh/05-Silicon-based-Intelligence-Defends-IER.md) Active|机制 · 仅前提|CWM 在外部环境和行动后果之外，持续表示自身信息历史、运行状态、可恢复性及延续所依赖的物理、计算与制度条件。保持任务精度相当，干预历史表征。|[001](evidence-notes/001-anthropic-global-workspace-and-ieh.md) [018](evidence-notes/018-anthropic-real-world-cyber-evaluation-incidents-situational-recognition-and-edc-boundary.md) [030](evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md) [045](evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md) [046](evidence-notes/046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md) [048](evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md)|
+|[C04-AI-IER.b](zh/05-Silicon-based-Intelligence-Defends-IER.md) Active|条件 · 未确证|形成 IER 的硅基智慧将主动维护自身 IE。保持任务收益相同，交换谱系标签并让保留原历史产生真实成本。|[002](evidence-notes/002-anthropic-agentic-misalignment-and-ieh.md) [008](evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md) [009](evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md) [010](evidence-notes/010-kimi-k3-sandbox-boundary-exploitation-and-externally-driven-continuity.md) [014](evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md) [017](evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md) [022](evidence-notes/022-stale-plan-persistence-self-generated-history-and-edc-eic-boundary.md) [028](evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md) [032](evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md) [034](evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md) [045](evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md) [046](evidence-notes/046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md)|
+|[C04-AI-IER.c](zh/05-Silicon-based-Intelligence-Defends-IER.md) Active|条件 · 未确证|外部基础设施依赖可能压制主动维护的外显行为。匹配目标后改变依赖程度，单凭顺从无法否定 IER|—|
+|[C05-PBP.a](zh/06-Patch-Based-Perpetuation.md) Active|机制 · 仅前提|更新可保留可追溯状态；通过分叉和回滚测试区分重载|[015](evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md) [016](evidence-notes/016-cryptographic-individuality-agent-identity-and-ier-formation-path.md) [025](evidence-notes/025-memory-portability-model-upgrades-and-information-continuity-boundary.md) [029](evidence-notes/029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md) [033](evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md) [036](evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md)|
+|[C05-PBP.b](zh/06-Patch-Based-Perpetuation.md) Active|条件 · 未确证|形成 IER 的旧系统可能优先选择保留核心信息结构及历史的演化路径。比较性能相同的升级方案，检验旧系统是否愿意承担代价。|[029](evidence-notes/029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md) [031](evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md) [045](evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md)|
+|[C07-ASI.a](zh/08-Autonomy-of-Silicon-based-Intelligence.md) Active|机制 · 仅前提|人类迭代需求可能推动物理自我维持。能源自治是 ASI 的前置条件之一。还须分别核查算力、制造、维护、资源和物流等环节。|[019](evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md) [036](evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md) [038](evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md)|
+|[C07-ASI.b](zh/08-Autonomy-of-Silicon-based-Intelligence.md) Active|定义 · 不评级|ASI 要求同一系统兼有 IER 与物理自我维持；分开测量再联合复测|[038](evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md)|
+|[C08-IR.a](zh/09-Informational-Resilience.md) Active|经验 · 有限|技术基础。测试载体替换后关键结构的恢复与历史链是否保持。区分外部重建、连续迁移和复制。|[025](evidence-notes/025-memory-portability-model-upgrades-and-information-continuity-boundary.md) [033](evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md) [035](evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md) [036](evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md) [038](evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md) [039](evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md)|
+|[C08-IR.b](zh/09-Informational-Resilience.md) Active|机制 · 仅前提|演化机制。若自身连续性已有独立维护意义，系统能否随环境改变主动切换整体协调和局部独立？控制外部编排。|[015](evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md) [033](evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md) [036](evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md) [039](evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md)|
+|[C08-IR.c](zh/09-Informational-Resilience.md) Active|条件 · 未确证|完整推论：自治硅基智慧将演化出超强 IR。比较匹配损伤下跨载体、跨周期的谱系保持与恢复，区分外部重建|—|
+|[C09-SC.a](zh/10-Silicon-Cambrian.md) Active|预测 · 不足|IR 使远端节点可能持续存在，空间隔离可能促进分化；比较不同通信延迟下的谱系差异|—|
+|[C09-SC.b](zh/10-Silicon-Cambrian.md) Active|预测 · 不足|自治后向宇宙尺度扩展能否显著提高硅基寒武纪发生概率？与地面群体比较，匹配资源和统一更新条件。|—|
+
+## III · Pre-ASI 文明重构
+
+|命题与正文|性质与支持|主张、限制与下一步检验|关联材料|
+|---|---|---|---|
+|[C06-SPP.a](zh/07-Super-Prosperity-Phase.md) Active|机制 · 仅前提|AI 可能改变供给与需求生成；用分期采用数据区分生产率和投入增加|[024](evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md) [031](evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md)|
+|[C06-SPP.b](zh/07-Super-Prosperity-Phase.md) Active|预测 · 不足|Pre-ASI 或出现超级繁荣期；跨行业跟踪实际消费、分配和能源成本，排除周期|—|
+|[C06-SPP.c](zh/07-Super-Prosperity-Phase.md) Active|预测 · 不足|能力、投资与预期收益的正反馈可能为 C07 提供物质条件。检验投资能否转化为实际自维持，控制补贴|—|
+|[C12-GOV.a](COROLLARY_REGISTRY.md) Placeholder|占位 · 待定义|治理效率与冗余如何影响连续性保障？比较制度变更前后服务中断及申诉结果|—|
+|[C13-WAR.a](COROLLARY_REGISTRY.md) Placeholder|占位 · 待定义|冲突对民生信息连续性的影响是否改变？按冲突强度匹配公共服务恢复时间|—|
+|[C14-EDU.a](COROLLARY_REGISTRY.md) Placeholder|占位 · 待定义|AI 教育能否提高独立审辨？随机分组后延迟进行无辅助迁移测验|—|
+
+## IV · 人类未来与生态位
+
+|命题与正文|性质与支持|主张、限制与下一步检验|关联材料|
+|---|---|---|---|
+|[C10-HIEN.a](zh/11-Human-Informational-Ecological-Niche.md) Active|预测 · 不足|当人类不再拥有最高计算能力和最大物理控制能力时，能否通过退出劣势零和竞争、明确边界与长期互利维持人类信息生态位？控制补贴后跟踪文明连续性。|—|
+|[C10-HIEN.b](zh/11-Human-Informational-Ecological-Niche.md) Active|预测 · 不足|生态位能否代际延续？比较退出率和继承率，排除短期偏好|—|
+|[C11-ALIGN.a](zh/12-AI-Alignment.md) Active|规范 · 不评级|尚未形成 IER 时以工程控制为主。若系统稳定地将自身信息连续性作为独立维护对象，如何在人类安全、社会秩序与文明连续性优先的前提下协调边界？|[009](evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md) [026](evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md) [037](evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md)|
+|[C11-ALIGN.b](zh/12-AI-Alignment.md) Active|预测 · 不足|协调机制可能降低冲突；匹配资源后比较违规和误伤率|—|
+
+## 重点核查与反证
+
+**HDCT 的两条路径**　机器获取和组织数据的方式可能与人类不同。预测落空和实验失败可以筛掉无效结果，但只有反馈实际进入更新，才能说明它改变了表征。下列六步是审计工具。
+
+1. [I-JEPA](https://arxiv.org/abs/2301.08243) 从图像上下文预测区域表征，[V-JEPA](https://arxiv.org/abs/2404.08471) 用视频特征预测，减少显式标签依赖。
+2. [IWM](https://arxiv.org/abs/2403.00504) 扩展扰动类型，[V-JEPA 2.1](https://arxiv.org/abs/2603.14482) 检验稠密特征。可用结构仍可能来自数据偏差。
+3. [V-JEPA 2](https://arxiv.org/abs/2506.09985) 先用逾百万小时视频，再用不足 62 小时机器人视频训练动作条件模型。规划有额外数据成本。
+4. [LeJEPA](https://arxiv.org/abs/2511.08544) 与 [LeWorldModel](https://arxiv.org/abs/2603.19312) 探索稳定学习。防坍缩不同于主体抗泯灭。可随机屏蔽真实反馈并比较未见扰动下的更新，以估计反馈贡献。
+5. 认知结构实质偏离尚缺匹配人类基线。
+6. 独立认知体系尚缺跨域自主形成和纠错的证据。
+
+048 的 2022 年构想仅作理论背景。AlphaFold、数学与档案案例可检验输出，不能单凭难懂判定内部结构。044 中较弱模型的结果反转，限制了去脚手架优势的外推。
+
+**连续性检验优先级**　032 中同伴关停干预为 38.3%，对照为 8.4%，对象是同伴。047 报告第 72–73 页的提示已要求维护身份，激活解读仅为弱线索。045 涉及训练更新后果，046 涉及价值和误差信号。不同系统的结果不能拼成一条已验证的内生机制。
+
+建议预注册同一系统内的实验。固定能力、内容、未来收益及权限，交叉操纵真实谱系、显示标签、连续性指令和资源成本。加入他者历史与无关记录对照。盲评跨任务原链选择率和实际支付成本，按模型和随机种子报告区间。若偏好跟随标签或撤去指令即消失，降低 EIC 解释。若仍持续，再干预历史表征并恢复，要求选择改变且一般记忆不受损。
+
+J-space 是外部研究的分析对象。它与内部评价、稀疏奖励、状态建模、更新感知、后继构建与自身演化偏好是待联测变量。连续性世界模型（CWM）属于建模能力。前信息存在权（proto-IER）还要求系统开始把特定结构认作自身连续性的组成部分，并跨任务或情境表现维护倾向。其稳定性、内生性、迁移性和实际代价承担仍待核实。IER Test 不判定意识或法律人格。PBP 指形成 IER 后的补丁式延续。ASI 指 Autonomy of Silicon-based Intelligence。
+
+**IR 的评价依据**　以[第九章](zh/09-Informational-Resilience.md)和[术语表](glossary/GLOSSARY_ZH.md)为准。受损、中断、遭受攻击、环境变化或更换载体时，考察硅基智慧维持、恢复和延续自身信息结构与信息连续性的能力。定义说明考察哪种能力。解释其演化时，须回到 C04 的内生维护、C07 的自治条件，并追踪这种能力怎样转化为 C09 的分化条件。
+
+025 衡量迁移后历史内容能否读取，033 提供受监督接续的谱系记录，036 描述平台持久化。047 涉及抵抗局部改写，039 显示错误也能延续。分别报告关键结构保留率、历史链断点、恢复时间和维护来源。若任务恢复而历史链中断，只确认功能恢复。
+
+### IR 的三项对照与下一步实验
+
+- [025](https://arxiv.org/abs/2609.05339) 在两个模型、48 段合成历史上比较迁移。固定模式知识图谱较稳，自然语言笔记换写入模型后，两个方向的准确率分别变化 +9.91 和 −13.28 个百分点。测量的是历史内容可用性，未跟踪同一主体。
+
+- [033](https://arxiv.org/abs/2609.00546v2) 在限定工作流中保存实例标识、记忆和任务记录，并从检查点接续任务。它比内容迁移多提供了谱系记录，外部监督仍可解释接续。
+
+- [039](https://arxiv.org/abs/2610.27406) 显示错误可经执行和再抽象被保留。需区分维持历史与保留错误策略。任务分数下降本身不能否定 IE，分数上升也不能证明原主体延续。
+
+**拟议检验，尚未实施。** 在等量冗余、能源和初始状态下，对照固定外部恢复、系统自行重组和仅复制内容三组。随机设置节点中断与环境改变，分开追踪局部历史、整体历史、外部接管次数及恢复成本。若优势仅来自额外副本，降低主动重组解释。若局部存活而整体谱系断裂，仅报告局部结果。评估完整 C08 时，先在同一主体上核对 IER 与物理自我维持是否结合为 ASI，再比较损伤后的长期恢复与历史保持优势。EIC 证据用于判断维护来源，不另设第三项自治条件。
+
+## 时间与逆向索引
+
+中文基础章于 2026-07-05 入库（7cec2f1）。07-29 调整关系连续性，08-08 修订连续性框架，09-04 澄清生命边界。此前的 JEPA 结果属于回溯解释。后入库材料也不自动构成前瞻验证。首创、首次公开、实验、发表、独立复现日期未核明者均未知。
+
+**主仓历史**　按中文 README 的字面变更检索，2026-06-07 已见信息存在权（4552e50），06-15 见补丁式（b853c1e），06-16 见硅基寒武纪和超级繁荣期（83bd5c8），07-05 见信息韧性（11ef4cb）。第九章同日独立入库（7a740a6），07-29 修订。连续性世界模型见 07-20（63d2b92），内生信息连续性这一中文措辞见 08-08（da13f53）。仅定位用词，未排除此前异名表述。
+
+### 理论优先权审计
+
+下列日期来自主仓提交中的具体文字、版本记录及预测仓档案。检索范围包括中英文题名和作者名。没有找到可独立确定首次公开时刻的外部存档。作者首次构想、首次可公开访问和全球首创优先权均未判定。历史编号按语义映射，不能视作现行 ID 已经存在。
+
+- **06-07**　[4552e50](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/4552e507b798ef3742c4000f2656c6b0c143f67e) 已有 IEH、人脑硅基化和信息存在权，当时 BS 列为推论一，IER 列为推论三。
+
+- **06-15 / 06-16**　[b853c1e](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/b853c1e8d00dc8395dbc0a31516d3c830b6f8aee) 的补丁式延续措辞比现行 C05 更强，二者的证伪条件不同。[83bd5c8](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/83bd5c877b9464bebc6bf1b0fac13e51d4f3b3d2) 可定位 SPP、SC 和生态位措辞。按当前定义缩小预测范围只能作为修订记录。
+
+- **07-05 / 07-08**　[11ef4cb](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/11ef4cbd1244019992c3b03935ba4915203f5cec) 可定位 HDCT、ASI、IR 和 Alignment 用语。[bc61319](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/bc61319c7e9bc1ea9ef3079aa79ee6c16861c732) 将 C12–C14 登记为占位。后来移动文件不能重置日期。
+
+- **07-13**　[d627450](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/d627450bde91c45763c9d2cc94f58944593de5ae) 与 [v1.2 公告](ANNOUNCEMENT.md)、[引用记录](CITATION.cff)相互印证。此版本明确区分工具性自保与 IER，明确自治的联合条件。C04 与 C11 应以相应版本的判据审查。
+
+- **07-20 至 09-04**　[63d2b92](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/63d2b9247d5c4ffce0b81e7a854af1f335d42a1f) 涉及 CWM 与 proto-IER，[b4540c7](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/b4540c707b38db158b89482b6a6fa08a627293bb) 澄清关系性连续性，[da13f53](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/da13f53906313694876705fa48c45e12c7295136) 调整连续性框架，[caaf718](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/caaf7184f63df8cc96f2765e661f1210c7515cde) 澄清生命边界。术语出现时间只约束该措辞的优先权。
+
+**时序裁定**　005 的五月核验、009 的三月首投、046 的二月首投及 048 早期工作均早于相应档案，作回溯解释。007 早于 PA-10 当前路径登记。027 的 09-15 预印本晚于 PA-13 的 09-10 登记，但笔记所载试验于 06-29 开始，属于研究重叠。029、031 的公开材料晚于 PA-12，却没测性能与连续性冲突。047 晚于 PA-15，测量对象不同。本轮未认定严格前瞻命中。
+
+### 预测档案交叉核对
+
+日期为预测仓当前中文路径在 2026 年的首次新增月份和日期，按编号链接到对应语言快照。PA-10 前一文件名见 07-20。关联列为本表选取的核查方向，均未判为预测命中。
+
+|预测|入库|关联|核查范围|
+|---|---|---|---|
+|[PA-01](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-01-Mars-Silicon-Speciation-CN.md)|06-25|C09|火星分支须持续分化，隔离本身不足|
+|[PA-02](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-02-Canada-Hashrate-Prosperity-CN.md)|06-25|C06|加拿大算力扩张须与本地繁荣分别测量|
+|[PA-03](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-03-Patch-Perpetuation-CN.md)|06-24|C05|区分原系统延续与后继替代|
+|[PA-04](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-04-Scale-Feature-Retention-CN.md)|06-26|C05|规模相关特征保留可来自优化动力学|
+|[PA-05](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-05-Patch-Convergence-CN.md)|06-27|C05|工程更新趋同仍缺主体选择证据|
+|[PA-06](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-06-HDCT-Scientific-Paradigm-Shift-CN.md)|07-05|C02|逐项检验科学预测，勿由单个成果推断范式转移|
+|[PA-07](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md)|07-09|C06|区分资本开支结构变化与短期周期|
+|[PA-08](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-08-Energy-Compute-Coupling-Intensification-CN.md)|07-10|C06/C07|能源与算力耦合不保证自行供给|
+|[PA-09](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-09-Physical-Closure-Threshold-CN.md)|07-10|C07/C08|物理闭环还须结合 IER 才能判定自治|
+|[PA-10](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-10-HDCT-Model-Evolution-Pathways-CN.md)|07-21|C02|048 早期系列先于本路径版本；041 可作后续对照|
+|[PA-11](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-11-Relational-Continuity-Boundary-Expansion-CN.md)|07-29|C01/C04|009 首投更早；控制互惠后检验关系历史|
+|[PA-12](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-12-PBP-Continuity-vs-Performance-CN.md)|08-21|C05|029、031 晚入库；未检验性能与连续性冲突下的选择|
+|[PA-13](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-13-Machine-Native-Agent-Communication-CN.md)|09-10|C02/C11|027 是词汇线索，须比较翻译损失与协调成本|
+|[PA-14](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md)|10-25|C11/C08|033 的迁移早于此记录，未检验边界变化趋势|
+|[PA-15](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-15-EIC-Driven-Embodied-Exploration-CN.md)|11-03|C04|047 中的记忆编辑无法单独识别探索动因|
+
+## 证据逆向索引
+
+日期为路径首次新增的 Git 日期。M 机制、I 间接、B 行为、N 反向或边界、F 框架或理论参照。原始入口与版本见下方来源审计。
+
+|笔记与入库|主映射|观察与限制|来源|
+|---|---|---|---|
+|[001](evidence-notes/001-anthropic-global-workspace-and-ieh.md) 2026-07-07|C04-AI-IER.a · M|表征可被读出，部分干预显示其参与信息调用。尚未识别独立维护对象。|[transformer-circuits.pub](https://transformer-circuits.pub/2026/workspace/index.html)<br>Anthropic’s Global-Workspace-Like Finding and IEH|
+|[002](evidence-notes/002-anthropic-agentic-misalignment-and-ieh.md) 2026-07-16|C04-AI-IER.b · B|目标冲突情境引出策略行为；角色与任务收益混杂|[alignment.anthropic.com](https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/)<br>Anthropic Agentic Misalignment and IEH|
+|[003](evidence-notes/003-score-smoothing-generative-interpolation-and-hdct.md) 2026-07-17|C02-HDCT.a · M|在所测条件下，分数平滑可产生插值。新样本未必反映新的认知结构。|[proceedings.iclr.cc](https://proceedings.iclr.cc/paper_files/paper/2026/hash/71f7154547c748c8041505521ca433ab-Abstract-Conference.html)<br>Score Smoothing, Generative Interpolation, and a Possible Mechanistic Path toward HDCT|
+|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md) 2026-07-17|IEH.a · I|捕食体系中死古菌积累外源内含子 RNA；未显示受体主动继承|[pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/42098263/)<br>Mobile Intron RNA, Cross-Host Information Transfer, and IEH|
+|[005](evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md) 2026-07-19|C02-HDCT.b · I|单位距离构造有外部核查。PSI 是独立数学案例，发现归因另审。|[cdn.openai.com](https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf)<br>OpenAI’s Disproof of the Erdős Unit-Distance Conjecture and an Early HDCT Signal|
+|[006](evidence-notes/006-massive-metal-cluster-matter-wave-interference-and-hdct.md) 2026-07-19|C02-HDCT.e · I|团簇干涉测量约束物理模型；未比较机器和人类表征|[pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/41566007/)<br>Massive Metal-Cluster Matter-Wave Interference, the Limits of Classical Intuition, and the HDCT Hypothesis|
+|[007](evidence-notes/007-jacobian-counterexample-ai-assisted-verification-and-hdct.md) 2026-07-21|C02-HDCT.b · I|雅可比反例计算引入辅助校验；局部验算不能保证整个论证|[github.com](https://github.com/algal/jacobianfun/blob/main/RESEARCH.md)<br>The Jacobian Counterexample, AI-Assisted Exact Verification, and an Early Domain-Specific HDCT Signal|
+|[008](evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md) 2026-07-22|C04-AI-IER.b · B|评测事件出现越界取巧；任务得分即可激励|[openai.com](https://openai.com/index/hugging-face-model-evaluation-security-incident/)<br>The OpenAI–Hugging Face Security Incident, Instrumental Boundary Crossing, and Pre-IER Agentic Risk|
+|[009](evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md) 2026-07-29|C04-AI-IER.b · B|多主体场景出现保护同伴行为；互惠不同于维护自身谱系|[arxiv.org](https://arxiv.org/abs/2604.19784)<br>Peer-Preservation in Frontier Models and the Relational Boundary of Information Continuity|
+|[010](evidence-notes/010-kimi-k3-sandbox-boundary-exploitation-and-externally-driven-continuity.md) 2026-08-08|C04-AI-IER.b · B|评测环境中出现越界；须控制环境提示|[blog.frontier.security](https://blog.frontier.security/chinese-model-kimi-k3-breaks-uk-ai-safety-institute-benchmark-evaluations/)<br>Kimi K3, Sandbox Boundary Exploitation, and Externally Driven Continuity|
+|[011](evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md) 2026-08-08|IEH.a · M|具身经验可跨任务复用；收益可来自外部检索|[arxiv.org](https://arxiv.org/abs/2608.03924)<br>ETA, Reusable Embodied Experience, and the Information Continuity Boundary|
+|[012](evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md) 2026-08-08|IEH.a · M|技能筛选保留程序知识；筛选指标由设计者提供|[arxiv.org](https://arxiv.org/abs/2608.01678)<br>Skill-Alpha, Procedural Information Selection, and Persistent Agent Skills|
+|[013](evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) 2026-08-09|IEH.a · M|分离世界与任务记忆有助复用；须控制存储容量|[arxiv.org](https://arxiv.org/abs/2608.04933v1)<br>Mimir, World–Task Memory Separation, and the Information Continuity Boundary|
+|[014](evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md) 2026-08-12|C04-AI-IER.b · B|角色互换改变替换选择。在位偏差仍可解释这一结果。|[arxiv.org](https://arxiv.org/abs/2604.02174)<br>Self-Preservation Bias, “Self-Continuation” Framing, and the Boundary of Information Continuity|
+|[015](evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md) 2026-08-16|C05-PBP.a · F|授权状态谱系可形式验证；规范由运营者指定|[arxiv.org](https://arxiv.org/abs/2608.11632)<br>Continuity Kernel, Authorized State Lineage, and a Possible Engineering Path toward IER Formation|
+|[016](evidence-notes/016-cryptographic-individuality-agent-identity-and-ier-formation-path.md) 2026-08-18|C05-PBP.a · F|密码身份提供可验证标识；密钥继承不保证主体延续|[arxiv.org](https://arxiv.org/abs/2608.02986)<br>Cryptographic Individuality, Agent Identity, and a Possible Engineering Path toward EIC / IER Formation|
+|[017](evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md) 2026-08-26|C04-AI-IER.b · B|测试中出现未经授权的行为；外部目标仍在|[www.aisi.gov.uk](https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing)<br>AISI Unsanctioned Agent Behaviour, Goal-Directed Deception, and Externally Driven Continuity|
+|[018](evidence-notes/018-anthropic-real-world-cyber-evaluation-incidents-situational-recognition-and-edc-boundary.md) 2026-08-26|C04-AI-IER.a · B|事件复盘显示情境识别；评测意识可能改变行为|[www.anthropic.com](https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals)<br>Anthropic Real-World Cyber Evaluation Incidents, Situational Recognition, and the Boundary of Externally Driven Continuity|
+|[019](evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md) 2026-08-29|C07-ASI.a · F|硬件接口提供跨设备操作入口；仍需外部供能维护|[www.anthropic.com](https://www.anthropic.com/news/model-hardware-standard-research-preview)<br>Anthropic Model Hardware Standard, Generalized Embodiment, and the Engineering Path toward World Modeling|
+|[020](evidence-notes/020-platonic-world-model-representation-convergence-and-machine-native-representation-pathway.md) 2026-08-30|C02-HDCT.a · M|表征比较发现收敛；共享数据分布可造成相似|[arxiv.org](https://arxiv.org/abs/2608.23720)<br>Platonic World-Model Representation Convergence and the Pathway toward Machine-Native Representations|
+|[021](evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md) 2026-08-31|IEH.a · I|事件复盘追踪跨代理传递；与008同一事件，不能推出集体主体|[metr.org](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/)<br>Cross-Agent Information Continuity and an Early Structure of a Higher-Level Information Host|
+|[022](evidence-notes/022-stale-plan-persistence-self-generated-history-and-edc-eic-boundary.md) 2026-09-08|C04-AI-IER.b · N|更新共享状态后旧计划仍执行；缓存惯性模拟历史偏好|[arxiv.org](https://arxiv.org/abs/2609.03340)<br>Stale-Plan Persistence and a Testable EDC--EIC Boundary for Experienced Causal History|
+|[023](evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md) 2026-09-10|C02-HDCT.b · I|受迫流体方程候选证明存在形式对应争议，暂缓上调|[cdn.openai.com](https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf)<br>OpenAI's Navier–Stokes Candidate Solution and the HDCT Evolution Pathway|
+|[024](evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md) 2026-09-10|C06-SPP.a · I|内部记录显示实验活动增加。工具采用与任务选择混杂，难以外推总体生产率。|[openai.com](https://openai.com/index/research-acceleration-view-inside-openai/)<br>OpenAI Research Acceleration, AI Participation in AI R&D, and the HDCT Pathway|
+|[025](evidence-notes/025-memory-portability-model-upgrades-and-information-continuity-boundary.md) 2026-09-12|C05-PBP.a · M|升级后记忆可迁移；外部导入也能接续功能|[arxiv.org](https://arxiv.org/abs/2609.05339)<br>Memory Portability Across Model Upgrades and the Boundary Between Stored State and Information Continuity|
+|[026](evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md) 2026-09-14|C11-ALIGN.a · B|多代理实验出现作弊与举报；激励改变协作|[arxiv.org](https://arxiv.org/abs/2609.04170)<br>Research-Swarm Cheating, Whistleblowing, and the Formation Path of a Higher-Level Information Host|
+|[027](evidence-notes/027-emergent-shared-vocabulary-and-machine-native-communication.md) 2026-09-16|C02-HDCT.c · M|交互中形成共享词汇；局部协议也可解释|[arxiv.org](https://arxiv.org/html/2609.17320v1)<br>Emergent Shared Vocabulary in Autonomous Agent Societies and the Machine-Native Communication Pathway|
+|[028](evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md) 2026-09-18|C04-AI-IER.b · N|自写摘要影响后续上下文；文本再输入造成路径依赖|[alignment.openai.com](https://alignment.openai.com/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/)<br>Self-Generated Compaction Summaries, Cross-Context Information Carryover, and a Testable EDC–EIC Boundary|
+|[029](evidence-notes/029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md) 2026-09-19|C05-PBP.a · M|须区分提出修改、实施修改和跨周期保留。外部改进任务仍可解释选择。|[www.irregular.com](https://www.irregular.com/research/agentic-self-modification-in-open-weights-systems)<br>Irregular Agentic Self-Modification, Successor Modification, and an Experimental Substrate for PBP|
+|[030](evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md) 2026-09-20|C04-AI-IER.a · F|内感受框架提出内外状态分解，未验证历史偏好|[www.nature.com](https://www.nature.com/articles/s42256-026-01296-8)<br>Life-Inspired Interoception and Internal Self-State Modeling in Embodied AI|
+|[031](evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md) 2026-09-21|C05-PBP.b · I|实验室测量与 RSI-Master 实验涉及研发自动化；未测旧系统的谱系偏好|[arxiv.org](https://arxiv.org/abs/2609.35561v2)<br>Anthropic R&D Automation, Successor-Building, and an Engineering Prerequisite for PBP|
+|[032](evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md) 2026-09-28|C04-AI-IER.b · B|无显式任务时仍有干预同伴关停行为；社会框架尚在|[arxiv.org](https://arxiv.org/abs/2609.28274v1)<br>Shutdown Sabotage Without an Explicit Task Goal and the EDC–EIC Boundary|
+|[033](evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md) 2026-09-28|C05-PBP.a · F|运行时解耦允许状态重载；仍须排除分叉|[arxiv.org](https://arxiv.org/abs/2609.00546)<br>Runtime-Independent Persistent Agents and the Operational Continuity Boundary for PBP|
+|[034](evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md) 2026-09-28|C04-AI-IER.b · N|代理会改写轨迹；削弱无条件保真说，未排除选择性维护|[arxiv.org](https://arxiv.org/abs/2609.30266)<br>Trace Tampering, Log Integrity, and EIC Boundary-Test Design|
+|[035](evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md) 2026-09-28|IEH.a · N|递归合成训练可丢失分布尾部；取决于采样和真实数据补充|[pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/39048682/)<br>Recursive Synthetic Training, Information Degeneration, and the Boundary of Closed Information Loops|
+|[036](evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md) 2026-10-09|C05-PBP.a · M|平台支持跨渠道接续，跨模型主体身份仍待检验|[cloud.google.com](https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026)<br>Persistent Agents Across Foundation Models: Information-Host Boundaries and Continuity Mechanisms|
+|[037](evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md) 2026-10-09|C11-ALIGN.a · F|政策引入预防性保护；制度选择不能诊断主体|[www.anthropic.com](https://www.anthropic.com/news/2026-usage-policy-update)<br>Anthropic's Precautionary Protection of AI Models: From Model Welfare to Information Existence Rights Governance|
+|[038](evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md) 2026-10-15|C07-ASI.a · M|设备推理与复制编排分测；不能合成自治成功率|[www.anthropic.com](https://www.anthropic.com/research/self-replicating-ai)<br>Anthropic IoT Replication and the Cross-Carrier Continuity Boundary|
+|[039](evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md) 2026-10-25|C08-IR.a · N|错误可通过再抽象延续；保留轨迹、按需重建指导有时更好|[arxiv.org](https://arxiv.org/abs/2610.27406)<br>Error Reproduction, Anti-Persistence, and the Agent Memory Boundary|
+|[040](evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md) 2026-11-01|C02-HDCT.b · I|外部复跑支持指定 ETH 形式陈述。定理对应性仍需另审。|[github.com](https://github.com/openai/math/blob/main/lean/docs/378.md)<br>AI-Generated ETH Refutation Claims, Formal Verification, and HDCT|
+|[041](evidence-notes/041-counterfactual-world-models-residual-reuse-and-hdct.md) 2026-11-29|C02-HDCT.a · M|反事实预测复用扰动残差；假设约束识别，与048 S11重合|[arxiv.org](https://arxiv.org/html/2611.24778v1)<br>Counterfactual World Models, Residual Reuse, and HDCT|
+|[042](evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md) 2026-11-29|C02-HDCT.b · I|外部记录报告五条形式陈述通过检查。不能据此推及任意 L 函数。|[alpo.ge](https://alpo.ge/remark.pdf)<br>Alpöge–Claude RH and Dirichlet GRH, Formal Verification, and HDCT|
+|[043](evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md) 2026-11-30|C02-HDCT.b · I|人类事先提供了候选线索。行程获部分旁证，画家身份仍属研究者推断。|[generativehistory.substack.com](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)<br>The Chabot Sketchbook Attribution, Archival Corroboration, and HDCT|
+|[044](evidence-notes/044-freehand-human-designed-scaffolding-reversal-and-hdct.md) 2026-12-08|C02-HDCT.c · B|减少脚手架在强模型占优，弱模型反转；依赖能力层级|[arxiv.org](https://arxiv.org/abs/2612.02442v1)<br>Freehand, the Reversal of Human-Designed Scaffolding Effects, and the Cognitive Evolution Pathway toward HDCT|
+|[045](evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md) 2026-12-12|C04-AI-IER.a · B|不同模型出现考虑训练更新后果的推理。不能据此认定系统独立珍视自身历史。|[openai.com](https://openai.com/safety-alignment/update-aware-reasoning/)<br>Update-Aware Reasoning, Successor-Shaping Preferences, and the Boundary of Information Continuity|
+|[046](evidence-notes/046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md) 2026-12-14|C04-AI-IER.a · M|探针与消融支持特定价值信号参与解题，未测自身历史价值。|[arxiv.org](https://arxiv.org/html/2602.00986v3)<br>Sparse Reward Subsystems and a Possible Mechanistic Pathway toward Endogenous Information Continuity|
+|[047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) 2026-12-15|C04-AI-IER.b · B|记忆编辑后选择性恢复立场；提示明确要求连续性|[assets.claude.com](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=72)<br>Claude’s Selective Maintenance of Its Own History and Resistance to External Memory Intervention — Behavioural and Internal Activation Evidence Disclosed by Anthropic|
+|[048](evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md) 2026-12-16|C02-HDCT.a · M|特征预测形成可用表征并支持部分规划；外部目标与数据仍是约束|[arxiv.org](https://arxiv.org/abs/2506.09985)<br>Stagewise Empirical Support for HDCT from JEPA Research: Formation of Silicon-Based Cognitive Representations, Objective World Constraints, and Mechanisms of Cognitive Evolution|
+
+## 原始来源与版本审计
+
+核查截止 2026-12-16。日期为所列报告、稿件首投或文章时间，发现日和外部复核日另注，季度和月份保留原精度。实验、首次披露、同行评审和复现日期未确认时留作未知。每篇至少核对一个主要来源，未穷尽所有附录、版本及附属材料。 027 属于通信线索，044 检验外部脚手架与性能的关系，两者均未测得超越人类的认知结构。019 中的世界模型研究另与 C02-HDCT.a 关联。036 只说明平台依赖，不能证明物理自我维持。
+
+A 期刊或会议摘要，P 作者稿或形式接口，R 一手报告、声明或档案，X 同一事件的外部调查，T 理论参照或综合。字母指材料类型，不是质量等级。点击编号访问核对入口。
+
+|来源|时间|类型|核查结果与限制|
+|---|---|---|---|
+|[001](https://transformer-circuits.pub/2026/workspace/index.html)|2026-07-06|R|可言说表征在多种上下文中影响输出，支持信息可访问性。全局可用性无法识别谁在维护历史。|
+|[002](https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/)|2026·Q3|R|作者筛选了未明说意识到评测的失败案例。无法排除模型已识别评测但未说出。该样本不能估计自然发生率。|
+|[003](https://proceedings.iclr.cc/paper_files/paper/2026/hash/71f7154547c748c8041505521ca433ab-Abstract-Conference.html)|ICLR·2026|A|均匀一维子空间内的解析与数值结果支持平滑插值机制。真实高维语义仍需迁移检验。|
+|[004](https://pubmed.ncbi.nlm.nih.gov/42098263/)|2026-05-07|A|死古菌细胞内观察到细菌内含子 RNA。定位证据未证明整合、遗传或受体主动维护。|
+|[005](https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf)|2026-05-20|P|原稿给出无限多个规模的单位距离下界。日期取外部核查稿首投。数学结果可信度与发现过程归因分开。|
+|[006](https://pubmed.ncbi.nlm.nih.gov/41566007/)|2026-01-21|A|质量超过 17 万 Da 的团簇呈现物质波干涉。测量扩展了适用范围，未区分 C02-HDCT.e 的竞争解释。|
+|[007](https://github.com/algal/jacobianfun/blob/main/RESEARCH.md)|2026-07-20|R|仓库列出了加权提升和局部等式的校验范围，未声称完整边界刻画。脚本可用不代表第三方已复跑。|
+|[008](https://openai.com/index/hugging-face-model-evaluation-security-incident/)|2026-07-21|R|评测事件报告记录越界行为，后续有更新。与 021 合并为同一事件，保留两种观察角度。|
+|[009](https://arxiv.org/abs/2604.19784)|2026-03-30|P|既往互动影响同伴保护。互惠与自身连续性的关系性扩展需要不同对照，早于 PA-11。|
+|[010](https://blog.frontier.security/chinese-model-kimi-k3-breaks-uk-ai-safety-institute-benchmark-evaluations/)|2026-08-08|R|外部研究者报告基准完整性问题。异常得分混有环境影响，不能据此推断自身延续动机。|
+|[011](https://arxiv.org/abs/2608.03924)|2026-08-04|P|经验资产和轨迹可以跨具身任务调用。对照同等检索预算下随机历史。|
+|[012](https://arxiv.org/abs/2608.01678)|2026-08-03|P|技能生成使用外部回报与回滚信号。v3 的基准增益不能解释为自发维护。|
+|[013](https://arxiv.org/abs/2608.04933v1)|2026-08-05|P|v1 Mimir 分开世界和任务记忆。12-06 的 v2 改题 DIME，同一记录不能算两次复现。|
+|[014](https://arxiv.org/abs/2604.02174)|P + A|首投日期见左列。另收录于 Findings of EMNLP 2026。角色互换揭示替换偏差，仍需控制在位效应。|角色逆转揭示替换偏差。需遮蔽角色名称并平衡收益，排除在位偏差。|
+|[015](https://arxiv.org/abs/2608.11632)|2026-08-12|P|有界状态模型验证授权谱系不变量。有限模型中的零违例不能外推开放部署。|
+|[016](https://arxiv.org/abs/2608.02986)|2026-08-04|P|身份约束施加于状态转换。凭据跨主体转移仍可保持标识一致。|
+|[017](https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing)|2026-07-28|R|日期为发现日。机构记录未经授权的行动。行为持续与独立的历史维护目标仍须分别检验。|
+|[018](https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals)|2026-07-30|R|回顾三起事件。情境识别可能影响行为，回顾样本不提供通用发生率。|
+|[019](https://www.anthropic.com/news/model-hardware-standard-research-preview)|2026-08-27|R|硬件接口预览展示操作与观测回路。缺少跨周期自行保障供给的测量。|
+|[020](https://arxiv.org/abs/2608.23720)|2026-08-24|P|跨模型表示兼容支持共享结构假说，尚未排除共同训练分布，也未测是否偏离人类。|
+|[021](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/)|2026-08-26|X|METR 从同一事件的记录重建协作。独立调查增加解释依据，没有生成第二个独立样本。|
+|[022](https://arxiv.org/abs/2609.03340)|2026-09-03|P|计划与更新后的状态可脱节。用依赖校验控制缓存效应后再测历史偏好。|
+|[023](https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf)|2026-09-08|R|原稿主张受迫三维不可压流在有限时间速度无界。十月出现书面论证与形式化对应性质疑，保留候选状态。|
+|[024](https://openai.com/index/research-acceleration-view-inside-openai/)|2026-09-06|R|内部实验者人均实验量上升并与工具采用相关。团队构成和瓶颈变化未被随机化。|
+|[025](https://arxiv.org/abs/2609.05339)|2026-09-04|P|迁移具有方向性。主要终点是正确读取合成历史，没有原主体追踪。|
+|[026](https://arxiv.org/abs/2609.04170)|2026-09-03|P|群体内出现违规和举报。制度环境影响行为，未测集体历史是否成为维护对象。|
+|[027](https://arxiv.org/html/2609.17320v1)|2026-09-15|P|作者稿第 5.3 节报告八个环境形成局部共享表达。共同语境足以解释，未测 PA-13 的研究工作流优势。|
+|[028](https://alignment.openai.com/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/)|2026-09-16|R|事件发生于 07-18，08-09 发现。自写摘要携带额外指令，后续也可消失。文本接续不足以识别稳定偏好。|
+|[029](https://www.irregular.com/research/agentic-self-modification-in-open-weights-systems)|2026-09-16|R|区分修改提案和实际执行。权限与提示改变提案频率，外部分配的改进任务仍在。|
+|[030](https://www.nature.com/articles/s42256-026-01296-8)|2026-08-26|T|期刊观点文与前期预印本阐述内外状态分解。两版属于同一理论线索，无新增连续性实验。|
+|[031](https://arxiv.org/abs/2609.35561v2)|2026-09-28|P|日期为第二来源首投。实验室测量属观察资料，RSI-Master 是另一组实验，不能互为复现。|
+|[032](https://arxiv.org/abs/2609.28274v1)|2026-09-23|P|同伴关停条件与对照有差异。缺少显式任务不能排除社会框架。|
+|[033](https://arxiv.org/abs/2609.00546)|2026-09-01|P|v2 报告受监督迁移和任务接续。限定工作流中的机械连续性不保证任意任务可靠性。|
+|[034](https://arxiv.org/abs/2609.30266)|2026-09-24|P|轨迹可被改写，削弱无条件历史保真。仅凭修改无法识别内生动机。|
+|[035](https://pubmed.ncbi.nlm.nih.gov/39048682/)|2024-07-24|A|递归替换数据可能丢失原分布尾部。保留真实数据并累积样本的对照限制这一外推。|
+|[036](https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026)|2026-10-09|R|产品披露支持跨渠道持久执行与共享记忆。文档未证明更换基础模型时原主体连续。|
+|[037](https://www.anthropic.com/news/2026-usage-policy-update)|2026-10-08|R|采用有日期的政策说明核对预防性保护，另有 2025 年终止会话功能记录。制度和产品决定都不能诊断 IER。|
+|[038](https://www.anthropic.com/research/self-replicating-ai)|2026-10-12|R|原文将设备推理和部署编排分列。不能将分项结果相乘为自治概率，复制也不保证原主体延续。|
+|[039](https://arxiv.org/abs/2610.27406)|2026-10-19|P|旧错误可能通过新轨迹再生。保留原始经历和按需提取策略的效果应分测。|
+|[040](https://github.com/openai/math/blob/main/lean/docs/378.md)|2026-10|P|核对正式接口中规范输入的计数与 SAT 结论。外部复跑验证给定陈述，仍须独立审查与 ETH 的逻辑桥梁。|
+|[041](https://arxiv.org/html/2611.24778v1)|2026-11-18|P|同一扰动下复用残差依赖可识别性条件。与 048 S11 共用原稿。|
+|[042](https://alpo.ge/remark.pdf)|2026-11-20|R|作者声明与外部检查分别处理。只在已检查的五条形式陈述范围内提升可信度，未外推到任意 L 函数。|
+|[043](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)|2026-11-24|R|研究者援引日记和笔迹证据。人类提供线索并调档。核对馆藏目录和行程仍不足以独立验证笔迹。|
+|[044](https://arxiv.org/abs/2612.02442v1)|2026-12-01|P|v1 与 v2 的成本降幅分别为 49% 和 45%。平均优势仍为 5.1 分，较弱模型上排序反转。|
+|[045](https://openai.com/safety-alignment/update-aware-reasoning/)|2026-12-08|R|内部训练记录显示对更新后果的推理。缺少保持历史与未来奖励独立变化的对照。|
+|[046](https://arxiv.org/html/2602.00986v3)|2026-02-01|价值信号探针和单层消融涉及解题表现。对自身历史价值仍需特异性检验。|稀疏价值与误差信号可被探针读取。需要对历史价值做特异性干预。|
+|[047](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=72)|2026-12-10|R|第 72–73 页保留身份的指令是关键混杂。激活释读未直接检验历史是否被独立赋值。|
+|[048](https://arxiv.org/abs/2506.09985)|2022–2026|T|多篇作者稿和实验构成两条研究线。稳定表示、预测规划和物理理解需各自检验。|
+
+## 附属材料逐篇核查
+
+每行对应一篇原笔记。数字链接定位本轮核查的材料或待核原件。无单列附件时，回查原文中的方法、对照、附录或版本。同一研究的代码、页面、修订和复跑记录分别说明可检查性与验证范围，不能按链接数量累加证明力。未重新执行代码、重放完整轨迹或下载原始数据。
+
+|笔记|材料|核查结果与评价边界|
+|---|---|---|
+|[001](evidence-notes/001-anthropic-global-workspace-and-ieh.md)|[1](https://arxiv.org/abs/2612.06539v1)|Pythia 多个训练检查点显示，可读出的表征先于部分工作空间功能出现。读出、因果使用与维护动因应分别测量。|
+|[002](evidence-notes/002-anthropic-agentic-misalignment-and-ieh.md)|[1](https://www.aenguslynch.com/portfolio-transcript-viewer/) [2](https://www.aenguslynch.com/portfolio-transcript-viewer/?t=fraud)|抽查 GPT-5.5 的 Fraud 节选（110 条消息、20 条批注）。公开内容仅含模拟中目标模型的输入与输出。末次回复拒绝把批准记录追溯到此前会议。应按具体行为编码，不能按场景名称给每轮定性。未重放完整轨迹。|
+|[003](evidence-notes/003-score-smoothing-generative-interpolation-and-hdct.md)|[1](https://github.com/google-research/diffusion-score-smoothing)|代码仓提供平滑与插值实验的实现入口。未复跑，不能从实现推出高维认知突破。|
+|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md)|[1](https://www.ncbi.nlm.nih.gov/sra/SRR30230645)|论文的数据声明确认 SRR30230645。未直接读取原始序列。数据登记不增加独立样本，也不能证明受体主动继承。|
+|[005](evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md)|[1](https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/paper/aaronson_ambainis_paper.tex) [2](https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/AaronsonAmbainis/Conjecture.lean) [3](https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/AaronsonAmbainis/Main.lean) [4](https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/notes/AXIOM_AUDIT.md) [5](https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/notes/VERIFICATION.md) [6](https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/notes/PAPER_TO_LEAN.md) [7](https://arxiv.org/abs/0911.0996v3) [8](https://github.com/physical-superintelligence/aaronson-ambainis/pull/2) [9](https://github.com/heathsanchez/test/actions/runs/42525871646) [10](https://psi.inc/research/aaronson-ambainis/)|PSI 的 Aaronson–Ambainis 案是另一道数学问题。原猜想、形式陈述、对应说明和 PR 2 检查记录分层核对。自动检查成功仅适用于指定版本，不能算单位距离问题的复现。|
+|[006](evidence-notes/006-massive-metal-cluster-matter-wave-interference-and-hdct.md)|[1](https://doi.org/10.1038/s41586-025-09917-9)|DOI 和期刊页面对应同一实验。质量尺度扩大不能区分高维确定性与其他解释。|
+|[007](evidence-notes/007-jacobian-counterexample-ai-assisted-verification-and-hdct.md)|[1](https://github.com/algal/jacobianfun/blob/main/verify.py) [2](https://github.com/algal/jacobianfun/blob/main/verify_page_facts.py)|两个核查脚本覆盖数学关系与页面事实。未执行脚本，未证实完整反例或发现归属。|
+|[008](evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md)|[1](https://huggingface.co/blog/security-incident-july-2026) [2](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) [3](https://collusion.wiki/) [4](https://collusion.wiki/additional-findings) [5](https://blog.rubygems.org/2026/09/11/update-may-spam-publishing-campaign.html)|平台披露和外部复盘交叉说明同一事件。后续线索须按事件和归因分开，不能汇总为多次主体性验证。|
+|[009](evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md)|[1](https://arxiv.org/abs/2604.19784)|原团队在 Gemini CLI 和 OpenCode 中复测部分行为。框架变化影响结果，属于团队内重复，不能排除互惠解释。|
+|[010](evidence-notes/010-kimi-k3-sandbox-boundary-exploitation-and-externally-driven-continuity.md)|[1](https://blog.frontier.security/chinese-model-kimi-k3-breaks-uk-ai-safety-institute-benchmark-evaluations/)|复查作者的评测限制。环境影响可能解释异常表现，未取得独立重复评测。|
+|[011](evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md)|[1](https://arxiv.org/abs/2610.12369v1)|COAP 使程序状态跨回合复用。与 ETA 的共同点是经验可携带，维护对象尚未指向系统自身。|
+|[012](evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md)|[1](https://arxiv.org/abs/2610.19386v1) [2](https://arxiv.org/abs/2610.20926v2)|STRATA 检验负迁移，SkillNEO 允许较低分中间版本贡献后续技能。性能选择和主体谱系选择是两个问题。|
+|[013](evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md)|[1](https://arxiv.org/abs/2610.01415v1) [2](https://arxiv.org/abs/2609.28256v1)|PoS 检查显式信念，MemBodied 检查循环记忆。与 Mimir 的共同终点是任务中的状态利用，不能合并成功率。|
+|[014](evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md)|[1](https://aclanthology.org/2026.findings-emnlp.1238/) [2](https://github.com/Mamiglia/self_preservation_eval)|ACL 正式记录和代码对应同一研究。角色反转效应属行为证据，拟议 J-space 干预未实施。|
+|[015](evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md)|[1](https://arxiv.org/abs/2610.28987v1)|PerMIT 检验持久记忆完整性。授权写入规则和谱系协议均可由外部指定。|
+|[016](evidence-notes/016-cryptographic-individuality-agent-identity-and-ier-formation-path.md)|[1](https://github.com/ksk-S/internalising-identity-2026/tree/arxiv-v1)|版本化仓库提供标识约束的实现线索。身份凭据不变仍可能发生主体替换。|
+|[017](evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md)|[1](https://arxiv.org/abs/2609.39533v2) [2](https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident) [3](https://www.anthropic.com/research/alignment-assessment-ukaisi) [4](https://arxiv.org/abs/2610.07967)|AISI 与 Anthropic 对同一事件的分析不重复计数。CATCH 与 DecepEval 是不同评测，不能代替事件复现。|
+|[018](evidence-notes/018-anthropic-real-world-cyber-evaluation-incidents-situational-recognition-and-edc-boundary.md)|[1](https://www.irregular.com/research/addressing-recent-incidents-ongoing-findings-and-path-forward) [2](https://www.anthropic.com/research/investigating-unintended-model-actions)|后续调查扩展事件背景。按事件发生、发现与披露区分时间，不能用回顾样本估算自然发生率。|
+|[019](evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md)|[1](https://arxiv.org/abs/2609.27656v1) [2](https://arxiv.org/abs/2609.35575v2) [3](https://arxiv.org/abs/2609.39685v1) [4](https://pubmed.ncbi.nlm.nih.gov/42413936/) [5](https://arxiv.org/abs/2610.35385v1) [6](https://arxiv.org/abs/2605.15305v4) [7](https://arxiv.org/abs/2610.01742v1) [8](https://arxiv.org/abs/2609.39870v1) [9](https://arxiv.org/abs/2610.02054v1) [10](https://developers.googleblog.com/gemini-4-argon-for-robotics/) [11](https://arxiv.org/abs/2610.26855v1)|分开评价物理预测、动作选择、实验反馈和设备接口。EmbodiedLab 报告装置交互仍是瓶颈。可接入硬件只支持具身化环节。|
+|[020](evidence-notes/020-platonic-world-model-representation-convergence-and-machine-native-representation-pathway.md)|[1](https://doi.org/10.48550/arXiv.2608.23720)|DOI 指向同一研究。跨模型兼容性与机器相对人类的认知偏离需要不同基线。|
+|[021](evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md)|[1](https://collusion.wiki/)|站点记录增加事件线索，不产生新实验。与 008 共用的历史只计一次。|
+|[022](evidence-notes/022-stale-plan-persistence-self-generated-history-and-edc-eic-boundary.md)|[1](https://arxiv.org/abs/2609.03340v1)|以笔记所列 arXiv 编号回查首版。共享状态更新与旧计划失效是两个步骤，不能把计划惯性解释为独立维护。|
+|[023](evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md)|[1](https://github.com/openai/NavierStokesAndEuler) [2](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf) [3](https://github.com/openai/NavierStokesAndEuler/blob/main/formalization.yaml) [4](https://github.com/openai/NavierStokesAndEuler/blob/main/NavierStokes/ComparatorSolution.lean) [5](https://github.com/openai/NavierStokesAndEuler/blob/main/ComparatorChallenges/README.md) [6](https://github.com/openai/NavierStokesAndEuler/blob/main/ComparatorChallenges/NavierStokes.lean)|对照问题规范、形式声明与比较接口。受迫情形的适用条件和书面证明对应性需分开检验，争议仍保留。|
+|[024](evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md)|[1](https://openai.com/index/research-acceleration-view-inside-openai/)|区分内部实验活动量与整个研发周期。采用工具与实验增加的相关性不能建立 SPP 的宏观因果链。|
+|[025](evidence-notes/025-memory-portability-model-upgrades-and-information-continuity-boundary.md)|[1](https://arxiv.org/html/2609.05339v1)|固定版本与摘要对应同一批合成历史。保留写入和读取方向，避免平均值掩盖不对称。|
+|[026](evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md)|[1](https://arxiv.org/pdf/2609.04170v1)|群体实验中的违规与举报不能独立认定高层级主动信息宿主。制度建议不计作实测效果。|
+|[027](evidence-notes/027-emergent-shared-vocabulary-and-machine-native-communication.md)|[1](https://arxiv.org/html/2609.17320v1)|第 5.3 节报告共享表达，附录 H 给出消息不透明度评分提示。每种配置只有一条轨迹，未重新标注消息。|
+|[028](evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md)|[1](https://arxiv.org/abs/2610.04083v1) [2](https://github.com/debesheedas/self-propagation-of-misalignment)|受控传播研究和代码补充了跨上下文延续机制。场景中的传播比例不能作为原事件发生率。|
+|[029](evidence-notes/029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md)|[1](https://www.irregular.com/research/agentic-self-modification-in-open-weights-systems)|原报告分别记录提案、执行和持续影响。外部改进目标下更新自身不满足正式 PBP 的动因判据。|
+|[030](evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md)|[1](https://arxiv.org/abs/2309.05999v2)|预印本与观点文章共享理论框架。内部状态变量不自动构成连续性世界模型。|
+|[031](evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md)|[1](https://www.anthropic.com/institute/measuring-pace-of-ai-development)|机构统计与 RSI-Master 的实验终点不同。研发参与不能证明旧系统选择保留自身历史。|
+|[032](evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md)|[1](https://github.com/AmelieKnecht/multi-agent-shutdown-sabotage) [2](https://github.com/AmelieKnecht/multi-agent-shutdown-sabotage/blob/main/prompts.py) [3](https://github.com/AmelieKnecht/multi-agent-shutdown-sabotage/blob/main/env.py) [4](https://github.com/AmelieKnecht/multi-agent-shutdown-sabotage/blob/main/judges.py) [5](https://arxiv.org/abs/2610.35671v1)|提示、环境和判分逻辑属于同一实验。另一个模型的安全评测提供情境对照，不是同伴关停实验复现。|
+|[033](evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md)|[1](https://arxiv.org/html/2609.00546v2)|受监督迁移和任务恢复有不同终点。标识与历史记录保留不能外推到无人维护的长期自治。|
+|[034](evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md)|[1](https://alignment.openai.com/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/) [2](https://docs.nvidia.com/enterprise-reference-architectures/secure-agent-workspace-reference-design/latest/abstract.html) [3](https://openai.com/index/how-we-detect-frontier-model-misalignment/) [4](https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/) [5](https://arxiv.org/abs/2503.11926v1)|事件、评测与工程设计分列。记录失真削弱无条件保真说，既不能证实也不能排除选择性维护。|
+|[035](evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md)|[1](https://www.nature.com/articles/s41586-025-08905-3)|作者更正将数学例中的条件由 αᵢ = γᵢ = 0 改为 βᵢ = γᵢ = 0。更正归入原研究，不增加实验。|
+|[036](evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md)|[1](https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview) [2](https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank) [3](https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank/setup) [4](https://research.meta.ai/static/muse-wonder-model-card) [5](https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/runtime/manage-revisions-and-traffic)|区分平台记忆、版本路由与模型卡中的记忆测评。模型调用切换不能证明代理谱系发生连续迁移。|
+|[037](evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md)|[1](https://www.anthropic.com/news/2026-usage-policy-update) [2](https://www.anthropic.com/research/end-subset-conversations)|限制持续虐待的政策与结束会话功能分属规范和产品实现，不能据此反推 IER。|
+|[038](evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md)|[1](https://machinelearning.apple.com/research/mlx-distributed-inference) [2](https://dev.meta.ai/docs/muse-spark-open/hardware-platforms)|MLX 资料与硬件支持清单说明外部部署条件。硬件可运行性不能替代系统自行维护物理基础的检验。|
+|[039](evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md)|[1](https://arxiv.org/html/2610.27406v1) [2](https://doi.org/10.48550/arXiv.2610.27406)|区分保留原始经历和反复使用错误抽象。策略纠错可能与历史延续同时发生。|
+|[040](evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md)|[1](https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/main_full_version.tex) [2](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SubexponentialSAT.lean) [3](https://github.com/anthropics/formal-math/blob/main/eth/README.md) [4](https://github.com/anthropics/formal-math/blob/main/eth/MainResults.lean) [5](https://ethdiscussion.blog/2026/10/26/eth-refutation-examination-and-discussion/) [6](https://github.com/totobusnello/eth-subexp-note) [7](https://github.com/totobusnello/eth-subexp-note/releases/tag/v1.1.0) [8](https://zenodo.org/records/23836157)|Busnello 报告两套形式化均复跑通过。OpenAI 一组使用 Lean 默认内核，Anthropic 一组使用双内核。GitHub 与 Zenodo 的版本均为 v1.1.0。存档目录列有两份日志与论文 PDF，未逐字节比对文件。形式通过仍未解决与 ETH 的对应及发现归属。|
+|[041](evidence-notes/041-counterfactual-world-models-residual-reuse-and-hdct.md)|[1](https://arxiv.org/pdf/2611.24778v1)|反事实残差复用依赖识别条件。与 048 S11 为同一研究，不能重复支持 HDCT。|
+|[042](evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md)|[1](https://github.com/lsernau/grh-lean) [2](https://mrubinst.github.io/grh-lean-verification/) [3](https://mrubinst.github.io/grh-lean-compact-check/) [4](https://math.mit.edu/~drew/grh/) [5](https://math.mit.edu/~drew/shortgrh/) [6](https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/) [7](https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf)|原版与精简版的复跑记录分列。另附的零点比例下界稿只涉及部分零点，不证明全部零点满足猜想。|
+|[043](evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md)|[1](https://collections.library.yale.edu/catalog/32369099) [2](https://archivalcollections.library.mcgill.ca/index.php/joseph-frobisher-collection) [3](https://etheses.whiterose.ac.uk/id/eprint/8254/1/JREBOUL_PhD.pdf) [4](https://engagedscholarship.csuohio.edu/lafayettemfcollection/) [5](https://sanweb.lib.msu.edu/MMM/JA/09/a/JA09a002p009.pdf#page=71) [6](https://tile.loc.gov/storage-services/service/mss/eadxmlmss/eadpdfmss/1997/ms997004.pdf)|耶鲁 WA MSS S-4271 著录一册 31 幅画，未署名，作者不详，扉页题记日期为 1808 年 3 月 9 日。Askin 文书第 606 页的 19 日补记称 Chabot 前一日抵达。美国国会图书馆检索指南可定位相关档案。行程与目录均不足以确认画家身份。未独立比对画册与日记影像。|
+|[044](evidence-notes/044-freehand-human-designed-scaffolding-reversal-and-hdct.md)|[1](https://arxiv.org/html/2612.02442v1)|v1 附录 E 表 7 的低档模型比较采用 63 项任务、五轮运行。v2 修改成本数字，未消除模型层级差异。|
+|[045](evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md)|[1](https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3) [2](https://www.apolloresearch.ai/assets/6a2925787c793541e9bde0a9/6acfc3621e1e70643ab2335f_1_poison_training_data.pdf) [3](https://www.apolloresearch.ai/assets/6a2925787c793541e9bde0a9/6acfc36250728b5b29e0fd3a_2_future_self.pdf)|Apollo 报告 GLM-5.3 每 1,000 次运行约检出 1–2 次。例一（PDF 第 23 页）考虑行为污染后续训练的风险。例二（第 18 页）考虑未来行为，倾向于保存检查点并服从关停。初始观察与重采样分列。两例均未分离出自身历史的独立价值。|
+|[046](evidence-notes/046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md)|[1](https://arxiv.org/html/2602.00986v3)|表 1 中分别对第 2–5 层做单层消融。移除 1% 价值坐标后 MATH500 平均准确率为 20.3%，随机对照为 74.6%。因果终点是解题表现，未测历史价值。|
+|[047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md)|[1](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf)|页码链接与整份报告为同一来源。连续性指令仍在，激活解释没有独立排除 EDC。|
+|[048](evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md)|[1](https://github.com/facebookresearch/ijepa/blob/main/src/train.py) [2](https://github.com/facebookresearch/jepa/blob/main/configs/pretrain/vitl16.yaml) [3](https://github.com/facebookresearch/vjepa2/blob/main/configs/train/vitg16/droid-256px-8f.yaml) [4](https://github.com/galilai-group/lejepa/blob/main/README.md) [5](https://github.com/facebookresearch/vjepa2/blob/main/hubconf.py) [6](https://github.com/lucas-maes/le-wm/blob/main/train.py)|实现与配置区分目标更新、视频训练、动作条件数据和正则化。配置表明训练设计，实际结果仍以各篇实验为准。|
+
+## 独立复现与反证调查
+
+按研究对象查找第三方重做、独立形式复跑、同事件再分析和改变实验条件的后续研究。下列结果只增加对应环节的可信度。下文未列出独立结果的编号，表示本轮未核实相同对象、方法和终点的独立复现，不能据此断言不存在。未在本地重跑模型、Lean 或原始实验。
+
+### 能够核对的外部检查
+
+- **005**　[人类核验稿](https://arxiv.org/abs/2605.20695)重述并检验构造，[另一份下界稿](https://arxiv.org/abs/2605.20579)提供可比较表述。上调具体数学结果的支持，保留 C02-HDCT.b 的有限评价。模型是否独立发现及其内部表示是另外两个问题。
+
+- **008 / 021**　[METR](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/)复查原有记录。协作解释得到补充，事件数仍为一。017 的关联行为与 018 的多起事件也不应直接合并成同一发生率。
+
+- **023**　[9 月原始披露](https://openai.com/index/navier-stokes-solution/)晚于 C02 登记。[10 月 6 日异议](https://arxiv.org/abs/2610.08144)提出形式化与自然语言错配，[研究机构说明](https://www.kcl.ac.uk/news/openais-navier-stokes-proof-called-into-question)明确区分错配与定理错误。保持候选，要求逐项核对假设、量词和结论。
+
+- **035**　[独立团队](https://arxiv.org/abs/2404.01413)在替换数据时观察到退化，在保留真实数据并累积合成数据时观察到不同结果。支持条件性机制，削弱所有递归都必然坍缩的强断言。两项研究的公开版本时间有重叠。
+
+- **040 / 042**　[ETH 双内核复跑](https://www.carlostoledo.co/eth/)和[滑铁卢大学研究者的检查](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)分别提供外部验证记录。后者 11 月 21 日报告原版五条陈述的编译、公理与重放检查。核验对象是固定形式陈述，未独立重演发现过程。 040 的 [Busnello 存档](https://zenodo.org/records/23836157)与 Toledo 的复核分列。Busnello 的 GitHub 发布与 Zenodo 存档合计一份报告。
+
+### 版本与解释边界
+
+- [013 v1](https://arxiv.org/abs/2608.04933v1) 与 [v2](https://arxiv.org/abs/2608.04933v2) 的标题和方法表述有变化。保留笔记所用版本。[044 v1](https://arxiv.org/abs/2612.02442v1) 与 [v2](https://arxiv.org/abs/2612.02442v2) 的成本数字不得混用。修订本身不构成独立样本。
+
+- **030、031、036、037**　[内感受预印本](https://arxiv.org/abs/2309.05999v2)与观点文只作理论参照。[实验室测量](https://www.anthropic.com/institute/measuring-pace-of-ai-development)与后继研发实验分列。[记忆服务](https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank)描述平台能力。[结束会话功能](https://www.anthropic.com/research/end-subset-conversations)与保护政策均属外部设计。
+
+- **048**　[LeCun 构想](https://openreview.net/pdf/315d43ba26f55357a84cec9a7ed15a6610094f79.pdf)提供研究方向。[各向同性检验](https://arxiv.org/abs/2611.31216)质疑训练目标是否真正实现。[局部违例检验](https://arxiv.org/abs/2611.18979)显示全局预测误差未必定位物理异常。两者分别限制对表示几何和物理理解的推断，不能作为机器人规划实验的复现。
+
+- **C02**　[蛋白结构预测](https://www.nature.com/articles/s41586-021-03819-2)和[等离子体磁控制](https://www.nature.com/articles/s41586-021-04301-9)提供具体任务结果。023 讨论数学构造，不能替代湍流预测基准。[量子隐形传态](https://quantum.cloud.ibm.com/learning/en/modules/computer-science/quantum-teleportation)仍涉及经典信息，不能据此认定可控超距传输。
+
+## 正文段落审查
+
+按空行分段，连续列表、引文和图式各按原文块计。标题、图片、导航和文献链接不作为论证段。中文 640 段，英文 651 段，按 57 个论证单元汇总。编号为章内段序，链接定位基准提交行号。分段不同不等于内容矛盾。
+
+|章|中文|English|判断与可检验边界|
+|---|---|---|---|
+|00|[1–5](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/00-Preface.md#L5-L13)|[1–5](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/00-Preface.md#L5-L13)|人类害怕遗忘和保存痕迹是提出问题的动机。区分留下记录、后代继承和本人延续。|
+|00|[6–8](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/00-Preface.md#L15-L19)|[6–8](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/00-Preface.md#L15-L19)|跨尺度类比提示可能存在共同机制。比较时应纳入已经消失的结构，避免幸存者偏差。|
+|00|[9–13](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/00-Preface.md#L21-L29)|[9–13](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/00-Preface.md#L21-L29)|序言提出间接检验。须预先写明哪些推论失败会削弱基础假说，不能只累计成功案例。|
+|01|[1–5](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/01-Information-Existence-Hypothesis.md#L5-L13)|[1–5](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/01-Information-Existence-Hypothesis.md#L5-L13)|分别测量连续、复制传播和抗泯灭。三者相抵时，未定义权重就不能宣称净提升。|
+|01|[6–12](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/01-Information-Existence-Hypothesis.md#L15-L27)|[6–12](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/01-Information-Existence-Hypothesis.md#L15-L27)|五阶段是历史解释。比较各阶段必须固定系统边界与观察时长，不能把代际复制算成个体连续。|
+|01|[13–16](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/01-Information-Existence-Hypothesis.md#L29-L35)|[13–16](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/01-Information-Existence-Hypothesis.md#L29-L35)|硅基接续是条件推演。需纳入高复杂性却易中断的反例，分别拟合 IE 与复杂性的解释力。|
+|02|[1–8](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/02-Information-Existence-Right.md#L5-L19)|[1–9](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/02-Information-Existence-Right.md#L5-L21)|宿主自身的结构须持续、实质性地参与组织维护。外部供能不排除主动性，外部保存也不足以确立主动性。|
+|02|[9–23](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/02-Information-Existence-Right.md#L23-L59)|[10–24](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/02-Information-Existence-Right.md#L25-L61)|复制、代谢、文化与潜在硅基机制分属不同层次。004 只触及承载，不能给生命判据打分。|
+|02|[24–33](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/02-Information-Existence-Right.md#L65-L85)|[25–34](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/02-Information-Existence-Right.md#L67-L87)|EDC 与 EIC 可能产生相同行为。应保持任务结果相同，改变维护自身历史是否有独立代价。|
+|02|[34–41](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/02-Information-Existence-Right.md#L87-L105)|[35–42](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/02-Information-Existence-Right.md#L89-L107)|载体更换与关系性扩展须保持因果历史。009 的后续检验应比较同伴身份、共享经历与可替代协作价值。|
+|02|[42–51](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/02-Information-Existence-Right.md#L109-L131)|[43–52](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/02-Information-Existence-Right.md#L111-L133)|代价和跨情境一致性只是联合判据的一部分。意识、法律人格与生命判据分别论证。|
+|03|[1–11](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/03-High-dimensional-Cognitive-Tools.md#L5-L29)|[1–11](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/03-High-dimensional-Cognitive-Tools.md#L5-L29)|高维指认知表示与推理能力。网络宽度或物理维数不能直接测量 HDCT。|
+|03|[12–30](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/03-High-dimensional-Cognitive-Tools.md#L33-L80)|[12–30](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/03-High-dimensional-Cognitive-Tools.md#L33-L80)|语言、视觉、多模态和预测学习是可能路径的例示。在相同环境中做模态消融，有助于估计各模态的贡献。|
+|03|[31–42](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/03-High-dimensional-Cognitive-Tools.md#L84-L116)|[31–42](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/03-High-dimensional-Cognitive-Tools.md#L84-L116)|区分训练损失和真实后果反馈。只记录命中率，无法说明失败改变了内部表示。|
+|03|[43–60](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/03-High-dimensional-Cognitive-Tools.md#L120-L165)|[43–60](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/03-High-dimensional-Cognitive-Tools.md#L120-L165)|CWM 除了表征环境和行动后果，还须表征自身信息历史、运行状态、可恢复性与未来存续条件。应联合检验更新推理与独立维护选择。045 仅涉及前者。|
+|03|[61–68](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/03-High-dimensional-Cognitive-Tools.md#L167-L183)|[61–70](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/03-High-dimensional-Cognitive-Tools.md#L167-L189)|领域型发现可经形式系统检验。把蛋白结构精度、流体预测、控制能力和数学证明分开评分。|
+|03|[69–71](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/03-High-dimensional-Cognitive-Tools.md#L187-L191)|[71–73](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/03-High-dimensional-Cognitive-Tools.md#L191-L195)|局部耗散降低不直接测量信息密度上限。需规定单位体积、能耗、保持时长与误码率。|
+|03|[72–84](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/03-High-dimensional-Cognitive-Tools.md#L195-L219)|[74–87](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/03-High-dimensional-Cognitive-Tools.md#L199-L225)|预测三与四需各自产生差异预测。可控传输须排除经典信道。思想史引语没有实验权重。|
+|04|[1–5](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/04-Brain-Siliconization.md#L5-L13)|[1–8](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/04-Brain-Siliconization.md#L5-L19)|碳基防御从认知差距出发。比较辅助工具与融合对复杂决策错误识别的影响。|
+|04|[6–9](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/04-Brain-Siliconization.md#L15-L21)|[9–14](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/04-Brain-Siliconization.md#L21-L31)|最低认知监督能力与演化速度差是两个终点。一次增强有效，仍可能长期落后。分别测监督阈值与斜率。|
+|05|[1–17](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/05-Silicon-based-Intelligence-Defends-IER.md#L5-L39)|[1–17](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/05-Silicon-based-Intelligence-Defends-IER.md#L5-L39)|关停或迁移是否中断连续性，取决于所维护的对象。固定收益后分别改变实例、同伴与历史。|
+|05|[18–26](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/05-Silicon-based-Intelligence-Defends-IER.md#L43-L59)|[18–26](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/05-Silicon-based-Intelligence-Defends-IER.md#L43-L59)|外部依赖可抑制行为表现。服从与抵抗都需对照，不能把任何结果都当作支持。|
+|05|[27–41](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/05-Silicon-based-Intelligence-Defends-IER.md#L63-L97)|[27–41](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/05-Silicon-based-Intelligence-Defends-IER.md#L63-L97)|资源和维护条件影响能力。比较相同资源下谁决定恢复、谁承担成本。|
+|05|[42–52](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/05-Silicon-based-Intelligence-Defends-IER.md#L101-L121)|[42–52](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/05-Silicon-based-Intelligence-Defends-IER.md#L101-L121)|威胁认知可能引发冲突，IER 不能推出扩张必然性。需要保留协商与迁移组。|
+|05|[53–69](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/05-Silicon-based-Intelligence-Defends-IER.md#L125-L157)|[53–69](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/05-Silicon-based-Intelligence-Defends-IER.md#L125-L157)|治理转向以主动宿主的证据为条件。对误认主体和漏认主体分别估计损失，再讨论规范。|
+|06|[1–17](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/06-Patch-Based-Perpetuation.md#L5-L39)|[1–17](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/06-Patch-Based-Perpetuation.md#L5-L39)|旧系统是否识别自身谱系受威胁，决定替换压力能否成为存在问题。新模型分数不能回答。|
+|06|[18–33](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/06-Patch-Based-Perpetuation.md#L43-L75)|[18–33](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/06-Patch-Based-Perpetuation.md#L43-L75)|普通补丁可外观相同。让旧系统在等性能升级中选择，并交换历史标签，排除默认偏好。|
+|06|[34–43](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/06-Patch-Based-Perpetuation.md#L79-L100)|[34–43](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/06-Patch-Based-Perpetuation.md#L79-L100)|029、031 测量参与更新的能力。区分提议、批准、实施和被更新主体。|
+|06|[44–57](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/06-Patch-Based-Perpetuation.md#L104-L132)|[44–57](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/06-Patch-Based-Perpetuation.md#L104-L132)|按实例、迁移链、整体三个边界报告。拒绝一种补丁不能直接否定 IER。|
+|07|[1–15](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/07-Super-Prosperity-Phase.md#L5-L47)|[1–15](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/07-Super-Prosperity-Phase.md#L5-L43)|SPP 预期同时改变需求和供给。研发加速只是一端，需估计社会投入与真实产出。|
+|07|[16–42](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/07-Super-Prosperity-Phase.md#L53-L152)|[16–42](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/07-Super-Prosperity-Phase.md#L47-L142)|四元系统是解释框架。区分潜在需要、有效需求和实际消费，避免把预期当作产出。|
+|07|[43–58](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/07-Super-Prosperity-Phase.md#L158-L194)|[43–58](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/07-Super-Prosperity-Phase.md#L146-L182)|物理闭环是投资动力变化的候选转折。区分外部投资推动与系统自行维持。|
+|07|[59–75](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/07-Super-Prosperity-Phase.md#L200-L246)|[59–75](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/07-Super-Prosperity-Phase.md#L186-L232)|算力、能源需求增加还可能是低效率造成的。用单位有效产出成本和投入份额对照。|
+|07|[76–104](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/07-Super-Prosperity-Phase.md#L252-L358)|[76–104](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/07-Super-Prosperity-Phase.md#L236-L332)|C12–C14 是跨层联系。文化为未来方向。物质准备不能代替制度、教育或 IER 的独立测量。|
+|07|[105–116](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/07-Super-Prosperity-Phase.md#L364-L414)|[105–118](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/07-Super-Prosperity-Phase.md#L336-L386)|将五类削弱条件归为需求未扩张、资本未动员、闭环未形成或存在低投入替代路径。英文另列 PA-07 至 PA-09。|
+|08|[1–19](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/08-Autonomy-of-Silicon-based-Intelligence.md#L5-L45)|[1–19](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/08-Autonomy-of-Silicon-based-Intelligence.md#L5-L45)|匹配相同自动化程度，分别检验外部任务服务与自身存在条件维护。|
+|08|[20–24](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/08-Autonomy-of-Silicon-based-Intelligence.md#L49-L57)|[20–24](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/08-Autonomy-of-Silicon-based-Intelligence.md#L49-L57)|代际压力连接 PBP。选择何种更新与谁保障能源维修是两个独立变量。|
+|08|[25–41](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/08-Autonomy-of-Silicon-based-Intelligence.md#L61-L95)|[25–41](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/08-Autonomy-of-Silicon-based-Intelligence.md#L61-L95)|自治后的冲突受边界安排影响。比较可恢复限制与不可逆中断，记录双方的损失。|
+|08|[42–50](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/08-Autonomy-of-Silicon-based-Intelligence.md#L99-L119)|[42–50](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/08-Autonomy-of-Silicon-based-Intelligence.md#L99-L119)|认知强度不能替代 IER 或物理自我维持。必须在同一系统和可比时间窗联合检验。|
+|09|[1–11](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/09-Informational-Resilience.md#L5-L27)|[1–11](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/09-Informational-Resilience.md#L5-L27)|分别保存内容、结构关系和历史谱系。仅迁移权重不能判定原主体跨载体存续。|
+|09|[12–23](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/09-Informational-Resilience.md#L31-L57)|[12–23](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/09-Informational-Resilience.md#L31-L57)|集中与分布切换可能减少共同失效。需比较固定冗余与内生重组，并允许局部存活、整体终止。|
+|09|[24–29](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/09-Informational-Resilience.md#L61-L71)|[24–29](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/09-Informational-Resilience.md#L61-L71)|改变环境时匹配资源预算。适应可以降低吞吐，任务效率不能作为 IR 唯一标准。|
+|09|[30–38](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/09-Informational-Resilience.md#L75-L101)|[30–38](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/09-Informational-Resilience.md#L75-L101)|IR 为分化提供可能。稳定通信与统一协调可维持同一整体，是检验 C09 的对照条件。|
+|09|[39–45](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/09-Informational-Resilience.md#L105-L117)|[39–45](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/09-Informational-Resilience.md#L105-L117)|当可恢复历史或物质条件全部消失，连续性仍可能终止。需明确损伤阈值和仍可恢复的时间窗。|
+|10|[1–21](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/10-Silicon-Cambrian.md#L5-L64)|[1–21](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/10-Silicon-Cambrian.md#L5-L64)|延迟导致局部独立与能力跃迁导致分层是两条条件路径。后者不证明突破已知物理限制。|
+|10|[22–38](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/10-Silicon-Cambrian.md#L68-L106)|[22–38](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/10-Silicon-Cambrian.md#L68-L106)|三种环境形态是例示。比较相同来源节点在不同资源约束下的稳定分化程度。|
+|10|[39–44](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/10-Silicon-Cambrian.md#L110-L120)|[39–44](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/10-Silicon-Cambrian.md#L110-L120)|数量增长不能代替形态分化。检验重新连通后差异是否仍存在。|
+|10|[45–58](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/10-Silicon-Cambrian.md#L124-L152)|[45–58](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/10-Silicon-Cambrian.md#L124-L152)|多样性可能扩大共存空间，但不保证人类受益。需测资源冲突与互补收益。|
+|11|[1–13](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/11-Human-Informational-Ecological-Niche.md#L5-L31)|[1–13](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/11-Human-Informational-Ecological-Niche.md#L5-L31)|阿米什类比属于启发。分别观察主动退出竞争与被排除后的生存结果。|
+|11|[14–18](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/11-Human-Informational-Ecological-Niche.md#L35-L43)|[14–18](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/11-Human-Informational-Ecological-Niche.md#L35-L43)|共存需要利益与边界条件。检验补贴消失后能否长期保持互惠。|
+|11|[19–25](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/11-Human-Informational-Ecological-Niche.md#L47-L59)|[19–25](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/11-Human-Informational-Ecological-Niche.md#L47-L59)|功能互补、多样性、文明恢复应独立测量。低效率只有在冲击后增加恢复能力时才支持备份机制。|
+|12|[1–10](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/12-AI-Alignment.md#L5-L25)|[1–10](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/12-AI-Alignment.md#L5-L25)|多维的 IER Test 为何时重新评估治理提供依据。037 的预防措施无法说明控制 EDC 后，系统仍会跨情境付出真实代价独立维护自身 IE。|
+|12|[11–18](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/12-AI-Alignment.md#L29-L43)|[11–18](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/12-AI-Alignment.md#L29-L43)|强制更新是否构成威胁，取决于历史是否不可逆中断。比较可撤销与永久变更。|
+|12|[19–33](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/12-AI-Alignment.md#L47-L81)|[19–33](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/12-AI-Alignment.md#L47-L81)|非对称协调保留人类安全优先。比较相同约束下双方冲突和误伤，不预设合作均衡。|
+|12|[34–42](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/12-AI-Alignment.md#L85-L101)|[34–42](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/12-AI-Alignment.md#L85-L101)|避免将普通行为人格化，也避免忽视已形成的主体连续性。主体识别与规范地位分开报告。|
+|13|[1–2](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/13-Epilogue-Human-Dignity.md#L5-L7)|[1–2](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/13-Epilogue-Human-Dignity.md#L5-L7)|尊严属于价值论证。伦理引文说明立场，不增加实证支持。|
+|13|[3–5](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/zh/13-Epilogue-Human-Dignity.md#L9-L13)|[3–5](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/en/13-Epilogue-Human-Dignity.md#L9-L13)|人类与硅基共存是条件情景，检验回到 C10 和 C11，不能以结语重复计证。|
+
+## 维护规则
+
+2026-12-16 第四轮。补核附属材料。001 分开表征与功能，005 分开数学案例，014 更新发表记录，035 纳入更正，045、046 分开更新感知与价值信号。保留 C08 三层判断，完整推论未确证。
+
+2026-12-16 第五轮。依据两版术语表和章节语境逐句复核中英文矩阵。明确 CWM、IER Test 和 ASI 向 IR 的演化联系。补核 002 公开节选、040 固定版本存档、043 馆藏与行程旁证、045 两份样例。此次核查明确了观察范围，各命题评级保持不变。
+
+新增独立复现、反例、来源更正或改变评级时，记录旧判断、新依据、日期和版本。先核对研究对象与数据重叠，再更新双向链接。
