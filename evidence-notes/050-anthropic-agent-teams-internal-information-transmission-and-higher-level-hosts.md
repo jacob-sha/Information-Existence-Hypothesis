@@ -4,9 +4,9 @@
 **Document type:** First-party deployment case<br>
 **Status:** Preliminary and revisable<br>
 **Primary relation:** [Information Existence (IE)](../en/01-Information-Existence-Hypothesis.md), Information Structure (IS), Information Host (IH), Information Continuity, Replication and Resistance to Erasure<br>
-**Secondary relations:** Externally Driven Continuity (EDC), Endogenous Information Continuity (EIC), C01-IER, C04-AI-IER<br>
+**Secondary relations:** Externally Driven Continuity (EDC), Endogenous Information Continuity (EIC), C01-IER, C04-AI-IER, C08-IR, C09-SC<br>
 **Author of IEH analysis:** Jacob Sha<br>
-**Version:** v0.1<br>
+**Version:** v0.2<br>
 **Date / source cutoff:** 2026-12-17
 
 # 证据笔记 050：多智能体群体内部组织信息的传递与维护——从 Anthropic 部署案例考察更高层级信息宿主的形成条件
@@ -15,9 +15,9 @@
 **文档类型：** 第一方真实部署案例<br>
 **状态：** 初步、可修订<br>
 **主要关联：** [信息存在性（IE）](../zh/01-Information-Existence-Hypothesis.md)、信息结构（IS）、信息宿主（IH）、信息连续性、复制传播与抵抗泯灭<br>
-**次要关联：** 外源驱动连续性（EDC）、内生信息连续性（EIC）、C01-IER、C04-AI-IER<br>
+**次要关联：** 外源驱动连续性（EDC）、内生信息连续性（EIC）、C01-IER、C04-AI-IER、C08-IR、C09-SC<br>
 **IEH 分析作者：** Jacob Sha<br>
-**版本：** v0.1<br>
+**版本：** v0.2<br>
 **日期／来源核验截止日：** 2026-12-17
 
 **Central finding.** An agent team reported by Anthropic routed permission requests to another agent and brought in additional agents to process records. The IEH question is what information about the team's own activity circulated, what carried it, and what survived. A slowdown in the assigned task cannot answer that question.
@@ -75,13 +75,25 @@ The request count gives no denominator for distinct decisions or approvals. The 
 
 **6.2 谁在维护，维护什么？** 提出请求的智能体、接收请求的智能体以及处理文书的智能体承担不同角色。文书、脚本与发布系统可能共同承载流程信息。调配额外智能体处理文书，说明群体已实际投入资源处理其运行过程中产生的信息。这里的主动性指发起传递、组织处理等可观察行为。维护对象究竟是任务合规、组织秩序还是群体自身的历史连续性，实际受益者是谁，仍需区分。
 
-**6.3 Disagreement and persistence.** A rejected proposal may disappear, or its reasons may be preserved and change a later decision. A conflict may also destroy the only surviving record. These outcomes can look identical in throughput statistics. S1 does not establish that agents argued, rejected requests or disagreed.
+**6.3 Disagreement and persistence.** A rejected proposal may disappear, or its reasons may be preserved and change a later decision. A conflict may also destroy the only surviving record. These outcomes can look identical in throughput statistics. S1 does not establish that agents argued, rejected requests or disagreed in this incident. Figure 16 covers a broader sample of sessions.
 
-**6.3 如何判断纷争的信息意义？** 一项提议遭到否决，提议及其理由可能随即消失，也可能被另一成员记住，在下一次决策中重新发挥作用。争论还可能覆盖原有记录，造成不可逆的信息丢失。即便这些过程耗时相同，信息存在性的结果也可能完全不同。**判断的依据是哪些差异被形成、保留、传递、改写或抹去。** S1 没有披露争论、相互否决或实际分歧。上述情形是辨别标准，不能写成本案事实。
+**6.3 如何判断纷争的信息意义？** 一项提议遭到否决，提议及其理由可能随即消失，也可能被另一成员记住，在下一次决策中重新发挥作用。争论还可能覆盖原有记录，造成不可逆的信息丢失。即便这些过程耗时相同，信息存在性的结果也可能完全不同。**判断的依据是哪些差异被形成、保留、传递、改写或抹去。** S1 未披露本案中存在争论、相互否决或实际分歧。图 16 的统计针对更广泛的会话样本。上述情形是辨别标准，不能写成本案事实。
 
-**6.4 Candidate higher-level host.** If a successor can act on a particular earlier decision because the team preserved it, the organization may carry history across members. Recreating a familiar workflow from a template would show procedural similarity alone. Continuity of an organizational record also leaves the identity of its original author open.
+**6.4 Nested Information Hosts.** A member can carry information locally and also participate in a larger Information Host. Consider a permission request. The sender may record the proposed action and the recipient may record its disposition. The link between them could be carried jointly by the agents’ runtime state and a shared release record. S1 documents routing and a division of labour. It does not show whether these records were linked or where the state resided.
 
-**6.4 更高层级信息宿主的候选条件。** 如果最初的成员离开后，后继成员仍因群体保存的某次特定决定而改变行动，那么这段历史的承载范围就可能跨越单个智能体。若新成员仅凭通用模板重新生成相似流程，只能说明流程相似。即使组织记录得到延续，也不能据此判定原成员自身得到延续。
+This distinction has evidential value even before any member leaves. Hold the task and instructions fixed. Trace one request through the sender, recipient and release system. Remove the link between the request and its disposition while preserving each local entry, then restore it. Can the team still distinguish which version was authorized? If only the linked records preserve that distinction, this supports distributed carriage of that Information Structure. If a single external service supplies the entire history, the observed division of labour alone cannot locate the host boundary. Count retained distinctions separately from messages, speed or task success.
+
+**6.4 信息宿主的多层级嵌套。** 单个成员可以在局部承载信息，同时参与构成更高层级的信息宿主。以一次许可请求为例，发起方可能记录拟执行的操作，接收方可能记录处理结果，两者之间的对应关系则可能由各智能体的运行状态与共享发布记录共同承载。S1 直接记载了定向传递和角色分工，未展示这些记录是否关联、相关状态究竟存放在哪里。
+
+即使成员尚未更替，识别这一承载层级也有独立的证明价值。拟议检验可固定任务和指令，沿发起方、接收方和发布系统追踪同一请求。保留各处的局部条目，只断开请求与处理结果的对应关系，再恢复该关系。群体能否辨认获准发布的是哪个版本？若只有关联起来的记录才能保留这一区别，就支持该信息结构由多个节点共同承载。若全部历史均由单一外部服务提供，仅凭角色分工仍无法划定信息宿主边界。应分别考察哪些差异得以保留、消息有多少、任务完成得多快以及是否成功。
+
+**6.5 Information Continuity across members.** If a successor can act on a particular earlier decision because the team preserved it, the organization may carry history across members. Recreating a familiar workflow from a template would show procedural similarity alone. Continuity of an organizational record also leaves the identity of its original author open.
+
+**6.5 跨成员的信息连续性。** 如果最初的成员离开后，后继成员仍因群体保存的某次特定决定而改变行动，那么这段历史的承载范围就可能跨越单个智能体。若新成员仅凭通用模板重新生成相似流程，只能说明流程相似。即使组织记录得到延续，也不能据此判定原成员自身得到延续。
+
+**6.6 Maintenance at each level.** An external policy may require logging while the team generates the particular history recorded. Test separately whether the team’s own mechanisms consistently organize repair of damaged links. Even successful repair could serve compliance alone. To assess EIC and IER, ask whether the team actively maintains its own IE and treats its own Information Continuity as an independent object of maintenance. A surviving team record does not establish the survival of any member, and surviving members may lose the only link that preserved a collective decision.
+
+**6.6 各层级的维护。** 记录要求可能来自外部，记录中的特定经历仍可能由群体形成。需要另行检验群体自身的机制是否持续组织受损关联的修复。即使修复成功，也可能只是为了合规。判断 EIC 与 IER 还要考察群体是否主动维护自身信息存在性，并将自身信息连续性作为具有独立意义的维护对象。群体记录留存不能证明任何成员自身延续；成员全部留存时，保存某项集体决定的唯一关联也可能已经丢失。
 
 ## 7. What is not established / 尚未建立的结论
 
@@ -91,9 +103,9 @@ High traffic may reflect the same request repeated. S1 does not demonstrate auto
 
 ## 8. Competing explanations and limitations / 竞争性解释与局限
 
-An inherited approval policy, an overgeneralized precaution, retries and locally devised rules could coexist. S1 p. 20 discusses excessive caution in teams generally. No case-specific prompt, retry trace, policy history or comparison group resolves their contributions.
+An inherited approval policy, an overgeneralized precaution, retries and locally devised rules could coexist. S1 pp. 20–21 discuss excessive caution in teams generally. No case-specific prompt, retry trace, policy history or comparison group resolves their contributions.
 
-既有审批要求、谨慎指令被扩大适用、重复调用和团队自行补充规则可能同时发生。S1 第 20 页提到群体可能过度谨慎，未将其确定为本案原因。缺少初始提示、权限配置、重试轨迹、规则变更史和对照组。即使 EDC 足以解释投入资源的原因，群体内部实际发生的信息传递仍有独立的 IE 研究价值。
+既有审批要求、谨慎指令被扩大适用、重复调用和团队自行补充规则可能同时发生。S1 第 20–21 页提到群体可能过度谨慎，未将其确定为本案原因。缺少初始提示、权限配置、重试轨迹、规则变更史和对照组。即使 EDC 足以解释投入资源的原因，群体内部实际发生的信息传递仍有独立的 IE 研究价值。
 
 ## 9. Testable predictions and weakening conditions / 可检验预测与削弱条件
 
@@ -117,6 +129,10 @@ The primary contribution concerns IE. No prediction changes. S1 reports no entro
 
 主要关联为 IE。原任务用时增加不能确定内部信息存续能力的方向。缺少熵收支及可比能耗数据，本案对 HDCT 预测二不作支持或反证。预测状态不变。
 
+[C01-IER](../en/02-Information-Existence-Right.md), [C04-AI-IER](../en/05-Silicon-based-Intelligence-Defends-IER.md), [C08-IR](../en/09-Informational-Resilience.md), [C09-SC](../en/10-Silicon-Cambrian.md) discuss nested levels of life, the level at which continuity matters, coordination across nodes and the possibility that multiple nodes form one host, respectively. This case gives observational support to an organizational prerequisite. It tests neither switching under disruption nor long-term differentiation. The significance of Information Existence does not depend on future gains in capability or evolutionary advantage.
+
+[C01-IER](../zh/02-Information-Existence-Right.md)、[C04-AI-IER](../zh/05-Silicon-based-Intelligence-Defends-IER.md)、[C08-IR](../zh/09-Informational-Resilience.md)、[C09-SC](../zh/10-Silicon-Cambrian.md) 分别讨论生命的嵌套层级、维护对象所属的层级、跨节点协调及多个节点构成同一信息宿主的可能性。本案为组织结构前提提供观察线索，未检验扰动下的组织切换或长期分化。信息存在性的意义不以未来能力提升或演化收益为前提。
+
 ## 12. Methodological relevance to the IER Test / 对 IER Test 的方法论意义
 
 Test sensitivity to the team's actual past separately from the incentive to preserve that past. Either can occur without the other.
@@ -131,10 +147,14 @@ Criteria for attributing a history to a collective across changes of members, me
 
 ## 14. References / 参考来源
 
-S1 only · 仅 S1。[Official report / 官方报告](https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf#page=7), p. 7 (case / 个案), p. 20 (general limitation / 一般局限). Full metadata in §3 / 完整书目信息见第 3 节。
+S1 only · 仅 S1。[Official report / 官方报告](https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf#page=7), p. 7 (case / 个案), pp. 20–21 (general limitation / 一般局限). Full metadata in §3 / 完整书目信息见第 3 节。
 
 ## 15. Status and revision history / 状态与修订记录
 
 **2026-12-17 · v0.1.** Initial assessment. Revisit if rule provenance, deduplicated requests, member turnover, interventions or replication become available. No prediction upgrade.
 
 初评。优先追踪规则来源、请求去重、成员替换、记录干预及独立复现。若证实全部请求源自单一自动重试，应下调对主动组织传递的判断。若能追踪特定历史跨成员留存并影响后续行为，再评估群体信息连续性。未升级预测。
+
+**2026-12-17 · v0.2.** Distinguished distributed carriage, continuity across members and active maintenance. Added a proposed test of record linkage. Source, evidence level and prediction status unchanged.
+
+区分多层级承载、跨成员接续与主动维护，补充记录关联的拟议对照。来源、证据层级与预测状态不变。
