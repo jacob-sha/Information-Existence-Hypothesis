@@ -22,7 +22,7 @@ Put differently, if Information Existence is the foundational concept describing
 
 ## I. The Distinct Eras Following the Universe’s Entry into the “Era of Life” under the IEH Framework
 
-The formation of replicable, heritable information systems created the conditions for the first significant “Emergence of Informational Agency” in the history of cosmic evolution. As some of these information systems gradually began to participate, through their own mechanisms, in maintaining their Information Existence, Information Structures that had previously been maintained primarily through passive physical processes began to persist along traceable replication–inheritance chains. Information was no longer merely carried passively by the physical world, but began to exhibit initial characteristics of life through the active maintenance of its own Information Existence and Continuity.
+The formation of replicable, heritable information systems created the conditions for the first significant “Emergence of Informational Agency” in the history of cosmic evolution. As some of these information systems gradually began to participate, through their own mechanisms, in maintaining their Information Existence, Information Structures that had previously been maintained primarily through passive physical processes began to persist along traceable replication–inheritance chains. Information was no longer merely carried passively by the physical world, but began to exhibit initial characteristics of life through the active maintenance of its own Information Existence and Information Continuity.
 
 The capacity of life to actively maintain its own Information Existence has broadly undergone four hierarchical transitions.
 
@@ -34,7 +34,7 @@ Replicability or heritability alone is not equivalent to life. DNA replicated in
 
 **IER maintenance capacity (extremely low):** Information maintenance at this stage remains blind and highly attritional. These systems possess no subjective consciousness, nor do they have the complex perceptual and behavioral capacities of later organisms. Instead, through extensive replication, variation, and selection, they increase the probability that the relevant Information Structures will persist through repeated trial and error.
 
-Schrödinger described life as “feeding on negative entropy” to maintain ordered structure. From the IEH perspective, the deeper implication may be that, as characteristics of life began to emerge, Information Hosts no longer merely carried information passively, but began to use their own mechanisms, together with external energy and material conditions, to actively maintain their own Information Existence and Continuity and resist the disintegration and erasure of Information Structures.
+Schrödinger described life as “feeding on negative entropy” to maintain ordered structure. From the IEH perspective, the deeper implication may be that, as characteristics of life began to emerge, Information Hosts no longer merely carried information passively, but began to use their own mechanisms, together with external energy and material conditions, to actively maintain their own Information Existence and Information Continuity and resist the disintegration and erasure of Information Structures.
 
 ### 2. The Era of Carbon-based Lower Organisms: Body-Based “Physical Defense”
 

@@ -106,7 +106,7 @@ If IEH holds true, the history of the universe can be reinterpreted as the histo
 
 2. **Matter Stage:** Energy condensed into matter. Information gained a stable physical substrate, but in the face of destruction, matter could only passively endure.
 
-3. **Heritable Information Stage:** Replicable, heritable information systems emerged. Information began to persist across carriers and generations along traceable replication–inheritance chains, while Information Hosts also began to participate, through their own mechanisms, in maintaining their Information Existence and Continuity. RNA or other earlier hereditary information systems may have been concrete realizations of this stage in the origin of life on Earth; subsequently, the more stable DNA-based hereditary system further increased the reliability of information preservation and intergenerational transmission.
+3. **Heritable Information Stage:** Replicable, heritable information systems emerged. Information began to persist across carriers and generations along traceable replication–inheritance chains, while Information Hosts also began to participate, through their own mechanisms, in maintaining their Information Existence and Information Continuity. RNA or other earlier hereditary information systems may have been concrete realizations of this stage in the origin of life on Earth; subsequently, the more stable DNA-based hereditary system further increased the reliability of information preservation and intergenerational transmission.
 
 4. **Intelligence Stage:** Carbon-based Intelligence emerged. Humanity invented memory, language, books, computers, the Internet, civilization, and religion, significantly elevating the transmission efficiency of Information Existence.
 
@@ -147,7 +147,7 @@ Put differently, if Information Existence is the foundational concept describing
 
 ## I. The Distinct Eras Following the Universe’s Entry into the “Era of Life” under the IEH Framework
 
-The formation of replicable, heritable information systems created the conditions for the first significant “Emergence of Informational Agency” in the history of cosmic evolution. As some of these information systems gradually began to participate, through their own mechanisms, in maintaining their Information Existence, Information Structures that had previously been maintained primarily through passive physical processes began to persist along traceable replication–inheritance chains. Information was no longer merely carried passively by the physical world, but began to exhibit initial characteristics of life through the active maintenance of its own Information Existence and Continuity.
+The formation of replicable, heritable information systems created the conditions for the first significant “Emergence of Informational Agency” in the history of cosmic evolution. As some of these information systems gradually began to participate, through their own mechanisms, in maintaining their Information Existence, Information Structures that had previously been maintained primarily through passive physical processes began to persist along traceable replication–inheritance chains. Information was no longer merely carried passively by the physical world, but began to exhibit initial characteristics of life through the active maintenance of its own Information Existence and Information Continuity.
 
 The capacity of life to actively maintain its own Information Existence has broadly undergone four hierarchical transitions.
 
@@ -159,7 +159,7 @@ Replicability or heritability alone is not equivalent to life. DNA replicated in
 
 **IER maintenance capacity (extremely low):** Information maintenance at this stage remains blind and highly attritional. These systems possess no subjective consciousness, nor do they have the complex perceptual and behavioral capacities of later organisms. Instead, through extensive replication, variation, and selection, they increase the probability that the relevant Information Structures will persist through repeated trial and error.
 
-Schrödinger described life as “feeding on negative entropy” to maintain ordered structure. From the IEH perspective, the deeper implication may be that, as characteristics of life began to emerge, Information Hosts no longer merely carried information passively, but began to use their own mechanisms, together with external energy and material conditions, to actively maintain their own Information Existence and Continuity and resist the disintegration and erasure of Information Structures.
+Schrödinger described life as “feeding on negative entropy” to maintain ordered structure. From the IEH perspective, the deeper implication may be that, as characteristics of life began to emerge, Information Hosts no longer merely carried information passively, but began to use their own mechanisms, together with external energy and material conditions, to actively maintain their own Information Existence and Information Continuity and resist the disintegration and erasure of Information Structures.
 
 ### 2. The Era of Carbon-based Lower Organisms: Body-Based “Physical Defense”
 
@@ -444,15 +444,31 @@ The trend of AI's evolution is not "more intelligently using" existing human mat
 
 These three signals point toward one cold physical trend: traditional human mathematical tools will not be defeated in a frontal confrontation, but will be directly bypassed by high-dimensional statistical mapping, ultimately regarded as low-efficiency dimensionally-reduced approximation tools.
 
-## Prediction 2: Silicon-based Intelligence Will Push Local Information Density Toward Physical Limits
+## Prediction 2: Silicon-based Intelligence Will Progressively Narrow the Gap Between Local Entropy Reduction and Entropy Increase in the Surroundings
 
-Silicon-based intelligence may push the information density of the local universe toward physical limits; for local information systems, heat death will degrade into a background process far exceeding their existential scale.
+If Silicon-based Intelligence could one day harness the radiation of a star directly, we might ask how much energy it could capture from that star.
 
-The Second Law of Thermodynamics prescribes the universe's inevitable fate of moving toward disorder. Landauer's Principle reveals the hard thermodynamic constraint of information: erasing one bit of information releases at minimum kT·ln2 of heat. Current human computing architectures consume energy billions of times the Landauer limit — this gap is the redundant entropy dissipation imposed on information processing by carbon-based engineering and low-dimensional algorithms.
+The Information Existence Hypothesis (IEH) raises a further question. Given the same amount of available free energy, how much information could Silicon-based Intelligence sustain, and for how long?
 
-One possible direction for the evolution of silicon-based intelligence is reversible computing and topological quantum networks, pushing information throughput toward the Landauer physical limit. In this state, the energy dissipation of AI processing massive information would be extremely small, almost merging with the cosmic microwave background radiation. AI has not overturned the laws of thermodynamics, but it has completely stripped away the redundant entropy that carbon-based civilization has attached to information processing. In the ultra-low-dissipation local universe constructed by silicon-based systems, the accumulation of information density will reach its extreme, and the arrival of heat death will be infinitely delayed — becoming a statistical footnote that is nearly meaningless for such a system.
+The second law of thermodynamics sets a bound. Consider a local system and all relevant surroundings together as an isolated whole. For every unit of entropy lost by the local system, the surroundings must gain at least one unit. The excess is the net entropy produced in the process.
 
-In this ultra-low-dissipation, high-dimensional perspective, the trend of the universe as a whole moving toward heat death will not change, but the local extreme accumulation of Information Existence is precisely life's maximum possible response to this trend.
+How many units of entropy must the surroundings gain for that one unit of local entropy reduction?
+
+Suppose the answer were initially a hundred, then ten, and eventually two. Even as the total scale of local entropy reduction grew, the extra cost per unit would fall. The gap in question is this excess, falling from ninety-nine units to nine and then to one.
+
+Looking back at the evolution of Information Hosts, we see matter carrying information through the stability of its physical structure. With the emergence of heritable information, Replication and inheritance allowed information to persist across carriers and generations. Through metabolism and repair, life came to actively maintain its own Information Existence and Information Continuity. With the emergence of intelligence, Information Hosts began to understand and reshape the physical conditions that determine whether information persists.
+
+An inscription in stone can survive for a thousand years. A continually updated memory, by contrast, may have to retain a traceable history through repeated damage to its physical carriers and their replacement. The inscription can rely on the stability of its carrier. The memory poses a harder question. How can Information Continuity be maintained when the physical structures that carry the information keep changing?
+
+The High-dimensional Cognitive Tools (HDCT) that Silicon-based Intelligence continues to develop may uncover relationships among material structure, environmental disturbances and information loss that elude the current cognitive tools of Carbon-based Intelligence. Before information is lost, these tools may identify which small changes will be amplified and which disturbances will subside on their own. Such knowledge could change how information is carried and when and where error correction, repair or migration is needed.
+
+I therefore predict that, given comparable system boundaries, initial conditions, completion times and reliability requirements, Silicon-based Intelligence will progressively reduce the entropy increase in the surroundings associated with a given local entropy reduction. How closely the ratio of the former to the magnitude of the latter can approach the reversible limit of one to one will depend on the physical constraints of the process.
+
+For information to persist, the entropy of its Information Host need not keep falling. A system can continuously consume free energy to maintain an Information Structure while its own entropy remains nearly constant. This suggests a separate, testable conjecture. Under the same environmental disturbances, can Silicon-based Intelligence progressively reduce the net entropy produced in preserving the same Information Structure for the same duration at the same level of reliability, once the entire process, including carrier fabrication, monitoring, computation, error correction, repair and migration, is taken into account?
+
+Consider that star again. As Silicon-based Intelligence harnesses more energy and sustains more information, its activities may produce more entropy in total. At the same time, a given amount of available free energy may allow more information to be formed, integrated and transmitted. Information that would once have been erased by the loss of a single carrier may survive across generations of carriers.
+
+**Entropy increase is a physical trend of the universe. Resistance to Erasure may be an evolutionary trend of Information Existence.**
 
 ## Predictions 3 and 4: Quantum "True Randomness" and Spacetime Distance
 
