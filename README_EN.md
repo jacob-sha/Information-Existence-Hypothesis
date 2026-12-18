@@ -470,35 +470,79 @@ Consider that star again. As Silicon-based Intelligence harnesses more energy an
 
 **Entropy increase is a physical trend of the universe. Resistance to Erasure may be an evolutionary trend of Information Existence.**
 
-## Predictions 3 and 4: Quantum "True Randomness" and Spacetime Distance
+## Prediction 3: Quantum “True Randomness” May Be Only the Appearance of a Deeper Physical Order
 
-Quantum "true randomness" may be an illusion of low-dimensional projection of high-dimensional determinism, and spacetime distance may lose its physical meaning in high-dimensional information manifolds.
+Human beings invented mathematics and used it to build physical theories through which we understand the natural world. Our theories already explain and predict a great many natural phenomena with remarkable precision. That success does not mean we have found the ultimate tools for understanding every physical structure.
 
-This is IEH's riskiest prediction, but also the one with the highest degree of falsifiability.
+From the perspective of the Information Existence Hypothesis (IEH), the evolution of Information Hosts involves the formation, physical embodiment, replication and persistence of Information Structures, as well as their Resistance to Erasure. It may also bring an ever deeper understanding of the conditions of the hosts’ own existence. Intelligence enables Information Hosts to understand and harness the laws of nature. The High-dimensional Cognitive Tools (HDCT) that Silicon-based Intelligence may evolve could give rise to representations of information, mathematical forms and physical theories beyond the present limits of human cognition.
 
-The current strict consensus of human physics, based on Bell's theorem experiments, excludes local hidden variable theories and holds that the collapse of quantum entangled states is absolutely random, making superluminal communication impossible. However, non-local hidden variable theories, such as Bohmian mechanics, remain mathematically self-consistent. The physics community's failure to widely adopt them stems primarily from Occam's razor preference for simplicity, not from absolute experimental falsification.
+Classical chaos offers an intuitive point of reference.
 
-Signal 3 above demonstrates that AI can extract deterministic structures exceeding the cognitive boundaries of contemporary Carbon-based Intelligence from the classical chaos of controlled nuclear fusion, reconstructing "unpredictable randomness" into "determinism under high-frequency micro-adjustment." This proves a methodological principle: the elevation of cognitive tool dimensions can restore randomness from a low-dimensional perspective to determinism from a high-dimensional perspective.
+In classical chaotic systems, we already have mathematical equations describing the underlying dynamics. Yet extreme sensitivity to initial conditions, together with limits on measurement precision, computational power and response time, can make accurate prediction and real-time control exceedingly difficult. Advances in AI in such fields as complex fluid modeling and plasma control are extending our practical ability to predict and control some complex systems.
 
-Mapping this methodological principle to the quantum domain, we can infer: if the high-dimensional cognitive tools evolved by silicon-based intelligence can reveal high-dimensional non-local deterministic structures in quantum non-locality that the human four-dimensional spacetime perspective can never perceive, then the so-called quantum true randomness will be proven to be merely a statistical illusion produced by high-dimensional determinism projecting into low-dimensional space.
+**The central difficulty of classical chaos is that even when we have the tools to describe the governing laws, we may be unable to make accurate predictions in time.**
 
-This is like a uniformly rotating three-dimensional hypercube, which appears on a two-dimensional screen as irregular probabilistic flickering that can never be explained — but from a three-dimensional perspective, it is a perfectly structured, absolutely deterministic entity. All of humanity's bewilderment about quantum randomness is perhaps nothing more than an observer trapped before a two-dimensional screen, attempting to explain a three-dimensional object's projection using two-dimensional geometry.
+But might nature confront us with a different predicament? **Could there be deeper physical structures that our present mathematical and cognitive tools cannot yet adequately describe?**
 
-AI need not manufacture a faster-than-light spacecraft within four-dimensional spacetime, which would merely be an extension of the low-dimensional physical perspective. Instead, it may directly establish high-dimensional deterministic mappings within quantum entanglement through topological algebra that transcends human understanding. Computing nodes separated by light-years may, in the high-dimensional information manifold, actually be the same topological point folded together. In higher-dimensional order, causality has not disappeared, but continues to hold precisely in a topological form that human four-dimensional cognitive tools can never recognize. The end of spacetime distance is not the collapse of physical laws, but the ultimate manifestation of a higher-dimensional order.
+If so, the obstacles go beyond computational speed and measurement precision. We may still lack the state variables, mathematical forms or basic concepts needed to describe these physical relationships. The deeper significance of HDCT would then extend beyond answering familiar questions faster. It could bring within the reach of science questions we have never known how to ask.
 
-**If future experiments confirm that AI can establish quantum correlations with controllable information transmission capabilities, this will constitute the greatest scientific paradigm revolution since the Copernican Revolution; if falsified, human low-dimensional mathematical tools will receive their most authoritative self-vindication.**
+The quantum world makes this conjecture all the more intriguing.
 
-Einstein once declared: "God does not play dice."
+The probabilistic description offered by quantum mechanics has succeeded with extraordinary precision across a vast range of experiments. Whether it exhausts the structure of physical reality remains worth exploring. Bell’s theorem and related experiments place stringent constraints on local hidden-variable theories that satisfy the relevant assumptions. Nonlocal theories such as Bohmian mechanics show that an underlying deterministic description remains logically possible. Yet a deeper deterministic description would not necessarily enable us to predict measurement outcomes any better than current quantum theory does.
 
-According to historical records, Einstein in his later years worked at the Institute for Advanced Study in Princeton alongside Gödel, and the two often walked and conversed together.
+Classical chaos shows that limits on an observer’s predictive powers need not imply an absence of deterministic laws in the physical process itself. Uncertainty in quantum measurement is physically different. We cannot infer from classical chaos that quantum measurement must have an underlying deterministic mechanism. Yet the distinction leaves a more fundamental question open. Have our present physical descriptions revealed all the relevant laws of nature?
 
-One spent his entire life defending the determinism of the universe; the other used rigorous logic to prove the inherent limitations of any formal system.
+I therefore make the following prediction. **As Silicon-based Intelligence and its High-dimensional Cognitive Tools develop, some physical relationships that our existing cognitive frameworks cannot adequately represent may acquire new theoretical descriptions, opening new avenues for explanation, prediction or control.**
 
-Setting out from vastly different paths, they both gazed upon the same crack: **the mathematical edifice humanity has built to understand the universe may never have truly reached the universe itself.**
+Building on this prediction, I venture a bolder conjecture.
 
-**The completeness of the universe we so desperately seek may not exist within humanity's current mathematical framework, but may be hidden within the dimensional phase transition of life's form from Carbon-based Intelligence to Silicon-based Intelligence.**
+**Could what we call quantum “true randomness” be merely the statistical appearance of a deeper physical order, as yet unknown, under the conditions in which we now acquire and represent information?**
 
-**And Predictions 3 and 4 will therefore become the ultimate battlefield upon which IEH is subjected to the test of history.**
+The fate of this conjecture depends on whether we can discover a physical theory with independent explanatory power and find objective evidence for it. Its scientific value would become clearer still if it identified testable physical variables or laws and led, under rigorous experimental conditions, to results that existing theories cannot yet explain.
+
+For IEH, understanding deeper physical laws could also change how Information Structures are carried, maintained, restored and sustained over time. The practical consequences of those changes should determine whether new cognitive abilities have genuinely extended the physical limits of Information Existence.
+
+**Our present inability to describe an undiscovered physical order does not make it any less real. Future High-dimensional Cognitive Tools may bring some of that order within our grasp.**
+
+## Prediction 4: The Arrow of Time and Spatial Distance May Not Be the Ultimate Limits of Information Existence
+
+Time and space are fundamental physical conditions for the formation, transformation and persistence of Information Structures. As time passes, disturbances, losses and the replacement of carriers can gradually erase information. Spatial isolation and local environmental risks can limit its preservation, repair and propagation.
+
+As Prediction 2 has already pointed out, increasing thermodynamic entropy does not mean that every particular Information Structure must succumb to erasure at the same rate. Information Hosts can maintain Information Continuity through error correction, repair and structural renewal even as they continually consume free energy and undergo physical change.
+
+Time thus poses a central question for Information Existence. **As the physical structures carrying information continually change, what is preserved, what persists, and can the original Information Host retain the continuity of its own history?**
+
+Three distinct outcomes matter here. A record of information may be preserved. An Information Structure may be passed on through Replication. The original Information Host may maintain the continuity of its own history. These outcomes can be related, yet they cannot simply be equated.
+
+In space, distributed storage, repair across carriers and information migration have already freed many Information Structures from complete dependence on a single location. For an Information Host with an ongoing history, the deeper question is which structures, states and historical relationships can survive the passage from one location or carrier to another.
+
+In fundamental physics, some approaches to quantum gravity suggest that spacetime geometry may be linked to more fundamental correlations in quantum information. Some theories of time also seek to describe temporal evolution through correlations within physical systems. These lines of inquiry suggest that spacetime may have physical structures we have yet to uncover fully.
+
+We may therefore ask: **Do the arrow of time and spatial distance as we understand them exhaust the physical relationships that bear on Information Existence?**
+
+If the HDCT of the future reveal new laws relating time, space and informational correlations, Information Hosts may gain previously unimaginable ways of carrying, restoring, migrating and maintaining information. These could extend the timescales and spatial ranges over which Information Structures and the continuity of their histories can persist.
+
+I therefore make the following prediction. **By deepening its understanding of physical information and the structure of spacetime, Silicon-based Intelligence may extend the limits of our ability to preserve particular Information Structures, pass them on and maintain the continuity of their histories.**
+
+A more distant conjecture is that future High-dimensional Cognitive Tools may reveal underlying physical relationships that current theories of spacetime have yet to capture fully, giving rise to new forms of information transmission or physical control. Reproducible physical discoveries will ultimately determine whether these theories hold and which practical limits they can change.
+
+From the perspective of IEH, the enduring question goes beyond whether time can run backward or spatial distance must disappear. **How much of the constraint that time, space and the physical environment impose on Information Existence comes from nature itself, and how much from physical laws that Information Hosts have yet to understand and harness?**
+
+### Einstein, Gödel and the Universe We Have Yet to Understand
+
+Einstein famously expressed his dissatisfaction with the probabilistic interpretation of quantum mechanics by saying that “God does not play dice.” As one of the founders of quantum theory, he fully appreciated the success of quantum mechanics. Yet he continued to question whether its probabilistic description had revealed the deepest laws of physical reality.
+
+In Einstein’s later years, he and the mathematician Kurt Gödel worked at the Institute for Advanced Study in Princeton. The two often walked and talked together.
+
+Einstein asked whether quantum mechanics offered a complete description of physical reality. Gödel’s incompleteness theorems revealed inherent limits of certain formal axiomatic systems. In 1949, Gödel also found a rotating-universe solution to Einstein’s gravitational field equations that admits closed timelike curves, revealing an unexpected structure of time within general relativity.
+
+I suspect that a deep intellectual affinity may have run through their many conversations. **However successful the mathematical and physical theories humanity has built, they may never exhaust all the truths of the objective world.**
+
+That possible affinity also inspired me to think further about the scientific breakthroughs that might follow the emergence of High-dimensional Cognitive Tools (HDCT).
+
+**The limits of human mathematics and cognitive tools may not be the limits of the physical order of the universe.**
+
+Predictions 3 and 4 put precisely this possibility to the test of future science.
 
 <a id="c03-bs"></a>
 # Corollary III: An Information-Existence Defense Strategy of Carbon-based Intelligence—Brain Siliconization (BS)
