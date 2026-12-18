@@ -488,11 +488,9 @@ If so, the obstacles go beyond computational speed and measurement precision. We
 
 The quantum world makes this conjecture all the more intriguing.
 
-The probabilistic description offered by quantum mechanics has succeeded with extraordinary precision across a vast range of experiments. Whether it exhausts the structure of physical reality remains worth exploring. Bell’s theorem and related experiments place stringent constraints on local hidden-variable theories that satisfy the relevant assumptions. Nonlocal theories such as Bohmian mechanics show that an underlying deterministic description remains logically possible. Yet a deeper deterministic description would not necessarily enable us to predict measurement outcomes any better than current quantum theory does.
+Quantum mechanics can already predict the results of a vast number of experiments with great accuracy. But whether it has revealed all the physical laws governing the quantum world remains an open question.
 
-Classical chaos shows that limits on an observer’s predictive powers need not imply an absence of deterministic laws in the physical process itself. Uncertainty in quantum measurement is physically different. We cannot infer from classical chaos that quantum measurement must have an underlying deterministic mechanism. Yet the distinction leaves a more fundamental question open. Have our present physical descriptions revealed all the relevant laws of nature?
-
-I therefore make the following prediction. **As Silicon-based Intelligence and its High-dimensional Cognitive Tools develop, some physical relationships that our existing cognitive frameworks cannot adequately represent may acquire new theoretical descriptions, opening new avenues for explanation, prediction or control.**
+I therefore make the following prediction. **As Silicon-based Intelligence and its High-dimensional Cognitive Tools develop, they may discover laws of nature that our current mathematics and cognitive tools have yet to reveal, opening new avenues for explanation, prediction and control.**
 
 Building on this prediction, I venture a bolder conjecture.
 
