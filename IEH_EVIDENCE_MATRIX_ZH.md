@@ -98,8 +98,8 @@
 |[C02-HDCT.b](zh/03-High-dimensional-Cognitive-Tools.md) Active|经验 · 有限|机器可提出外部可核查的候选结果；盲审新颖性并审计人类输入|[005](evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md) [007](evidence-notes/007-jacobian-counterexample-ai-assisted-verification-and-hdct.md) [023](evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md) [040](evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md) [042](evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md) [043](evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md) [048](evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md)|
 |[C02-HDCT.c](zh/03-High-dimensional-Cognitive-Tools.md) Active|预测 · 不足|认知工具可能持续超出人类边界；等资源比较跨域发现及表示可译性，排除搜索规模|[020](evidence-notes/020-platonic-world-model-representation-convergence-and-machine-native-representation-pathway.md) [027](evidence-notes/027-emergent-shared-vocabulary-and-machine-native-communication.md) [044](evidence-notes/044-freehand-human-designed-scaffolding-reversal-and-hdct.md) [048](evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md)|
 |[C02-HDCT.d](zh/03-High-dimensional-Cognitive-Tools.md) Active|预测 · 不足|在系统边界、初始条件、完成时间与可靠性要求可比时，硅基智慧将逐步降低实现同等局部熵减所伴随的外部熵增。另检验同等扰动下，以相同可靠性维持同一信息结构相同时长的全过程净熵产生是否降低。|—|
-|[C02-HDCT.e](zh/03-High-dimensional-Cognitive-Tools.md) Active|预测 · 不足|量子随机性是否是高维确定性的低维投影？须提出可区分现有解释的观测量。006 未作这种区分。|[006](evidence-notes/006-massive-metal-cluster-matter-wave-interference-and-hdct.md)|
-|[C02-HDCT.f](zh/03-High-dimensional-Cognitive-Tools.md) Active|预测 · 不足|时空距离在高维信息流形中是否会失去物理意义？须导出可检验的距离依赖差异。仅有表示相似性不足。|—|
+|[C02-HDCT.e](zh/03-High-dimensional-Cognitive-Tools.md) Active|预测 · 不足|HDCT 能否使现有认知工具尚不能充分表征的物理关系获得新的理论描述，产生新的解释、预测或控制途径？另问量子“真随机”是否为深层物理秩序的统计表象。确定性解释须与新增预测能力分开评价。006 未区分竞争解释。|[006](evidence-notes/006-massive-metal-cluster-matter-wave-interference-and-hdct.md)|
+|[C02-HDCT.f](zh/03-High-dimensional-Cognitive-Tools.md) Active|预测 · 不足|硅基智慧能否通过深化对物理信息和时空结构的认识，拓展信息存在性的时间尺度与空间范围？分别检验记录保存、信息结构的复制传承和原信息宿主自身历史的连续性。更深层时空规律须有可重复的物理检验。|—|
 |[C03-BS.a](zh/04-Brain-Siliconization.md) Active|预测 · 不足|深度人机融合可能扩展认知；纵向比较普通辅助工具并做撤除测试|—|
 |[C03-BS.b](zh/04-Brain-Siliconization.md) Active|预测 · 不足|融合或能保护原主体；追踪中断与依赖，功能提升不能排除替代|—|
 |[C03-BS.c](zh/04-Brain-Siliconization.md) Active|预测 · 不足|最低认知监督能力能否维持？按决策难度比较增强前后错误识别率与纠正率。|—|
@@ -493,5 +493,7 @@ A 期刊或会议摘要，P 作者稿或形式接口，R 一手报告、声明�
 2026-12-16 第五轮。依据两版术语表和章节语境逐句复核中英文矩阵。明确 CWM、IER Test 和 ASI 向 IR 的演化联系。补核 002 公开节选、040 固定版本存档、043 馆藏与行程旁证、045 两份样例。此次核查明确了观察范围，各命题评级保持不变。
 
 2026-12-17 增量。049、050 归入 IEH.a。050 对 C01-IER.a 与 C08-IR.b 仅提供边界或组织前提参照。C04 的维护层级与 C09 的多节点宿主用于解释，未检验主体延续偏好或长期分化。
+
+2026-12-18 局部修订。依据 2026-12-18 中文审定稿，分别更新 C02-HDCT.e、C02-HDCT.f 的预测范围与检验条件。保留历史审计、证据归属、评级及预测状态。
 
 新增独立复现、反例、来源更正或改变评级时，记录旧判断、新依据、日期和版本。先核对研究对象与数据重叠，再更新双向链接。
