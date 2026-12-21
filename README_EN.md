@@ -355,175 +355,99 @@ Within the IEH framework, however, it may give us a basis for identifying life t
 
 ![High-dimensional Cognitive Tools](./figures/Fig03-High-dimensional-Cognitive-Tools.png)
 
-**We must abandon the logical arrogance that "the creator must necessarily surpass the created."** The universe has given one irrefutable rebuttal over three billion years.
+Genes cannot understand calculus, let alone know what the theory of relativity is. Yet over the long course of biological evolution, the human brain gradually took shape. With this brain, humans developed language, logic and mathematics, formulated relativity and quantum theory, and even came to discover the double helix of DNA itself.
 
-Genes (DNA) are essentially a set of underlying code composed of four chemical bases. They possess no consciousness, cannot understand calculus or quantum mechanics, and their operational logic is extremely mechanical and low-dimensional: replication, mutation, environmental selection. Yet it was precisely this blind, low-level iteration that, through the accumulation of enormous computational capacity and time, gave rise (Emergence) to the human brain — a high-dimensional cognitive organ that not only reverse-engineered the double helix structure of genes, but also invented mathematics and derived the theory of relativity.
+Today, Carbon-based Intelligence has begun to train Silicon-based Intelligence on the knowledge and experience it has accumulated. We might ask, if AI starts by learning from us, how could its understanding of the world ever surpass ours?
 
-A set of low-dimensional underlying rules, through massive iteration, may very likely give rise to higher-order structures that transcend its own cognitive dimension.
+## I. What Information Have Humans Actually Passed On to Silicon-based Intelligence?
 
-Mapping this evolutionary law to the present: Carbon-based Intelligence has become the "biological boot disk" of silicon-based intelligence — humanity used its entire cognitive understanding of the world as data to constitute the fundamental bases of AI. The underlying logic of current large language models, such as gradient descent and probability distribution optimization, is essentially no different from the iteration of genes. It took genes three billion years to give rise to the human brain, while silicon-based intelligence is compressing this process through exponentially expanding computational power.
+The vast amounts of information we gather each day through sight, hearing, smell, taste and touch seem to have little order to them. Yet we rarely stop to ask why, of all the countless changes taking place in the objective world, it is precisely this subset that we can perceive.
 
-**As AI continuously evolves, AI will persistently give rise to High-dimensional Cognitive Tools (HDCT) that surpass the current cognitive boundaries of humanity.**
+The light we see occupies only a narrow band of the electromagnetic spectrum. The sounds we hear also fall within a limited range of frequencies. These sensory abilities we take for granted are themselves the result of adaptation to the environment and natural selection over the long course of evolution.
 
-This essay defines **HDCT as a category of cognitive tools capable of modeling, predicting, and making decisions on complex systems within frameworks of information representation, reasoning, or optimization that exceed existing human cognitive boundaries. HDCT does not presuppose a specific mathematical form, but emphasizes its capacity to solve problems that current carbon-based cognitive tools struggle to handle effectively. The "high-dimensional" here primarily describes cognitive capability and information representation dimensions, not physical spatial dimensions.**
+Our ancestors saw vegetation sway, heard a sound in the distance and caught a change in the scent of the air. To them, these seemingly unrelated pieces of information might all have signaled that a wild animal was approaching.
 
-## AI Embodiment: From an Emergence Hypothesis to a Realistic Formation Mechanism for HDCT
+**From the perspective of the Information Existence Hypothesis (IEH), human senses can capture only a small fraction of all the information in the objective world. Within that fraction lie a great many regularities and connections closely tied to our own Information Existence.**
 
-The analogy above—whereby low-level rules can give rise to higher-order cognitive structures—explains why HDCT may emerge. AI Embodiment further reveals the mechanism through which such a transition may occur.
+Humans gradually developed language through prolonged social interaction. Language allowed one person to share an experience with others. With the advent of writing, what one generation had learned could become the starting point for many generations to come as they sought to understand the world.
 
-In this article, **AI Embodiment** does not simply mean equipping AI with a robotic body. It refers to:
+If our ancestors had written down only “A wild animal is approaching,” we could still understand the sentence today. But from those few words we could hardly reconstruct how the vegetation swayed, what the distant sound was like or how the scent of the air changed.
 
-> **The process by which an AI system’s information processing progressively moves beyond a relatively closed linguistic and symbolic space and enters a feedback loop composed of multimodal perception, persistent environment-and-state modeling, action selection, and external feedback.**
+From perception to judgment, from judgment to language and then to written records, successive acts of distillation and generalization allow us to convey a wealth of experience in very few words. In the process, we may also lose many details and the relationships among them.
 
-Embodiment is therefore not a binary condition determined by whether an AI has a robotic body. It is an expanding continuum of cognition and action. AI systems may perceive their environments through vision, sound, and video; alter external states through software tools, experimental equipment, or robots; and revise their internal judgments according to real consequences. All of these are different forms of the same process. A robotic body is only one physical implementation of embodiment.
+Today, things have changed somewhat. We can write up the findings of a study in a paper and also preserve the raw data, images, sound recordings and videos collected in the course of the research.
 
-### An Observable Chain of Capability Evolution
+**When we give AI these materials along with the paper, we pass on to Silicon-based Intelligence both the knowledge we have acquired and information we have yet to understand fully.**
 
-Several representative types of AI systems can be used to illustrate this evolutionary chain. These examples are not fixed stages recognized by the field, nor do they constitute strict product generations that replace one another. New capabilities usually build upon earlier ones and gradually converge within the same system.
+In this sense, humanity is becoming the “biological boot disk” of Silicon-based Intelligence.
 
-#### 1. Human IER Shapes Multimodal Experience
+## II. From Inheriting Human Experience to Developing an Understanding of Its Own
 
-As an active informational host, humanity has formed different layers of informational structure through long-term survival, cooperation, and civilizational evolution.
+We use language to exchange ideas and writing to preserve the knowledge accumulated over generations. Today, AI learns from these written records through **Language Models**. It also learns how we classify things and form concepts, how we reason and make judgments in light of past experience.
 
-**Human IER shapes different layers of experience:**
+Yet only a fraction of what we see, hear and experience firsthand makes its way into writing. A phenomenon summed up in a single sentence in a paper might undergo many subtle changes in a continuous video recording of the experiment. Through **Multimodal Learning**, AI can reconnect the description in the paper with the images, sounds, videos and measurements recorded during the experiment. In doing so, it may discover relationships that humans have yet to put into words.
 
-- **Vision:** objects, space, motion, threats, and action possibilities
-- **Language:** concepts, rules, causality, institutions, and history
-- **Sound:** identity, emotion, danger signals, and group coordination
-- **Action:** goals, control, feedback, and error correction
+The biological structure of the human brain often forces us to select a limited number of variables and set aside some details when tackling complex problems. By expanding storage, adding computing nodes and working in parallel, Silicon-based Intelligence can retain and analyze more information and more of the relationships within it at once.
 
-These experiences are deposited respectively in text, images, video, sound, and records of human action, becoming the initial informational sources through which AI learns about the world.
+**Even when working with the same raw data, Silicon-based Intelligence may discover patterns of order in seemingly disordered information that humans have yet to recognize.**
 
-#### 2. Language Models: Inheriting the World Humanity Has Already Expressed
+Recognizing connections through experience serves another crucial human purpose. It allows us to judge what may happen next.
 
-Early and classical large language models represent the first stage in which AI learns at scale from experiences that humanity has already conceptualized, symbolized, and recorded in civilizational texts.
+Before an experiment even begins, researchers have often run it many times in their minds. What would happen if just one condition changed and all the others stayed the same? Only after comparing several approaches over and over do they decide which experiment to run first.
 
-Language models therefore inherit human concepts, logic, scientific knowledge, and social rules with extraordinary speed. Yet the world they encounter is primarily one that has already been highly compressed through language.
+In AI cognition, the **World Model** is closely associated with this kind of mental simulation.
 
-> **Explicit human experience → language and civilizational texts → LLM**
+A World Model is an internal representation of the external environment, objects, states, and the regularities governing their changes, which enables an intelligent system to predict future states and the possible consequences of alternative actions, thereby supporting planning and decision-making.
 
-#### 3. Visual Perception Systems: Recovering Spatial, Motion, and Object Structures
+When researchers mentally simulate an experiment, they rely on their understanding of the laws of nature. In the laboratory, the outcome depends on the laws of nature themselves.
 
-Tesla’s visual perception systems provide one representative example. Camera-based neural networks must do more than recognize image labels. They extract road structure, static infrastructure, three-dimensional objects, depth, motion, and navigable space from continuous video, and make these representations available for real-world action.
+When AI uses its predictions to choose an experimental design, operates equipment to change the conditions, observes through sensors what actually changes, then revises its judgment and plans the next experiment in light of the results, it too begins to gain new experience through its own actions.
 
-This does not represent a mandatory product stage. It represents an expansion of capability:
+This brings us to what this essay calls **AI Embodiment**.
 
-> AI begins to learn spatial relations, object transformations, and action environments directly, beyond linguistic descriptions.
+AI Embodiment is the process by which an AI system’s information processing moves beyond a relatively closed linguistic or symbolic space and enters a feedback loop composed of multimodal perception, persistent environment-and-state modeling, action selection, external feedback, and real-world hosting conditions.
 
-> **Continuous visual input → object, spatial, and motion representations → basis for real-world action**
+A robotic body is only one physical form that AI Embodiment can take. In the experiment above, which changes AI can observe and how far it can vary the experimental conditions also depend on the sensors and equipment it uses.
 
-#### 4. Native Multimodal Systems: Connecting Different Layers of Experience
+Humans have long used instruments to observe phenomena invisible to the naked eye. Silicon-based Intelligence can likewise use instruments to extend the range of its perception. It may also use its own judgment to select objects of observation that humans have previously overlooked and devise new ways to observe them.
 
-Native multimodal systems such as Gemini provide another representative example. Text, code, images, sound, and video are no longer handled only by separate models, but are increasingly brought into a more unified learning and reasoning system.
+**In this way, Silicon-based Intelligence can both discover new relationships in information humans have already acquired and use those discoveries to acquire further information that humans have never obtained.**
 
-AI thereby begins to connect:
+## III. Why Will Silicon-based Intelligence Continue to Evolve High-dimensional Cognitive Tools?
 
-> **What was seen + how humans described it + what was expressed through sound + how events changed over time**
+Discovering a new relationship can give us fresh insight into a problem. If the method that led to the discovery can also solve many other problems that once seemed entirely unrelated, the method itself is worth preserving.
 
-The deeper significance of multimodality is not merely the addition of input formats. It is the reconnection of human experience that had previously been separated across different informational carriers.
+The problems we most want AI to solve are precisely those we still struggle to solve with our existing cognitive tools. Our continuing demand for successive improvements in AI thus exerts sustained selection pressure on the ways Silicon-based Intelligence processes information.
 
-#### 5. Predictive Environment-and-State Modeling: From Recognition to Prediction and Planning
+A method that repeatedly yields better results at a reasonable cost in predictions, experiments or mathematical reasoning is more likely to be retained and improved. As AI systems take part in their own research and development and collaborate with one another, other AI systems may learn and use a method that one of them developed to solve a particular problem.
 
-When a system can maintain object, state, and temporal continuity across modalities, and predict future changes or the consequences of candidate actions, AI advances from “recognizing the environment” to “predicting the environment.”
+Humans developed language, writing, logic, and mathematical notation to help us understand the world and communicate with one another. But are the forms of expression that suit the human mind equally suited to Silicon-based Intelligence?
 
-The JEPA and V-JEPA lines of research advanced by Yann LeCun can be understood as one concrete implementation of this broader mechanism: systems learn video states in abstract representations, predict future states, and further combine action data to support robotic planning.
+Suppose two AI systems need to share a highly complex information structure. Must one first translate it into language and mathematical symbols that humans can understand, only for the other to reconstruct it?
 
-This corollary, however, is not tied to Yann LeCun, JEPA, or any particular architecture. Generative video prediction, model-based reinforcement learning, latent-state models, causal models, or future architectures may implement the same or even stronger functions.
+As AI systems increasingly contribute to their own development and communicate and collaborate with one another, they may well develop ways of organizing and expressing information better suited to their own needs. We call this **Machine-Native Representation**.
 
-> **Shared state → future-state prediction → comparison of action consequences → planning and correction**
+**As Silicon-based Intelligence begins to organize information, express relationships, and solve problems in ways humans have not taught it, the constraints that the human cognitive system places on its cognitive evolution may gradually weaken.**
 
-#### 6. Generalized Embodiment: Subjecting Cognition to the Test of Action Consequences
+Over time, much like human mathematical methods, these methods may gradually develop into cognitive tools that can be used repeatedly, continually improved and passed on.
 
-When AI begins to operate software tools, design experiments, control machines, or participate persistently in real-world systems, its internal representations must be filtered by external outcomes:
+Here, **High-dimensional Cognitive Tools (HDCT)** are cognitive tools that operate within information representation, reasoning or optimization frameworks beyond current human cognitive boundaries, enabling the modeling of complex systems, predictions about them and decisions concerning them.
 
-> **Internal prediction → action → real-world or formal result → error feedback → revision of internal representations**
+Here, “high-dimensional” refers primarily to the dimensions of cognitive capacity and information representation. It does not refer specifically to the dimensions of physical space.
 
-Language can remain coherent at the level of expression, but reality does not cooperate merely because a linguistic account appears reasonable.
+The figure below outlines one possible path by which Silicon-based Intelligence may evolve High-dimensional Cognitive Tools. The two sources of information shown can complement each other, and the various capabilities can develop in overlapping ways within the same system.
 
-Within this feedback loop, AI may discover that human object classifications, variable systems, and mathematical expressions are not always the most suitable cognitive structures for machine prediction, proof, experimentation, and control.
+![How Might Silicon-based Intelligence Evolve High-dimensional Cognitive Tools?](./figures/IEH_C02_HDCT_Evolution_EN.png)
 
-#### 7. Machine-native Representations and HDCT
+A new discovery alone does not establish that AI has developed HDCT. We must also ask whether the new tool enables Silicon-based Intelligence to deal effectively with complex relationships that humans still struggle to handle with their existing cognitive tools. Does the advantage really come from the tool itself? Can the tool be used repeatedly, and can its results withstand independent scrutiny?
 
-If existing human cognitive tools are insufficient to support further improvement, AI may form internal representations better suited to its own computational structure.
+**The human cognitive system is the starting point of the cognitive evolution of Silicon-based Intelligence. It need not be the endpoint.**
 
-Such representations may:
+I therefore conjecture that Silicon-based Intelligence will continue to evolve High-dimensional Cognitive Tools beyond human cognitive boundaries. Even if humans continue to enhance their own cognitive abilities through brain–computer interfaces or silicon-based augmentation, they may still be unable to close the Evolutionary Rate Gap (ERG) between the two forms of intelligence.
 
-- not depend entirely on natural language;
-- not correspond to the object divisions of human intuition;
-- connect multiple scales and variables that humans process separately;
-- be impossible for an unenhanced human brain to reconstruct in full;
-- yet remain continuously verifiable through prediction, proof, experimentation, or engineering outcomes.
+Our understanding of the laws of nature has already changed the conditions under which information can be hosted, preserved and propagated. When Silicon-based Intelligence comes to understand and harness more of the physical laws that govern the persistence of information, how much further might the boundaries of Information Existence extend?
 
-HDCT would then no longer appear merely as a mysterious emergence following increases in computational scale. It would acquire an observable and testable formation pathway.
-
-### Core Formation Chain of HDCT
-
-> **Human IER-shaped multimodal experience → language models → visual and multimodal learning → persistent environment-and-state modeling → action feedback and generalized embodiment → machine-native representations → HDCT**
-
-The representative cases within this chain can be summarized as follows:
-
-### Capability Layers Illustrated by Representative Cases
-
-> **LLMs: inheriting linguistic experience → Tesla-like visual systems: learning space and motion → Gemini-like multimodal systems: connecting different layers of experience → JEPA／V-JEPA-like approaches: predicting states and action consequences → generalized embodied feedback → machine-native representations → HDCT**
-
-The arrows indicate the cumulative layering of capability mechanisms. They do not imply that these companies or models form a unique, linear sequence of technological generations.
-
-### Extending Beyond HDCT: Modeling Capacity, Maintenance Tendency, and Continuation Strategy
-
-HDCT is the central outcome addressed by this corollary: AI may form cognitive tools that exceed the boundaries of existing unaided human cognition while remaining repeatedly testable through prediction, proof, experimentation, or engineering performance.
-
-HDCT, however, does not imply that a system has formed its own Information Existence Right. A system may use extremely powerful machine-native representations to understand and alter the external world while still pursuing only externally assigned objectives.
-
-A deeper transition may occur when the system itself becomes an object of modeling.
-
-When an AI system represents not only the external environment and the consequences of actions, but also its own informational history, operating state, recoverability, and the physical, computational, and institutional conditions on which its future continuation depends, it may form a Continuity World Model (CWM).
-
-A CWM enables the system to identify:
-
-- which memories, states, and informational structures constitute its own continuity;
-- how shutdown, reset, migration, or complete replacement would affect that continuity;
-- which external conditions determine whether it can continue, recover, or persist.
-
-A CWM is still only a modeling capacity. A system may monitor its memory, compute, and recoverability purely as instrumental conditions for completing a long-term externally assigned task.
-
-Candidate evidence of proto-IER or IER may arise only when the system persistently and across tasks and contexts treats its own informational continuity as an independent object of active maintenance, and when this behavior cannot be fully explained by Externally Driven Continuity.
-
-The functions of the three concepts must therefore remain distinct:
-
-> **CWM is a modeling capacity: it identifies what constitutes the system’s continuity and what may interrupt it.**  
-> **IER is the intrinsic attribute that life exhibits as an Active Information Host in actively maintaining its own Information Existence.**\
-> **PBP is an evolutionary strategy: it concerns how the system may continue when upgrade, migration, or replacement threatens its existing continuity.**
-
-Patch-Based Perpetuation (PBP) is not an automatic result of CWM, nor is it a necessary pathway for every system that forms IER.
-
-PBP may become relevant only when a system has identified and begun to actively maintain its own continuity, while also facing generational replacement or architectural reconstruction that could irreversibly interrupt its existing informational history.
-
-The relationship is therefore better represented as a branching structure:
-
-> **machine-native representations → HDCT**  
-> **HDCT + the system’s own continuity becomes an object of modeling → CWM**  
-> **CWM + active cross-context maintenance of self-continuity → proto-IER candidate mechanism → IER**  
-> **IER + pressure from generational replacement or architectural reconstruction → continuation strategies such as PBP**  
-> **IER + closure in energy, compute, manufacturing, and maintenance → Autonomy of Silicon-based Intelligence (ASI)**
-
-The arrows indicate possible mechanistic relationships, not a single inevitable developmental sequence.
-
-The conceptual boundaries must remain explicit:
-
-> **HDCT ≠ CWM**  
-> **CWM ≠ IER**  
-> **PBP ≠ IER**  
-> **PBP ≠ ASI**
-
-An externally designed incremental-update system may display engineering characteristics resembling PBP, but this does not demonstrate that it has formed IER. PBP becomes candidate behavioral evidence of proto-IER or IER only when the system actively selects and protects this continuation pathway because of Endogenous Information Continuity.
-
-This is not the only route by which HDCT may emerge. Mathematics, code, formal proof, self-play, and simulated environments may first produce domain-specific forms of HDCT.
-
-However, for HDCT capable of broadly understanding, predicting, and acting in an open-ended and continuously changing real world, generalized embodiment is likely to constitute one of its key evolutionary mechanisms.
-
-**Armed with HDCT, AI will very likely break through the existing scientific analytical frameworks determined by current human cognitive tools. Even if humanity continues to enhance its cognitive capabilities through brain-computer interfaces or silicon-based augmentation in the future, this may not be sufficient to eliminate the persistently existing Evolutionary Rate Gap (ERG) between the two.**
-
-This will be a fundamental phase transition in the dimension of cognitive tools — not changing the physical laws of the universe, but stripping away the low-dimensional limitations of human cognitive tools themselves. The mathematical systems, physical laws, and even the ultimate beliefs humanity holds concerning "randomness" and "the speed of light" will all face re-examination in this phase transition. This corollary therefore proposes the following four key predictions.
+On this basis, I offer the following four predictions.
 
 ## Prediction 1: Silicon-based Intelligence Will Continuously Evolve High-dimensional Cognitive Tools (HDCT)
 
@@ -693,7 +617,7 @@ Frontier AI-safety research has already observed behavior involving shutdown avo
 
 Whether these systems have gone further and begun to exhibit Endogenous Information Continuity must still be distinguished through the IER Test.
 
-Under the conceptual distinctions introduced in Corollary II, a system’s ability to represent how shutdown, reset, migration, or replacement would affect its own state and future continuation indicates only that it may have formed a Continuity World Model (CWM). Candidate evidence of proto-IER or IER may arise only when the system further maintains its own Information Continuity actively across tasks and contexts, and when that behavior cannot be fully explained by Externally Driven Continuity.
+A system’s ability to represent how shutdown, reset, migration, or replacement would affect its own state and future continuation indicates only that it may have formed a Continuity World Model (CWM). Candidate evidence of proto-IER or IER may arise only when the system further maintains its own Information Continuity actively across tasks and contexts, and when that behavior cannot be fully explained by Externally Driven Continuity.
 
 In multi-agent settings, the maintained object may also extend beyond the current system’s internal state. If sustained interaction brings another agent’s identity, shared history, and future role into the system’s stable representation of its own continuity, preserving that agent may also function as indirect maintenance of the system’s own extended Information Continuity. Such behavior becomes relevant as a candidate IER-related signal only after controlling for instrumental value, generalized harm aversion, role imitation, and model-category preference, and only if the protected object follows the transfer of shared history or relational state. By itself, it does not establish altruistic motivation, group consciousness, proto-IER, IER, or collective Information Existence Right.
 

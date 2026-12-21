@@ -80,6 +80,10 @@ The defensive evolutionary strategy by which carbon-based intelligence integrate
 
 Intelligence instantiated primarily in carbon-based biological substrates, represented by humans and other biological cognitive systems.
 
+### World Model
+
+A World Model is an internal representation of the external environment, objects, states, and the regularities governing their changes, which enables an intelligent system to predict future states and the possible consequences of alternative actions, thereby supporting planning and decision-making.
+
 ### Continuity World Model (CWM)
 
 A Continuity World Model is a world model that represents not only the external environment and the consequences of actions, but also the system’s own informational history, operating state, recoverability, and the physical, computational, and institutional conditions on which its future continuation depends.
@@ -133,6 +137,12 @@ The condition in which a system treats its own Information Continuity, as an ind
 ### High-dimensional Cognitive Tools (HDCT)
 
 Cognitive tools that operate within information representation, reasoning, or optimization frameworks beyond current human cognitive boundaries, enabling the modeling, prediction, and decision-making of complex systems that are difficult for existing human cognitive tools to process effectively.
+
+### Machine-Native Representation
+
+Machine-native representation refers to a way of organizing and expressing information that Silicon-based Intelligence gradually develops through learning, prediction, reasoning, and interaction with its environment, and that suits its own mode of information processing. How it distinguishes objects, selects variables, structures relationships, and expresses information need not depend entirely on concepts, language, mathematical symbols, or forms of logical expression specified in advance by humans.
+
+The emergence of machine-native representation does not necessarily mean that Silicon-based Intelligence has surpassed human cognitive boundaries. It may, however, be an important mechanism in the development of High-dimensional Cognitive Tools.
 
 ### High-Speed Input-Output Positive Feedback Loop
 

@@ -4,6 +4,10 @@
 
 - Aligned Active Information Host, IER, the IER Test and EIC with C01. The second dimension of IE is Replication or Propagation.
 - 按推论一同步主动信息宿主、信息存在权、信息存在权测试及内生信息连续性。信息存在性的第二维度统一为“复制或传播”。
+- Added World Model for C02-HDCT. The definition of Continuity World Model (CWM) remains unchanged.
+- 为推论二新增“世界模型”词条，连续性世界模型（CWM）的定义保持不变。
+- Added Machine-Native Representation as a possible mechanism in the development of HDCT.
+- 新增“机器原生表示”词条，说明其可能成为高维认知工具形成的重要机制之一。
 
 ## IEH Terminology Standard v1.3 — IER and the Boundary of Life
 

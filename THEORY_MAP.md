@@ -57,7 +57,7 @@ This layer defines the basic ontological and cognitive foundations of IEH.
 | Stable ID | Title | Role in IEH |
 |---|---|---|
 | C01-IER | Information Existence Right | Defines the transition from passive information carrying to the active maintenance of Information Existence, establishes IER as a criterion of life, and introduces the IER Test as a preliminary operational framework. |
-| C02-HDCT | High-dimensional Cognitive Tools | Explains how language learning, multimodal perception, persistent environment-and-state modeling, formal feedback, and generalized embodiment may generate machine-native representations and HDCT, while distinguishing HDCT from CWM, proto-IER, and IER. |
+| C02-HDCT | High-dimensional Cognitive Tools | Explains how Silicon-based Intelligence builds on human knowledge and experience to discover new relationships in existing information and acquire new information through observation and experimentation, and how differences in information processing and sustained selection pressures may drive the formation and evolution of High-dimensional Cognitive Tools. |
 | C03-BS | Brain Siliconization | Describes the transitional path from biological cognition to deeper human-AI cognitive fusion. |
 
 中文对应：
@@ -65,7 +65,7 @@ This layer defines the basic ontological and cognitive foundations of IEH.
 | Stable ID | 标题 | 在 IEH 中的作用 |
 |---|---|---|
 | C01-IER | 信息存在权 | 定义信息宿主从被动承载信息到主动维护自身信息存在性的跃迁，将 IER 作为生命判据，并引入 IER Test 作为初步操作性框架。 |
-| C02-HDCT | 高维认知工具 | 解释语言学习、多模态感知、持续环境与状态建模、形式反馈和广义具身化如何可能推动机器原生表示与 HDCT 的形成，并区分 HDCT、CWM、proto-IER 与 IER。 |
+| C02-HDCT | 高维认知工具 | 解释硅基智慧如何在继承人类知识和经验的基础上，从已有信息中发现新的关系，并通过观测与实验获取新的信息，以及信息处理方式的差异和持续的选择压力如何推动高维认知工具的形成与演化。 |
 | C03-BS | 人脑硅基化 | 描述从生物认知到更深层人机认知融合的过渡路径。 |
 
 ---
