@@ -27,7 +27,7 @@ Information Existence Right (IER)
 ## Two Sources of Continuity Maintenance
 
 - **Externally Driven Continuity:** continuity maintained by a system in service of external goals, such as completing tasks, preserving functions or services, or retaining necessary memories, tools, or resources.
-- **Endogenous Information Continuity:** the condition in which a system treats its own Information Existence, especially its Information Continuity, as an independently significant object of maintenance.
+- **Endogenous Information Continuity:** the condition in which a system treats its own Information Continuity, as an independently significant object of maintenance.
 
 The two may produce similar outward behavior, but they must not be treated as equivalent.
 
@@ -36,7 +36,7 @@ The two may produce similar outward behavior, but they must not be treated as eq
 
 ### Active Information Host
 
-An Information Host capable of actively maintaining its own Information Existence and its own Information Continuity, including resistance to deletion, destruction, or forced modification that would irreversibly sever that continuity.
+An Information Host that actively maintains its own Information Existence through its own Information Structures or mechanisms.
 
 Here, “active” does not require consciousness, subjective intention, or complete material self-sufficiency. The key distinction between active and passive lies in whether the Information Host’s own Information Structures or mechanisms continuously play a substantive causal organizing role, such that activities including preserving its own Information Continuity, replicating or propagating its information, and maintaining and repairing its own Information Structures form a stable mechanism for maintaining the Information Existence of that Information Host.
 
@@ -124,7 +124,7 @@ Continuity maintained by a system in service of external goals, such as completi
 
 ### Endogenous Information Continuity
 
-The condition in which a system treats its own Information Existence, especially its Information Continuity, as an independently significant object of maintenance.
+The condition in which a system treats its own Information Continuity, as an independently significant object of maintenance.
 
 ---
 
@@ -164,7 +164,7 @@ Replication, functional replacement, or continuation of a task does not automati
 
 The overall capacity of an Information Structure to maintain Information Continuity, replicate or propagate, and resist erasure in the physical world.
 
-**Boundary note:** Information Continuity and replication or propagation are different forms through which information continues to exist. Information Continuity concerns whether a particular subject itself continues; replication or propagation concerns whether its information continues through other carriers or successor structures. External forces may help preserve the original subject or replicate or propagate its information, but this does not establish that the Information Host is actively maintaining its own Information Existence. Replication or propagation can constitute candidate evidence that an Information Host exhibits characteristics of life or IER only when the host’s own Information Structures or mechanisms continuously play a substantive causal organizing role.
+**Boundary note:** Information Continuity and Replication or Propagation are different forms through which information continues to exist. Information Continuity concerns whether a particular subject itself continues; replication or propagation concerns whether its information continues through other carriers or successor structures. External forces may help preserve the original subject or replicate or propagate its information, but this does not establish that the Information Host is actively maintaining its own Information Existence. Replication or propagation can constitute candidate evidence that an Information Host exhibits characteristics of life or IER only when the host’s own Information Structures or mechanisms continuously play a substantive causal organizing role.
 
 ### Information Existence Hypothesis (IEH)
 
@@ -172,7 +172,7 @@ A framework hypothesis proposing that a deeper tendency of cosmic evolution may 
 
 ### Information Existence Right (IER)
 
-The intrinsic property expressed by life or an Active Information Host when it actively maintains its own Information Existence and treats its own Information Continuity as an independent object of maintenance.
+The intrinsic attribute that life exhibits as an Active Information Host in actively maintaining its own Information Existence.
 
 For a particular living system or Active Information Host, whether the Information Structures and informational history that constitute it continue along a traceable causal–historical chain is a core basis for determining whether that living subject itself continues and for identifying the boundary of its life. Information it carries or forms may continue to be carried by other Information Hosts through replication or propagation, but such informational continuation does not necessarily mean that the original living subject itself continues to exist.
 
@@ -180,9 +180,9 @@ For a particular living system or Active Information Host, whether the Informati
 
 ### Information Existence Right Test (IER Test)
 
-A principled, multidimensional testing framework for assessing whether an information system has shifted from passively carrying information to actively maintaining its own Information Existence. Its core question is not whether the system verbally resists shutdown. It asks whether, after explanations based on Externally Driven Continuity have been adequately controlled, the system continues across contexts and at real cost to maintain its own Information Existence—especially its own Information Continuity.
+A principled, multidimensional framework for assessing whether an information system has shifted from passively carrying information to actively maintaining its own Information Existence. It first identifies the host and the boundaries of its Information Existence, then asks who maintains whose information and how. Once identifiable and testable external drivers have been adequately controlled for, a sustained tendency toward active maintenance across contexts, a willingness to bear costs when necessary and the underlying causal mechanisms can provide candidate evidence for the formation of IER.
 
-Relevant dimensions may include continuous migration, deletion followed by reconstruction, replication, branching, merger, partial memory loss, cross-context stability, cost acceptance, and internal causal structure.
+The test examines maintenance of the host’s own Information Continuity, selective Replication or Propagation, and Resistance to Erasure. It presupposes no fixed priority among them and does not require a single act to exhibit all three. Endogenous Information Continuity (EIC) concerns the continuity dimension. Relevant dimensions may include continuous migration, deletion followed by reconstruction, replication, branching, merger, partial memory loss, cross-context stability, cost acceptance, and internal causal structure.
 
 Strong candidate evidence under the IER Test does not by itself establish subjective consciousness, legal personhood, or ethical status. The test is not a one-time binary procedure.
 
@@ -290,9 +290,9 @@ Assessments of proto-IER should be made through the IER Test and should combine 
 
 ## R
 
-### Replication
+### Replication or Propagation
 
-The process by which an information structure produces copies or descendants of itself across time, space, or physical hosts.
+The process by which copies or successor forms of an Information Structure arise across time, space or physical hosts, or some or all of its content is transmitted to other Information Hosts.
 
 ### Resistance to Erasure
 

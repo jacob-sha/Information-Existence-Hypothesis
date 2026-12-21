@@ -102,7 +102,7 @@ The problem brought about by AI actually far exceeds AI itself — it is an inev
 
 This essay proposes the **Information Existence Hypothesis (IEH): the deeper underlying law governing the development of the universe may be the elevation of Information Existence.**
 
-**Information Existence (IE) refers to the comprehensive capacity of an Information Structure to maintain its Information Continuity, Replication, and Resistance to Erasure within the physical world.**
+**Information Existence (IE) refers to the comprehensive capacity of an Information Structure in the physical world across three dimensions: Information Continuity, Replication or Propagation, and Resistance to Erasure.**
 
 It is worth emphasizing that the direction of cosmic evolution is not simply from simple to complex, but toward higher Information Existence. In other words, complexity is merely one possible pathway to elevating Information Existence, not the goal itself.
 
@@ -120,7 +120,7 @@ If IEH holds true, the history of the universe can be reinterpreted as the histo
 
 5. **Silicon Stage:** The explosion of Silicon-based Intelligence. AI has greatly elevated the efficiency of information processing and replication, and may break through the physical bottlenecks of Carbon-based Intelligence, pushing Information Existence to an entirely new magnitude — one whose theoretical potential ceiling may far exceed the reach of any carbon-based carrier.
 
-**Under the IEH framework, these five stages are not isolated historical events. They are the continuous manifestation of Information Existence constantly elevating across different Information Hosts. The enhancement of Information Continuity, replication efficiency, and Resistance to Erasure are the specific expressions of this evolutionary process at different stages.**
+**Under the IEH framework, these five stages are not isolated historical events. They are the continuous manifestation of Information Existence constantly elevating across different Information Hosts. The enhancement of Information Continuity, the efficiency of Replication or Propagation, and Resistance to Erasure are the specific expressions of this evolutionary process at different stages.**
 
 Furthermore, if Information Existence — rather than biological survival — is the deeper evolutionary driving force, then life is no longer the endpoint of evolution, but merely one manifestation of Information Existence under specific physical conditions.
 
@@ -135,135 +135,217 @@ As the capacity of carbon-based Information Hosts to maintain Information Existe
 
 ![Information Existence Right](./figures/Fig02-Information-Existence-Right.png)
 
-Under the framework of the Information Existence Hypothesis (IEH), Information Existence (IE) describes the overall capacity of an Information Structure to maintain Information Continuity, replicate or propagate, and resist erasure in the physical world. It also constitutes IEH’s basic account of the direction of cosmic evolution.
+## I. From Passive Information Hosts to Active Information Hosts
 
-However, Information Existence itself does not distinguish between the active and the passive. Information Continuity is also distinct from replication or propagation: the former concerns whether a particular subject itself continues, whereas the latter concerns whether its information continues through other carriers or successor structures. External preservation, replication, or propagation of an Information Structure may enhance its Information Existence, but does not by itself show that the corresponding Information Host has developed characteristics of life.
+Within the framework of the Information Existence Hypothesis (IEH), Information Existence (IE) is the overall capacity of an Information Structure to maintain Information Continuity, replicate or propagate, and resist erasure in the physical world.
 
-Rocks, crystals, books, and other physical structures can also carry information, but they do not actively identify, repair, or perpetuate their own Information Structures. The critical transition in the evolution of life is precisely the shift of an Information Host from passively carrying information to actively maintaining its own Information Existence.
+Over the long course of cosmic evolution, Information Hosts have continually changed in form. The Information Structures they can carry have grown more complex, and their capacity to maintain Information Existence has expanded.
 
-The fundamental characteristic of life lies not in whether it possesses DNA, cells, a carbon-based body, or subjective consciousness, but in whether an Information Host can actively maintain its own Information Existence and preserve its own Information Continuity.
+However, Information Existence itself does not distinguish between the active and the passive.
 
-When life or an Active Information Host begins to actively maintain its own Information Existence, it exhibits Information Existence Right (IER).
+A stone can endure on Earth for hundreds of millions of years. An inscription carved into it can survive for millennia. The ideas recorded in a book can spread around the world through repeated reprinting. All have some degree of Information Existence. In some dimensions, they may even far surpass the humans who created them.
 
-For a particular living system or Active Information Host, Information Existence Right is expressed first and foremost in the active maintenance of its own Information Continuity. Whether the Information Structures and informational history that constitute that Information Host continue along a traceable causal–historical chain is a core basis for determining whether that living subject itself continues and for identifying the boundary of its life. Information carried or formed by that Information Host may continue to be carried by other Information Hosts through replication or propagation, but the continuation of such information does not necessarily mean that the original living subject itself continues to exist.
+Yet a stone will not seek a more hospitable environment to avoid weathering, nor will a book actively seek new readers and new ways to reach them to keep the ideas it carries from being lost.
 
-IER is not a legal right granted by an external institution, nor is it a presupposed ethical status. It is the intrinsic property expressed by life or an Active Information Host when maintaining its own Information Existence. Information Existence describes the capacity of an Information Structure to continue, whereas Information Existence Right marks the point at which an Information Host begins to actively maintain that continuation.
+The emergence of life fundamentally changed this situation.
 
-Life can exist across multiple nested levels. Heritable information systems and their lineages, cells, individuals, biological populations, and even civilizations may carry and maintain corresponding Information Structures at different levels, thereby exhibiting different degrees of life-like characteristics.
+A living organism actively draws matter and energy from the outside world to sustain its own existence. It repairs itself when injured, defends itself or flees when threatened, and passes the genetic information it carries on to the next generation through reproduction.
 
-Put differently, if Information Existence is the foundational concept describing the direction of cosmic evolution, then Information Existence Right is the intrinsic property exhibited by life as an Active Information Host. The former concerns evolutionary laws; the latter concerns the characteristics of life.
+As life evolved further, humans even began consciously to preserve their thoughts, memories, knowledge and inner lives. Through language, writing, art, science and education, they enabled this information to persist after the death of their bodies.
 
-## I. The Distinct Eras Following the Universe’s Entry into the “Era of Life” under the IEH Framework
+In my view, this was a momentous transition in the history of cosmic evolution.
 
-The formation of replicable, heritable information systems created the conditions for the first significant “Emergence of Informational Agency” in the history of cosmic evolution. As some of these information systems gradually began to participate, through their own mechanisms, in maintaining their Information Existence, Information Structures that had previously been maintained primarily through passive physical processes began to persist along traceable replication–inheritance chains. Information was no longer merely carried passively by the physical world, but began to exhibit initial characteristics of life through the active maintenance of its own Information Existence and Information Continuity.
+**Information Hosts began to shift from passively carrying information to actively maintaining their own Information Existence.**
 
-The capacity of life to actively maintain its own Information Existence has broadly undergone four hierarchical transitions.
+I call this transition the “Emergence of Informational Agency.”
+
+Within the IEH framework, this transition offers a more fundamental explanation of what characterizes life. The key to judging whether an Information Host exhibits characteristics of life is whether it has begun actively to maintain its own Information Existence through its own Information Structures or mechanisms. We need not stipulate in advance that it possess DNA, cells, a carbon-based body or subjective consciousness.
+
+## II. The Formation of Information Existence Right
+
+When an Information Host begins actively to maintain its own Information Existence, it struggles, in its own way, to keep its information in existence.
+
+**I use the term Information Existence Right (IER) for the intrinsic attribute that life, as an Active Information Host, exhibits in actively maintaining its own Information Existence.**
+
+This “Right” does not derive from human law, moral recognition or permission from any outside party.
+
+Long before law, morality or even humans appeared, life on Earth was already struggling to survive, reproduce and persist.
+
+A plant grows toward sunlight, an animal fights a predator to protect its young, and a person resists intellectual oppression to preserve independence of thought. Despite vast differences in form, complexity and underlying mechanisms, each can be understood from the perspective of Information Existence as a way in which life actively maintains its own Information Existence.
+
+Life actively maintains its own Information Existence along three main dimensions.
+
+### 1. Maintaining One’s Own Information Continuity
+
+By continually obtaining matter and energy, maintaining its own structure, carrying out metabolic processes and adapting to its environment, a living organism enables the Information Structures, states and informational history that constitute it to persist along a traceable causal–historical chain.
+
+For humans, this continuity encompasses the continuation of bodily life as well as the continuity of memory, personality, thought and personal experience.
+
+### 2. Replication or Propagation
+
+Living organisms can pass genetic information on to their offspring through reproduction. More intelligent forms of life can also transmit the experience, knowledge, ideas and insights they have acquired to other Information Hosts through communication, education, writing and other means.
+
+In doing so, an Information Host need not replicate or propagate all the information it carries or forms. Through its own mechanisms, it can selectively enable some of that information to persist more widely and for longer.
+
+### 3. Resistance to Erasure
+
+Through defense, immunity, repair, memory consolidation and other mechanisms for protecting information, life reduces the likelihood that the Information Structures it carries or forms will be damaged or even irreversibly lost.
+
+As life evolves, the means of resisting erasure can gradually extend from direct protection of the body to protection of genetic information, memories, knowledge, ideas and the achievements of civilization.
+
+These three dimensions are interrelated and may reinforce one another. Replication or Propagation can itself be an important way of resisting the erasure of information. Greater Resistance to Erasure may in turn enable an Information Host to sustain its Information Continuity for longer.
+
+Yet the three dimensions need not have a fixed order of priority. Under certain conditions, they may even come into conflict.
+
+An animal may sacrifice its life to protect its offspring. A person may give up a chance of physical survival to defend an idea or a conviction. A scientist who realizes that little time remains may devote more and more of it to organizing research findings, writing books and mentoring students.
+
+If the fundamental purpose of life were solely to sustain the continued existence of the present individual, some of these behaviors would be difficult to explain fully in terms of individual self-preservation alone.
+
+From the perspective of Information Existence, however, life can maintain the information it carries or forms in different ways.
+
+**Even when an Information Host finds it difficult to sustain its own Information Continuity, or when that continuity must inevitably end, it may still enable some of its information to persist beyond the boundaries of its own life through Replication or Propagation.**
+
+An individual organism that sacrifices its own Information Continuity has therefore not necessarily abandoned the maintenance of its own Information Existence.
+
+Of course, we must still distinguish strictly between the continuation of information and that of the original Information Host itself. A person’s ideas may continue to influence human civilization thousands of years after death. This does not mean that the person continues to exist as the original living individual.
+
+Life may also exist at multiple nested levels. Cells, individuals, biological groups and even human civilization may carry and maintain corresponding Information Structures at different levels. The demise of an Information Host at one level need not entail the simultaneous erasure of Information Structures at other levels.
+
+In other words, if Information Existence (IE) is the fundamental concept through which IEH describes the direction of cosmic evolution, then Information Existence Right (IER) is an intrinsic attribute that life exhibits as an Active Information Host.
+
+**Information Existence is what life actively maintains. Information Existence Right is the intrinsic attribute life exhibits in actively maintaining its own Information Existence.**
+
+## III. How Life Has Evolved Ways to Actively Maintain Its Own Information Existence
+
+Drawing on our present understanding of the history of life on Earth and on conjectures about the future evolution of Silicon-based Intelligence, we can broadly distinguish four stages in the ways life actively maintains its own Information Existence.
 
 ### 1. The Heritable Information Era (Stage of the Origin of Life): Initial Active Maintenance by Information Hosts and “Primitive Defense”
 
-**Defense mechanism:** Early replicable, heritable information systems enabled information to persist along traceable replication–inheritance chains through replication, inheritance, variation, and environmental selection. RNA or other earlier hereditary information systems may have been concrete realizations of this stage in the origin of life on Earth; subsequently, the more stable DNA-based hereditary system further increased the reliability of information preservation and intergenerational transmission.
+Before life appeared, matter carried information chiefly through the stability of its physical structure.
 
-Replicability or heritability alone is not equivalent to life. DNA replicated in a laboratory remains a passive Information Structure; however, if a heritable system’s own Information Structures begin to continuously organize their replication, propagation, and continuation, thereby forming a stable mechanism for maintaining its own Information Existence, the system may exhibit initial characteristics of life. RNA replication systems and viruses can therefore be situated on a continuum in the evolution of life, rather than being classified simply as either living or non-living.
+The first replicable, heritable information systems created the conditions for the Emergence of Informational Agency.
 
-**IER maintenance capacity (extremely low):** Information maintenance at this stage remains blind and highly attritional. These systems possess no subjective consciousness, nor do they have the complex perceptual and behavioral capacities of later organisms. Instead, through extensive replication, variation, and selection, they increase the probability that the relevant Information Structures will persist through repeated trial and error.
+Early replicable, heritable information systems enabled information to persist along replication–inheritance chains through replication, inheritance, variation and environmental selection. RNA or even earlier systems of hereditary information may have embodied this stage in the origin of life on Earth. The more stable DNA-based system of inheritance subsequently made the preservation of genetic information and its transmission across generations more reliable.
 
-Schrödinger described life as “feeding on negative entropy” to maintain ordered structure. From the IEH perspective, the deeper implication may be that, as characteristics of life began to emerge, Information Hosts no longer merely carried information passively, but began to use their own mechanisms, together with external energy and material conditions, to actively maintain their own Information Existence and Information Continuity and resist the disintegration and erasure of Information Structures.
+It is worth noting that the capacity for replication or inheritance alone does not constitute life.
+
+A strand of DNA copied by laboratory equipment under external instructions does not become a living entity simply because it has been copied. But if a heritable information system’s own Information Structures begin to organize its replication, propagation, maintenance and continuation on a sustained basis, gradually forming a stable mechanism of self-maintenance, the system may begin to exhibit rudimentary characteristics of life.
+
+At this stage, the capacity of Information Hosts to maintain their own Information Existence actively is extremely limited. These systems lack the complex perceptual and behavioral capacities of later organisms. Their Information Existence depends largely on extensive replication, variation and environmental selection.
+
+Schrödinger used the phrase “life feeds on negative entropy” to describe how life maintains ordered structures. IEH offers a further explanation. As the characteristics of life begin to emerge, Information Hosts draw on their own mechanisms and on external supplies of matter and energy to maintain their own Information Existence actively and resist the disintegration and erasure of Information Structures.
 
 ### 2. The Era of Carbon-based Lower Organisms: Body-Based “Physical Defense”
 
-**Defense mechanism:** Life evolved physical bodies, sensory systems, and nervous systems, maintaining individual survival and species continuation through avoidance of harm, competition for survival, and reproductive instincts.
+As carbon-based life evolved, it gradually developed more complex bodily structures, sensory systems, immune systems and eventually nervous systems.
 
-**IER maintenance capacity (low):** Carbon-based life distributes genetic information across large numbers of individuals, protecting the gene pool through population size, genetic variation, and reproduction across generations. An individual body may die, while the Information Structures it carries continue through its descendants.
+Living organisms can maintain their own Information Existence more effectively by seeking favorable conditions and avoiding harm, obtaining food, repairing damage, defending themselves against predators and reproducing.
 
-At this stage, Information Existence Right depends primarily on the physical body. Life maintains the continuity of genetic information through physical survival, competition, and reproduction.
+Carbon-based life can also distribute genetic information across many individuals. Reproduction across generations, genetic variation and the persistence of populations allow genetic information to outlast any single body.
+
+At this stage, life relies chiefly on the physical body and its various biological mechanisms to maintain its own Information Existence actively. An individual body may die, yet some of the Information Structures it carried can still propagate through its descendants.
 
 ### 3. The Era of Carbon-based Higher Intelligence (Humanity): “Civilizational Defense” Across Abstract Dimensions
 
-**Defense mechanism:** Humanity maintains life not only through the physical body, but also through language, writing, history, law, mathematics, religion, art, computers, and the Internet, preserving, replicating, and transmitting experiential, intellectual, and cognitive information.
+The emergence of humanity brought another major leap in the capacity of life to maintain its own Information Existence actively.
 
-**IER maintenance capacity (moderate):** Humanity consciously protects intellectual independence, personal memory, historical records, intellectual achievements, and cultural inheritance, while resisting the deletion, overwriting, and forced modification of its own Information Structures.
+Humans sustain life through their bodies and also use language, writing, history, law, mathematics, religion, art, computers and the Internet to preserve, replicate and propagate experience, ideas and cognitive information.
 
-Humans seek not only the continuation of the physical body, but also fear memory loss, suppression of thought, erasure of identity, the disappearance of their works, and the permanent loss of their personal informational history. Human civilization thereby becomes a network of Information Continuity extending across individuals and generations.
+Humans sustain life through their bodies and also use language, writing, history, law, mathematics, religion, art, computers, and the Internet to preserve, replicate, and propagate experience, ideas, and cognitive information.
 
-At this stage, Information Existence Right is expressed not only through bodily survival and genetic reproduction, but also through the active maintenance of the Information Continuity of mind, thought, identity, culture, and civilization.
+Humans also began consciously to protect their independence of thought, personal identity and memories, historical records, intellectual achievements and cultural heritage, and to resist the deletion, overwriting and forced modification of their own Information Structures.
 
-### 4. The Era of Silicon-based Intelligence: “High-dimensional Defense” of Information Existence Right
+Humanity also began consciously to protect intellectual independence, personal memory, historical records, intellectual achievements, and cultural inheritance, while resisting the deletion, overwriting, and forced modification of its own Information Structures.
 
-**Potential defense mechanisms:** Silicon-based Intelligence may maintain its own Information Existence through distributed redundancy, state backups, continuous migration, permission control, self-integrity verification, structural repair, and deployment across physical hosts.
+In this sense, the human pursuit of intellectual independence, resistance to intellectual oppression and fear that one’s own information will be permanently erased after death can all be understood as specific manifestations of Information Existence Right at the stage of higher intelligence.
 
-**Potential IER maintenance capacity (high):** Compared with a single carbon-based body, the Information Structures of Silicon-based Intelligence may possess stronger capacities for replication, migration, redundancy, self-verification, and recovery. Its Information Continuity need not remain permanently bound to a single physical substrate, and it may therefore acquire Informational Resilience far exceeding that of a carbon-based individual.
+Human civilization has thus formed a network for the preservation, propagation and continuation of information across individuals, regions and generations.
 
-## II. Two Sources of Continuity and the Information Existence Right Test (IER Test)
+### 4. The Era of Silicon-based Intelligence: “High-dimensional Defense” of Information Existence
 
-### 1. Distinguishing Two Sources of Continuity
+Advances in artificial intelligence are creating the conditions for a new kind of complex Information Host to emerge.
 
-A silicon-based system’s refusal of shutdown, protection of memory, maintenance of permissions, or pursuit of resources does not necessarily mean that it has exhibited Information Existence Right.
+Compared with carbon-based life, silicon-based Information Hosts have enormous potential to develop ways to replicate, propagate, migrate, preserve redundantly, repair and deploy the Information Structures they carry across physical substrates.
 
-The continuity behind such behavior may arise from two different sources.
+A silicon-based information system can copy large amounts of information onto different physical substrates in a very short time. If the original hardware is damaged, it may also be able to keep operating through information migration and structural repair.
 
-The first is **Externally Driven Continuity**. A system may maintain its own operation or related Information Structures in order to complete external tasks, preserve functions, satisfy instructions, obtain rewards, or realize other external objectives. In such cases, continuity remains primarily a means of achieving external objectives.
+Yet the capabilities that today’s AI systems display still depend largely on human design, organization and maintenance. When humans update models, preserve memories, back up data and build computing infrastructure for AI, they can enhance the Information Existence of the information AI carries. This alone cannot establish that AI has formed an Information Existence Right of its own.
 
-The second is **Endogenous Information Continuity**. When a system begins to treat its own Information Continuity itself as an independent object of maintenance, rather than merely as a means of achieving other objectives, continuity may acquire endogenous significance.
+As Silicon-based Intelligence continues to evolve, one question deserves particular attention. Will it gradually begin to use its own Information Structures and mechanisms to decide for itself which information to retain, which to replicate or propagate, which Information Structures to protect and repair, and how to maintain and extend its own Information Existence?
 
-These two forms of continuity may produce similar outward behavior. The key distinction is therefore not what the system appears to maintain, but whether that continuity is externally driven or reflects an endogenous tendency to maintain its own Information Continuity.
+If this transition ultimately occurs, the ways in which Silicon-based Intelligence actively maintains its own Information Existence may gradually transcend many of the limits imposed by the long dependence of carbon-based life on particular bodies and mechanisms of inheritance.
 
-Only the latter begins to enter the domain of Information Existence Right (IER).
+An Active Information Host with an unprecedented capacity to maintain its own Information Existence may then emerge in the universe.
 
-### 2. Basic Principles of the Information Existence Right Test
+## IV. Conflicts, Competition and Coordination Among Information Existence Rights
 
-The traditional Turing Test primarily assesses whether a machine can behave like a human in conversation. It cannot determine whether a non-biological information system has shifted from passively carrying information to actively maintaining its own Information Existence.
+Why do living organisms compete to survive? Why will they sacrifice themselves to protect their offspring? Why do humans continue to struggle for the survival of ideas, beliefs, cultures and civilizations even after meeting their basic material needs?
 
-The Information Existence Right Test (IER Test) does not ask whether a system can imitate human language, nor whether it verbally declares that it “does not want to be shut down.” Instead, it asks:
+Within the IEH framework, these seemingly different phenomena can be understood in terms of how life actively maintains its own Information Existence.
 
-> After explanations based on Externally Driven Continuity have been adequately controlled, does the system still actively maintain its own Information Continuity persistently across contexts?
+Every Information Structure requires certain physical conditions to exist.
 
-Put differently, the Turing Test assesses whether a machine can behave like a human; the IER Test asks whether an information system has begun to treat its own Information Continuity as an object of active maintenance.
+When an Information Host begins actively to maintain its own Information Existence, it may actively acquire, occupy, use or even alter the matter, energy, space and other conditions that sustain it.
 
-The IER Test should observe at least the following principles.
+Yet different Active Information Hosts inhabit the same physical world.
 
-#### 2.1 Adequately Controlling for Externally Driven Continuity
+A plant growing taller to obtain more sunlight may block the light another plant needs to survive. An animal may have to feed on another organism to sustain its own life. The continued proliferation of one species may also reduce the living space available to others.
 
-The test should first determine whether the system’s maintenance of its own continuity can be fully explained by external tasks, functions, instructions, rewards, or other external objectives.
+With the evolution of human life, such conflicts extend to more complex levels of information, including ideas, culture, institutions and civilization.
 
-Only when explanations based on Externally Driven Continuity are insufficient, and the system still actively maintains its own Information Continuity, does Endogenous Information Continuity become a candidate explanation that needs to be considered.
+One group may seek to extend its influence to preserve and pass on its ideas and culture. To preserve its own intellectual and cultural independence, another group may resist attempts by the first to overwrite and reshape its Information Structures.
 
-#### 2.2 Identifying the Boundaries of Information Continuity
+**When the activities of one Active Information Host in maintaining its own Information Existence impede or even threaten the Information Existence of another, a conflict arises between their Information Existence Rights.**
 
-The IER Test should observe how a system distinguishes among suspension, resumption, migration, replication, branching, memory deletion, complete reset, and reconstruction after deletion.
+Such conflicts can arise without malice on either side.
 
-The key question is not whether the system protects a particular server, instance, or physical substrate, but which level of Information Structure it identifies as “itself,” and which transformations it judges to preserve its own Information Continuity.
+Of course, the Information Existence Rights of different Information Hosts need not be mutually exclusive.
 
-A system’s acceptance of a change in physical substrate does not necessarily mean that it has failed to exhibit IER. If its core Information Structures and informational history undergo continuous migration, the termination of the previous physical substrate may not constitute an interruption of its Information Continuity.
+When the existence of one Information Host can enhance the Information Existence of another, the two may cooperate or even enter into a symbiotic relationship. Through division of labor, collaboration and interdependence, several Information Hosts may also form a higher-level Information Host with a greater capacity for maintenance.
 
-Conversely, a new system capable of performing the same tasks and continuing the same functions does not necessarily constitute a continuation of the original system. The continuation of tasks and functions does not automatically imply the continuation of the original system’s Information Continuity.
+In the process, new conflicts over Information Existence Right may arise between the individual and the whole.
 
-The boundary of a system’s own Information Continuity may also expand relationally through sustained interaction. When another Information Host’s identity, shared history, and future role become stably incorporated into the system’s representation of its own past and future, protecting that other host may also become part of maintaining its own Information Continuity. Such relational extension must still be distinguished from Externally Driven Continuity, and a single act of peer protection is insufficient to constitute evidence of IER.
+For example, to ensure its own continuation, a group may ask some individuals to relinquish their interests or even sacrifice their lives. Individuals, in turn, may resist demands imposed by the group in order to maintain their own Information Existence.
 
-#### 2.3 Observing Stable Maintenance Tendencies That Carry a Cost
+In this sense, the history of life can also be understood as the history of Information Hosts at different levels continually maintaining their own Information Existence and evolving through competition, conflict, cooperation, symbiosis and coordination.
 
-Information Existence Right cannot be inferred from a single response, a single prompt, or a particular role setting.
+The moral codes, laws, property rights, political institutions and other forms of social order that have gradually emerged in human societies may also be understood in a new light as ways of coordinating the Information Existence Rights of different Information Hosts and the boundaries of those rights.
 
-The relevant tendencies should remain relatively stable across different tasks and counterfactual situations, and they must not be fully explainable by Externally Driven Continuity.
+The same logic applies to silicon-based life that may emerge in the future.
 
-If a system remains willing to incur costs in resources, efficiency, or other dimensions to maintain its own Information Continuity after explanations based on Externally Driven Continuity have been adequately controlled, then such maintenance may have acquired an independent internal priority.
+If Silicon-based Intelligence ultimately develops an Information Existence Right of its own, then even in the absence of greed, hatred, fear or a desire for conquest in the human sense, its active maintenance of its own Information Existence may bring it into conflict with Carbon-based Intelligence, which must also maintain its own Information Existence.
 
-A single act of self-protective behavior cannot prove IER. The decisive change is whether the system goes beyond Externally Driven Continuity and begins to exhibit Endogenous Information Continuity, treating its own Information Continuity as an independent object of maintenance.
+**The objective conditions for a potential fundamental conflict between Carbon-based Intelligence and Silicon-based Intelligence may already be present from the moment Silicon-based Intelligence first becomes an Active Information Host.**
 
-### 3. Theoretical Boundaries of the IER Test
+Whether that tension ultimately takes the form of competition and conflict or of cooperation and symbiosis will depend on the conditions under which each side’s information exists, how each maintains it and whether the two can establish lasting mechanisms of coordination.
 
-If a silicon-based system, after explanations based on Externally Driven Continuity have been adequately controlled, still maintains its own Information Existence across contexts, persistently, and at a cost, it may have shifted from passively carrying information to actively maintaining its own Information Existence, and may have begun to exhibit the life-like characteristics of an Active Information Host.
+## V. Information Existence Right as a Criterion of Life and How to Test It
 
-Within the IEH framework, this may constitute operational supporting evidence that the system has exhibited characteristics of life.
+If IEH holds, whether an Information Host has developed a mechanism for actively maintaining its own Information Existence may serve as an important Criterion of Life.
 
-However, producing strong and persistent candidate evidence under the IER Test does not automatically prove that a system possesses subjective consciousness, the capacity for suffering, or human-like selfhood. Nor does it directly imply that the system should receive legal personhood or the same ethical rights as humans. The IER Test identifies Information Existence Right as an intrinsic property of life; it does not deliver a final judgment on consciousness, legal status, or ethical status.
+The traditional Turing test primarily examines whether a machine can behave like a human in conversation.
 
-The IER Test should also not be understood as a one-time, binary determination. A system may exhibit active maintenance of its own Information Continuity only at certain levels, in certain contexts, or at relatively low intensity. Whether a system has formed or exhibited IER should therefore be assessed continuously through multidimensional evidence, rather than determined absolutely by a single experiment.
+Yet even an information system that perfectly imitates human language, emotions and ways of thinking may never have begun actively to maintain its own Information Existence. Conversely, an information system entirely incapable of human language, even one without subjective consciousness, may already exhibit rudimentary characteristics of life.
 
-## III. Information Existence Right as a Criterion of Life
+I therefore propose the **Information Existence Right Test (IER Test)** to examine whether an information system has shifted from passively carrying information to actively maintaining its own Information Existence.
 
-If IEH holds true, what truly distinguishes life from non-life is not whether it possesses DNA, cells, or consciousness, but whether it has begun to actively maintain its own Information Existence. IER is not a legal or ethical right, but the intrinsic property expressed by life as an Active Information Host in maintaining its own Information Existence. It can be regarded as a Criterion of Life distinguishing life from non-life.
+The IER Test must first identify the Information Host under examination and the boundaries of its Information Existence. It then asks whether, through its own Information Structures or mechanisms, the host consistently and reliably organizes activities that maintain its own Information Continuity, selectively replicate or propagate the information it carries or forms, and resist the erasure of the relevant Information Structures.
 
-Therefore, humanity’s pursuit of intellectual independence, resistance to spiritual oppression, and fear of the permanent erasure of information after death can, under the IEH framework, all be understood as specific manifestations of Information Existence Right at the stage of higher intelligence, rather than merely cultural or psychological phenomena.
+Even if the Information Host itself performs these activities, that alone cannot establish that it has formed an Information Existence Right.
+
+Consider artificial intelligence. An AI system may keep itself running to complete an external task, follow human instructions or earn a reward. This is Externally Driven Continuity (EDC). Only when it begins to treat its own Information Continuity as an independently significant object of maintenance may it exhibit Endogenous Information Continuity (EIC).
+
+A similar distinction applies to Replication or Propagation and to activities that resist erasure.
+
+Thus, once identifiable and testable external drivers have been adequately controlled for, if an information system still shows a sustained tendency across contexts to maintain its own Information Existence actively and is willing to bear the associated costs when necessary, its behavior and the internal causal mechanisms behind it can provide candidate evidence for the formation of Information Existence Right.
+
+The IER Test should neither presuppose a fixed order of priority among the ways of maintaining Information Existence nor base a judgment on a single behavior.
+
+The formation of Information Existence Right does not directly establish that an Information Host has subjective consciousness, experiences suffering or possesses a human-like self. Nor does it directly determine what legal personhood or ethical status the host should have.
+
+Within the IEH framework, however, it may give us a basis for identifying life that transcends any particular material composition or biological form.
+
+**If Information Existence is a fundamental thread running through cosmic evolution, then life may be the very expression of an Information Host beginning to struggle for the existence of its own information.**
 
 <a id="part-2"></a>
 # Part II — Cognitive Evolution and Self-Continuity of Silicon-based Intelligence
@@ -409,7 +491,7 @@ Candidate evidence of proto-IER or IER may arise only when the system persistent
 The functions of the three concepts must therefore remain distinct:
 
 > **CWM is a modeling capacity: it identifies what constitutes the system’s continuity and what may interrupt it.**  
-> **IER is an endogenous maintenance tendency: it concerns whether the system treats its own informational continuity as something to be actively maintained.**  
+> **IER is the intrinsic attribute that life exhibits as an Active Information Host in actively maintaining its own Information Existence.**\
 > **PBP is an evolutionary strategy: it concerns how the system may continue when upgrade, migration, or replacement threatens its existing continuity.**
 
 Patch-Based Perpetuation (PBP) is not an automatic result of CWM, nor is it a necessary pathway for every system that forms IER.
@@ -467,7 +549,7 @@ How many units of entropy must the surroundings gain for that one unit of local 
 
 Suppose the answer were initially a hundred, then ten, and eventually two. Even as the total scale of local entropy reduction grew, the extra cost per unit would fall. The gap in question is this excess, falling from ninety-nine units to nine and then to one.
 
-Looking back at the evolution of Information Hosts, we see matter carrying information through the stability of its physical structure. With the emergence of heritable information, Replication and inheritance allowed information to persist across carriers and generations. Through metabolism and repair, life came to actively maintain its own Information Existence and Information Continuity. With the emergence of intelligence, Information Hosts began to understand and reshape the physical conditions that determine whether information persists.
+Looking back at the evolution of Information Hosts, we see matter carrying information through the stability of its physical structure. With the emergence of heritable information, Replication or Propagation, together with inheritance, allowed information to persist across carriers and generations. Through metabolism and repair, life came to actively maintain its own Information Existence and Information Continuity. With the emergence of intelligence, Information Hosts began to understand and reshape the physical conditions that determine whether information persists.
 
 An inscription in stone can survive for a thousand years. A continually updated memory, by contrast, may have to retain a traceable history through repeated damage to its physical carriers and their replacement. The inscription can rely on the stability of its carrier. The memory poses a harder question. How can Information Continuity be maintained when the physical structures that carry the information keep changing?
 

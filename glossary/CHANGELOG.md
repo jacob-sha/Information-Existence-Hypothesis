@@ -1,5 +1,10 @@
 # IEH Terminology Changelog
 
+## Unreleased / 未发布
+
+- Aligned Active Information Host, IER, the IER Test and EIC with C01. The second dimension of IE is Replication or Propagation.
+- 按推论一同步主动信息宿主、信息存在权、信息存在权测试及内生信息连续性。信息存在性的第二维度统一为“复制或传播”。
+
 ## IEH Terminology Standard v1.3 — IER and the Boundary of Life
 
 ### Clarified

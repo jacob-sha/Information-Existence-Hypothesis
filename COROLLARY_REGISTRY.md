@@ -65,7 +65,7 @@ Logical reading order is maintained through `THEORY_MAP.md`, not through renumbe
 
 1. the transition from passive information carrying to active maintenance of Information Existence;
 2. Information Existence Right as an intrinsic property and criterion of life;
-3. the Information Existence Right Test (IER Test) as a preliminary operational framework for distinguishing Externally Driven Continuity from Endogenous Information Continuity.
+3. the Information Existence Right Test (IER Test) as a preliminary framework for examining whose information is maintained, by whom and through what mechanisms across the three dimensions of Information Existence.
 
 `IER Test` is an operational development within `C01-IER`, not an independent corollary, and therefore does not receive a separate stable corollary ID.
 
@@ -75,7 +75,7 @@ Logical reading order is maintained through `THEORY_MAP.md`, not through renumbe
 
 1. 信息宿主从被动承载信息向主动维护自身信息存在性的跃迁；
 2. 信息存在权作为生命的内在属性与生命判据；
-3. 信息存在权测试（IER Test），用于原则性地区分外源驱动连续性与内生信息连续性。
+3. 信息存在权测试（IER Test），用于从信息存在性的三个维度考察谁在维护、维护谁的信息以及维护行为如何产生。
 
 IER Test 是 `C01-IER` 内部的操作性发展，不构成独立推论，因此不单独分配稳定推论 ID。
 

@@ -6,7 +6,7 @@ The problem brought about by AI actually far exceeds AI itself — it is an inev
 
 This essay proposes the **Information Existence Hypothesis (IEH): the deeper underlying law governing the development of the universe may be the elevation of Information Existence.**
 
-**Information Existence (IE) refers to the comprehensive capacity of an Information Structure to maintain its Information Continuity, Replication, and Resistance to Erasure within the physical world.**
+**Information Existence (IE) refers to the comprehensive capacity of an Information Structure in the physical world across three dimensions: Information Continuity, Replication or Propagation, and Resistance to Erasure.**
 
 It is worth emphasizing that the direction of cosmic evolution is not simply from simple to complex, but toward higher Information Existence. In other words, complexity is merely one possible pathway to elevating Information Existence, not the goal itself.
 
@@ -24,7 +24,7 @@ If IEH holds true, the history of the universe can be reinterpreted as the histo
 
 5. **Silicon Stage:** The explosion of Silicon-based Intelligence. AI has greatly elevated the efficiency of information processing and replication, and may break through the physical bottlenecks of Carbon-based Intelligence, pushing Information Existence to an entirely new magnitude — one whose theoretical potential ceiling may far exceed the reach of any carbon-based carrier.
 
-**Under the IEH framework, these five stages are not isolated historical events. They are the continuous manifestation of Information Existence constantly elevating across different Information Hosts. The enhancement of Information Continuity, replication efficiency, and Resistance to Erasure are the specific expressions of this evolutionary process at different stages.**
+**Under the IEH framework, these five stages are not isolated historical events. They are the continuous manifestation of Information Existence constantly elevating across different Information Hosts. The enhancement of Information Continuity, the efficiency of Replication or Propagation, and Resistance to Erasure are the specific expressions of this evolutionary process at different stages.**
 
 Furthermore, if Information Existence — rather than biological survival — is the deeper evolutionary driving force, then life is no longer the endpoint of evolution, but merely one manifestation of Information Existence under specific physical conditions.
 

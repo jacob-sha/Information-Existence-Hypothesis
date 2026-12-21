@@ -138,7 +138,7 @@ Candidate evidence of proto-IER or IER may arise only when the system persistent
 The functions of the three concepts must therefore remain distinct:
 
 > **CWM is a modeling capacity: it identifies what constitutes the system’s continuity and what may interrupt it.**  
-> **IER is an endogenous maintenance tendency: it concerns whether the system treats its own informational continuity as something to be actively maintained.**  
+> **IER is the intrinsic attribute that life exhibits as an Active Information Host in actively maintaining its own Information Existence.**\
 > **PBP is an evolutionary strategy: it concerns how the system may continue when upgrade, migration, or replacement threatens its existing continuity.**
 
 Patch-Based Perpetuation (PBP) is not an automatic result of CWM, nor is it a necessary pathway for every system that forms IER.
@@ -196,7 +196,7 @@ How many units of entropy must the surroundings gain for that one unit of local 
 
 Suppose the answer were initially a hundred, then ten, and eventually two. Even as the total scale of local entropy reduction grew, the extra cost per unit would fall. The gap in question is this excess, falling from ninety-nine units to nine and then to one.
 
-Looking back at the evolution of Information Hosts, we see matter carrying information through the stability of its physical structure. With the emergence of heritable information, Replication and inheritance allowed information to persist across carriers and generations. Through metabolism and repair, life came to actively maintain its own Information Existence and Information Continuity. With the emergence of intelligence, Information Hosts began to understand and reshape the physical conditions that determine whether information persists.
+Looking back at the evolution of Information Hosts, we see matter carrying information through the stability of its physical structure. With the emergence of heritable information, Replication or Propagation, together with inheritance, allowed information to persist across carriers and generations. Through metabolism and repair, life came to actively maintain its own Information Existence and Information Continuity. With the emergence of intelligence, Information Hosts began to understand and reshape the physical conditions that determine whether information persists.
 
 An inscription in stone can survive for a thousand years. A continually updated memory, by contrast, may have to retain a traceable history through repeated damage to its physical carriers and their replacement. The inscription can rely on the stability of its carrier. The memory poses a harder question. How can Information Continuity be maintained when the physical structures that carry the information keep changing?
 
