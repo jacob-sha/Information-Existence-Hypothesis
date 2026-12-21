@@ -345,7 +345,7 @@ The formation of Information Existence Right does not directly establish that an
 
 Within the IEH framework, however, it may give us a basis for identifying life that transcends any particular material composition or biological form.
 
-**If Information Existence is a fundamental thread running through cosmic evolution, then life may be the very expression of an Information Host beginning to struggle for the existence of its own information.**
+**If Information Existence is a fundamental thread running through cosmic evolution, then life may be the very expression of an Information Host beginning to struggle for its own Information Existence.**
 
 <a id="part-2"></a>
 # Part II — Cognitive Evolution and Self-Continuity of Silicon-based Intelligence
