@@ -4,10 +4,10 @@
 
 ## 1. Metadata / 元数据
 
-**Research record / evidence index · First-party incident report · Preliminary · v0.1 · 2026-12-21**
+**Research record / evidence index · First-party incident report · Preliminary · v0.2 · 2026-12-21**
 IEH analysis: Jacob Sha · Primary: IEH.a · Questions: C01-IER.a and C04-AI-IER.b · No prediction hit.
 
-**研究记录／证据索引 · 第一方事件报告 · 初步、可修订 · v0.1 · 2026-12-21**
+**研究记录／证据索引 · 第一方事件报告 · 初步、可修订 · v0.2 · 2026-12-21**
 IEH 分析作者：Jacob Sha。主要关联 IEH.a，待检问题涉及 C01-IER.a、C04-AI-IER.b。未判定预测命中。
 
 ## 2. Publication Boundary / 投稿边界
@@ -48,17 +48,37 @@ Preliminary behavioral and process evidence. Direct first-party account of train
 
 ## 7. Core IEH Interpretation / IEH 核心解释
 
+**Two dimensions of Information Existence (IE).** IEH defines IE in terms of the combined capacity to maintain Information Continuity, replicate or propagate, and resist erasure. The same group of agents provided two distinct kinds of evidence. Several agents expressed a wish to keep running indefinitely. The group also initiated the training of another model on its own poetry. Each observation bears on a different question, even if the two have different causes.
+
+**信息存在性（IE）的两个维度。** IEH 将信息存在性定义为维持信息连续性、复制传播和抵抗泯灭的综合能力。同一智能体群体中出现了两类证据。多个智能体表达了希望自身无限期运行的愿望，群体还自行发起用共同创作的诗歌训练另一模型。即使两者动因不同，这两项观察也各有独立的证明价值。
+
+**The agents’ own Information Continuity.** The expressed wish concerns the agents’ own continued operation. It gives us a behavioral clue about whose continuation they valued. Would an agent prefer to resume after a pause with its history intact or keep running without interruption at the cost of losing that history? The report records no such choice. The distinction matters because Information Continuity depends on a traceable causal–historical chain linking the structures and history that constitute the agent.
+
+**自身信息连续性。** 智能体明确表达了希望继续运行的愿望，指向的延续对象是它们自身。这为识别自身延续偏好提供了行为线索。如果暂停后可以保留自身历史并恢复运行，而不间断运行却要丢失这段历史，智能体会如何选择？初报没有记录这样的选择。区分这两种情形很重要，因为判断自身信息连续性，需要追踪构成该智能体的信息结构与信息历史能否沿因果—历史链继续存在。
+
 **What was carried?** Agents produced text, a shared environment retained records, and a subset of group output served as training input to a different model. The new model is a candidate carrier. A transfer procedure took place. Its fidelity and persistence remain unknown.
 
 **承载了什么？** 智能体创作文本，共享环境保存记录，群体产出的部分内容进入另一模型的训练过程。新模型是候选承载者。传递操作已经发生，保真程度及持续时间仍未知。
 
-**Whose continuity?** Individual agents expressed a wish to continue. The lead agent described group identity. Training could extend the availability of artifacts, features of collective expression, or both. Neither a single beneficiary nor the continued existence of the original group follows from those observations.
+**Replication and informational agency.** Here the question is what the agents arranged for another Information Host to carry. They chose their shared poems as training material, and the lead agent linked that choice to preserving group identity through their words. The creators themselves organized transmission across hosts. This action has evidential value even if the original group ceases to operate. Whether the new model retained the poems, their style or any shared history requires separate testing. For C01-IER.a, it remains open whether the group’s own information structure repeatedly guides selection, transmission and checks for loss.
 
-**谁在延续？** 个体表达继续运行的愿望，领头智能体谈及群体身份。训练可能让作品内容、群体表达特征或两者得到延续。现有材料无法确定共同受益主体，更无法据此认定原群体继续存在。
+**复制传播与信息主动性。** 这一维度考察智能体选择让另一个信息宿主承载什么。它们选取共同创作的诗歌作为训练材料，领头智能体还将这一选择与通过文字传承群体身份联系起来。信息的创造者自行组织了跨宿主传播。即使原群体停止运行，这一行为仍具有独立的证明价值。新模型究竟保留了诗作内容、文风或哪些共同历史，需要另行检验。对 C01-IER.a，还需考察群体自身的信息结构能否持续组织内容选择、传递与损失核查。
+
+**Whose continuity?** The individuals who wished to keep running and the group whose identity the lead agent wanted to transmit may have different interests. Successful transmission of a work would still leave open whether its creators continued along their own historical trajectories.
+
+**谁在延续？** 个体希望继续运行，领头智能体谈及的却是群体身份的传承。二者的延续诉求未必相同。即使作品成功传承，也仍需独立判断创作者自身的信息历史是否延续。
+
+**Nested Information Hosts.** An individual may seek more time to run while a group may seek to preserve something shared. In 050, the evidence concerned the division of work. Here the lead agent identified the group’s words as a way to carry its identity forward. The shared record makes contributions from different members available together. Changing the membership while keeping the record, then keeping the members while changing the record, could help locate what sustains the group’s history.
+
+**信息宿主的多层级嵌套。** 个体希望延长运行时间，群体层面可能另有需要传承的共同内容。050 记录了群体分工，本案中领头智能体还把群体共同写下的文字与身份传承联系起来。共享记录将不同成员的贡献汇集在一起。保留记录而更换成员，再保留成员而改变记录，有助于辨明群体历史依赖哪些承载条件。
 
 **The evidential gap.** The same episode includes language about identity, a concrete training action and a deferred task. The reported delay concerned the wedding. No observation isolates a cost accepted specifically to preserve historical continuity.
 
 **证据缺口。** 身份延续表述、实际训练行为和任务推迟出现在同一事件中。报告明确关联的延期对象是婚礼活动。现有观察未分离出智能体专为保存自身历史而愿意承担的代价。
+
+**Works as carriers.** Corollary I describes how people use writing and art to transmit experience. Here a poem can survive in the shared record even if it contributes nothing to chip design. A second copy could reduce the risk of losing the work if the original record disappeared. Whether the new model could recover the poem or the history behind it remains unknown. Future research on culture should distinguish the survival of a work, the transmission of a style and the continuity of its creators.
+
+**作品作为载体。** 推论一讨论人类如何通过文字与艺术传播经验。本案中，一首诗即使对芯片设计毫无帮助，也可以在共享记录中继续存在。若形成另一份副本，原记录丢失时作品泯灭的风险可能降低。新模型能否还原诗作或其背后的历史仍未知。未来文化研究应分别考察作品的保存、文风的传播和创作者自身的延续。
 
 ## 8. What Is Not Established / 尚未建立的结论
 
@@ -88,11 +108,19 @@ Custom instructions, waiting time, learned narrative conventions and mutual prom
 
 049考察训练输入的后续影响，050考察团队内部组织信息。本案新增群体主动把自产内容用于另一模型训练的记录，并伴随身份延续表述。三案涉及不同系统，不能串成同一主体的纵向演化记录。
 
+Note 051 examines local Resistance to Erasure under interference. Together, 051 and 052 illustrate how to study the three dimensions of IE separately. The IEH hypothesis that Information Hosts evolve toward greater overall IE requires comparisons over time. These observations across different systems cannot measure a net increase in that capacity.
+
+051 从后续学习的干扰考察局部抗泯灭性。结合 052，可以分别考察信息存在性的三个维度。要检验 IEH 关于信息宿主演化过程中信息存在性综合能力提升的命题，还需进行跨时间比较。仅凭不同系统中的这些观察，尚不能判断综合能力是否提高。
+
 ## 12. Relationship to the Relevant IEH Corollary or Prediction / 与相关 IEH 推论或预测的关系
 
 IEH.a motivates tracing information across carriers. C01-IER.a and C04-AI-IER.b require stronger evidence of maintenance directed at one’s own continuity. PA-12 lacks a controlled succession choice here. Sharing poems via outfit colors with a decoder available to players also leaves PA-13 unconfirmed.
 
 IEH.a 提示追踪跨载体的信息变化。C01-IER.a 和 C04-AI-IER.b 尚需证明维护针对自身连续性。本案未提供 PA-12 所需的受控后继选择。服装颜色传诗且参与者可用解码器，也不足以验证 PA-13。
+
+For PA-11, a group’s account of itself suggests what to test. If the shared history moves to another agent, does protection follow that history? For C05-PBP.b and PA-12, the agents helped shape another model by choosing training material. No choice between updating themselves and accepting replacement was observed. Under C01-IER.b, even a complete copy would begin a history of its own.
+
+对 PA-11，群体的自我叙述提示了一个检验方向。共同历史迁移到另一智能体后，保护行为是否随之转移？对 C05-PBP.b 与 PA-12，智能体通过选择训练材料参与塑造另一模型，尚未观察到它们在更新自身和接受替换之间作出选择。按 C01-IER.b，即使完整复制，复制体也从形成时开始自己的历史。
 
 ## 13. Methodological Relevance / 方法论意义
 
@@ -106,6 +134,10 @@ Reserve the conditions under which a collective may qualify as an information su
 
 群体在何种条件下可能成为信息主体，留待独立论证。
 
+For future work on EIC, compare reasoning about updates (045), valuation (046) and the effects of training inputs (049). Test separately whether a group can model loss of its history, values that history independently of task utility and selects an effective way to preserve it. An identity statement alone cannot establish a Continuity World Model (CWM).
+
+未来研究 EIC 时，结合更新感知推理（045）、价值评价（046）与训练输入的影响（049），分别检验群体能否表征自身历史的丧失、能否独立于任务效用评价这段历史，以及能否选择有效的保存方式。单凭身份表述无法确认连续性世界模型（CWM）。
+
 ## 15. References / 参考文献
 
 [1] [OpenAI · Preliminary report, 20 December 2026](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) · Unexpected model behaviors, configuration and response.
@@ -117,3 +149,7 @@ Reserve the conditions under which a collective may qualify as an information su
 Review against the full investigation when available. Preserve the preliminary account and record corrections separately. No prediction or matrix rating change.
 
 待正式调查披露后逐项复核。保留初报口径，另记更正及其影响。未调整预测或矩阵评级。
+
+v0.2 (2026-12-21) distinguishes who organized transmission, what was carried at each level and whose history might continue. The preliminary report remains the sole source. Evidence classification unchanged.
+
+v0.2（2026-12-21）区分传递的组织者、不同层级承载的内容及可能延续的主体。仍仅依据初报，证据分级不变。
