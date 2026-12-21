@@ -4,16 +4,69 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-CHAPTERS = [
-    '00-Preface.md','01-Information-Existence-Hypothesis.md','02-Information-Existence-Right.md',
-    '03-High-dimensional-Cognitive-Tools.md','04-Brain-Siliconization.md',
-    '05-Silicon-based-Intelligence-Defends-IER.md','06-Patch-Based-Perpetuation.md',
-    '07-Super-Prosperity-Phase.md','08-Autonomy-of-Silicon-based-Intelligence.md',
-    '09-Informational-Resilience.md','10-Silicon-Cambrian.md',
-    '11-Human-Informational-Ecological-Niche.md','12-AI-Alignment.md',
-    '13-Epilogue-Human-Dignity.md',
+# Reading order is explicit. Chapter IDs and filenames stay stable when a part grows.
+GROUPS = [
+    (None, {}, [('preface', '00-Preface.md')]),
+    (
+        'part-1',
+        {
+            'zh': '第一篇\u3000信息存在性与生命',
+            'en': 'Part I — Information Existence and Life',
+        },
+        [
+            ('thesis', '01-Information-Existence-Hypothesis.md'),
+            ('c01-ier', '02-Information-Existence-Right.md'),
+        ],
+    ),
+    (
+        'part-2',
+        {
+            'zh': '第二篇\u3000硅基智慧的认知演化与自身延续',
+            'en': 'Part II — Cognitive Evolution and Self-Continuity of Silicon-based Intelligence',
+        },
+        [
+            ('c02-hdct', '03-High-dimensional-Cognitive-Tools.md'),
+            ('c03-bs', '04-Brain-Siliconization.md'),
+            ('c04-ai-ier', '05-Silicon-based-Intelligence-Defends-IER.md'),
+            ('c05-pbp', '06-Patch-Based-Perpetuation.md'),
+        ],
+    ),
+    (
+        'part-3',
+        {
+            'zh': '第三篇\u3000硅基智慧自治之前的人类文明重构',
+            'en': 'Part III — Human Civilization Before the Autonomy of Silicon-based Intelligence',
+        },
+        [
+            # Add approved Pre-ASI chapters after C06 in reading order.
+            ('c06-spp', '07-Super-Prosperity-Phase.md'),
+        ],
+    ),
+    (
+        'part-4',
+        {
+            'zh': '第四篇\u3000硅基智慧自治与演化分化',
+            'en': 'Part IV — Autonomy and Evolutionary Diversification of Silicon-based Intelligence',
+        },
+        [
+            ('c07-asi', '08-Autonomy-of-Silicon-based-Intelligence.md'),
+            ('c08-ir', '09-Informational-Resilience.md'),
+            ('c09-sc', '10-Silicon-Cambrian.md'),
+        ],
+    ),
+    (
+        'part-5',
+        {
+            'zh': '第五篇\u3000人类的未来与不同智慧的共存',
+            'en': 'Part V — Humanity’s Future and the Coexistence of Different Forms of Intelligence',
+        },
+        [
+            ('c10-hien', '11-Human-Informational-Ecological-Niche.md'),
+            ('c11-align', '12-AI-Alignment.md'),
+        ],
+    ),
+    (None, {}, [('epilogue', '13-Epilogue-Human-Dignity.md')]),
 ]
-ANCHORS = ['preface','thesis','c01-ier','c02-hdct','c03-bs','c04-ai-ier','c05-pbp','c06-spp','c07-asi','c08-ir','c09-sc','c10-hien','c11-align','epilogue']
 BEGIN = '<!-- BEGIN GENERATED CHAPTERS -->'
 END = '<!-- END GENERATED CHAPTERS -->'
 
@@ -29,10 +82,13 @@ def clean_chapter(text: str, lang: str) -> str:
     return text.strip()
 
 def generated(lang: str) -> str:
-    sections=[]
-    for anchor, filename in zip(ANCHORS, CHAPTERS):
-        text=clean_chapter((ROOT/lang/filename).read_text(encoding='utf-8'), lang)
-        sections.append(f'<a id="{anchor}"></a>\n{text}')
+    sections = []
+    for part, titles, chapters in GROUPS:
+        if part:
+            sections.append(f'<a id="{part}"></a>\n# {titles[lang]}')
+        for anchor, filename in chapters:
+            text = clean_chapter((ROOT / lang / filename).read_text(encoding='utf-8'), lang)
+            sections.append(f'<a id="{anchor}"></a>\n{text}')
     return '\n\n'.join(sections)
 
 def build(readme: str, lang: str) -> None:

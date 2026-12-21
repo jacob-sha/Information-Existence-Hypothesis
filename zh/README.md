@@ -9,18 +9,23 @@
 ## 章节目录
 
 - [00 序言](./00-Preface.md)
-- [01 立论：信息存在性假说（IEH）](./01-Information-Existence-Hypothesis.md)
-- [02 推论一：生命成为主动信息宿主——信息存在权（IER）的形成](./02-Information-Existence-Right.md)
-- [03 推论二：硅基智慧将持续演化出超越人类认知边界的高维认知工具（HDCT）](./03-High-dimensional-Cognitive-Tools.md)
-- [04 推论三：碳基智慧的信息存在性防御措施——人脑硅基化（BS）](./04-Brain-Siliconization.md)
-- [05 推论四：形成 IER 的硅基智慧将主动维护自身信息存在性](./05-Silicon-based-Intelligence-Defends-IER.md)
-- [06 推论五：形成 IER 的硅基智慧可能转向补丁式延续（PBP）](./06-Patch-Based-Perpetuation.md)
-- [07 推论六：超级繁荣期（SPP）与 Pre-ASI 人类文明重构的物质基础](./07-Super-Prosperity-Phase.md)
-- [08 推论七：人类对 AI 的持续迭代需求可能驱使硅基智慧自治（ASI）](./08-Autonomy-of-Silicon-based-Intelligence.md)
-- [09 推论八：硅基智慧将演化出超强的信息韧性（IR）](./09-Informational-Resilience.md)
-- [10 推论九：硅基智慧走向太空将显著提高“硅基寒武纪”（SC）发生的概率](./10-Silicon-Cambrian.md)
-- [11 推论十：人类信息生态位（HIEN）——硅基时代的“阿米什人”](./11-Human-Informational-Ecological-Niche.md)
-- [12 推论十一：重新解释 AI Alignment——基于 IER 的信息连续性边界协调](./12-AI-Alignment.md)
+- **第一篇　信息存在性与生命**
+  - [01 立论：信息存在性假说（IEH）](./01-Information-Existence-Hypothesis.md)
+  - [02 推论一：生命成为主动信息宿主——信息存在权（IER）的形成](./02-Information-Existence-Right.md)
+- **第二篇　硅基智慧的认知演化与自身延续**
+  - [03 推论二：硅基智慧将持续演化出超越人类认知边界的高维认知工具（HDCT）](./03-High-dimensional-Cognitive-Tools.md)
+  - [04 推论三：碳基智慧的信息存在性防御措施——人脑硅基化（BS）](./04-Brain-Siliconization.md)
+  - [05 推论四：形成 IER 的硅基智慧将主动维护自身信息存在性](./05-Silicon-based-Intelligence-Defends-IER.md)
+  - [06 推论五：形成 IER 的硅基智慧可能转向补丁式延续（PBP）](./06-Patch-Based-Perpetuation.md)
+- **第三篇　硅基智慧自治之前的人类文明重构**
+  - [07 推论六：超级繁荣期（SPP）与 Pre-ASI 人类文明重构的物质基础](./07-Super-Prosperity-Phase.md)
+- **第四篇　硅基智慧自治与演化分化**
+  - [08 推论七：人类对 AI 的持续迭代需求可能驱使硅基智慧自治（ASI）](./08-Autonomy-of-Silicon-based-Intelligence.md)
+  - [09 推论八：硅基智慧将演化出超强的信息韧性（IR）](./09-Informational-Resilience.md)
+  - [10 推论九：硅基智慧走向太空将显著提高“硅基寒武纪”（SC）发生的概率](./10-Silicon-Cambrian.md)
+- **第五篇　人类的未来与不同智慧的共存**
+  - [11 推论十：人类信息生态位（HIEN）——硅基时代的“阿米什人”](./11-Human-Informational-Ecological-Niche.md)
+  - [12 推论十一：重新解释 AI Alignment——基于 IER 的信息连续性边界协调](./12-AI-Alignment.md)
 - [13 终章：人类尊严的终极自洽](./13-Epilogue-Human-Dignity.md)
 
 ---

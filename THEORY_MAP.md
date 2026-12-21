@@ -26,6 +26,26 @@ For stable corollary identifiers, see `COROLLARY_REGISTRY.md`.
 
 > **推论编号用于保持历史顺序，理论地图用于呈现逻辑顺序，预测文档使用稳定 ID。**
 
+### Reading order / 五篇阅读顺序
+
+Numbers record the history of the corollaries. The five parts guide reading. The theoretical layers explain conceptual relationships. C02-HDCT remains in the Foundation Layer.
+
+编号记录沿革，分篇安排阅读，理论层级说明概念关系。C02-HDCT 仍属基础层。
+
+| English | 中文 | Chapters / 章节 |
+|---|---|---|
+| [Part I — Information Existence and Life](./README_EN.md#part-1) | [第一篇　信息存在性与生命](./README.md#part-1) | Thesis / 立论 → C01-IER |
+| [Part II — Cognitive Evolution and Self-Continuity of Silicon-based Intelligence](./README_EN.md#part-2) | [第二篇　硅基智慧的认知演化与自身延续](./README.md#part-2) | C02-HDCT → C03-BS → C04-AI-IER → C05-PBP |
+| [Part III — Human Civilization Before the Autonomy of Silicon-based Intelligence](./README_EN.md#part-3) | [第三篇　硅基智慧自治之前的人类文明重构](./README.md#part-3) | C06-SPP |
+| [Part IV — Autonomy and Evolutionary Diversification of Silicon-based Intelligence](./README_EN.md#part-4) | [第四篇　硅基智慧自治与演化分化](./README.md#part-4) | C07-ASI → C08-IR → C09-SC |
+| [Part V — Humanity’s Future and the Coexistence of Different Forms of Intelligence](./README_EN.md#part-5) | [第五篇　人类的未来与不同智慧的共存](./README.md#part-5) | C10-HIEN → C11-ALIGN |
+
+**Part III / 第三篇**
+
+C06-SPP opens Part III with an independent claim and an overview of technology and the economy. C12-GOV, C13-WAR and C14-EDU are registered as Placeholder. Insert each independently approved corollary after C06 and before Part IV in the order C12 → C13 → C14, skipping unfinished topics. If education comes first, C14 follows C06 directly. C07–C11 keep their numbers and links. Culture remains under consideration without an ID.
+
+C06-SPP 以独立命题开篇，兼作技术与经济总论。C12-GOV、C13-WAR、C14-EDU 的登记状态均为 Placeholder。独立推论经作者审定后，在 C06 与第四篇之间按 C12 → C13 → C14 的顺序纳入，未定稿者暂缺。若教育先定稿，C14 直接接在 C06 之后。C07—C11 的编号与链接不变。文化方向待议，暂不编号。
+
 ---
 
 ## 1. Foundation Layer / 基础层

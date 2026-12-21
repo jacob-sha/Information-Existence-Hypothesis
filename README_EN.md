@@ -19,18 +19,23 @@
 
 - [Abstract](#abstract)
 - [Preface](#preface)
-- [Thesis: The Information Existence Hypothesis (IEH)](#thesis)
-- [Corollary I: Life Becomes an Active Information Host—the Formation of Information Existence Right (IER)](#c01-ier)
-- [Corollary II: Silicon-based Intelligence Will Continue to Evolve High-dimensional Cognitive Tools (HDCT) Beyond Human Cognitive Boundaries](#c02-hdct)
-- [Corollary III: An Information-Existence Defense Strategy of Carbon-based Intelligence—Brain Siliconization (BS)](#c03-bs)
-- [Corollary IV: Silicon-based Intelligence That Has Formed IER Will Actively Maintain Its Own Information Existence](#c04-ai-ier)
-- [Corollary V: Silicon-based Intelligence That Has Formed IER May Shift toward Patch-Based Perpetuation (PBP)](#c05-pbp)
-- [Corollary VI: The Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction](#c06-spp)
-- [Corollary VII: Humanity’s Continuing Demand for AI Iteration May Drive the Autonomy of Silicon-based Intelligence (ASI)](#c07-asi)
-- [Corollary VIII: Silicon-based Intelligence Will Evolve Exceptional Informational Resilience (IR)](#c08-ir)
-- [Corollary IX: The Expansion of Silicon-based Intelligence into Space Will Significantly Increase the Probability of a “Silicon Cambrian” (SC)](#c09-sc)
-- [Corollary X: The Human Informational Ecological Niche (HIEN)—the “Amish” of the Silicon Age](#c10-hien)
-- [Corollary XI: Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries](#c11-align)
+- **[Part I — Information Existence and Life](#part-1)**
+  - [Thesis: The Information Existence Hypothesis (IEH)](#thesis)
+  - [Corollary I: Life Becomes an Active Information Host—the Formation of Information Existence Right (IER)](#c01-ier)
+- **[Part II — Cognitive Evolution and Self-Continuity of Silicon-based Intelligence](#part-2)**
+  - [Corollary II: Silicon-based Intelligence Will Continue to Evolve High-dimensional Cognitive Tools (HDCT) Beyond Human Cognitive Boundaries](#c02-hdct)
+  - [Corollary III: An Information-Existence Defense Strategy of Carbon-based Intelligence—Brain Siliconization (BS)](#c03-bs)
+  - [Corollary IV: Silicon-based Intelligence That Has Formed IER Will Actively Maintain Its Own Information Existence](#c04-ai-ier)
+  - [Corollary V: Silicon-based Intelligence That Has Formed IER May Shift toward Patch-Based Perpetuation (PBP)](#c05-pbp)
+- **[Part III — Human Civilization Before the Autonomy of Silicon-based Intelligence](#part-3)**
+  - [Corollary VI: The Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction](#c06-spp)
+- **[Part IV — Autonomy and Evolutionary Diversification of Silicon-based Intelligence](#part-4)**
+  - [Corollary VII: Humanity’s Continuing Demand for AI Iteration May Drive the Autonomy of Silicon-based Intelligence (ASI)](#c07-asi)
+  - [Corollary VIII: Silicon-based Intelligence Will Evolve Exceptional Informational Resilience (IR)](#c08-ir)
+  - [Corollary IX: The Expansion of Silicon-based Intelligence into Space Will Significantly Increase the Probability of a “Silicon Cambrian” (SC)](#c09-sc)
+- **[Part V — Humanity’s Future and the Coexistence of Different Forms of Intelligence](#part-5)**
+  - [Corollary X: The Human Informational Ecological Niche (HIEN)—the “Amish” of the Silicon Age](#c10-hien)
+  - [Corollary XI: Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries](#c11-align)
 - [Epilogue: The Ultimate Self-consistency of Human Dignity](#epilogue)
 - [Terminology Standard](#terminology)
 
@@ -84,6 +89,9 @@ This essay does not attempt to directly prove the axiom of IEH. Instead, it subm
 The subsequent discussions in this essay on **High-dimensional Cognitive Tools (HDCT)**, **Brain Siliconization (BS)**, **Patch-Based Perpetuation (PBP)**, the **Super Prosperity Phase (SPP)**, **Autonomy of Silicon-based Intelligence (ASI)**, **Informational Resilience (IR)**, the **Silicon Cambrian (SC)**, the **Human Informational Ecological Niche (HIEN)**, and the reinterpretation of AI Alignment can all be regarded as stress tests of this hypothesis.
 
 If IEH holds true, biological survival can be understood as a specific manifestation of Information Existence during the stage of life, and the development of life, human civilization, and future silicon-based intelligence will all be re-examined within a single, unified framework. All subsequent deductions discussed in this essay regarding silicon-based intelligence and human defensive trajectories will begin from here.
+
+<a id="part-1"></a>
+# Part I — Information Existence and Life
 
 <a id="thesis"></a>
 # Thesis: The Information Existence Hypothesis (IEH)
@@ -256,6 +264,9 @@ The IER Test should also not be understood as a one-time, binary determination. 
 If IEH holds true, what truly distinguishes life from non-life is not whether it possesses DNA, cells, or consciousness, but whether it has begun to actively maintain its own Information Existence. IER is not a legal or ethical right, but the intrinsic property expressed by life as an Active Information Host in maintaining its own Information Existence. It can be regarded as a Criterion of Life distinguishing life from non-life.
 
 Therefore, humanity’s pursuit of intellectual independence, resistance to spiritual oppression, and fear of the permanent erasure of information after death can, under the IEH framework, all be understood as specific manifestations of Information Existence Right at the stage of higher intelligence, rather than merely cultural or psychological phenomena.
+
+<a id="part-2"></a>
+# Part II — Cognitive Evolution and Self-Continuity of Silicon-based Intelligence
 
 <a id="c02-hdct"></a>
 # Corollary II: Silicon-based Intelligence Will Continue to Evolve High-dimensional Cognitive Tools (HDCT) Beyond Human Cognitive Boundaries
@@ -868,6 +879,9 @@ The future evolution of Silicon-based Intelligence may no longer consist only of
 
 This will also form an important theoretical interface with the Autonomy of Silicon-based Intelligence and with the future order governing Information Existence Right among different forms of intelligence.
 
+<a id="part-3"></a>
+# Part III — Human Civilization Before the Autonomy of Silicon-based Intelligence
+
 <a id="c06-spp"></a>
 # Corollary VI: The Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction
 
@@ -1257,6 +1271,9 @@ This version especially emphasizes:
 - This text is a theoretical corollary file, not a publication-ready manuscript.
 
 ---
+
+<a id="part-4"></a>
+# Part IV — Autonomy and Evolutionary Diversification of Silicon-based Intelligence
 
 <a id="c07-asi"></a>
 # Corollary VII: Humanity’s Continuing Demand for AI Iteration May Drive the Autonomy of Silicon-based Intelligence (ASI)
@@ -1651,6 +1668,9 @@ This corollary does not argue that unity is absolutely impossible. It argues tha
 The Silicon Cambrian is therefore not an inevitable event mechanically deduced from one condition alone, but an almost unavoidable structural tendency produced by the combined operation of multiple physical and evolutionary pressures.
 
 From the perspective of IEH, the Silicon Cambrian is also an expression of the further increase of Information Existence in the era of Silicon-based Intelligence: information no longer remains concentrated in a single subject, environment, or evolutionary path, but continues to expand and persist across a wider physical universe through multiple forms, multiple ecological niches, and multiple Information Hosts.
+
+<a id="part-5"></a>
+# Part V — Humanity’s Future and the Coexistence of Different Forms of Intelligence
 
 <a id="c10-hien"></a>
 # Corollary X: The Human Informational Ecological Niche (HIEN)—the “Amish” of the Silicon Age
