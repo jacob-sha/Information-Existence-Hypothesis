@@ -329,13 +329,17 @@ Yet even an information system that perfectly imitates human language, emotions 
 
 I therefore propose the **Information Existence Right Test (IER Test)** to examine whether an information system has shifted from passively carrying information to actively maintaining its own Information Existence.
 
-The IER Test must first identify the Information Host under examination and the boundaries of its Information Existence. It then asks whether, through its own Information Structures or mechanisms, the host consistently and reliably organizes activities that maintain its own Information Continuity, selectively replicate or propagate the information it carries or forms, and resist the erasure of the relevant Information Structures.
+The IER Test must first identify the Information Host under examination and the boundaries of its Information Existence. Two fundamental questions then arise.
 
-Even if the Information Host itself performs these activities, that alone cannot establish that it has formed an Information Existence Right.
+**First, what is being sustained?**
 
-Consider artificial intelligence. An AI system may keep itself running to complete an external task, follow human instructions or earn a reward. This is Externally Driven Continuity (EDC). Only when it begins to treat its own Information Continuity as an independently significant object of maintenance may it exhibit Endogenous Information Continuity (EIC).
+We need to examine whether the Information Host maintains its own Information Continuity, which elements of the information it carries or generates persist through Replication or Propagation, and which Information Structures are protected from erasure through defense, repair or other means.
 
-A similar distinction applies to Replication or Propagation and to activities that resist erasure.
+**Second, who or what organizes that continuation?**
+
+When external agents preserve, replicate, propagate or repair information carried by an Information Host, they too can enhance its Information Existence. Even if the Information Host itself performs these activities, that alone cannot establish that it has formed an Information Existence Right.
+
+The key question is whether the Information Host’s own Information Structures or mechanisms play a sustained, stable and substantive causal role in organizing the activities that maintain its own Information Existence.
 
 Thus, once identifiable and testable external drivers have been adequately controlled for, if an information system still shows a sustained tendency across contexts to maintain its own Information Existence actively and is willing to bear the associated costs when necessary, its behavior and the internal causal mechanisms behind it can provide candidate evidence for the formation of Information Existence Right.
 

@@ -12,6 +12,8 @@
 - 按推论三修订信息连续性、人脑硅基化（BS）、最低认知监督能力（MCO）及演化速度差（ERG）。
 - Clarified why task, function or record continuity alone cannot establish the original Information Host’s continuity and when a copy begins its own information history.
 - 补明任务、功能或记录的接续不足以证明原有信息宿主自身延续，并说明复制体何时开始形成自身的信息历史。
+- Clarified the two IER Test questions in C01: what is sustained and who or what organizes its continuation. Distinguished performing maintenance activities from causally organizing them.
+- 补明推论一 IER Test 的两个基本问题“什么得到延续？”和“由谁组织这种延续？”，区分维护活动的执行与因果组织。
 
 ## IEH Terminology Standard v1.3 — IER and the Boundary of Life
 
