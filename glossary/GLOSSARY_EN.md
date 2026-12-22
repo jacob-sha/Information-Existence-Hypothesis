@@ -70,7 +70,9 @@ In this project, **ASI means Autonomy of Silicon-based Intelligence, not Artific
 
 ### Brain Siliconization (BS)
 
-The defensive evolutionary strategy by which carbon-based intelligence integrates silicon-based components, such as brain-computer interfaces or neural chips, to extend cognitive capacity and maintain minimum cognitive oversight over silicon-based intelligence.
+Brain Siliconization is the process by which humans integrate silicon-based information processing systems deeply into the cognitive activity of the brain. These systems progressively participate in the acquisition, storage, processing, retrieval, and transmission of information to maintain or extend human cognitive capacities and humans’ own Information Existence.
+
+Within IEH, Brain Siliconization may serve as a defensive evolutionary strategy through which Carbon-based Intelligence responds to a cognitive capability gap and actively maintains its own Information Existence. Possible forms include brain–computer interfaces, neural chip implants, externally coupled computing resources, and extensions of neural topology.
 
 ---
 
@@ -116,7 +118,7 @@ Its core is not a single structure of human consumption demand, but a resource-a
 
 ### Evolutionary Rate Gap (ERG)
 
-The long-term divergence in evolutionary speed between carbon-based intelligence and silicon-based intelligence. Even if carbon-based intelligence is enhanced, it may not eliminate the accelerating gap created by silicon-based recursive improvement.
+The difference between the long-term rates at which Carbon-based Intelligence and Silicon-based Intelligence enhance their respective Information Existence.
 
 ### Evolutionarily Stable Strategy (ESS)
 
@@ -166,9 +168,13 @@ A distinguishable pattern, relation, state, or difference that can be carried, t
 
 ### Information Continuity
 
-Information Continuity means that a particular Information Structure continues through a traceable causal–historical chain across time and transformation. For a system, it concerns whether the Information Structures and informational history constituting that system continue—that is, whether the system itself continues—rather than whether its tasks, functions, or information continue through another system.
+Information Continuity refers to the persistence of a particular information structure through time and transformation along a traceable causal and historical chain.
 
-Replication, functional replacement, or continuation of a task does not automatically preserve the Information Continuity of the original system. Even if a copy fully inherits the original system’s prior Information Structures and informational history, it begins an independent informational history of its own from the moment it is formed and therefore does not constitute continuation of the original system.
+For an information host, the question is whether it retains its identity as it undergoes continual change.
+
+An information host may maintain its Information Continuity while acquiring, updating, reorganizing, or even forgetting some of its information. Partial loss of information does not necessarily interrupt that continuity. Even a complete copy of the informational content is insufficient to establish that the original information host itself has continued to exist.
+
+The continuation of the original tasks, the performance of the same functions, or the preservation of the original records by another Information Host is likewise insufficient to establish that the original Information Host itself has continued to exist. Once a copy operates as an independent Information Host, it begins to develop its own information history.
 
 ### Information Existence (IE)
 
@@ -240,7 +246,7 @@ In C06-SPP, the underlying physical conditions required for the embodiment of Si
 
 ### Minimum Cognitive Oversight (MCO)
 
-The minimum level of cognitive capacity required for humans to understand, monitor, or meaningfully supervise the decisions and actions of increasingly advanced silicon-based intelligence.
+The minimum cognitive capacity humans need to independently assess the judgments and actions of Silicon-based Intelligence, identify potential errors, risks, and limits of applicability, and form their own judgments on that basis.
 
 ---
 

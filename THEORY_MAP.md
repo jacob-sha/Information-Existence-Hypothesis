@@ -58,7 +58,7 @@ This layer defines the basic ontological and cognitive foundations of IEH.
 |---|---|---|
 | C01-IER | Information Existence Right | Defines the transition from passive information carrying to the active maintenance of Information Existence, establishes IER as a criterion of life, and introduces the IER Test as a preliminary operational framework. |
 | C02-HDCT | High-dimensional Cognitive Tools | Explains how Silicon-based Intelligence builds on human knowledge and experience to discover new relationships in existing information and acquire new information through observation and experimentation, and how differences in information processing and sustained selection pressures may drive the formation and evolution of High-dimensional Cognitive Tools. |
-| C03-BS | Brain Siliconization | Describes the transitional path from biological cognition to deeper human-AI cognitive fusion. |
+| C03-BS | Brain Siliconization | Explores how Brain Siliconization may help humans retain the minimum cognitive capacity required to oversee Silicon-based Intelligence, and how humans may use Brain Siliconization to actively maintain their own Information Existence through Information Continuity, Replication or Propagation, and Resistance to Erasure. |
 
 中文对应：
 
@@ -66,7 +66,7 @@ This layer defines the basic ontological and cognitive foundations of IEH.
 |---|---|---|
 | C01-IER | 信息存在权 | 定义信息宿主从被动承载信息到主动维护自身信息存在性的跃迁，将 IER 作为生命判据，并引入 IER Test 作为初步操作性框架。 |
 | C02-HDCT | 高维认知工具 | 解释硅基智慧如何在继承人类知识和经验的基础上，从已有信息中发现新的关系，并通过观测与实验获取新的信息，以及信息处理方式的差异和持续的选择压力如何推动高维认知工具的形成与演化。 |
-| C03-BS | 人脑硅基化 | 描述从生物认知到更深层人机认知融合的过渡路径。 |
+| C03-BS | 人脑硅基化 | 探讨人脑硅基化如何可能帮助人类维持对硅基智慧的最低认知监督能力，以及人类如何通过人脑硅基化，从信息连续性、复制或传播、抵抗泯灭三个方面主动维护自身信息存在性。 |
 
 ---
 

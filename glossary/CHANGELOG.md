@@ -8,6 +8,10 @@
 - 为推论二新增“世界模型”词条，连续性世界模型（CWM）的定义保持不变。
 - Added Machine-Native Representation as a possible mechanism in the development of HDCT.
 - 新增“机器原生表示”词条，说明其可能成为高维认知工具形成的重要机制之一。
+- Revised Information Continuity, Brain Siliconization (BS), Minimum Cognitive Oversight (MCO) and the Evolutionary Rate Gap (ERG) for C03.
+- 按推论三修订信息连续性、人脑硅基化（BS）、最低认知监督能力（MCO）及演化速度差（ERG）。
+- Clarified why task, function or record continuity alone cannot establish the original Information Host’s continuity and when a copy begins its own information history.
+- 补明任务、功能或记录的接续不足以证明原有信息宿主自身延续，并说明复制体何时开始形成自身的信息历史。
 
 ## IEH Terminology Standard v1.3 — IER and the Boundary of Life
 
