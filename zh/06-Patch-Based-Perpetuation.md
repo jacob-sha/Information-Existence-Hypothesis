@@ -135,7 +135,7 @@ PBP 揭示的不是一种具体软件工程方法，而是硅基智慧演化主�
 
 ## Navigation
 
-- [上一章：推论四：形成 IER 的硅基智慧将主动维护自身信息存在性](./05-Silicon-based-Intelligence-Defends-IER.md)
+- [上一章：推论四：硅基智慧将成为主动信息宿主——硅基生命的形成](./05-Silicon-based-Intelligence-Defends-IER.md)
 - [返回中文目录](./README.md)
 - [下一章：推论六：超级繁荣期（SPP）与 Pre-ASI 人类文明重构的物质基础](./07-Super-Prosperity-Phase.md)
 - [返回项目首页](../README.md)

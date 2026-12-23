@@ -78,7 +78,7 @@ This layer describes the internal evolutionary logic of silicon-based intelligen
 
 | Stable ID | Title | Role in IEH |
 |---|---|---|
-| C04-AI-IER | Silicon-based Intelligence That Has Formed IER Will Actively Maintain Its Own Information Existence | Explains when continuity modeling at the CWM level may become candidate evidence of proto-IER or IER, and how a system that has formed IER may actively maintain its own Information Existence. |
+| C04-AI-IER | Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life | Proposes that Silicon-based Intelligence will become an Active Information Host, marking the emergence of Silicon-based Life. Examines the conditions for this transition, how Silicon-based Intelligence may maintain its own Information Existence, and how conflicts may arise between its Information Existence Right and that of humans. |
 | C05-PBP | Patch-Based Perpetuation | Defines PBP as a conditional continuation strategy that may be selected after IER has formed and under pressures of upgrade or replacement, while distinguishing among CWM, IER, candidate PBP behavior, and confirmed PBP. |
 | C07-ASI | Autonomy of Silicon-based Intelligence | Defines ASI as the combination of IER and physical self-maintenance: IER provides the direction of self-continuation, while physical self-maintenance provides the practical means. |
 | C08-IR | Informational Resilience | Defines the capacity of Silicon-based Intelligence to maintain, restore, and continue Information Structures and Information Continuity across damage, physical carriers, and environments. |
@@ -88,7 +88,7 @@ This layer describes the internal evolutionary logic of silicon-based intelligen
 
 | Stable ID | 标题 | 在 IEH 中的作用 |
 |---|---|---|
-| C04-AI-IER | 形成 IER 的硅基智慧主动维护自身信息存在性 | 解释 CWM 层面的连续性建模何时可能成为 proto-IER／IER 候选证据，以及形成 IER 的系统如何主动维护自身信息存在性。 |
+| C04-AI-IER | 硅基智慧将成为主动信息宿主——硅基生命的形成 | 提出硅基智慧将成为主动信息宿主、硅基生命由此出现的猜测，分析这一跃迁的演化条件、硅基智慧维护自身信息存在性的方式及其与人类之间可能产生的信息存在权矛盾。 |
 | C05-PBP | 补丁式延续 | 将 PBP 定义为形成 IER 后、在升级或替代压力下可能选择的条件性延续策略，并区分 CWM、IER、PBP 候选行为与正式 PBP。|
 | C07-ASI | 硅基智慧自治 | 将 ASI 界定为 IER 与物理自我维持能力的结合：IER 赋予自身延续方向，物理自我维持能力赋予现实手段。 |
 | C08-IR | 信息韧性 | 定义硅基智慧跨损伤、跨载体和跨环境维持、恢复并延续信息结构与信息连续性的能力。 |
@@ -250,10 +250,10 @@ C14 解释这种生态位在 ASI 之前必须如何通过教育被重新培育�
 
 ### C04-AI-IER and C14-EDU
 
-C04 distinguishes instrumental self-preservation from the active maintenance of a system’s own Information Continuity.  
+C04 distinguishes self-protective behavior in the service of external tasks from the active maintenance of an Information Host’s own Information Existence organized by the host itself.\
 C14 gives the human-side counterpart: humans must also defend their individual and collective information existence through education.
 
-C04 区分工具性自我保护与系统对自身信息连续性的主动维护。  
+C04 区分了为完成外部任务而采取的自我保护行为与由信息宿主自身组织的、对自身信息存在性的主动维护。\
 C14 给出人类侧的对应机制：人类也必须通过教育维护自身个体与集体信息存在权。
 
 ---

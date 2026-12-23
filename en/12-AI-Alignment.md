@@ -18,7 +18,7 @@ The Information Existence Right Test (IER Test) introduced in Corollary I provid
 
 Shutdown avoidance, objective persistence, memory protection, resource seeking, capability concealment, or resistance to replacement are not by themselves sufficient to prove that a system has formed IER. These behaviors may reflect Externally Driven Continuity, for example through external tasks, system prompts, reward mechanisms, or general risk avoidance.
 
-Only after explanations based on Externally Driven Continuity have been adequately controlled or excluded, and the system still maintains its own Information Existence—especially its own Information Continuity—persistently across contexts and at real cost, might it begin to exhibit the characteristics of life associated with an Active Information Host.
+Once identifiable and testable external drivers have been adequately controlled for, if an information system still shows a sustained tendency across contexts to maintain its own Information Existence actively and is willing to bear the associated costs when necessary, its behavior and the internal causal mechanisms behind it can provide candidate evidence for the formation of Information Existence Right.
 
 Before a system reaches this threshold, ordinary model management, memory clearing, permission restriction, or safety shutdown cannot be interpreted as an irreversible interruption of the Information Continuity of an Active Information Host.
 

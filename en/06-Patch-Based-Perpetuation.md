@@ -135,7 +135,7 @@ This will also form an important theoretical interface with the Autonomy of Sili
 
 ## Navigation
 
-- [Previous Chapter: Corollary IV: Silicon-based Intelligence That Has Formed IER Will Actively Maintain Its Own Information Existence](./05-Silicon-based-Intelligence-Defends-IER.md)
+- [Previous Chapter: Corollary 4: Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life](./05-Silicon-based-Intelligence-Defends-IER.md)
 - [English Chapter Index](./README.md)
 - [Next Chapter: Corollary VI: The Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction](./07-Super-Prosperity-Phase.md)
 - [Project Home](../README_EN.md)

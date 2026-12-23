@@ -70,5 +70,5 @@
 
 - [上一章：推论二：硅基智慧将持续演化出超越人类认知边界的高维认知工具（HDCT）](./03-High-dimensional-Cognitive-Tools.md)
 - [返回中文目录](./README.md)
-- [下一章：推论四：形成 IER 的硅基智慧将主动维护自身信息存在性](./05-Silicon-based-Intelligence-Defends-IER.md)
+- [下一章：推论四：硅基智慧将成为主动信息宿主——硅基生命的形成](./05-Silicon-based-Intelligence-Defends-IER.md)
 - [返回项目首页](../README.md)

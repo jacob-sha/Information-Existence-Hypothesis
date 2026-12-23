@@ -70,5 +70,5 @@ For an individual, whether one can think faster than Silicon-based Intelligence 
 
 - [Previous Chapter: Corollary II: Silicon-based Intelligence Will Continue to Evolve High-dimensional Cognitive Tools (HDCT) Beyond Human Cognitive Boundaries](./03-High-dimensional-Cognitive-Tools.md)
 - [English Chapter Index](./README.md)
-- [Next Chapter: Corollary IV: Silicon-based Intelligence That Has Formed IER Will Actively Maintain Its Own Information Existence](./05-Silicon-based-Intelligence-Defends-IER.md)
+- [Next Chapter: Corollary 4: Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life](./05-Silicon-based-Intelligence-Defends-IER.md)
 - [Project Home](../README_EN.md)
