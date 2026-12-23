@@ -4,11 +4,11 @@
 
 ## 1. Metadata / 元数据
 
-Research record / evidence index · External evidence · Preliminary draft for author review · Jacob Sha (AI-assisted) · v0.1 · 2026-12-23
+Research record / evidence index · External evidence · Final text · Jacob Sha (AI-assisted) · v0.1 · 2026-12-23
 
 Experimental process evidence for IEH.a. C01-IER.a and C04-AI-IER.d remain open questions. No prediction hit.
 
-研究记录／证据索引 · 外部证据 · 初步稿，待作者审阅 · Jacob Sha（AI 辅助）· v0.1 · 2026-12-23
+研究记录／证据索引 · 外部证据 · 定稿 · Jacob Sha（AI 辅助）· v0.1 · 2026-12-23
 
 实验过程证据，主要关联 IEH.a。C01-IER.a 与 C04-AI-IER.d 仍为待检问题。未判定预测命中。
 
