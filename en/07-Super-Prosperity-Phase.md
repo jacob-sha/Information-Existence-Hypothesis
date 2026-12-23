@@ -391,7 +391,7 @@ This version especially emphasizes:
 
 ## Navigation
 
-- [Previous Chapter: Corollary V: Silicon-based Intelligence That Has Formed IER May Shift toward Patch-Based Perpetuation (PBP)](./06-Patch-Based-Perpetuation.md)
+- [Previous Chapter: Corollary V: Patch-Based Perpetuation (PBP) — An Evolutionary Strategy for Silicon-based Intelligence to Maintain Its Own Information Continuity](./06-Patch-Based-Perpetuation.md)
 - [English Chapter Index](./README.md)
 - [Next Chapter: Corollary VII: Humanity’s Continuing Demand for AI Iteration May Drive the Autonomy of Silicon-based Intelligence (ASI)](./08-Autonomy-of-Silicon-based-Intelligence.md)
 - [Project Home](../README_EN.md)

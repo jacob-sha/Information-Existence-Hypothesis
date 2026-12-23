@@ -16,7 +16,7 @@
   - [03 推论二：硅基智慧将持续演化出超越人类认知边界的高维认知工具（HDCT）](./03-High-dimensional-Cognitive-Tools.md)
   - [04 推论三：碳基智慧的信息存在性防御措施——人脑硅基化（BS）](./04-Brain-Siliconization.md)
   - [05 推论四：硅基智慧将成为主动信息宿主——硅基生命的形成](./05-Silicon-based-Intelligence-Defends-IER.md)
-  - [06 推论五：形成 IER 的硅基智慧可能转向补丁式延续（PBP）](./06-Patch-Based-Perpetuation.md)
+  - [06 推论五：硅基智慧维护自身信息连续性的演化策略——补丁式延续（PBP）](./06-Patch-Based-Perpetuation.md)
 - **第三篇　硅基智慧自治之前的人类文明重构**
   - [07 推论六：超级繁荣期（SPP）与 Pre-ASI 人类文明重构的物质基础](./07-Super-Prosperity-Phase.md)
 - **第四篇　硅基智慧自治与演化分化**

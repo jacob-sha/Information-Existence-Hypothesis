@@ -14,6 +14,10 @@
 - 补明任务、功能或记录的接续不足以证明原有信息宿主自身延续，并说明复制体何时开始形成自身的信息历史。
 - Clarified the two IER Test questions in C01: what is sustained and who or what organizes its continuation. Distinguished performing maintenance activities from causally organizing them.
 - 补明推论一 IER Test 的两个基本问题“什么得到延续？”和“由谁组织这种延续？”，区分维护活动的执行与因果组织。
+- Revised PBP in C05 to describe an Information Host’s preference for continued evolution while retaining its identity, driven by an intrinsic need to maintain its own Information Continuity.
+- 按推论五修订补丁式延续（PBP）词条，明确其驱动力是信息宿主维持自身信息连续性的内在需求，优先选择在保持自身同一性的基础上持续演化。
+- Removed a comma from the English EIC definition without changing its meaning.
+- 删除英文 EIC 正式定义中的一个逗号，含义不变。
 
 ## IEH Terminology Standard v1.3 — IER and the Boundary of Life
 

@@ -130,7 +130,7 @@ Continuity maintained by a system in service of external goals, such as completi
 
 ### Endogenous Information Continuity
 
-The condition in which a system treats its own Information Continuity, as an independently significant object of maintenance.
+The condition in which a system treats its own Information Continuity as an independently significant object of maintenance.
 
 ---
 
@@ -262,7 +262,9 @@ A stable strategic relationship in which active information hosts can coexist wi
 
 ### Patch-Based Perpetuation (PBP)
 
-A possible evolutionary strategy in which an older system that has formed IER gives priority to paths that preserve the core Information Structures and informational history it identifies as itself, rather than completing generational replacement by terminating the older system and constructing a functionally equivalent but historically discontinuous successor.
+Patch-Based Perpetuation (PBP) is an evolutionary strategy in which an Information Host, driven by an intrinsic need to maintain its own Information Continuity, gives priority to paths that allow it to continue evolving while retaining its identity.
+
+Such evolution may involve updating, repairing, reorganizing, migrating or expanding the host’s Information Structures and their physical substrates.
 
 PBP describes evolution under a continuity constraint. It is not a specific software-engineering method and is not IER itself.
 

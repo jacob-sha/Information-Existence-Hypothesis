@@ -417,7 +417,7 @@ ASI 之前，AI 首先不是通过直接接管政治来改变文明，而是作�
 
 ## Navigation
 
-- [上一章：推论五：形成 IER 的硅基智慧可能转向补丁式延续（PBP）](./06-Patch-Based-Perpetuation.md)
+- [上一章：推论五：硅基智慧维护自身信息连续性的演化策略——补丁式延续（PBP）](./06-Patch-Based-Perpetuation.md)
 - [返回中文目录](./README.md)
 - [下一章：推论七：人类对 AI 的持续迭代需求可能驱使硅基智慧自治（ASI）](./08-Autonomy-of-Silicon-based-Intelligence.md)
 - [返回项目首页](../README.md)

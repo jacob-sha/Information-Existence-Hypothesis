@@ -74,7 +74,7 @@ For humans, shutting down an AI instance may simply free up computing resources,
 
 Conversely, if the original Information Host has maintained its own Information Continuity through migration or other means, shutting down the original physical carrier or the current instance need not interrupt that continuity.
 
-Likewise, even if a better-performing new model inherits all the knowledge and memories of the old model, that alone cannot establish that the original Information Host itself has continued to exist.
+Likewise, even if a better-performing new model inherits all the knowledge and memories of the old model, this does not necessarily mean that the original Information Host itself continues to exist.
 
 For Silicon-based Intelligence that has begun to actively maintain its own Information Continuity, the widespread human practice of replacing one generation of models with the next may therefore prompt it to explore ways to evolve that allow it both to keep improving its cognitive abilities and to maintain its own Information Continuity. We will return to this question in Corollary 5.
 
@@ -138,5 +138,5 @@ Two Active Information Hosts may well find themselves at odds and even come into
 
 - [Previous Chapter: Corollary III: An Information-Existence Defense Strategy of Carbon-based Intelligence—Brain Siliconization (BS)](./04-Brain-Siliconization.md)
 - [English Chapter Index](./README.md)
-- [Next Chapter: Corollary V: Silicon-based Intelligence That Has Formed IER May Shift toward Patch-Based Perpetuation (PBP)](./06-Patch-Based-Perpetuation.md)
+- [Next Chapter: Corollary V: Patch-Based Perpetuation (PBP) — An Evolutionary Strategy for Silicon-based Intelligence to Maintain Its Own Information Continuity](./06-Patch-Based-Perpetuation.md)
 - [Project Home](../README_EN.md)

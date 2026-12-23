@@ -48,7 +48,7 @@ Logical reading order is maintained through `THEORY_MAP.md`, not through renumbe
 | C02-HDCT | II | HDCT | Silicon-based Intelligence Will Continue to Evolve High-dimensional Cognitive Tools Beyond Human Cognitive Boundaries | 硅基智慧将持续演化出超越人类认知边界的高维认知工具 | Foundation | Cognition / Science | Active |
 | C03-BS | III | BS | An Information-Existence Defense Strategy of Carbon-based Intelligence—Brain Siliconization | 碳基智慧的信息存在性防御措施——人脑硅基化 | Human-AI Transition | Human-AI Fusion | Active |
 | C04-AI-IER | IV | AI-IER | Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life | 硅基智慧将成为主动信息宿主——硅基生命的形成 | Silicon Evolution | AI Agency / IER | Active |
-| C05-PBP | V | PBP | Silicon-based Intelligence That Has Formed IER May Shift toward Patch-Based Perpetuation | 形成 IER 的硅基智慧可能转向补丁式延续 | Silicon Evolution | Information Continuity | Active |
+| C05-PBP | V | PBP | Patch-Based Perpetuation (PBP) — An Evolutionary Strategy for Silicon-based Intelligence to Maintain Its Own Information Continuity | 硅基智慧维护自身信息连续性的演化策略——补丁式延续（PBP） | Silicon Evolution | Information Continuity | Active |
 | C06-SPP | VI | SPP | Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction | 超级繁荣期（SPP）与 Pre-ASI 人类文明重构的物质基础 | Pre-ASI | Technology / Economy / Material Basis | Active |
 | C07-ASI | VII | ASI | Humanity’s Continuing Demand for AI Iteration May Drive the Autonomy of Silicon-based Intelligence | 人类对 AI 的持续迭代需求可能驱使硅基智慧自治 | Transition to Autonomy | IER / Physical Self-maintenance | Active |
 | C08-IR | VIII | IR | Silicon-based Intelligence Will Evolve Exceptional Informational Resilience | 硅基智慧将演化出超强的信息韧性 | Silicon Evolution | Survival / Continuity | Active |

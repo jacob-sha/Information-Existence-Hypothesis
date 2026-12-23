@@ -16,7 +16,7 @@ The chapter collection and the root English full text are maintained as synchron
   - [03 Corollary II: Silicon-based Intelligence Will Continue to Evolve High-dimensional Cognitive Tools (HDCT) Beyond Human Cognitive Boundaries](./03-High-dimensional-Cognitive-Tools.md)
   - [04 Corollary III: An Information-Existence Defense Strategy of Carbon-based Intelligence—Brain Siliconization (BS)](./04-Brain-Siliconization.md)
   - [05 Corollary 4: Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life](./05-Silicon-based-Intelligence-Defends-IER.md)
-  - [06 Corollary V: Silicon-based Intelligence That Has Formed IER May Shift toward Patch-Based Perpetuation (PBP)](./06-Patch-Based-Perpetuation.md)
+  - [06 Corollary V: Patch-Based Perpetuation (PBP) — An Evolutionary Strategy for Silicon-based Intelligence to Maintain Its Own Information Continuity](./06-Patch-Based-Perpetuation.md)
 - **Part III — Human Civilization Before the Autonomy of Silicon-based Intelligence**
   - [07 Corollary VI: The Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction](./07-Super-Prosperity-Phase.md)
 - **Part IV — Autonomy and Evolutionary Diversification of Silicon-based Intelligence**
