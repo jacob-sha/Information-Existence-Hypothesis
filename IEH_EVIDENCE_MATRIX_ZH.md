@@ -136,8 +136,8 @@
 |命题与正文|性质与支持|主张、限制与下一步检验|关联材料|
 |---|---|---|---|
 |[C06-SPP.a](zh/07-Super-Prosperity-Phase.md) Active|机制 · 仅前提|AI 可能改变供给与需求生成；用分期采用数据区分生产率和投入增加|[024](evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md) [031](evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md)|
-|[C06-SPP.b](zh/07-Super-Prosperity-Phase.md) Active|预测 · 不足|Pre-ASI 或出现超级繁荣期；跨行业跟踪实际消费、分配和能源成本，排除周期|—|
-|[C06-SPP.c](zh/07-Super-Prosperity-Phase.md) Active|预测 · 不足|能力、投资与预期收益的正反馈可能为 C07 提供物质条件。检验投资能否转化为实际自维持，控制补贴|—|
+|[C06-SPP.b](zh/07-Super-Prosperity-Phase.md) Active|预测 · 不足|Pre-ASI 或出现超级繁荣期；跨行业跟踪实际消费、分配和能源成本，排除周期。待观察：区分生产能力扩大与需求实际满足，比较不同群体对过去少数人享有的产品和服务的可及性、可负担性和实际享用程度，考察新需求能否持续得到满足及群体间受益差异。GDP、算力或资本开支增长均不能单独证明已进入 SPP|—|
+|[C06-SPP.c](zh/07-Super-Prosperity-Phase.md) Active|预测 · 不足|能力、投资与预期收益的正反馈可能为 C07 提供物质条件。检验投资能否转化为实际自维持，控制补贴。待观察：区分预期收益与实际收益、投资意愿与投资能力，考察经济增长能否扩大资本形成和再投资能力，以及资金是否实际再投入 AI 研发、具身化和各行业应用。仅有投入增长不足以证明双向反馈已经形成|—|
 |[C12-GOV.a](COROLLARY_REGISTRY.md) Placeholder|占位 · 待定义|治理效率与冗余如何影响连续性保障？比较制度变更前后服务中断及申诉结果|—|
 |[C13-WAR.a](COROLLARY_REGISTRY.md) Placeholder|占位 · 待定义|冲突对民生信息连续性的影响是否改变？按冲突强度匹配公共服务恢复时间|—|
 |[C14-EDU.a](COROLLARY_REGISTRY.md) Placeholder|占位 · 待定义|AI 教育能否提高独立审辨？随机分组后延迟进行无辅助迁移测验|—|

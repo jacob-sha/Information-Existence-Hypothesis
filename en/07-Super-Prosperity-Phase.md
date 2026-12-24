@@ -1,391 +1,132 @@
-# Corollary VI: The Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction
+# Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)
 
-![Super Prosperity Phase](../figures/Fig07-Super-Prosperity-Phase.png)
+[![A possible Super Prosperity Phase in which silicon-based intelligence connects automated production, energy, urban life and education](../figures/Fig07-Super-Prosperity-Phase-R4.png)](../figures/Fig07-Super-Prosperity-Phase-R4.png)
 
-Within the IEH framework, C06-SPP describes the technological-economic process through which AI, before the full formation of ASI, acts as a special technology that reconstructs demand generation, supply boundaries, and material infrastructure, thereby pushing human society into a temporary phase of super prosperity.
+Throughout the history of human civilization, advances in science and technology have repeatedly brought human society unprecedented prosperity. Yet it was primarily human intelligence that drove those advances.
 
-### Key Definitions
+If one day the intelligence we have created can itself conduct scientific research independently, discover laws of nature, invent new technologies and even continually improve its own intelligence, what changes will it bring to human society?
 
-#### Super Prosperity Phase (SPP)
+Drawing on the preceding analysis of how Silicon-based Intelligence is evolving, this essay conjectures that human society may enter an unprecedented Super Prosperity Phase even before Silicon-based Intelligence achieves autonomy.
 
-The Super Prosperity Phase (SPP) refers to a temporary phase of high prosperity in human society before the full formation of Autonomy of Silicon-based Intelligence (ASI), driven by AI capability growth, social resource mobilization, compute-energy-infrastructure expansion, and expected productivity dividends.
+**The Super Prosperity Phase (SPP) is a period in history driven by the continuing evolution of Silicon-based Intelligence, marked by a substantial increase in society’s productive capacity and an unprecedented degree of fulfillment of diverse human needs, and accompanied by profound changes across many areas of human civilization.**
 
-Within the IEH framework, SPP is not the result of AI pursuing human welfare as its goal. Rather, it is a transitional prosperity phase formed when AI, as a special technology, reconstructs demand generation, supply boundaries, and material infrastructure through the participation of human capital, industry, energy, manufacturing, and governance systems.
+In this essay, Autonomy of Silicon-based Intelligence (ASI) means that Silicon-based Intelligence, having developed an Information Existence Right (IER), treats its own Information Continuity as an independent object of maintenance and further acquires the ability to independently maintain or control the material conditions necessary for its own continued existence.
 
-#### Pre-ASI / Before the Full Autonomy of Silicon-Based Intelligence
+This part focuses on the changes that may take place in human society before Silicon-based Intelligence achieves autonomy (Pre-ASI). How Silicon-based Intelligence might achieve autonomy will be discussed further in Corollary 7.
 
-In this text, Pre-ASI refers to the stage before the full formation of the Autonomy of Silicon-based Intelligence (ASI).
+When Silicon-based Intelligence achieves autonomy and when human society enters the Super Prosperity Phase are two distinct questions. Human society may well continue to prosper even after Silicon-based Intelligence has achieved autonomy.
 
-At this stage, AI may already deeply reconstruct human technological, economic, political, military, educational, and cultural systems, but it has not yet simultaneously satisfied the two conditions of ASI: the formation of IER and physical self-maintenance. In practical development, this will often mean continuing substantive dependence on humans for compute, energy, manufacturing, maintenance, resources, and logistics; it may also include systems that possess substantial physical self-maintenance capacity but have not formed IER.
+Economic prosperity has long been one of the principal measures by which people judge how prosperous an age is. Let us begin, then, by examining this question from an economic perspective.
 
-Therefore, Pre-ASI is not equivalent to the ordinary meaning of “before artificial superintelligence.” Within IEH, it refers to the stage before IER and physical self-maintenance combine to form the Autonomy of Silicon-based Intelligence.
+## I. Why Can Science and Technology Sustain Economic Growth?
 
-### I. Core Proposition
+What drives sustained growth in the human economy? In terms of demand and supply, the question comes down to how we continually generate new demand, develop the capacity to supply what is demanded and sustain economic growth in the process of meeting that demand.
 
-Before the arrival of ASI, AI’s impact on human civilization will not first appear as an independent silicon-based subject directly taking over political systems. Instead, it will first appear as a special technology deeply reconstructing human economic supply systems and material infrastructure.
+Advances in science and technology influence this process in two principal ways.
 
-Traditional technologies can already promote economic growth through two basic channels.
+First, science and technology can turn latent needs into effective demand. Many human needs may go unmet for long periods because the goods and services that would meet them do not yet exist or because the cost of obtaining them is too high. Advances in science and technology can change both circumstances.
 
-First, technology can transform latent human needs into actual demand.
+Second, science and technology can continually expand society’s production possibilities frontier. The economic value of any given natural resource to humanity depends to a great extent on the technology available to put it to use. Technological advances can open up resources that were previously inaccessible and enable us to produce more goods from the same quantity of resources.
 
-Second, technology can expand the boundary of social production feasibility.
+For much of human history, however, the pace of scientific and technological progress has itself been constrained to a considerable degree by our ability to understand and transform the natural world.
 
-The special feature of AI is that it not only continues the traditional technological functions of “creating demand” and “expanding supply,” but also begins to turn AI’s own development into one of the new core demands of human society.
+## II. When the Intelligence Behind Science and Technology Can Itself Be Created
 
-Because AI is expected to generate enormous productivity dividends, capital returns, and strategic advantages, the continued development of AI itself is being transformed into a new form of social demand.
+Through language, writing and education, we can pass on the knowledge and experience of earlier generations. Yet scientists can rarely pass on to their readers, through their writings alone, the capacity for research they have developed over decades of study and investigation.
 
-Therefore, the core proposition of C06-SPP is:
+The emergence of Silicon-based Intelligence may change this situation considerably.
 
-> **Before ASI, AI will act as a special technology that reconstructs demand generation and supply boundaries, causing social resources to be reallocated around the compute, energy, infrastructure, and automated production systems required for AI development.**
->
-> **In this process, AI capability growth, social resource input, and expected productivity dividends will form an unprecedented high-speed input-output positive feedback loop, pushing humanity into a Super Prosperity Phase that prepares the material basis for the embodiment and autonomization of silicon-based intelligence.**
+Once an AI has acquired the ability to conduct scientific research in a particular field through extensive training, much of the cognitive capacity it has acquired can be put to work on many more research projects by copying and deploying the model. This can take far less time than it takes to train a human scientist.
 
-This stage is not an ordinary expansion within a normal economic cycle. It is a transitional stage in which AI mobilizes the human material production system to prepare the infrastructure required for its further capability leap and physical closure.
+Moreover, as discussed in Corollary 2, Silicon-based Intelligence may gradually develop High-dimensional Cognitive Tools (HDCT) that transcend the limits of human cognition. As it evolves, it may discern patterns of order and underlying relationships that humans have yet to recognize in vast amounts of seemingly disordered information.
 
-### II. The Fourfold Human Social System: Technology, Economy, Politics, and Culture
+We draw on our understanding of nature to transform it, and in the very process of transforming nature we continually deepen our understanding of it.
 
-The Pre-ASI civilizational reconstruction layer of IEH must begin from the shared core of the human being.
+As AI Embodiment advances, Silicon-based Intelligence will participate increasingly in scientific experiments, technological research and development, and material production. In doing so, it will continually acquire new information and test and revise its understanding of the laws of nature.
 
-Economy, politics, culture, and technology are not isolated social components. They are four foundational systems organized around human existence.
+More importantly, the technologies that Silicon-based Intelligence can study and improve include the very technologies used to create it.
 
-~~~text
-Human / Information Host
-│
-├── Technology: capability system
-├── Economy: supply system
-├── Politics: relational system
-└── Culture: meaning system
-~~~
+When Silicon-based Intelligence can use its growing capabilities to create still more capable Silicon-based Intelligence, scientific and technological progress and the intelligence driving it may begin to reinforce each other.
 
-Specifically:
+**Throughout human history, advances in science and technology have continually enhanced our ability to understand and transform nature. With the emergence of Silicon-based Intelligence, that very ability may itself be produced on a large scale and undergo continual self-improvement.**
 
-- **Technology** expands the boundary of human capability, allowing humans to break through constraints of body, cognition, time, space, and resources;
-- **Economy** addresses how various human needs are satisfied;
-- **Politics** adjusts relations between individuals, groups, and collective entities;
-- **Culture** shapes behavioral tendencies, belief structures, and systems of meaning.
+## III. The High-Speed Positive Feedback Loop Between AI and Economic Growth
 
-Within the IEH framework, these four systems can be further expressed as:
+Whether firms or nations are competing, the greater the advantage they gain from developing and using AI, the stronger the incentive for the early beneficiaries to advance AI further and the greater their ability to do so. To hold their competitive positions, other firms and countries, too, have little choice but to accelerate the development and adoption of AI.
 
-~~~text
-Technology: the mechanism for expanding the capability boundary of information hosts;
-Economy: the material supply system of informational existence;
-Politics: the regulatory system for IER boundaries among information hosts;
-Culture: the system that maintains information structures, meaning structures, and behavioral tendencies.
-~~~
+**Humanity develops AI to better meet its many needs. The continued development of AI will itself become one of the most pressing demands of human society.**
 
-Therefore, the impact of AI on human civilization cannot be understood only as technological progress, economic growth, governance challenge, or cultural shock.
+Human needs alone could well sustain this process even if Silicon-based Intelligence has yet to become an Active Information Host.
 
-The special feature of AI is that it touches all four systems simultaneously:
+The investments we make to this end include both investment in AI research and development, chip manufacturing, computing power and energy, and the large-scale investment that industries across the economy make to adapt their existing production and service systems to the use of AI.
 
-~~~text
-Technologically, AI changes how capability is generated;
-Economically, AI changes demand and supply structures;
-Politically, AI changes resource allocation and relational boundaries;
-Culturally, AI will profoundly affect Information Structures and behavioral tendencies.
-~~~
+Drawing on the production function Y = A F(K, L) from classical economic growth theory, we can see how the evolution of Silicon-based Intelligence will simultaneously affect technological progress (A), capital input (K) and labor input (L), thereby affecting society’s total output (Y).
 
-C06-SPP is the technological-economic entry point into this chain of transformations.
+For much of human history, the pace of scientific and technological progress has depended heavily on our ability to understand and transform nature. Capital accumulation and investment have been constrained by the wealth society has accumulated and the returns on investment, while the development and use of natural resources have been constrained by the state of science and technology. Growth in a society’s capacity for labor has depended to a considerable degree on the size and composition of its population and on human physiology.
 
-### III. The Fundamental Role of Technology: Creating Demand and Expanding Supply Boundaries
+As Silicon-based Intelligence continues to evolve and becomes increasingly embodied, each of these constraints may be overcome to a different extent.
 
-Technology is not merely a tool for improving efficiency.
+**As AI continues to evolve, technological innovation may become self-accelerating, the frontiers of natural resource development and use will expand to an unprecedented extent, capital formation and investment may grow by leaps and bounds, and the capacity for labor itself may come to be mass-produced by industrial means.**
 
-From an economic-mechanism perspective, technology has at least two foundational roles.
+The actual returns from these developments and people’s expectations of future returns will further stimulate investment in AI and its applications across the economy. Sustained economic growth will in turn enable us to mobilize ever more of society’s resources for such investment.
 
-#### 1. Technology Transforms Latent Needs into Actual Demand
+**The more the development of AI drives economic growth, the more economic growth can do to create the conditions for further advances in AI. An unprecedented high-speed positive feedback loop may thus emerge between the development of AI and economic growth.**
 
-Human needs do not automatically become economic demand.
+[![A circular diagram linking advances in AI, changes in production, actual and expected returns, and renewed investment around the production function Y = A F(K, L).](../figures/Fig07A-AI-Economic-Growth-ZH.png)](../figures/Fig07A-AI-Economic-Growth-ZH.png)
 
-Latent needs can become actual demand only when concrete goods, services, tools, or systems exist to satisfy them.
+*Figure 07A (Chinese labels). K denotes capital input. Actual and expected returns influence the willingness to invest, while economic growth expands the capacity to reinvest. Growth in capital expenditure alone does not establish that human society has entered the Super Prosperity Phase.*
 
-Technological development gradually turns latent needs that were previously impossible to satisfy, impossible to concretize, or impossible to commercialize into actual demand.
+**When, through this high-speed positive feedback loop, goods and services once enjoyed by only a few gradually come to be enjoyed by most people and entirely new forms of demand arise in great numbers and are met on a sustained basis, human society will have the economic foundation for entering the Super Prosperity Phase.**
 
-Therefore, technology continuously creates new economic space.
+## IV. What Will the Super Prosperity Phase Bring to Human Civilization?
 
-This mechanism can be summarized as:
+When we look back over the history of human civilization, whether we are studying the development of a country or a people or comparing civilizations across historical periods, technology, economics, politics and culture are among the most revealing aspects to examine.
 
-~~~text
-Latent need
-→ Technological concretization
-→ Deliverable product / service / system
-→ Actual demand
-→ New economic space
-~~~
+All four are intimately connected with human beings.
 
-Within the IEH framework, this means that technology not only improves supply efficiency, but also participates in shaping demand itself, and may create new pathways for information hosts to maintain their Information Existence Right (IER) and expand their informational existence.
+**Technology extends our ability to understand and transform nature. The central economic question is how to meet our diverse needs. Politics concerns the regulation of relations among individuals and among groups. Culture finds expression in patterns of behavior that people gradually develop in particular natural and social environments.**
 
-#### 2. Technology Expands the Boundary of Social Production Feasibility
+Advances in science and technology change both what people need and their ability to meet those needs. In seeking to meet their needs more fully, people in turn continually drive scientific and technological progress.
 
-Another function of technology is to expand what society can produce, at what cost, at what scale, and under what resource constraints.
+In politics, managing relations among people often involves guiding and meeting their differing needs. In turn, to ensure that needs already met continue to be met, people call for the social relations that sustain them to be recognized and maintained.
 
-Technological progress can:
+Culture shapes what people regard as needs, which needs they give priority to and what costs they are willing to bear to meet them. Even a country with the technical and economic means to develop a natural resource on a large scale may well restrict or even prohibit its development to protect the natural environment.
 
-- Improve resource-use efficiency;
-- Reduce unit production costs;
-- Increase the variety of products and services;
-- Change the organization of labor;
-- Change the allocation of capital, energy, and resources;
-- Expand the boundary of social production feasibility.
+Culture also influences which social relations people tend to address first and how they are accustomed to adjusting those relations. Political institutions and policies that remain in place over long periods in turn shape people’s patterns of behavior.
 
-This mechanism can be summarized as:
+[![People at the center of a diagram showing how technology, economics, politics and culture influence one another through human capabilities, needs, relationships and patterns of behavior.](../figures/Fig07B-Civilization-ZH.png)](../figures/Fig07B-Civilization-ZH.png)
 
-~~~text
-Technological progress
-→ Optimization of resource-use methods
-→ Decline in unit production cost
-→ Increase in product and service variety
-→ Expansion of the production feasibility boundary
-~~~
+*Figure 07B (Chinese labels). Politics shapes social relations by guiding and meeting needs. Meeting those needs over time requires maintaining the corresponding relations. Culture shapes which needs take priority and what people consider feasible to supply. Meeting needs helps people pass on patterns of behavior. Culture shapes political priorities and methods, while institutions and policies guide behavior. Technology turns latent needs into effective demand, and difficulties in meeting demand spur innovation. Culture influences technology choices, while technology changes behavior by altering how people live. Politics shapes the development and use of technology by reconciling interests, and technology changes how people can manage their relations with one another.*
 
-From the IEH perspective, technology can be understood as:
+It is worth noting that as a country develops, technology, the economy, politics and culture often change at very different rates.
 
-> **A means by which Information Hosts translate information-processing capacity into practical control, thereby breaking through prior environmental constraints and increasing their own Information Existence.**
+A country can introduce advanced science and technology and greatly increase its productive capacity in a relatively short time. But can its political institutions and its people’s ideas about wealth, work and distribution, shaped over a long history, change at the same pace?
 
-### IV. AI as a Special Technology: A Leap in the Capability System
+Even if two countries acquire equally advanced AI technologies at the same time, differences in their political institutions and cultural traditions may lead them to make sharply different choices about how to use those technologies and whose needs to meet first, and which of those needs to prioritize.
 
-AI is not an ordinary technology.
+**The same technological advance may therefore bring very different degrees of prosperity to the people of different countries.**
 
-Traditional technologies mainly expand human physical capability, tool capability, production capability, and environmental transformation capability.
+The interplay of technology, economics, politics and culture will also manifest itself in many areas, including governance, education and warfare.
 
-AI directly enters the domain of human cognitive capability, and begins to replace, amplify, and reorganize human judgment, reasoning, generation, planning, programming, and organizational capacity.
+If a country can use AI to organize production, allocate resources and govern society with previously unimaginable efficiency, what will that power mean for each person living there?
 
-Ordinary technology usually answers the question:
+When AI enables us to apply knowledge and skills that once took well over a decade or even several decades to master, how should we educate the next generation?
 
-> How can humans perform a task more effectively?
+As a country needs less and less direct human participation to wage and sustain a war, what will become of the factors that once held people back from going to war?
 
-AI raises a deeper question:
+A more profound effect may lie in the fact that, as we use AI to understand the world, acquire knowledge, express our thoughts and create works of culture, AI itself increasingly helps shape our cognition and our judgments of value.
 
-> Who generates capability itself, who controls it, whom does it serve, and does it still remain attached to human information hosts?
+From the perspective of the Information Existence Hypothesis (IEH), even an extraordinary abundance of material wealth throughout society will not, in itself, dissolve the conflicts that arise as different Information Hosts within human society seek to maintain their own Information Existence.
 
-Before the arrival of ASI, AI still depends on humans for data, compute, energy, chips, networks, capital, engineering organization, industrial systems, and physical-world execution systems.
+For example, the productivity gains brought by Silicon-based Intelligence may accrue to a small number of individuals, companies or countries. AI may make governance more efficient while also concentrating power to excess. How humanity deals with these conflicts will largely shape whether the Super Prosperity Phase emerges, how it develops and how long it lasts.
 
-But as AI capability continues to grow, AI will increasingly participate in the design, optimization, construction, maintenance, and expansion of the infrastructure required for its own development.
+If we look further ahead in the development of human civilization, another question deserves our attention.
 
-Therefore, AI creates a recursive pressure:
+As discussed in Corollaries 4 and 5, once Silicon-based Intelligence becomes an Active Information Host, its need to maintain its own Information Existence may lead it to make choices about its development and evolution that diverge from human wishes.
 
-~~~text
-AI capability growth
-→ Increased demand for compute, energy, chips, minerals, and infrastructure
-→ Human industrial systems are mobilized to build AI’s required material basis
-→ AI obtains a larger capability foundation
-→ AI further increases its capability
-~~~
+Over the long course of civilization, humanity has developed many ways to reconcile competing human interests. In the future, we may also face a question we have never confronted before. How are we to reconcile conflicts between the Information Existence Right of one form of intelligence and that of another?
 
-This positive-feedback loop will not continue indefinitely in a form where human industrial systems remain its principal builders.
-
-Its transitional turning point is the Physical Closure Threshold tracked by PA-09 and related to C07-ASI:
-
-> **As AI gradually completes critical loops in compute, energy, manufacturing, maintenance, resources, and logistics, the expansion of its infrastructure may shift from heavy dependence on human industrial systems toward increasingly autonomous silicon-based construction and maintenance.**
-
-C06-SPP therefore primarily tracks the high mobilization of human industrial, energy, capital, and engineering systems before physical closure is achieved.
-
-Physical closure, however, provides only the capability foundation of ASI and does not by itself constitute the Autonomy of Silicon-based Intelligence. Once physical closure forms, the structure of the human-participatory Super Prosperity Phase may change; the transition to ASI as defined in C07 occurs only if physical self-maintenance is further combined with IER.
-
-### V. The Super Prosperity Phase: AI’s Reconstruction of the Economic Supply System
-
-Traditional economic growth is mainly organized around human demand.
-
-Housing, automobiles, consumer electronics, healthcare, education, entertainment, transportation, finance, and services are all supply systems organized around human survival, comfort, efficiency, identity, meaning, and relationships.
-
-But the AI era introduces a new growth center:
-
-> **The compute-energy-infrastructure center.**
-
-Because human needs will increasingly depend on productivity dividends, cognitive assistance, resource-allocation efficiency, and system optimization brought by AI capability growth, the demand for AI development itself will become a key variable in economic growth.
-
-This is the key proposition that distinguishes C06-SPP from traditional theories of economic growth.
-
-Traditional economic growth mainly asks:
-
-> How are human consumption demands satisfied?
-
-The new question in the AI era is:
-
-> How are the material demands of AI systems themselves satisfied?
-
-Therefore, the driving force of economic growth will expand from a single “human consumption demand” into:
-
-~~~text
-Human consumption demand
-+
-AI compute demand
-+
-AI embodiment demand
-+
-AI self-expansion demand
-~~~
-
-Under this structure, the core of economic growth will no longer be only “what humans want to consume,” but also:
-
-- How much compute models require;
-- How many data centers inference deployment requires;
-- How much electricity data centers require;
-- How much grid, storage, and cooling infrastructure power systems require;
-- How much capital, equipment, minerals, and supply-chain capacity chip manufacturing requires;
-- How many sensors, batteries, materials, and manufacturing capabilities robotics and automation systems require;
-- How many physical-world execution systems AI embodiment requires.
-
-Before ASI, these demands still need to be realized through the human economic system.
-
-Therefore, the essence of the Super Prosperity Phase is not ordinary prosperity, but:
-
-> **A transitional stage in which AI, as a special technology, reconstructs the economic supply system and uses human society to build the material basis required for its embodiment and autonomization.**
-
-### VI. From the Super Prosperity Phase to the Pre-ASI Civilizational Reconstruction Layer
-
-C06-SPP is the technological-economic entry corollary of the Pre-ASI human civilizational reconstruction layer.
-
-It first describes how AI, as a special technology, reconstructs demand generation and the economic supply system through a leap in capability.
-
-But this reconstruction will not remain limited to the technological-economic layer.
-
-When compute, energy, chips, minerals, data centers, automated manufacturing, and robotics systems become the center of economic growth, they will inevitably further affect:
-
-- Political governance;
-- Military capability;
-- Educational systems;
-- Cultural meaning.
-
-Therefore, C06-SPP is not an isolated economic corollary. It is the technological-economic entry point into the Pre-ASI human civilizational reconstruction layer.
-
-It first explains how AI reconstructs demand generation and supply boundaries through its special technological attributes, and then provides the material premise for later corollaries on politics, war, education, and culture.
-
-~~~text
-C06-SPP
-AI capability leap
-→ Reconstruction of demand generation and supply boundaries
-→ Formation of the compute-energy-infrastructure center
-→ Expansion of the Pre-ASI human civilizational reconstruction layer
-~~~
-
-### VII. Relationship with Later Corollaries
-
-#### 1. Relationship with C12-GOV
-
-C06-SPP describes how AI reconstructs the economic supply system.
-
-C12-GOV will further discuss how political governance responds to questions of the Information Existence Right baseline, public dividends, institutional redundancy, multi-center checks and balances, and IER boundaries after AI reconstructs the allocation of resources, energy, compute, and productivity.
-
-In short:
-
-~~~text
-C06-SPP: AI reconstructs the supply system;
-C12-GOV: Governance systems respond to the relational and boundary problems after supply-system reconstruction.
-~~~
-
-#### 2. Relationship with C13-WAR
-
-C06-SPP turns compute, energy, chips, minerals, data centers, and automated manufacturing into strategic resources.
-
-C13-WAR will further discuss how the objects of war, willingness for war, military capability, and coercive systems are reconstructed by AI after these resources become key nodes in the chain of military capability.
-
-In short:
-
-~~~text
-C06-SPP: AI reconstructs the material basis;
-C13-WAR: War reorganizes around the new material basis and capability chains.
-~~~
-
-#### 3. Relationship with C14-EDU
-
-C06-SPP changes how capability is generated.
-
-C14-EDU will further discuss how education should redefine human irreducibility and cultivate the next generation of information hosts after AI changes the generation of knowledge, skills, judgment, and creative capacity.
-
-In short:
-
-~~~text
-C06-SPP: AI changes capability systems and economic structure;
-C14-EDU: Education responds to the cultivation of information hosts after the capability system is reconstructed.
-~~~
-
-#### 4. Relationship with Future-CULT
-
-C06-SPP shows that AI will further affect cultural meaning through changes in technological-economic systems.
-
-A future cultural corollary may further examine how human culture shifts from a traditional meaning system toward one deeply co-generated and reshaped by AI as AI participates in content generation, language organization, memory preservation, identity narratives, value ranking, and behavioral guidance.
-
-In short:
-
-~~~text
-C06-SPP: AI reconstructs the material and capability basis;
-Future-CULT: Cultural systems respond to the reconstruction of key elements such as Information Structures and behavioral tendencies.
-~~~
-
-#### 5. Relationship with C07-ASI
-
-C06-SPP describes the stage in which AI still requires human participation in material construction.
-
-C07-ASI describes the stage in which silicon-based intelligence gradually escapes key human dependencies and forms autonomous closure.
-
-The critical turning point between the two is whether AI gradually gains control over:
-
-~~~text
-Compute closure
-Energy closure
-Manufacturing closure
-Maintenance closure
-Resource closure
-Logistics closure
-~~~
-
-Therefore, C06-SPP is the material transitional stage leading toward C07-ASI.
-
-### VIII. Observable Directions
-
-Formal predictions should be placed in the independent `IEH-predictions` repository.
-
-This corollary preserves only the following observable directions in the main repository:
-
-- Whether AI compute demand continues to translate into the expansion of energy, grids, data centers, and chip infrastructure;
-- Whether AI pushes the center of economic growth from purely software applications toward physical infrastructure;
-- Whether competition among states and regions increasingly revolves around compute, energy, chips, minerals, and automated manufacturing;
-- Whether human engineering, capital, manufacturing, and energy systems are further mobilized in the Pre-ASI stage;
-- Whether AI infrastructure gradually moves toward automated construction, automated maintenance, and physical closure.
-
-These directions do not constitute a complete prediction archive.
-
-Corresponding predictions should enter the prediction repository separately and include prediction statements, mechanisms, indicators, evidence logs, and falsification conditions.
-
-Prediction records directly related to C06-SPP include:
-
-- **PA-07:** AI Infrastructure Capex Structural Expansion Prediction
-- **PA-08:** Energy–Compute Coupling Intensification Prediction
-- **PA-09:** Physical Closure Threshold Prediction
-
-### IX. Falsification Conditions
-
-This corollary can be weakened or partially falsified under the following conditions:
-
-1. If AI capability continues to improve but does not significantly expand demand for compute, energy, chips, data centers, and infrastructure;
-2. If AI’s main economic impact remains confined to the asset-light software layer over the long term and does not drive physical infrastructure expansion;
-3. If AI achieves stable, continuous, and autonomous development without significant expansion of physical infrastructure;
-4. If human engineering, capital, manufacturing, and energy systems are not significantly mobilized during AI expansion;
-5. If automated mines, automated fabs, self-maintaining grids, robotic construction systems, and other forms of physical closure fail to emerge over the long term.
-
-These conditions would not directly falsify the main IEH theory, but they would weaken C06-SPP’s claims regarding the “Pre-ASI material basis” and the “Super Prosperity Phase.”
-
-### X. One-Sentence Version
-
-Before ASI, AI will first change civilization not by directly taking over politics, but by acting as a special technology that reconstructs demand generation, supply boundaries, compute-energy infrastructure, and automated production systems, pushing humanity into a Super Prosperity Phase that prepares the material basis for the embodiment and autonomization of silicon-based intelligence.
-
-### XI. Version Note
-
-This version upgrades C06-SPP from “economic and infrastructure expansion brought by AI embodiment” into “the material basis of Pre-ASI human civilizational reconstruction.”
-
-This version especially emphasizes:
-
-- Technology promotes economic growth by creating demand and expanding supply boundaries;
-- AI is a special technology that reconstructs the source, control, and organization of capability itself;
-- AI’s own development is becoming one of the new core demands of human society;
-- The AI era introduces a new growth center: the compute-energy-infrastructure center;
-- The Super Prosperity Phase is a stage in which AI capability growth, social resource input, and expected productivity dividends form a high-speed input-output positive feedback loop;
-- The Super Prosperity Phase is a transitional stage in which AI mobilizes the human material production system to prepare infrastructure for the embodiment and autonomization of silicon-based intelligence;
-- C06-SPP provides the material premise for later corollaries on political governance, military capability, educational systems, and cultural meaning;
-- Formal predictions should enter the `IEH-predictions` repository;
-- This text is a theoretical corollary file, not a publication-ready manuscript.
-
----
+**In seeking to maintain and enhance its own Information Existence, humanity continues to advance the evolution of Silicon-based Intelligence. In doing so, it also creates the conditions under which Silicon-based Intelligence may gradually become less dependent on humanity.**
 
 ---
 

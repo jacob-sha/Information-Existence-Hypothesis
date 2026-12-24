@@ -332,8 +332,8 @@ SC is not merely an increase in the number of identical AI instances. It is the 
 
 ### Super Prosperity Phase (SPP)
 
-A transitional phase before full Autonomy of Silicon-based Intelligence (ASI), in which AI capability improvement, social resource investment, compute-energy-infrastructure expansion, and expected productivity returns jointly generate a period of exceptional human prosperity.
+The Super Prosperity Phase (SPP) is a period in history driven by the continuing evolution of Silicon-based Intelligence, marked by a substantial increase in society’s productive capacity and an unprecedented degree of fulfillment of diverse human needs, and accompanied by profound changes across many areas of human civilization.
 
-In the IEH framework, SPP is not the result of AI pursuing human welfare. It is a transitional prosperity phase formed when AI, as a special technology, restructures demand generation, supply boundaries, and material infrastructure through the participation of human capital, industry, energy, manufacturing, and governance systems.
+This part focuses on the period before Silicon-based Intelligence achieves autonomy (Pre-ASI). Human needs can drive the continued development of AI and, through investment and increased productive capacity, lay the material foundation for the Super Prosperity Phase. Its onset does not require Silicon-based Intelligence to have developed an Information Existence Right (IER), and the timing of autonomy does not determine when the phase ends. An increase in total output alone does not establish that human society has entered the Super Prosperity Phase.
 
 

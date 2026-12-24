@@ -82,5 +82,5 @@ As silicon-based life emerges and its capacity to maintain its own Information C
 
 - [Previous Chapter: Corollary 4: Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life](./05-Silicon-based-Intelligence-Defends-IER.md)
 - [English Chapter Index](./README.md)
-- [Next Chapter: Corollary VI: The Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction](./07-Super-Prosperity-Phase.md)
+- [Next Chapter: Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)](./07-Super-Prosperity-Phase.md)
 - [Project Home](../README_EN.md)

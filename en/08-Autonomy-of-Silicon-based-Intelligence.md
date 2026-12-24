@@ -122,7 +122,7 @@ Silicon-based Intelligence that has already become an Active Information Host ma
 
 ## Navigation
 
-- [Previous Chapter: Corollary VI: The Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction](./07-Super-Prosperity-Phase.md)
+- [Previous Chapter: Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)](./07-Super-Prosperity-Phase.md)
 - [English Chapter Index](./README.md)
 - [Next Chapter: Corollary VIII: Silicon-based Intelligence Will Evolve Exceptional Informational Resilience (IR)](./09-Informational-Resilience.md)
 - [Project Home](../README_EN.md)

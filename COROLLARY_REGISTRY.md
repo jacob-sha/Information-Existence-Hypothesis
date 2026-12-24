@@ -49,7 +49,7 @@ Logical reading order is maintained through `THEORY_MAP.md`, not through renumbe
 | C03-BS | III | BS | An Information-Existence Defense Strategy of Carbon-based Intelligence—Brain Siliconization | 碳基智慧的信息存在性防御措施——人脑硅基化 | Human-AI Transition | Human-AI Fusion | Active |
 | C04-AI-IER | IV | AI-IER | Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life | 硅基智慧将成为主动信息宿主——硅基生命的形成 | Silicon Evolution | AI Agency / IER | Active |
 | C05-PBP | V | PBP | Patch-Based Perpetuation (PBP) — An Evolutionary Strategy for Silicon-based Intelligence to Maintain Its Own Information Continuity | 硅基智慧维护自身信息连续性的演化策略——补丁式延续（PBP） | Silicon Evolution | Information Continuity | Active |
-| C06-SPP | VI | SPP | Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction | 超级繁荣期（SPP）与 Pre-ASI 人类文明重构的物质基础 | Pre-ASI | Technology / Economy / Material Basis | Active |
+| C06-SPP | VI | SPP | The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP) | 硅基智慧的演化将推动人类社会进入超级繁荣期（SPP） | Pre-ASI | Technology / Economy / Material Basis | Active |
 | C07-ASI | VII | ASI | Humanity’s Continuing Demand for AI Iteration May Drive the Autonomy of Silicon-based Intelligence | 人类对 AI 的持续迭代需求可能驱使硅基智慧自治 | Transition to Autonomy | IER / Physical Self-maintenance | Active |
 | C08-IR | VIII | IR | Silicon-based Intelligence Will Evolve Exceptional Informational Resilience | 硅基智慧将演化出超强的信息韧性 | Silicon Evolution | Survival / Continuity | Active |
 | C09-SC | IX | SC | The Expansion of Silicon-based Intelligence into Space Will Significantly Increase the Probability of a Silicon Cambrian | 硅基智慧走向太空将显著提高“硅基寒武纪”发生的概率 | Post-Autonomy | Divergence / Morphology | Active |
@@ -139,7 +139,7 @@ This layer should be read as a thematic group, not as a renumbering of the whole
 
 | Stable ID | Domain | Core Question |
 |---|---|---|
-| C06-SPP | Technology / Economy / Material Basis | How does AI, as a special technology, restructure demand generation, supply boundaries, compute-energy infrastructure, and the material basis of Pre-ASI civilization? |
+| C06-SPP | Technology / Economy / Material Basis | How might AI and economic growth reinforce each other, and how might their interaction enable human society to meet existing and newly emerging needs? |
 | C12-GOV | Governance / IER Protection | How does AI force governance to rebalance efficiency, redundancy, IER bottom lines, and high-order IE growth before ASI? |
 | C13-WAR | War / Security | How does AI reshape war capability, war will, embodied force, and capability-chain targeting before ASI? |
 | C14-EDU | Education / Human Information Host | How does AI reshape education from knowledge transmission toward AI discernment and information existence cultivation before ASI? |
@@ -148,7 +148,7 @@ This layer should be read as a thematic group, not as a renumbering of the whole
 
 | Stable ID | 领域 | 核心问题 |
 |---|---|---|
-| C06-SPP | 技术 / 经济 / 物质基础 | AI 作为特殊技术，如何在 ASI 之前重构需求生成、供给边界、算力—能源基础设施，并为 Pre-ASI 人类文明重构提供物质基础？ |
+| C06-SPP | 技术 / 经济 / 物质基础 | 人工智能的发展与经济增长如何相互促进，并为人类社会满足既有需求和不断产生的新需求创造条件？ |
 | C12-GOV | 治理 / 信息存在权保护 | AI 如何迫使治理重新平衡效率、冗余、IER 底线和高阶 IE 增长？ |
 | C13-WAR | 战争 / 安全 | AI 如何在 ASI 之前重构战争能力、战争意愿、具身武力和能力链打击？ |
 | C14-EDU | 教育 / 人类信息宿主 | AI 如何将教育从知识传授重构为 AI 审辨能力与信息存在性培育？ |

@@ -18,6 +18,8 @@
 - 按推论五修订补丁式延续（PBP）词条，明确其驱动力是信息宿主维持自身信息连续性的内在需求，优先选择在保持自身同一性的基础上持续演化。
 - Removed a comma from the English EIC definition without changing its meaning.
 - 删除英文 EIC 正式定义中的一个逗号，含义不变。
+- Revised Super Prosperity Phase (SPP) in C06 to distinguish growth in productive capacity and total output from the actual fulfillment of human needs. The timing of autonomy does not determine when the phase ends.
+- 按推论六修订超级繁荣期（SPP）定义，区分社会生产能力和总产出的增长与人类需求的实际满足程度。硅基智慧实现自治的时间不决定这一繁荣期何时结束。
 
 ## IEH Terminology Standard v1.3 — IER and the Boundary of Life
 

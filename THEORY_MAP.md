@@ -42,9 +42,9 @@ Numbers record the history of the corollaries. The five parts guide reading. The
 
 **Part III / 第三篇**
 
-C06-SPP opens Part III with an independent claim and an overview of technology and the economy. C12-GOV, C13-WAR and C14-EDU are registered as Placeholder. Insert each independently approved corollary after C06 and before Part IV in the order C12 → C13 → C14, skipping unfinished topics. If education comes first, C14 follows C06 directly. C07–C11 keep their numbers and links. Culture remains under consideration without an ID.
+C06-SPP is an independent corollary that opens Part III by examining the Super Prosperity Phase from an economic perspective. C12-GOV, C13-WAR and C14-EDU are registered as Placeholder. Insert each independently approved corollary after C06 and before Part IV in the order C12 → C13 → C14, skipping unfinished topics. If education comes first, C14 follows C06 directly. C07–C11 keep their numbers and links. Culture remains under consideration without an ID.
 
-C06-SPP 以独立命题开篇，兼作技术与经济总论。C12-GOV、C13-WAR、C14-EDU 的登记状态均为 Placeholder。独立推论经作者审定后，在 C06 与第四篇之间按 C12 → C13 → C14 的顺序纳入，未定稿者暂缺。若教育先定稿，C14 直接接在 C06 之后。C07—C11 的编号与链接不变。文化方向待议，暂不编号。
+C06-SPP 是独立推论，兼作第三篇的入口，首先从经济角度考察超级繁荣期。C12-GOV、C13-WAR、C14-EDU 的登记状态均为 Placeholder。独立推论经作者审定后，在 C06 与第四篇之间按 C12 → C13 → C14 的顺序纳入，未定稿者暂缺。若教育先定稿，C14 直接接在 C06 之后。C07—C11 的编号与链接不变。文化方向待议，暂不编号。
 
 ---
 
@@ -110,7 +110,7 @@ AI 不需要先成为独立 ASI 主体，就已经可能重构人类文明。
 
 | Stable ID | Domain | Title | Core Question |
 |---|---|---|---|
-| C06-SPP | Technology / Economy / Material Basis | Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction | How does AI, as a special technology, restructure demand generation, supply boundaries, compute-energy infrastructure, and the material basis of Pre-ASI civilization? |
+| C06-SPP | Technology / Economy / Material Basis | The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP) | This corollary examines how AI and economic growth may reinforce each other, how goods and services may become widely available and new demand continually emerge and be met, and how technology, economics, politics and culture interact in shaping prosperity. |
 | C12-GOV | Governance / IER Protection | Pre-ASI Social Governance Reconstruction | How does AI force governance to rebalance efficiency, redundancy, IER bottom lines, and high-order IE growth before ASI? |
 | C13-WAR | War / Security | Pre-ASI Warfare Transformation | How does AI reshape war capability, war will, embodied force, and capability-chain targeting before ASI? |
 | C14-EDU | Education / Human Information Host | AI Education and Information Existence | How does AI reshape education from knowledge transmission toward AI discernment and information existence cultivation before ASI? |
@@ -119,7 +119,7 @@ AI 不需要先成为独立 ASI 主体，就已经可能重构人类文明。
 
 | Stable ID | 领域 | 标题 | 核心问题 |
 |---|---|---|---|
-| C06-SPP | 技术 / 经济 / 物质基础 | 超级繁荣期（SPP）与 Pre-ASI 人类文明重构的物质基础 | AI 作为特殊技术，如何在 ASI 之前重构需求生成、供给边界、算力—能源基础设施，并为 Pre-ASI 人类文明重构提供物质基础？|
+| C06-SPP | 技术 / 经济 / 物质基础 | 硅基智慧的演化将推动人类社会进入超级繁荣期（SPP） | 考察人工智能的发展与经济增长如何相互促进，既有产品和服务的普及与新需求的不断产生和持续满足如何为超级繁荣期奠定经济基础，以及技术、经济、政治和文化如何相互影响。|
 | C12-GOV | 治理 / 信息存在权保护 | ASI 之前的社会治理范式重构 | AI 如何迫使治理重新平衡效率、冗余、IER 底线和高阶 IE 增长？ |
 | C13-WAR | 战争 / 安全 | ASI 之前的战争范式重构 | AI 如何在 ASI 之前重构战争能力、战争意愿、具身武力和能力链打击？ |
 | C14-EDU | 教育 / 人类信息宿主 | AI 教育重构与信息存在性培育 | AI 如何将教育从知识传授重构为 AI 审辨能力与信息存在性培育？ |
@@ -210,18 +210,18 @@ IEH 不应只被理解为线性序列。
 
 ### C06-SPP and C12-GOV
 
-C06 describes how AI, as a special technology, restructures demand generation, supply boundaries, and the compute-energy-infrastructure center.
+C06 examines how changes in production and distribution reshape social relations and affect whose needs take priority.
 C12 describes how governance must respond to the resource allocation, institutional boundary, and IER protection problems created by this reconstruction.
 
-C06 描述 AI 作为特殊技术，如何重构需求生成、供给边界和算力—能源—基础设施中心。
+C06 考察生产与分配的变化如何重构社会关系并影响哪些人的需求优先得到满足。
 C12 描述治理如何回应这种重构带来的资源分配、制度边界和信息存在权保护问题。
 
 ### C06-SPP and C13-WAR
 
-C06 describes how compute, energy, chips, minerals, data centers, automated manufacturing, and robotic systems become central to economic growth before ASI.
+C06 examines how competition drives investment in chips, computing power and energy, and how AI may change the extent of direct human participation in warfare.
 C13 shows that these same material systems may become key nodes in future war-capability chains.
 
-C06 描述算力、能源、芯片、矿产、数据中心、自动化制造和机器人系统如何在 ASI 之前成为经济增长中心。
+C06 考察竞争如何带动芯片、算力和能源方面的投入，以及人工智能可能如何改变人类直接参与战争的程度。
 C13 说明同一组物质系统可能转化为未来战争能力链中的关键节点。
 
 ### C12-GOV and C13-WAR

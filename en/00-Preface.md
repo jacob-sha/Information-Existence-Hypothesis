@@ -24,6 +24,12 @@ IEH is not a proven law of physics. It is a framework hypothesis that attempts t
 
 This essay does not attempt to directly prove the axiom of IEH. Instead, it submits itself to scrutiny through the predictions and deductions derived from it. If these deductions continue to receive empirical support, the explanatory power of IEH will be continuously strengthened; if key predictions are falsified, IEH should be revised — or even abandoned.
 
+**The future may unfold along many different paths. The corollaries in this work that concern the future offer conjectures about some of the scenarios that may arise, given present conditions and the ways in which they are evolving.**
+
+Our understanding of the future may itself influence how it unfolds. For example, if we foresee an adverse outcome and take effective measures in advance to prevent it, we may alter the course of events and avert that outcome.
+
+In testing corollaries about the future, we therefore also need to examine whether the conditions on which they rest have changed and to what extent those changes have affected the observed results.
+
 The subsequent discussions in this essay on **High-dimensional Cognitive Tools (HDCT)**, **Brain Siliconization (BS)**, **Patch-Based Perpetuation (PBP)**, the **Super Prosperity Phase (SPP)**, **Autonomy of Silicon-based Intelligence (ASI)**, **Informational Resilience (IR)**, the **Silicon Cambrian (SC)**, the **Human Informational Ecological Niche (HIEN)**, and the reinterpretation of AI Alignment can all be regarded as stress tests of this hypothesis.
 
 If IEH holds true, biological survival can be understood as a specific manifestation of Information Existence during the stage of life, and the development of life, human civilization, and future silicon-based intelligence will all be re-examined within a single, unified framework. All subsequent deductions discussed in this essay regarding silicon-based intelligence and human defensive trajectories will begin from here.

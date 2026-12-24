@@ -18,7 +18,7 @@ The chapter collection and the root English full text are maintained as synchron
   - [05 Corollary 4: Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life](./05-Silicon-based-Intelligence-Defends-IER.md)
   - [06 Corollary V: Patch-Based Perpetuation (PBP) — An Evolutionary Strategy for Silicon-based Intelligence to Maintain Its Own Information Continuity](./06-Patch-Based-Perpetuation.md)
 - **Part III — Human Civilization Before the Autonomy of Silicon-based Intelligence**
-  - [07 Corollary VI: The Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction](./07-Super-Prosperity-Phase.md)
+  - [07 Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)](./07-Super-Prosperity-Phase.md)
 - **Part IV — Autonomy and Evolutionary Diversification of Silicon-based Intelligence**
   - [08 Corollary VII: Humanity’s Continuing Demand for AI Iteration May Drive the Autonomy of Silicon-based Intelligence (ASI)](./08-Autonomy-of-Silicon-based-Intelligence.md)
   - [09 Corollary VIII: Silicon-based Intelligence Will Evolve Exceptional Informational Resilience (IR)](./09-Informational-Resilience.md)

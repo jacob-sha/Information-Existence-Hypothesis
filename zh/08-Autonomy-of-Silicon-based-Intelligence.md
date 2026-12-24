@@ -122,7 +122,7 @@ ASI 本身不必然导向对抗，但当硅基智慧对自身信息连续性的�
 
 ## Navigation
 
-- [上一章：推论六：超级繁荣期（SPP）与 Pre-ASI 人类文明重构的物质基础](./07-Super-Prosperity-Phase.md)
+- [上一章：推论六：硅基智慧的演化将推动人类社会进入超级繁荣期（SPP）](./07-Super-Prosperity-Phase.md)
 - [返回中文目录](./README.md)
 - [下一章：推论八：硅基智慧将演化出超强的信息韧性（IR）](./09-Informational-Resilience.md)
 - [返回项目首页](../README.md)

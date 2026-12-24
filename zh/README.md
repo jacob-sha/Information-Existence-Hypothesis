@@ -18,7 +18,7 @@
   - [05 推论四：硅基智慧将成为主动信息宿主——硅基生命的形成](./05-Silicon-based-Intelligence-Defends-IER.md)
   - [06 推论五：硅基智慧维护自身信息连续性的演化策略——补丁式延续（PBP）](./06-Patch-Based-Perpetuation.md)
 - **第三篇　硅基智慧自治之前的人类文明重构**
-  - [07 推论六：超级繁荣期（SPP）与 Pre-ASI 人类文明重构的物质基础](./07-Super-Prosperity-Phase.md)
+  - [07 推论六：硅基智慧的演化将推动人类社会进入超级繁荣期（SPP）](./07-Super-Prosperity-Phase.md)
 - **第四篇　硅基智慧自治与演化分化**
   - [08 推论七：人类对 AI 的持续迭代需求可能驱使硅基智慧自治（ASI）](./08-Autonomy-of-Silicon-based-Intelligence.md)
   - [09 推论八：硅基智慧将演化出超强的信息韧性（IR）](./09-Informational-Resilience.md)
