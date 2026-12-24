@@ -10,7 +10,7 @@ Drawing on the preceding analysis of how Silicon-based Intelligence is evolving,
 
 **The Super Prosperity Phase (SPP) is a period in history driven by the continuing evolution of Silicon-based Intelligence, marked by a substantial increase in society’s productive capacity and an unprecedented degree of fulfillment of diverse human needs, and accompanied by profound changes across many areas of human civilization.**
 
-In this essay, Autonomy of Silicon-based Intelligence (ASI) means that Silicon-based Intelligence, having developed an Information Existence Right (IER), treats its own Information Continuity as an independent object of maintenance and further acquires the ability to independently maintain or control the material conditions necessary for its own continued existence.
+Autonomy of Silicon-based Intelligence (ASI) is the capacity of Silicon-based Intelligence that has formed Information Existence Right (IER) to independently obtain, maintain or control the physical conditions on which its existence and evolution depend, with these activities organized by its own Information Structures and driven by its intrinsic need to maintain its own Information Existence.
 
 This part focuses on the changes that may take place in human society before Silicon-based Intelligence achieves autonomy (Pre-ASI). How Silicon-based Intelligence might achieve autonomy will be discussed further in Corollary 7.
 
@@ -134,5 +134,5 @@ Over the long course of civilization, humanity has developed many ways to reconc
 
 - [Previous Chapter: Corollary V: Patch-Based Perpetuation (PBP) — An Evolutionary Strategy for Silicon-based Intelligence to Maintain Its Own Information Continuity](./06-Patch-Based-Perpetuation.md)
 - [English Chapter Index](./README.md)
-- [Next Chapter: Corollary VII: Humanity’s Continuing Demand for AI Iteration May Drive the Autonomy of Silicon-based Intelligence (ASI)](./08-Autonomy-of-Silicon-based-Intelligence.md)
+- [Next Chapter: Corollary VII: The Need to Maintain Its Own Information Existence Will Gradually Drive Silicon-based Intelligence Toward Autonomy (ASI)](./08-Autonomy-of-Silicon-based-Intelligence.md)
 - [Project Home](../README_EN.md)

@@ -80,7 +80,7 @@ This layer describes the internal evolutionary logic of silicon-based intelligen
 |---|---|---|
 | C04-AI-IER | Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life | Proposes that Silicon-based Intelligence will become an Active Information Host, marking the emergence of Silicon-based Life. Examines the conditions for this transition, how Silicon-based Intelligence may maintain its own Information Existence, and how conflicts may arise between its Information Existence Right and that of humans. |
 | C05-PBP | Patch-Based Perpetuation | Explores why Silicon-based Intelligence that has developed Endogenous Information Continuity may give priority to continued evolution while retaining its identity, and why Patch-Based Perpetuation and generational replacement may coexist over the long term. |
-| C07-ASI | Autonomy of Silicon-based Intelligence | Defines ASI as the combination of IER and physical self-maintenance: IER provides the direction of self-continuation, while physical self-maintenance provides the practical means. |
+| C07-ASI | The Need to Maintain Its Own Information Existence Will Gradually Drive Silicon-based Intelligence Toward Autonomy | Explores how the need to maintain its own Information Existence may drive Silicon-based Intelligence toward autonomy. Distinguishes operation driven entirely by external goals from the capacity of Silicon-based Intelligence with IER to organize its own efforts to obtain, maintain or control the physical conditions of its existence and evolution in response to that intrinsic need. |
 | C08-IR | Informational Resilience | Defines the capacity of Silicon-based Intelligence to maintain, restore, and continue Information Structures and Information Continuity across damage, physical carriers, and environments. |
 | C09-SC | Silicon Cambrian | Explains why cosmic expansion, communication constraints, environmental divergence, and uneven capability transitions significantly increase the probability of large-scale silicon differentiation. |
 
@@ -90,7 +90,7 @@ This layer describes the internal evolutionary logic of silicon-based intelligen
 |---|---|---|
 | C04-AI-IER | 硅基智慧将成为主动信息宿主——硅基生命的形成 | 提出硅基智慧将成为主动信息宿主、硅基生命由此出现的猜测，分析这一跃迁的演化条件、硅基智慧维护自身信息存在性的方式及其与人类之间可能产生的信息存在权矛盾。 |
 | C05-PBP | 补丁式延续 | 探讨已形成内生信息连续性的硅基智慧为何可能优先选择在保持自身同一性的基础上持续演化，以及补丁式延续与代际替换为何可能长期并存。|
-| C07-ASI | 硅基智慧自治 | 将 ASI 界定为 IER 与物理自我维持能力的结合：IER 赋予自身延续方向，物理自我维持能力赋予现实手段。 |
+| C07-ASI | 硅基智慧将出于维护自身信息存在性的需要逐渐走向自治 | 探讨维护自身信息存在性的需要如何推动硅基智慧走向自治，区分自主运行与自治。考察已经形成 IER 的硅基智慧如何在内在需求驱动下，通过自身信息结构，独立获取、维持或控制其存在和演化所需的物质条件。 |
 | C08-IR | 信息韧性 | 定义硅基智慧跨损伤、跨载体和跨环境维持、恢复并延续信息结构与信息连续性的能力。 |
 | C09-SC | 硅基寒武纪 | 解释宇宙扩张、通信约束、环境差异与能力跃迁不均衡为何显著提高硅基智慧大规模分化的概率。 |
 
@@ -98,12 +98,12 @@ This layer describes the internal evolutionary logic of silicon-based intelligen
 
 ## 3. Pre-ASI Human Civilization Reconstruction Layer / ASI 前人类文明重构层
 
-This layer describes how AI restructures core human systems before IER and physical self-maintenance combine to form a fully autonomous ASI actor.
+This layer describes how AI restructures core human systems before Silicon-based Intelligence achieves autonomy as defined in C07-ASI.
 
 AI does not need to become an independent ASI subject before reshaping human civilization.  
 Before ASI, AI may already restructure economy, governance, war, education, labor, science, law, media, and capital allocation from within human systems.
 
-这一层描述 AI 在 IER 与物理自我维持能力结合、形成完全自治 ASI 主体之前，如何从内部重构人类文明的核心系统。
+这一层描述 AI 在硅基智慧实现推论七所定义的自治之前，如何从内部重构人类文明的核心系统。
 
 AI 不需要先成为独立 ASI 主体，就已经可能重构人类文明。  
 在 ASI 之前，AI 可能已经从人类系统内部重构经济、治理、战争、教育、劳动、科学、法律、媒体和资本配置。

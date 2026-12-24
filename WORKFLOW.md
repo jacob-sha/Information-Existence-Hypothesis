@@ -210,7 +210,7 @@ proto-IER ≠ confirmed IER
 PBP ≠ IER
 PBP ≠ ASI
 physical closure ≠ ASI
-IER + physical self-maintenance = ASI
+Assess ASI under the shared definition in C07-ASI and the Glossary. / ASI 判定以推论七与术语表的统一定义为准。
 AI Embodiment ≠ robot body alone
 black-box behavior ≠ machine-native representation
 ```

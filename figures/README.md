@@ -21,7 +21,8 @@ These figures constitute the official visual references for the IEH framework. A
 | [Fig07A](./Fig07A-AI-Economic-Growth-ZH.png) | The High-Speed Positive Feedback Loop Between AI and Economic Growth | AI与经济增长的高速正反馈循环 | Corollary VI §III · Chinese diagram in both editions |
 | [Fig07B](./Fig07B-Civilization-ZH.png) | Interactions among Technology, Economics, Politics and Culture | 技术、经济、政治与文化的相互作用 | Corollary VI §IV · Chinese diagram in both editions |
 | [Fig07 (historical)](./Fig07-Super-Prosperity-Phase.png) | Super Prosperity Phase | 超级繁荣期（历史版本） | Historical version only |
-| Fig08 | Autonomy of Silicon-based Intelligence | 硅基智慧自治（ASI） | Corollary VII |
+| [Fig08](./Fig08-Autonomy-of-Silicon-based-Intelligence-R2.png) | Autonomy of Silicon-based Intelligence | 硅基智慧自治（ASI） | Corollary VII |
+| [Fig08 (historical)](./Fig08-Autonomy-of-Silicon-based-Intelligence.png) | Autonomy of Silicon-based Intelligence | 硅基智慧自治（历史版本） | Historical version only |
 | Fig09 | Informational Resilience | 信息韧性（IR） | Corollary VIII |
 | Fig10 | Silicon Cambrian | 硅基寒武纪（SC） | Corollary IX |
 | Fig11 | Human Informational Ecological Niche | 人类信息生态位（HIEN） | Corollary X |
@@ -39,7 +40,7 @@ Examples:
 - Figure 2 illustrates the formation of Information Existence Right (IER).
 - Figure 3 illustrates the emergence of High-dimensional Cognitive Tools (HDCT).
 - Figure 5 presents the distinction between instrumental self-preservation and the active maintenance of a system’s own Information Continuity.
-- Figure 8 presents Autonomy of Silicon-based Intelligence (ASI) as the combination of IER and physical self-maintenance.
+- Figure 8 illustrates one possible way Silicon-based Intelligence may organize access to energy, compute and manufacturing to maintain its own Information Existence.
 - Figure 9 presents the Informational Resilience (IR) framework.
 - Figure 10 depicts the Silicon Cambrian (SC).
 - Figure 13 concludes the IEH framework with the Human Dignity proposition.

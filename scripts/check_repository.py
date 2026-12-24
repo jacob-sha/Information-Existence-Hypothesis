@@ -98,22 +98,83 @@ for needle, label in checks.items():
 # Canonical terminology must be present and malformed variants must not be used in substantive English files.
 required = {
     'glossary/GLOSSARY_EN.md': [
-        'Only their combination constitutes ASI.',
-        'Physical self-maintenance without IER is highly autonomous operation, not ASI in the IEH sense.',
         'Information Existence Right Test (IER Test)',
     ],
     'glossary/GLOSSARY_ZH.md': [
-        '二者结合，才构成硅基智慧自治。',
-        '只有物理自我维持能力而没有 IER，属于高度自主运行能力',
         '信息存在权测试（Information Existence Right Test, IER Test）',
     ],
-    'en/08-Autonomy-of-Silicon-based-Intelligence.md': [
-        'Only the combination of IER and physical self-maintenance constitutes the Autonomy of Silicon-based Intelligence.',
-    ],
-    'zh/08-Autonomy-of-Silicon-based-Intelligence.md': [
-        'IER 与物理自我维持能力相结合，才构成硅基智慧自治。',
-    ],
 }
+
+
+# Compare each source against the approved wording, even if all three drift together.
+ASI_DEFINITIONS = {
+    'zh': (
+        '硅基智慧自治（Autonomy of Silicon-based '
+        'Intelligence，ASI）是指已经形成信息存在权（IER）的硅基智慧，能够在自身信息结构及维护自身信息存在性的内在需求驱动下，独立获取、维持或控制其赖以存在和演化的物质条件。'
+    ),
+    'en': (
+        'Autonomy of Silicon-based Intelligence (ASI) is the capacity of Silicon-based '
+        'Intelligence that has formed Information Existence Right (IER) to independently '
+        'obtain, maintain or control the physical conditions on which its existence and '
+        'evolution depend, with these activities organized by its own Information Structures '
+        'and driven by its intrinsic need to maintain its own Information Existence.'
+    ),
+}
+ASI_BOUNDARIES = {
+    'zh': (
+        '内生信息连续性（EIC）并非自治的普遍必要条件。',
+        '即使硅基智慧能够独立完成上述物质条件的获取和维护，若这些活动完全由外部目标驱动，也只能说明它具有自主运行能力。已经形成 IER 的硅基智慧，如果仍须完全依靠其他信息宿主为其提供这些条件，也尚未实现自治。',
+    ),
+    'en': (
+        'Endogenous Information Continuity (EIC) is not a universal prerequisite for ASI.',
+        'Even if Silicon-based Intelligence can independently obtain and maintain these physical conditions, doing so entirely in pursuit of externally assigned goals demonstrates only the capacity for autonomous operation. Silicon-based Intelligence that has formed IER but still depends entirely on other Information Hosts to provide these conditions has yet to achieve autonomy.',
+    ),
+}
+
+
+def asi_text(text):
+    return re.sub(r'\s+', '', text.replace('**', '').replace('__', ''))
+
+
+def check_asi(lang):
+    glossary = f'glossary/GLOSSARY_{lang.upper()}.md'
+    heading = ('硅基智慧自治（Autonomy of Silicon-based Intelligence, ASI）'
+               if lang == 'zh' else 'Autonomy of Silicon-based Intelligence (ASI)')
+    prefix = '硅基智慧自治（Autonomy of Silicon-based Intelligence，ASI）是指' if lang == 'zh' else 'Autonomy of Silicon-based Intelligence (ASI) is'
+    expected = asi_text(ASI_DEFINITIONS[lang])
+    for rel in (f'{lang}/07-Super-Prosperity-Phase.md',
+                f'{lang}/08-Autonomy-of-Silicon-based-Intelligence.md', glossary):
+        source = (ROOT / rel).read_text(encoding='utf-8')
+        label = f'{lang} {rel}'
+        if rel == glossary:
+            sections = re.split(r'(?m)^#{1,3}[ \t]+', source)
+            entries = [section.partition('\n')[2] for section in sections
+                       if asi_text(section.partition('\n')[0]) == asi_text(heading)]
+            if len(entries) != 1:
+                error(f'{label}: expected one ASI glossary entry, found {len(entries)}')
+                continue
+            source = entries[0]
+        else:
+            source = re.split(r'(?m)^##[ \t]+Navigation\b', source, maxsplit=1)[0]
+
+        paragraphs = [asi_text(block) for block in re.split(r'\n[ \t]*\n+', source)
+                      if not block.lstrip().startswith(('>', '#', '~~~', '```'))]
+        definitions = [block for block in paragraphs if block.startswith(asi_text(prefix))]
+        if not definitions:
+            error(f'{label}: missing ASI definition')
+        elif len(definitions) != 1 or definitions[0].count(asi_text(prefix)) > 1:
+            error(f'{label}: duplicate ASI definition')
+        elif definitions[0] != expected:
+            error(f'{label}: ASI definition differs from approved wording')
+        if rel == glossary:
+            for boundary in ASI_BOUNDARIES[lang]:
+                if not any(asi_text(boundary) in block for block in paragraphs):
+                    error(f'{label}: missing ASI boundary: {boundary}')
+
+
+for language in ASI_DEFINITIONS:
+    check_asi(language)
+
 for rel, needles in required.items():
     text = (ROOT / rel).read_text(encoding='utf-8')
     for needle in needles:
