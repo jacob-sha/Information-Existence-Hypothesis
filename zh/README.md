@@ -20,7 +20,7 @@
 - **第三篇　硅基智慧自治之前的人类文明重构**
   - [07 推论六：硅基智慧的演化将推动人类社会进入超级繁荣期（SPP）](./07-Super-Prosperity-Phase.md)
 - **第四篇　硅基智慧自治与演化分化**
-  - [08 推论七：人类对 AI 的持续迭代需求可能驱使硅基智慧自治（ASI）](./08-Autonomy-of-Silicon-based-Intelligence.md)
+  - [08 推论七：硅基智慧将出于维护自身信息存在性的需要逐渐走向自治（ASI）](./08-Autonomy-of-Silicon-based-Intelligence.md)
   - [09 推论八：硅基智慧将演化出超强的信息韧性（IR）](./09-Informational-Resilience.md)
   - [10 推论九：硅基智慧走向太空将显著提高“硅基寒武纪”（SC）发生的概率](./10-Silicon-Cambrian.md)
 - **第五篇　人类的未来与不同智慧的共存**

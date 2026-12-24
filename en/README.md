@@ -20,7 +20,7 @@ The chapter collection and the root English full text are maintained as synchron
 - **Part III — Human Civilization Before the Autonomy of Silicon-based Intelligence**
   - [07 Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)](./07-Super-Prosperity-Phase.md)
 - **Part IV — Autonomy and Evolutionary Diversification of Silicon-based Intelligence**
-  - [08 Corollary VII: Humanity’s Continuing Demand for AI Iteration May Drive the Autonomy of Silicon-based Intelligence (ASI)](./08-Autonomy-of-Silicon-based-Intelligence.md)
+  - [08 Corollary VII: The Need to Maintain Its Own Information Existence Will Gradually Drive Silicon-based Intelligence Toward Autonomy (ASI)](./08-Autonomy-of-Silicon-based-Intelligence.md)
   - [09 Corollary VIII: Silicon-based Intelligence Will Evolve Exceptional Informational Resilience (IR)](./09-Informational-Resilience.md)
   - [10 Corollary IX: The Expansion of Silicon-based Intelligence into Space Will Significantly Increase the Probability of a “Silicon Cambrian” (SC)](./10-Silicon-Cambrian.md)
 - **Part V — Humanity’s Future and the Coexistence of Different Forms of Intelligence**

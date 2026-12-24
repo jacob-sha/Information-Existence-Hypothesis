@@ -20,6 +20,10 @@
 - 删除英文 EIC 正式定义中的一个逗号，含义不变。
 - Revised Super Prosperity Phase (SPP) in C06 to distinguish growth in productive capacity and total output from the actual fulfillment of human needs. The timing of autonomy does not determine when the phase ends.
 - 按推论六修订超级繁荣期（SPP）定义，区分社会生产能力和总产出的增长与人类需求的实际满足程度。硅基智慧实现自治的时间不决定这一繁荣期何时结束。
+- Aligned the ASI definition in C06, C07 and the Glossary. Clarified how intrinsic motivation and organization distinguish autonomy from autonomous operation. EIC is not a universal prerequisite. Pre-ASI now refers to this definition.
+- 统一推论六、推论七与术语表的 ASI 定义，说明如何依据内在驱动和组织方式区分自治与自主运行。EIC 并非自治的普遍必要条件。Pre-ASI 改为引用该定义。
+- Clarified that the Physical Closure Threshold indicates physical capacity. Assessing ASI also requires examining what organizes and drives its use.
+- 补明物理闭环临界点反映物质能力，判断自治还须考察相关活动的组织方式和驱动来源。
 
 ## IEH Terminology Standard v1.3 — IER and the Boundary of Life
 

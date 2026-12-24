@@ -50,7 +50,7 @@ Logical reading order is maintained through `THEORY_MAP.md`, not through renumbe
 | C04-AI-IER | IV | AI-IER | Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life | 硅基智慧将成为主动信息宿主——硅基生命的形成 | Silicon Evolution | AI Agency / IER | Active |
 | C05-PBP | V | PBP | Patch-Based Perpetuation (PBP) — An Evolutionary Strategy for Silicon-based Intelligence to Maintain Its Own Information Continuity | 硅基智慧维护自身信息连续性的演化策略——补丁式延续（PBP） | Silicon Evolution | Information Continuity | Active |
 | C06-SPP | VI | SPP | The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP) | 硅基智慧的演化将推动人类社会进入超级繁荣期（SPP） | Pre-ASI | Technology / Economy / Material Basis | Active |
-| C07-ASI | VII | ASI | Humanity’s Continuing Demand for AI Iteration May Drive the Autonomy of Silicon-based Intelligence | 人类对 AI 的持续迭代需求可能驱使硅基智慧自治 | Transition to Autonomy | IER / Physical Self-maintenance | Active |
+| C07-ASI | VII | ASI | The Need to Maintain Its Own Information Existence Will Gradually Drive Silicon-based Intelligence Toward Autonomy | 硅基智慧将出于维护自身信息存在性的需要逐渐走向自治 | Transition to Autonomy | IER / Physical Self-maintenance | Active |
 | C08-IR | VIII | IR | Silicon-based Intelligence Will Evolve Exceptional Informational Resilience | 硅基智慧将演化出超强的信息韧性 | Silicon Evolution | Survival / Continuity | Active |
 | C09-SC | IX | SC | The Expansion of Silicon-based Intelligence into Space Will Significantly Increase the Probability of a Silicon Cambrian | 硅基智慧走向太空将显著提高“硅基寒武纪”发生的概率 | Post-Autonomy | Divergence / Morphology | Active |
 | C10-HIEN | X | HIEN | The Human Informational Ecological Niche (HIEN)—the “Amish” of the Silicon Age | 人类信息生态位（HIEN）——硅基时代的“阿米什人” | Human Future | Coexistence / Human Niche | Active |
@@ -123,8 +123,8 @@ Where:
 | Foundation | Core theoretical foundation of IEH. |
 | Human-AI Transition | Transitional mechanisms between human cognition and AI-assisted cognition. |
 | Silicon Evolution | Evolutionary logic of silicon-based intelligence. |
-| Pre-ASI | Human civilization restructuring before the combined ASI threshold of IER and physical self-maintenance is reached. |
-| Transition to Autonomy | Mechanisms through which IER combines with physical self-maintenance to form Autonomy of Silicon-based Intelligence. |
+| Pre-ASI | Human civilization restructuring before Silicon-based Intelligence achieves autonomy as defined in C07-ASI. |
+| Transition to Autonomy | How the intrinsic need to maintain its own Information Existence may drive Silicon-based Intelligence with IER to independently obtain, maintain or control the physical conditions of its existence and evolution. |
 | Post-Autonomy | Divergence after silicon-based intelligence achieves deeper autonomy. |
 | Human Future | Long-term human ecological niche and coexistence framework. |
 | Governance / Alignment | Reinterpretation of AI alignment, governance, and responsibility. |
@@ -133,7 +133,7 @@ Where:
 
 ## Pre-ASI Human Civilization Reconstruction Layer / ASI 前人类文明重构层
 
-The Pre-ASI layer describes how AI restructures core human systems before IER and physical self-maintenance combine to form a fully autonomous ASI actor.
+The Pre-ASI layer describes how AI restructures core human systems before Silicon-based Intelligence achieves autonomy as defined in C07-ASI.
 
 This layer should be read as a thematic group, not as a renumbering of the whole theory.
 

@@ -16,7 +16,7 @@
 | MCO | Minimum Cognitive Oversight | 最低认知监督能力 |
 | PBP | Patch-Based Perpetuation | 补丁式延续 |
 | SPP | Super Prosperity Phase | 超级繁荣期 |
-| Pre-ASI | Stage before full Autonomy of Silicon-based Intelligence (IER + physical self-maintenance) | 硅基智慧完全自治之前阶段（IER + 物理自我维持能力尚未同时形成） |
+| Pre-ASI | Stage before Silicon-based Intelligence achieves autonomy as defined in C07-ASI and the Glossary | 硅基智慧实现推论七与术语表所定义的自治之前的阶段 |
 | ASI | Autonomy of Silicon-based Intelligence | 硅基智慧自治 |
 | IR | Informational Resilience | 信息韧性 |
 | SC | Silicon Cambrian | 硅基寒武纪 |

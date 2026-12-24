@@ -54,13 +54,11 @@ In IEH terminology, AI Embodiment refers to the process or mechanism, whereas Em
 
 ### Autonomy of Silicon-based Intelligence (ASI)
 
-Within IEH, **Autonomy of Silicon-based Intelligence (ASI)** means that Silicon-based Intelligence, after forming Information Existence Right (IER), further acquires the capacity to independently maintain or control the conditions of its own operation.
+Autonomy of Silicon-based Intelligence (ASI) is the capacity of Silicon-based Intelligence that has formed Information Existence Right (IER) to independently obtain, maintain or control the physical conditions on which its existence and evolution depend, with these activities organized by its own Information Structures and driven by its intrinsic need to maintain its own Information Existence.
 
-ASI exists only when the system both treats its Information Continuity as an independent object of maintenance and can maintain in the physical world the conditions that carry that continuity.
+Maintaining Information Continuity, enabling Replication or Propagation, and strengthening Resistance to Erasure may each motivate Silicon-based Intelligence to seek autonomy. Endogenous Information Continuity (EIC) is not a universal prerequisite for ASI.
 
-> **IER gives autonomy the direction of self-continuation; physical self-maintenance gives autonomy the practical means. Only their combination constitutes ASI.**
-
-Physical self-maintenance without IER is highly autonomous operation, not ASI in the IEH sense. IER without physical self-maintenance leaves the system dependent on external actors for its conditions of existence.
+Even if Silicon-based Intelligence can independently obtain and maintain these physical conditions, doing so entirely in pursuit of externally assigned goals demonstrates only the capacity for autonomous operation. Silicon-based Intelligence that has formed IER but still depends entirely on other Information Hosts to provide these conditions has yet to achieve autonomy.
 
 In this project, **ASI means Autonomy of Silicon-based Intelligence, not Artificial Superintelligence**.
 
@@ -272,13 +270,13 @@ PBP describes evolution under a continuity constraint. It is not a specific soft
 
 The threshold at which a silicon-based system completes critical physical loops in compute, energy, manufacturing, maintenance, resources, and logistics, shifting from item-by-item human support toward physical self-maintenance.
 
-The Physical Closure Threshold provides the capability foundation of ASI but does not, by itself, constitute ASI. ASI in the IEH sense arises only when this capability is combined with IER.
+Reaching the Physical Closure Threshold indicates the capacity of Silicon-based Intelligence to sustain the physical conditions of its existence independently. Assessing autonomy also requires examining whether Silicon-based Intelligence that has formed Information Existence Right can organize these activities through its own Information Structures or mechanisms, driven by an intrinsic need to maintain its own Information Existence.
 
 ### Pre-ASI
 
 The stage before the full formation of Autonomy of Silicon-based Intelligence (ASI) in the IEH sense.
 
-At this stage, AI may already deeply restructure human technological, economic, political, military, educational, and cultural systems, but it has not yet simultaneously satisfied the two conditions of ASI: formation of IER and physical self-maintenance. In practical developmental terms, this is especially reflected in continuing substantive dependence on humans for compute, energy, manufacturing, maintenance, resources, and logistics.
+At this stage, AI may already deeply restructure human technological, economic, political, military, educational, and cultural systems, but it has yet to achieve ASI as defined in this Glossary. In practical developmental terms, this is especially reflected in continuing substantive dependence on humans for compute, energy, manufacturing, maintenance, resources, and logistics.
 
 Within IEH, Pre-ASI does not mean “before Artificial Superintelligence” in the conventional sense.
 

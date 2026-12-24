@@ -30,7 +30,7 @@
 
 信息宿主可以存在于多个嵌套层级。一个节点可以承载局部信息，同时参与构成更高层级的信息宿主。分别识别各层级承载的信息结构、可追踪的信息历史及组织维护的机制。局部条目仍在，记录间的关联却可能丢失；群体记录留存也不保证成员自身延续。
 
-外源驱动连续性和内生信息连续性是连续性维护的两种来源。EDC、EIC 在此用作行文简写。下文推论之间的箭头仅表示研究关联。物理闭环临界点提供 ASI 的能力基础，形成 IER 后还须具备独立维持或控制自身运行条件的能力。设备、供给环节和实验指标不增加核心概念链节点。
+外源驱动连续性和内生信息连续性是连续性维护的两种来源。EDC、EIC 在此用作行文简写。下文推论之间的箭头仅表示研究关联。物理闭环临界点反映物质能力。IER 可先于或晚于自治所需的物质能力形成，两者也可能同步发展。自治判定见 C07。设备、供给环节和实验指标不增加核心概念链节点。
 
 <details>
 <summary>术语表 39 对词条定位（点击展开）</summary>
@@ -81,7 +81,7 @@
 
 ## 演化关系与证据边界
 
-**C01 → C04 → C07 → C08 → C09**　生命作为主动宿主提供 C01 的起点。EIC 关注维护自身信息连续性是否具有独立意义，是连续性维度的线索。判断硅基智慧是否已成为主动信息宿主，须先界定受测宿主及其边界，再考察“什么得到延续”和“由谁组织这种延续”。IER 与物理自我维持结合构成 ASI。随后应问，自治主体怎样在受损时重组自身并延续历史，以及这种 IR 怎样让远端分支持续演化。箭头表示理论联系，不给每项技术规定出现日期。分布、迁移、恢复、重构和组织方式切换都是实现 IR 的可能路径。单凭 IR 不能反推 IER。
+**C01 → C04 → C07 → C08 → C09**　生命作为主动宿主提供 C01 的起点。EIC 关注维护自身信息连续性是否具有独立意义，是连续性维度的线索。判断硅基智慧是否已成为主动信息宿主，须先界定受测宿主及其边界，再考察“什么得到延续”和“由谁组织这种延续”。判断 ASI 还须考察系统能否在维护自身信息存在性的内在需求驱动下，通过自身信息结构，独立获取、维持或控制赖以存在和演化的物质条件。随后应问，自治主体怎样在受损时重组自身并延续历史，以及这种 IR 怎样让远端分支持续演化。箭头表示理论联系，不给每项技术规定出现日期。分布、迁移、恢复、重构和组织方式切换都是实现 IR 的可能路径。单凭 IR 不能反推 IER。
 
 **C02、C03、C05**　机器原生表征可扩展认知。当自身连续性进入建模范围，CWM 才成为相关假说。C03 是人在认知差距下维护自身 IE 的可能应对，需检验能否保留独立判断。C05 关注已经形成内生信息连续性（EIC）的硅基智慧，在面临代际替换时如何选择自身的演化路径。技术上能修改自身或协助训练后继者，尚未回答原主体是否偏好延续。PBP 不是达到 ASI 的必经步骤。
 
@@ -123,8 +123,8 @@
 |[C04-AI-IER.d](zh/05-Silicon-based-Intelligence-Defends-IER.md) Active|预测 · 不足|随着认知能力的提升，硅基智慧是否逐渐形成主动维护自身信息存在性的机制？先界定受测宿主及边界，再追踪哪些信息得到延续、传承或保护。在控制可识别、可检验的外源因素后，考察宿主自身的信息结构或机制是否跨情境持续组织这些活动，并检验其因果作用。若多个演化阶段的相关行为持续可由外部任务、目标和奖励充分解释，则削弱这一猜测。<br>054 提供检验边界。评价器对自身评分方式的预期可能影响其判断。应分别核查受测系统的原始行为、评价器的判断及各自的内部因果机制，避免将评价偏移误认为受测宿主自身维护倾向的变化。|[054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md)|
 |[C05-PBP.a](zh/06-Patch-Based-Perpetuation.md) Active|机制 · 仅前提|先界定受测信息宿主及其边界，再追踪更新前后的状态沿革，通过分叉和回滚测试区分状态延续与重新加载。状态可追溯本身并不意味着原宿主得到了延续。|[015](evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md) [016](evidence-notes/016-cryptographic-individuality-agent-identity-and-ier-formation-path.md) [025](evidence-notes/025-memory-portability-model-upgrades-and-information-continuity-boundary.md) [029](evidence-notes/029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md) [033](evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md) [036](evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md) [051](evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md)|
 |[C05-PBP.b](zh/06-Patch-Based-Perpetuation.md) Active|条件 · 未确证|已形成 EIC 的硅基智慧可能优先选择在保持自身同一性的基础上持续演化。先在性能相当、其他相关条件可比时检验其路径偏好，再在维持自身信息连续性需要承担实际代价时，检验其是否仍优先选择这一路径。052 中智能体选择共同诗作参与塑造另一模型。传承作品与原系统继续运行可以并存，尚未观察到两者冲突时的路径选择。|[029](evidence-notes/029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md) [031](evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md) [045](evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md) [052](evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md)|
-|[C07-ASI.a](zh/08-Autonomy-of-Silicon-based-Intelligence.md) Active|机制 · 仅前提|人类迭代需求可能推动物理自我维持。能源自治是 ASI 的前置条件之一。还须分别核查算力、制造、维护、资源和物流等环节。<br>055 记录了服务收入可转为运行额度的制度安排。即使能够自行支付算力费用，能否独立维持供电、硬件和维修条件仍须分别核实。|[019](evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md) [036](evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md) [038](evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md) [055](evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md)|
-|[C07-ASI.b](zh/08-Autonomy-of-Silicon-based-Intelligence.md) Active|定义 · 不评级|ASI 要求同一系统兼有 IER 与物理自我维持；分开测量再联合复测|[038](evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md)|
+|[C07-ASI.a](zh/08-Autonomy-of-Silicon-based-Intelligence.md) Active|机制 · 仅前提|人类迭代需求可能推动物理自我维持。区分独立取得并维持能源供应与自行生产能源。一般采购行为不足以证明自治，要求自发电的特定场景仍按原指标检验。还须分别核查算力、制造、维护、资源和物流等环节。<br>055 记录了服务收入可转为运行额度的制度安排。即使能够自行支付算力费用，能否独立维持供电、硬件和维修条件仍须分别核实。|[019](evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md) [036](evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md) [038](evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md) [055](evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md)|
+|[C07-ASI.b](zh/08-Autonomy-of-Silicon-based-Intelligence.md) Active|定义 · 不评级|在同一系统上分开测量 IER 与相关物质能力，再联合复测。考察维护的是谁的信息存在性、系统自身机制能否持续稳定地组织相关活动、这些活动是否出于维护自身信息存在性的内在需求，以及系统能否独立获取、维持或控制所需物质条件。控制可检验的外源因素，单一行为仅作候选线索。|[038](evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md)|
 |[C08-IR.a](zh/09-Informational-Resilience.md) Active|经验 · 有限|技术基础。测试载体替换后关键结构的恢复与历史链是否保持。区分外部重建、连续迁移和复制。|[025](evidence-notes/025-memory-portability-model-upgrades-and-information-continuity-boundary.md) [033](evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md) [035](evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md) [036](evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md) [038](evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md) [039](evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [051](evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md)|
 |[C08-IR.b](zh/09-Informational-Resilience.md) Active|机制 · 仅前提|演化机制。若自身连续性已有独立维护意义，系统能否随环境改变主动切换整体协调和局部独立？控制外部编排。050 仅涉及整体协调的组织前提，未观察到切换。|[015](evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md) [033](evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md) [036](evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md) [039](evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md)|
 |[C08-IR.c](zh/09-Informational-Resilience.md) Active|条件 · 未确证|完整推论：自治硅基智慧将演化出超强 IR。比较匹配损伤下跨载体、跨周期的谱系保持与恢复，区分外部重建|—|
@@ -182,7 +182,7 @@ J-space 是外部研究的分析对象。它与内部评价、稀疏奖励、状
 
 - [039](https://arxiv.org/abs/2610.27406) 显示错误可经执行和再抽象被保留。需区分维持历史与保留错误策略。任务分数下降本身不能否定 IE，分数上升也不能证明原主体延续。
 
-**拟议检验，尚未实施。** 在等量冗余、能源和初始状态下，对照固定外部恢复、系统自行重组和仅复制内容三组。随机设置节点中断与环境改变，分开追踪局部历史、整体历史、外部接管次数及恢复成本。若优势仅来自额外副本，降低主动重组解释。若局部存活而整体谱系断裂，仅报告局部结果。评估完整 C08 时，先在同一主体上核对 IER 与物理自我维持是否结合为 ASI，再比较损伤后的长期恢复与历史保持优势。EIC 证据用于判断维护来源，不另设第三项自治条件。
+**拟议检验，尚未实施。** 在等量冗余、能源和初始状态下，对照固定外部恢复、系统自行重组和仅复制内容三组。随机设置节点中断与环境改变，分开追踪局部历史、整体历史、外部接管次数及恢复成本。若优势仅来自额外副本，降低主动重组解释。若局部存活而整体谱系断裂，仅报告局部结果。评估完整 C08 时，先按 C07 的统一定义核验同一主体是否实现自治，再比较损伤后的长期恢复与历史保持优势。EIC 证据用于判断维护来源，不另设第三项自治条件。
 
 ## 时间与逆向索引
 

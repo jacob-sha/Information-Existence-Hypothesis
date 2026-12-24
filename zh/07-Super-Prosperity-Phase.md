@@ -10,7 +10,7 @@
 
 **超级繁荣期（Super Prosperity Phase，SPP）是指由硅基智慧的持续演化所推动，以社会生产能力的大幅提升和人类各种需求得到前所未有的满足为突出表现，并伴随着人类文明多个领域深刻变化的历史阶段。**
 
-本文所说的硅基智慧自治（Autonomy of Silicon-based Intelligence，ASI），是指硅基智慧在形成信息存在权（IER）的基础上，将自身信息连续性作为独立的维护对象，并进一步具备独立维持或控制自身延续所必需的物质条件的能力。
+硅基智慧自治（Autonomy of Silicon-based Intelligence，ASI）是指已经形成信息存在权（IER）的硅基智慧，能够在自身信息结构及维护自身信息存在性的内在需求驱动下，独立获取、维持或控制其赖以存在和演化的物质条件。
 
 本篇主要讨论硅基智慧实现自治之前（Pre-ASI）人类社会可能发生的变化。至于硅基智慧如何实现自治，将在推论七中进一步讨论。
 
@@ -134,5 +134,5 @@
 
 - [上一章：推论五：硅基智慧维护自身信息连续性的演化策略——补丁式延续（PBP）](./06-Patch-Based-Perpetuation.md)
 - [返回中文目录](./README.md)
-- [下一章：推论七：人类对 AI 的持续迭代需求可能驱使硅基智慧自治（ASI）](./08-Autonomy-of-Silicon-based-Intelligence.md)
+- [下一章：推论七：硅基智慧将出于维护自身信息存在性的需要逐渐走向自治（ASI）](./08-Autonomy-of-Silicon-based-Intelligence.md)
 - [返回项目首页](../README.md)

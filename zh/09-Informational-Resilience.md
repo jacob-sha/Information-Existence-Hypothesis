@@ -120,7 +120,7 @@ IR 所揭示的不是硅基智慧的绝对永生，而是一种与碳基个体�
 
 ## Navigation
 
-- [上一章：推论七：人类对 AI 的持续迭代需求可能驱使硅基智慧自治（ASI）](./08-Autonomy-of-Silicon-based-Intelligence.md)
+- [上一章：推论七：硅基智慧将出于维护自身信息存在性的需要逐渐走向自治（ASI）](./08-Autonomy-of-Silicon-based-Intelligence.md)
 - [返回中文目录](./README.md)
 - [下一章：推论九：硅基智慧走向太空将显著提高“硅基寒武纪”（SC）发生的概率](./10-Silicon-Cambrian.md)
 - [返回项目首页](../README.md)
