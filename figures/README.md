@@ -18,8 +18,8 @@ These figures constitute the official visual references for the IEH framework. A
 | Fig05 | The Emergence of Silicon-based Life | 硅基生命的形成 | Corollary IV |
 | Fig06 | Patch-Based Perpetuation | 补丁式延续（PBP） | Corollary V |
 | [Fig07](./Fig07-Super-Prosperity-Phase-R4.png) | Super Prosperity Phase | 超级繁荣期（SPP） | Corollary VI · Opening illustration |
-| [Fig07A](./Fig07A-AI-Economic-Growth-ZH.png) | The High-Speed Positive Feedback Loop Between AI and Economic Growth | AI与经济增长的高速正反馈循环 | Corollary VI §III · Chinese diagram in both editions |
-| [Fig07B](./Fig07B-Civilization-ZH.png) | Interactions among Technology, Economics, Politics and Culture | 技术、经济、政治与文化的相互作用 | Corollary VI §IV · Chinese diagram in both editions |
+| Fig07A [ZH](./Fig07A-AI-Economic-Growth-ZH.png) / [EN](./Fig07A-AI-Economic-Growth-EN.png) | The High-Speed Positive Feedback Loop Between AI and Economic Growth | AI与经济增长的高速正反馈循环 | Corollary VI §III |
+| Fig07B [ZH](./Fig07B-Civilization-ZH.png) / [EN](./Fig07B-Civilization-EN.png) | Interactions among Technology, Economics, Politics and Culture | 技术、经济、政治与文化的相互作用 | Corollary VI §IV |
 | [Fig07 (historical)](./Fig07-Super-Prosperity-Phase.png) | Super Prosperity Phase | 超级繁荣期（历史版本） | Historical version only |
 | [Fig08](./Fig08-Autonomy-of-Silicon-based-Intelligence-R2.png) | Autonomy of Silicon-based Intelligence | 硅基智慧自治（ASI） | Corollary VII |
 | [Fig08 (historical)](./Fig08-Autonomy-of-Silicon-based-Intelligence.png) | Autonomy of Silicon-based Intelligence | 硅基智慧自治（历史版本） | Historical version only |

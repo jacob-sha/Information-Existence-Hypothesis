@@ -928,9 +928,9 @@ The actual returns from these developments and people’s expectations of future
 
 **The more the development of AI drives economic growth, the more economic growth can do to create the conditions for further advances in AI. An unprecedented high-speed positive feedback loop may thus emerge between the development of AI and economic growth.**
 
-[![A circular diagram linking advances in AI, changes in production, actual and expected returns, and renewed investment around the production function Y = A F(K, L).](./figures/Fig07A-AI-Economic-Growth-ZH.png)](./figures/Fig07A-AI-Economic-Growth-ZH.png)
+[![A circular diagram linking advances in AI, changes in production, actual and expected returns, and renewed investment around the production function Y = A F(K, L).](./figures/Fig07A-AI-Economic-Growth-EN.png)](./figures/Fig07A-AI-Economic-Growth-EN.png)
 
-*Figure 07A (Chinese labels). K denotes capital input. Actual and expected returns influence the willingness to invest, while economic growth expands the capacity to reinvest. Growth in capital expenditure alone does not establish that human society has entered the Super Prosperity Phase.*
+*Figure 07A. K denotes capital input. Actual and expected returns influence the willingness to invest, while economic growth expands the capacity to reinvest. Growth in capital expenditure alone does not establish that human society has entered the Super Prosperity Phase.*
 
 **When, through this high-speed positive feedback loop, goods and services once enjoyed by only a few gradually come to be enjoyed by most people and entirely new forms of demand arise in great numbers and are met on a sustained basis, human society will have the economic foundation for entering the Super Prosperity Phase.**
 
@@ -950,9 +950,9 @@ Culture shapes what people regard as needs, which needs they give priority to an
 
 Culture also influences which social relations people tend to address first and how they are accustomed to adjusting those relations. Political institutions and policies that remain in place over long periods in turn shape people’s patterns of behavior.
 
-[![People at the center of a diagram showing how technology, economics, politics and culture influence one another through human capabilities, needs, relationships and patterns of behavior.](./figures/Fig07B-Civilization-ZH.png)](./figures/Fig07B-Civilization-ZH.png)
+[![People at the center of a diagram showing how technology, economics, politics and culture influence one another through human capabilities, needs, relationships and patterns of behavior.](./figures/Fig07B-Civilization-EN.png)](./figures/Fig07B-Civilization-EN.png)
 
-*Figure 07B (Chinese labels). Politics shapes social relations by guiding and meeting needs. Meeting those needs over time requires maintaining the corresponding relations. Culture shapes which needs take priority and what people consider feasible to supply. Meeting needs helps people pass on patterns of behavior. Culture shapes political priorities and methods, while institutions and policies guide behavior. Technology turns latent needs into effective demand, and difficulties in meeting demand spur innovation. Culture influences technology choices, while technology changes behavior by altering how people live. Politics shapes the development and use of technology by reconciling interests, and technology changes how people can manage their relations with one another.*
+*Figure 07B. Politics shapes social relations by guiding and meeting needs. Meeting those needs over time requires maintaining the corresponding relations. Culture shapes which needs take priority and what people consider feasible to supply. Meeting needs helps people pass on patterns of behavior. Culture shapes political priorities and methods, while institutions and policies guide behavior. Technology turns latent needs into effective demand, and difficulties in meeting demand spur innovation. Culture influences technology choices, while technology changes behavior by altering how people live. Politics shapes the development and use of technology by reconciling interests, and technology changes how people can manage their relations with one another.*
 
 It is worth noting that as a country develops, technology, the economy, politics and culture often change at very different rates.
 
