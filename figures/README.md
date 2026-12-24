@@ -23,7 +23,8 @@ These figures constitute the official visual references for the IEH framework. A
 | [Fig07 (historical)](./Fig07-Super-Prosperity-Phase.png) | Super Prosperity Phase | 超级繁荣期（历史版本） | Historical version only |
 | [Fig08](./Fig08-Autonomy-of-Silicon-based-Intelligence-R2.png) | Autonomy of Silicon-based Intelligence | 硅基智慧自治（ASI） | Corollary VII |
 | [Fig08 (historical)](./Fig08-Autonomy-of-Silicon-based-Intelligence.png) | Autonomy of Silicon-based Intelligence | 硅基智慧自治（历史版本） | Historical version only |
-| Fig09 | Informational Resilience | 信息韧性（IR） | Corollary VIII |
+| [Fig09](./Fig09-Informational-Resilience-R2.png) | Informational Resilience | 信息韧性（IR） | Corollary VIII |
+| [Fig09 (historical)](./Fig09-Informational-Resilience.png) | Informational Resilience | 信息韧性（历史版本） | Historical version only |
 | Fig10 | Silicon Cambrian | 硅基寒武纪（SC） | Corollary IX |
 | Fig11 | Human Informational Ecological Niche | 人类信息生态位（HIEN） | Corollary X |
 | Fig12 | AI Alignment | AI Alignment 的重新解释 | Corollary XI |
@@ -41,7 +42,7 @@ Examples:
 - Figure 3 illustrates the emergence of High-dimensional Cognitive Tools (HDCT).
 - Figure 5 presents the distinction between instrumental self-preservation and the active maintenance of a system’s own Information Continuity.
 - Figure 8 illustrates one possible way Silicon-based Intelligence may organize access to energy, compute and manufacturing to maintain its own Information Existence.
-- Figure 9 presents the Informational Resilience (IR) framework.
+- Figure 9 illustrates Information Continuity as a distributed network contracts and expands across worlds.
 - Figure 10 depicts the Silicon Cambrian (SC).
 - Figure 13 concludes the IEH framework with the Human Dignity proposition.
 

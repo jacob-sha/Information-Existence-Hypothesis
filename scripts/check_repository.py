@@ -3,7 +3,9 @@
 from pathlib import Path
 import re
 import sys
-import subprocess
+
+sys.dont_write_bytecode = True
+from build_fulltext import render_fulltext
 
 ROOT = Path(__file__).resolve().parents[1]
 ERRORS = []
@@ -64,16 +66,33 @@ for readme in ('README.md', 'README_EN.md'):
     if '<!-- BEGIN GENERATED CHAPTERS -->' not in text or '<!-- END GENERATED CHAPTERS -->' not in text:
         error(f'{readme} lacks generated-content markers.')
 
-# Verify generation is idempotent.
-before = {f: (ROOT / f).read_text(encoding='utf-8') for f in ('README.md', 'README_EN.md')}
-subprocess.run(
-    [sys.executable, str(ROOT / 'scripts/build_fulltext.py')],
-    cwd=ROOT, check=True, capture_output=True, text=True
-)
-for f, old in before.items():
-    new = (ROOT / f).read_text(encoding='utf-8')
-    if old != new:
-        error(f'{f} was not synchronized with canonical chapters before check.')
+# Compare in memory so a check never overwrites local edits.
+for lang, readme in (('zh', 'README.md'), ('en', 'README_EN.md')):
+    if (ROOT / readme).read_text(encoding='utf-8') != render_fulltext(readme, lang):
+        error(f'{readme} is out of sync. Run scripts/build_fulltext.py.')
+
+
+# C08 applies to life generally. A restored service alone cannot establish IER.
+IR_DEFINITIONS = {
+    'zh': '信息韧性（Informational Resilience，IR）是指生命在遭受损伤、面临威胁或生存环境恶化时，维持或恢复自身信息存在性的能力。',
+    'en': 'Informational Resilience (IR) is the capacity of a living being to maintain or restore its own Information Existence when it suffers damage, faces threats, or encounters deteriorating environmental conditions.',
+}
+for lang, definition in IR_DEFINITIONS.items():
+    chapter = f'{lang}/09-Informational-Resilience.md'
+    glossary = f'glossary/GLOSSARY_{lang.upper()}.md'
+    heading = ('信息韧性（Informational Resilience, IR）' if lang == 'zh'
+               else 'Informational Resilience (IR)')
+    for rel in (chapter, glossary):
+        text = (ROOT / rel).read_text(encoding='utf-8')
+        if rel == glossary:
+            sections = [s for s in text.split('### ') if s.startswith(heading + '\n')]
+            if len(sections) != 1:
+                error(f'{rel}: expected one IR entry')
+                continue
+            text = sections[0]
+        paragraphs = [p.strip().replace('**', '') for p in text.split('\n\n')]
+        if paragraphs.count(definition) != 1:
+            error(f'{rel}: missing, duplicate or altered IR definition')
 
 # Known legacy, malformed, or conceptually superseded strings.
 checks = {

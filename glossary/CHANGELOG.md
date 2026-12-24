@@ -2,6 +2,8 @@
 
 ## Unreleased / 未发布
 
+- C08-IR now defines resilience for life generally and examines how silicon-based life can maintain or restore Information Existence under adverse conditions.
+- C08-IR 将信息韧性的适用范围扩展至生命，讨论硅基生命在不利条件下维持或恢复自身信息存在性的方式。
 - Aligned Active Information Host, IER, the IER Test and EIC with C01. The second dimension of IE is Replication or Propagation.
 - 按推论一同步主动信息宿主、信息存在权、信息存在权测试及内生信息连续性。信息存在性的第二维度统一为“复制或传播”。
 - Added World Model for C02-HDCT. The definition of Continuity World Model (CWM) remains unchanged.

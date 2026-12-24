@@ -91,7 +91,7 @@ def generated(lang: str) -> str:
             sections.append(f'<a id="{anchor}"></a>\n{text}')
     return '\n\n'.join(sections)
 
-def build(readme: str, lang: str) -> None:
+def render_fulltext(readme: str, lang: str) -> str:
     p=ROOT/readme
     text=p.read_text(encoding='utf-8')
     pre_anchor='<a id="preface"></a>'
@@ -103,7 +103,12 @@ def build(readme: str, lang: str) -> None:
         prefix=text.split(pre_anchor,1)[0].rstrip()
         suffix=post_anchor + text.split(post_anchor,1)[1]
     out=f'{prefix}\n\n{BEGIN}\n{generated(lang)}\n{END}\n\n{suffix.lstrip()}'
-    p.write_text(out.rstrip()+'\n', encoding='utf-8')
+    return out.rstrip() + '\n'
+
+
+def build(readme: str, lang: str) -> None:
+    text = render_fulltext(readme, lang)
+    (ROOT / readme).write_bytes(text.encode('utf-8'))
 
 if __name__=='__main__':
     build('README.md','zh')

@@ -209,6 +209,8 @@ CWM ≠ proto-IER
 proto-IER ≠ confirmed IER
 PBP ≠ IER
 PBP ≠ ASI
+technical recovery alone ≠ evidence of host continuity or IER
+C08-IR: check the definition in both chapters and glossaries. / 核对中英文章源与同语种术语表中的 IR 定义。
 physical closure ≠ ASI
 Assess ASI under the shared definition in C07-ASI and the Glossary. / ASI 判定以推论七与术语表的统一定义为准。
 AI Embodiment ≠ robot body alone

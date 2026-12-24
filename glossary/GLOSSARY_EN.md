@@ -222,9 +222,9 @@ A relatively stable niche in which an information host or information system can
 
 ### Informational Resilience (IR)
 
-The capacity of Silicon-based Intelligence to maintain, restore, and continue its own Information Structures and Information Continuity when subjected to damage, interruption, attack, environmental change, or replacement of its physical carrier.
+Informational Resilience (IR) is the capacity of a living being to maintain or restore its own Information Existence when it suffers damage, faces threats, or encounters deteriorating environmental conditions.
 
-IR may be realized through distribution, migration, restoration, reconstruction, and dynamic switching between centralized whole-system operation and distributed local operation. It is a capability property and is not, by itself, sufficient evidence of IER.
+Silicon-based life may enhance its resilience by adjusting its scale, operating speed, and individual boundaries. IR is a capacity. Technical capabilities such as backup, migration, and recovery alone are insufficient evidence of an Information Existence Right (IER).
 
 ---
 
