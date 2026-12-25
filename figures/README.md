@@ -27,7 +27,8 @@ These figures constitute the official visual references for the IEH framework. A
 | [Fig09 (historical)](./Fig09-Informational-Resilience.png) | Informational Resilience | 信息韧性（历史版本） | Historical version only |
 | [Fig10](./Fig10-Silicon-Cambrian-R2.png) | Silicon Cambrian | 硅基寒武纪（SC） | Corollary IX |
 | [Fig10 (historical)](./Fig10-Silicon-Cambrian.png) | Silicon Cambrian | 硅基寒武纪（历史版本） | Historical version only |
-| Fig11 | Human Informational Ecological Niche | 人类信息生态位（HIEN） | Corollary X |
+| [Fig11](./Fig11-Human-Informational-Ecological-Niche-R2.png) | Human Informational Ecological Niche | 人类信息生态位（HIEN） | Corollary X |
+| [Fig11 (historical)](./Fig11-Human-Informational-Ecological-Niche.png) | Human Informational Ecological Niche | 人类信息生态位（历史版本） | Historical version only |
 | Fig12 | AI Alignment | AI Alignment 的重新解释 | Corollary XI |
 | Fig13 | Epilogue: Human Dignity | 尾声：人类尊严 | Epilogue |
 

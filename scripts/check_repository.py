@@ -180,6 +180,18 @@ for lang, (title, conjectures) in C09.items():
         if body.count(expected) != 1:
             error(f'{lang}: check C09 {term} definition against the glossary')
 
+# C10 applies the C09 niche definition specifically to humanity.
+for lang in ('zh', 'en'):
+    source = (ROOT / lang / '11-Human-Informational-Ecological-Niche.md').read_text(encoding='utf-8')
+    glossary = (ROOT / f'glossary/GLOSSARY_{lang.upper()}.md').read_text(encoding='utf-8')
+    suffix = ', HIEN）' if lang == 'zh' else ' (HIEN)'
+    definitions = [s.partition('\n')[2].strip().split('\n', 1)[0] for s in glossary.split('### ')
+                   if s.split('\n', 1)[0].endswith(suffix)]
+    if len(definitions) != 1 or not definitions[0] or source.casefold().count(definitions[0].casefold()) != 1:
+        error(f'{lang}: check C10 HIEN definition against the glossary')
+    if re.findall(r'!\[.*?\]\((.*?)\)', source) != ['../figures/Fig11-Human-Informational-Ecological-Niche-R2.png']:
+        error(f'{lang}: expected the current C10 R2 illustration')
+
 # Known legacy, malformed, or conceptually superseded strings.
 checks = {
     '推论八：推论八': 'duplicated Corollary VIII label',

@@ -152,9 +152,9 @@ In this loop, improved AI capabilities increase expectations of future returns, 
 
 ### Human Informational Ecological Niche (HIEN)
 
-A civilizational space in which Carbon-based Intelligence, after it no longer possesses the greatest computational capability or physical control, maintains its way of life, civilizational structure, and Information Continuity by withdrawing from disadvantageous zero-sum competition and establishing clear boundaries and durable relations of mutual benefit.
+The Human Informational Ecological Niche (HIEN) comprises the relatively stable patterns of resource use and relationships with the environment and other Information Hosts that humanity develops in maintaining its own Information Existence.
 
-HIEN is not a reservation passively preserved for humanity, nor does it require the rejection of technology. It is a possible path through which humanity actively maintains its own Information Existence and civilizational continuity.
+Humanity can actively maintain this niche by withdrawing from zero-sum competition where it lacks an advantage, setting clear boundaries for survival and building lasting relationships of mutual benefit, while retaining the ability to sustain itself independently and determine the course of its own evolution.
 
 ---
 

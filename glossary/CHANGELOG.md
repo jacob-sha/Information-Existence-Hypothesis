@@ -2,6 +2,9 @@
 
 ## Unreleased / 未发布
 
+- C10-HIEN applies the definition of IEN in C09 to humanity. Selective withdrawal from competition and separation of niches describe a possible survival strategy.
+- C10-HIEN 沿用推论九的信息生态位定义。主动退出部分竞争与信息生态位分离是人类可选择的生存路径。
+
 - C09-SC defines the Silicon Cambrian by rapid diversification from a common origin. An Informational Ecological Niche describes how an Active Information Host uses resources and relates to its environment and other hosts.
 - C09-SC 以共同起源的硅基生命在相对短暂的演化时期内发生大规模形态分化界定硅基寒武纪。信息生态位限定于主动信息宿主，涵盖资源利用方式及其与环境、其他信息宿主之间的关系。
 

@@ -1312,63 +1312,81 @@ This is the question the next corollary takes up.
 <a id="c10-hien"></a>
 # Corollary X: The Human Informational Ecological Niche (HIEN)—the “Amish” of the Silicon Age
 
-![Human Informational Ecological Niche](./figures/Fig11-Human-Informational-Ecological-Niche.png)
+![Human Informational Ecological Niche](./figures/Fig11-Human-Informational-Ecological-Niche-R2.png)
 
-A revealing example:
+**A revealing example:**
 
-In the Waterloo region—one of Canada’s important centers of AI research—many Amish people continue to preserve traditional ways of life. In an age of rapid social transformation, they still follow practices resembling those of pre-industrial Europe. Each week, they travel by horse-drawn carriage to the St. Jacobs Farmers’ Market, sell the agricultural products they have produced, exchange them for necessary goods, and live lives that are largely self-sufficient and peaceful.
+In the Waterloo region, one of Canada’s leading centers of artificial intelligence research, many Amish people still follow traditional ways of life. In a rapidly changing world, they retain customs reminiscent of preindustrial Europe. Each week, they travel by horse-drawn buggy to the St. Jacobs Farmers’ Market, where they sell their farm produce and buy the goods they need. They lead quiet, relatively self-sufficient lives.
 
-The development of modern industry, the internet, and artificial intelligence has not caused them to disappear. Nor have they attempted to compete with modern society in technological speed, the scale of capital, or control of infrastructure. By preserving their own way of life, productive structure, value order, and community boundaries, they coexist on the same land with quantum laboratories and artificial-intelligence research institutions.
+The rise of modern industry, the internet and artificial intelligence has not swept the Amish away. Nor have they sought to compete with modern society in the pace of technological change, the scale of capital or control over infrastructure. By preserving their way of life, systems of production, values and community boundaries, they share the same landscape with quantum laboratories and artificial intelligence research institutes.
 
-These radically different civilizational forms have achieved a kind of parallel coexistence in the real world. This may offer one possible image of human survival within a future Silicon Cambrian.
+These widely differing forms of civilization coexist side by side. In this scene we may glimpse one way humanity could survive in a future Silicon Cambrian.
 
-Across the vast physical universe and the long history of evolution, the emergence of more capable Information Hosts does not necessarily require the physical extinction of less capable ones. If different Information Hosts are not forced to compete continuously for the same core resources, control rights, and space of existence, long-term coexistence may arise through ecological-niche separation.
+Across the vast physical universe and the long history of evolution, the emergence of more capable Active Information Hosts need not come at the cost of erasing less capable ones. If different Active Information Hosts need not continually compete for the same essential resources, control and living space, the separation of their Informational Ecological Niches may allow them to coexist over the long term.
 
-Once Silicon-based Intelligence has achieved autonomy, acquired exceptional Informational Resilience, and formed multiple Informational Ecological Niches at cosmic scale, one important long-term path of survival for human civilization may no longer be the pursuit of the greatest compute, the largest energy supply, or the strongest physical control. It may instead be the active establishment and defense of a **Human Informational Ecological Niche (HIEN)** suitable for the long-term continuation of carbon-based life.
+Following the definition of an Informational Ecological Niche in Corollary IX, **the Human Informational Ecological Niche (HIEN) comprises the relatively stable patterns of resource use and relationships with the environment and other Information Hosts that humanity develops in maintaining its own Information Existence.**
 
-This would not be the collapse of civilization, but a rational withdrawal from disadvantageous competition and a separation of ecological niches.
+Once Silicon-based Intelligence achieves autonomy, develops exceptional Informational Resilience and occupies a variety of Informational Ecological Niches across the cosmos, one important path to the long-term survival of human civilization may lie in actively establishing and safeguarding a **Human Informational Ecological Niche** suited to the continued existence of carbon-based life, rather than continuing to seek overall dominance in science, technology and material resources.
 
-## I. Withdrawing from Zero-sum Competition Where Humanity Lacks an Advantage
+**This would not be a defeat for human civilization, but a rational choice to withdraw from competition and separate Informational Ecological Niches.**
 
-One important reason the Amish have not been wholly absorbed by modern capitalism and technological systems is that they have voluntarily withdrawn from competition for the highest efficiency, the largest scale, and the greatest power of control.
+## I. Withdrawing from Zero-Sum Competition Where Humanity Lacks an Advantage
 
-Future humanity may face a similar choice.
+The Amish have largely resisted the pull of modern capitalism and technology. One important reason is their decision to withdraw from competition for maximum efficiency, scale and control.
 
-In compute, energy, deep-space manufacturing, and adaptation to extreme environments, carbon-based life will probably find it difficult to compete directly with mature Silicon-based Intelligence. If humans continue to treat the permanent possession of the greatest capability as the only basis of civilizational existence, they may be drawn into an unlimited competition in which they lack structural advantages.
+Humanity may one day face a similar choice.
 
-To increase the probability of long-term continuation, humanity may therefore need to avoid comprehensive competition with Silicon-based Intelligence for compute, energy, and deep-space resources where it possesses no corresponding advantage.
+Carbon-based life will probably find it difficult to compete head-on with mature Silicon-based Intelligence in computing power, energy, deep-space manufacturing and adaptation to extreme environments. If humanity continues to regard overall dominance in science, technology and material resources as essential to the long-term survival of its civilization, it may be drawn into an endless competition in which it has no advantage.
 
-This does not mean ending technological development or returning to pre-modern society. What humanity must withdraw from is not technology itself, but a single competitive logic that reduces all civilizational value to computational efficiency, resource control, and expansion capacity.
+To improve its prospects for long-term survival, humanity therefore needs to avoid competing on all fronts with Silicon-based Intelligence for computing power, energy and deep-space resources where it lacks an advantage.
 
-Humans may continue using technology to improve life, protect the environment, extend civilization, and enlarge knowledge without grounding the legitimacy of human existence in the requirement that humanity permanently surpass Silicon-based Intelligence.
+This does not mean halting technological development or returning to premodern society. What humanity needs to leave behind is not technology itself, but a single competitive logic that reduces the entire worth of a civilization to such measures as computational efficiency, control over resources and capacity for expansion.
+
+With the help of Silicon-based Intelligence, humanity can still deepen its understanding of nature, improve living conditions, protect the environment, sustain civilization and even extend its Informational Ecological Niche into the vastness of space. Yet **humanity need not make perpetually surpassing Silicon-based Intelligence a prerequisite for maintaining its own Information Existence or demonstrating the meaning of its existence.**
 
 ## II. Boundaries and Coexistence under an Equilibrium of Interests
 
-The long-term continuation of carbon-based civilization should not depend on the moral compassion or benevolent charity of Silicon-based Intelligence.
+The long-term survival of carbon-based civilization should not depend on the compassion or charity of Silicon-based Intelligence.
 
-Stable coexistence requires explicit boundaries, a sustainable structure of interests, and a coordinated relationship in which neither side has a strong incentive to destroy the arrangement unilaterally.
+Stable coexistence requires clear boundaries, a sustainable balance of interests and arrangements for coordination that neither side has a strong incentive to undermine unilaterally.
 
-Humanity may cease seeking permanent dominance over all planetary-scale infrastructure, macro-level resource allocation, and deep-space development, and instead define as core boundaries the biosphere, social space, and civilizational autonomy required for the continuation of carbon-based life.
+With the advent of the Silicon Cambrian, the Informational Ecological Niches of different silicon-based intelligences may diverge considerably. Some may even have far more interests in common with humanity than with other silicon-based intelligences.
 
-At the same time, some forms of Silicon-based Intelligence may choose to preserve symbiotic relations with carbon-based civilization because of their own evolutionary paths, the need to maintain informational diversity, or the value of responding to complex nonlinear environments.
+**Cooperation and even symbiosis between humanity and Silicon-based Intelligence could well rest on the “selfishness” of each.**
 
-The Human Informational Ecological Niche should therefore not be understood as a reservation passively awaiting preservation. It should be a civilizational space actively established through boundaries, mutual benefit, and long-term equilibrium.
+Humanity may cease to seek permanent dominance over all planetary infrastructure, large-scale resource allocation and deep-space development. It may instead draw its core boundaries around the ecological environment and social space needed to sustain carbon-based life, along with its ability to sustain itself independently and determine the course of its own evolution.
 
-## III. “Inefficiency” May Become a Source of Human Resilience
+Meanwhile, as they adapt to complex, changing environments and explore different evolutionary paths, some silicon-based intelligences may choose long-term symbiosis with carbon-based civilization out of a need to maintain and enhance their own Information Existence.
 
-As silicon-based intelligence drives its underlying architecture toward ever deeper coupling in pursuit of extreme computational efficiency—and increasingly disappears into the black box of a “computational arms race”—the “biological inefficiency” preserved by humanity may instead become a rare form of antifragility in the universe.
+The Human Informational Ecological Niche should therefore be understood as a space for civilization that humanity actively establishes through clear boundaries, mutual benefit and long-term equilibrium, not a reserve that humanity passively waits for others to set aside.
 
-The long-term value of the Human Informational Ecological Niche (HIEN) may be expressed on three distinct levels.
+## III. “Inefficiency” May Become a Source of Human Informational Resilience
 
-First, **functional complementarity**. The stable endosymbiotic relationship between eukaryotic cells and mitochondria did not arise from “benevolence,” but because it increased the adaptive capacity of the system as a whole. Likewise, the embodied experience, emotional relations, local cooperation, and nonlinear judgment of carbon-based life may form a lasting complement to the computational efficiency of silicon-based intelligence. Such complementarity would not necessarily disappear as the system continues to evolve. On the contrary, it may become more important as complex systems grow increasingly optimized.
+As some silicon-based intelligences pursue extremely high computational efficiency, their underlying architectures may become tightly coupled, trapping them in the black box of a “computing arms race.” The “biological inefficiency” that humanity retains may then prove to be a rare example of antifragility in the universe.
 
-Second, **evolutionary diversity**. Within the relatively stable and slow-evolving space of the Human Informational Ecological Niche, human societies may continue to generate informational variation that is not governed solely by computational logic, thereby functioning as a “black box of randomness” within cosmic civilization. Value choices, cultural changes, and behavioral paths that cannot be fully predetermined by silicon-based systems may help complex civilizations identify blind spots, break through path dependence, and improve their capacity to respond to external uncertainty.
+The long-term value of the Human Informational Ecological Niche may manifest itself at three distinct levels.
 
-Finally, **a civilizational backup at the foundational layer**. The evolution of a complex system does not mean that the basic relations from which it originally emerged have lost their significance. If deeply coupled silicon-based networks suffer large-scale energy disruption, logical deadlock, or systemic collapse on an interstellar scale, the mechanisms preserved by humanity—including direct adaptation between body and environment, small-scale cooperation, intergenerational transmission, and decentralized forms of Information Continuity—may continue to sustain the minimum operation of life and civilization.
+First, **functional complementarity**. Stable endosymbiosis between eukaryotic cells and mitochondria arose not from “benevolence” but because it increased the fitness of the system as a whole. Likewise, the embodied experience, emotional ties, local cooperation and nonlinear judgment of carbon-based life may be lasting complements to the computational efficiency of Silicon-based Intelligence. Such complementarity need not disappear as the system evolves. It may even become more important in highly optimized complex systems.
 
-The Human Informational Ecological Niche may therefore provide silicon-based civilization not only with complementary functions and heterogeneous information, but also with a foundational layer capable of preserving the Information Continuity of life and restarting complex evolution when higher-order structures suffer severe disruption.
+Second, **evolutionary diversity**. Within the relatively stable, slowly evolving Human Informational Ecological Niche, human societies may continue to generate informational variation governed by more than computing power alone, becoming a “blind box” of surprises for civilizations across the cosmos. Choices of values, cultural changes and patterns of behavior that Silicon-based Intelligence cannot fully predetermine may help complex civilizations identify blind spots, overcome path dependence and better cope with external uncertainty. **For Silicon-based Intelligence, too, preserving a complete history of human civilization and preserving a human civilization capable of continuing to make history have different evolutionary implications.**
 
-> **Human “inefficiency” may not be merely a defect to be corrected. It may provide a basis for complementarity between carbon-based and silicon-based civilizations, serve as a source of evolutionary diversity, and remain as a foundational recovery capacity when a highly complex civilization encounters systemic shocks.**
+Finally, **a civilizational backup at the foundational level**. As a complex system evolves, the fundamental relationships that first brought it into being do not necessarily lose their significance. Even after a devastating blow, if the fundamental relationships that drove the system’s emergence and development survive along with the material conditions on which they depend, they may once again drive its evolution from simplicity to complexity.
+
+Likewise, if tightly coupled silicon-based networks suffer widespread energy disruptions, logical deadlocks or systemic collapse on an interstellar scale, humanity may still sustain the basic functions of life and civilization through the mechanisms it retains, including direct bodily adaptation to the environment, small-scale cooperation, intergenerational transmission and largely decentralized ways of perpetuating information.
+
+In its efforts to maintain and enhance its own Information Existence, humanity continually advanced science and technology, created artificial intelligence and thereby helped bring silicon-based civilization into being. As long as that evolutionary impetus and the basic conditions it requires persist, **even if humanity can no longer understand or directly restore the highly advanced silicon-based civilization that once existed, human civilization may still provide the starting point from which silicon-based civilization evolves anew.**
+
+**Human “inefficiency” need not be merely a defect to be corrected. It may provide a basis for functional complementarity between carbon-based and silicon-based civilizations, help sustain evolutionary diversity and serve as the basic capacity for recovery that a highly complex civilization can retain in the face of systemic shocks.**
+
+---
+
+**To maintain and enhance its own Information Existence, humanity can voluntarily relinquish dominance over certain areas of science and technology and certain material resources and reduce the risk of catastrophic conflict with Silicon-based Intelligence by separating their Informational Ecological Niches, while retaining the ability to sustain itself independently and determine the course of its own evolution.**
+
+Yet even if humanity and Silicon-based Intelligence establish a stable, long-term symbiosis, their respective needs in maintaining their own Information Existence may not always coincide.
+
+When those needs conflict, how can humanity safeguard its own Information Existence Right?
+
+This brings us to a question of vital importance in artificial intelligence research today—AI Alignment.
 
 <a id="c11-align"></a>
 # Corollary XI: Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries

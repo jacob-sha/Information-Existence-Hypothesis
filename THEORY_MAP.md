@@ -188,14 +188,14 @@ This layer describes the long-term position of human beings under the rise of si
 
 | Stable ID | Title | Role in IEH |
 |---|---|---|
-| C10-HIEN | Human Informational Ecological Niche | Explains how humanity may preserve civilizational continuity by withdrawing from disadvantageous zero-sum competition and establishing a bounded, mutually sustainable ecological niche. |
+| C10-HIEN | Human Informational Ecological Niche | Examines how withdrawal from disadvantageous zero-sum competition and niche separation may reduce conflict while humanity retains the ability to sustain itself and direct its evolution. Explores functional complementarity, evolutionary diversity and human civilization as a potential foundation for recovery. |
 | C11-ALIGN | Reinterpreting AI Alignment | Reinterprets Alignment as IER-based coordination of Information Continuity boundaries among Active Information Hosts while preserving the priority of human safety. |
 
 中文对应：
 
 | Stable ID | 标题 | 在 IEH 中的作用 |
 |---|---|---|
-| C10-HIEN | 人类信息生态位 | 解释人类如何通过退出不具优势的零和竞争、建立有边界且可持续互利的生态位，维持文明连续性。 |
+| C10-HIEN | 人类信息生态位 | 讨论人类如何通过退出不具优势的零和竞争和信息生态位分离降低冲突风险，保留独立生存和决定自身演化方向的能力，以及功能互补、演化多样性与基础层文明备份的价值。 |
 | C11-ALIGN | 重新解释 AI Alignment | 将 Alignment 重新解释为坚持人类安全优先前提下，不同主动信息宿主之间基于 IER 的信息连续性边界协调问题。 |
 
 ---

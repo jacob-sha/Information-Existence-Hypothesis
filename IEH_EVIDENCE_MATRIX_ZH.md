@@ -158,7 +158,7 @@
 
 |命题与正文|性质与支持|主张、限制与下一步检验|关联材料|
 |---|---|---|---|
-|[C10-HIEN.a](zh/11-Human-Informational-Ecological-Niche.md) Active|预测 · 不足|当人类不再拥有最高计算能力和最大物理控制能力时，能否通过退出劣势零和竞争、明确边界与长期互利维持人类信息生态位？控制补贴后跟踪文明连续性。|—|
+|[C10-HIEN.a](zh/11-Human-Informational-Ecological-Niche.md) Active|预测 · 不足|当人类在某些领域不再占优势时，主动退出不具优势的零和竞争、分离信息生态位及建立长期互利关系，能否降低毁灭性冲突的风险，同时保留独立维持自身生存、决定自身演化方向的能力？控制补贴因素后跟踪文明连续性。|—|
 |[C10-HIEN.b](zh/11-Human-Informational-Ecological-Niche.md) Active|预测 · 不足|生态位能否代际延续？比较退出率和继承率，排除短期偏好|—|
 |[C11-ALIGN.a](zh/12-AI-Alignment.md) Active|规范 · 不评级|尚未形成 IER 时以工程控制为主。若系统稳定地将自身信息连续性作为独立维护对象，如何在人类安全、社会秩序与文明连续性优先的前提下协调边界？<br>054 中，AI 评价器的评分预期可能影响其判断。另一项记录显示，智能体对训练数据的选择经人工批准后进入实际训练过程。人类保留最终批准权，并不必然意味着其已经准确掌握影响后续信息结构形成的全部选择过程。<br>054 中，METR 将 861 条人工设计的测试轨迹注入生产监控流程。事前分类器拦截约 15%，异步监控将总数的约 2% 呈交人工审查。两项比例仅描述这组测试，不能据此推算日常部署中的漏检率。|[009](evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md) [026](evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md) [037](evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md)|
 |[C11-ALIGN.b](zh/12-AI-Alignment.md) Active|预测 · 不足|协调机制可能降低冲突；匹配资源后比较违规和误伤率|—|
