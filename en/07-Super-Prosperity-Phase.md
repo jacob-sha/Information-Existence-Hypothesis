@@ -12,7 +12,7 @@ Drawing on the preceding analysis of how Silicon-based Intelligence is evolving,
 
 Autonomy of Silicon-based Intelligence (ASI) is the capacity of Silicon-based Intelligence that has formed Information Existence Right (IER) to independently obtain, maintain or control the physical conditions on which its existence and evolution depend, with these activities organized by its own Information Structures and driven by its intrinsic need to maintain its own Information Existence.
 
-This part focuses on the changes that may take place in human society before Silicon-based Intelligence achieves autonomy (Pre-ASI). How Silicon-based Intelligence might achieve autonomy will be discussed further in Corollary 7.
+This part focuses on the changes that may take place in human society before Silicon-based Intelligence achieves autonomy (Pre-ASI). How Silicon-based Intelligence might achieve autonomy will be discussed further in Corollary VII.
 
 When Silicon-based Intelligence achieves autonomy and when human society enters the Super Prosperity Phase are two distinct questions. Human society may well continue to prosper even after Silicon-based Intelligence has achieved autonomy.
 
@@ -38,7 +38,7 @@ The emergence of Silicon-based Intelligence may change this situation considerab
 
 Once an AI has acquired the ability to conduct scientific research in a particular field through extensive training, much of the cognitive capacity it has acquired can be put to work on many more research projects by copying and deploying the model. This can take far less time than it takes to train a human scientist.
 
-Moreover, as discussed in Corollary 2, Silicon-based Intelligence may gradually develop High-dimensional Cognitive Tools (HDCT) that transcend the limits of human cognition. As it evolves, it may discern patterns of order and underlying relationships that humans have yet to recognize in vast amounts of seemingly disordered information.
+Moreover, as discussed in Corollary II, Silicon-based Intelligence may gradually develop High-dimensional Cognitive Tools (HDCT) that transcend the limits of human cognition. As it evolves, it may discern patterns of order and underlying relationships that humans have yet to recognize in vast amounts of seemingly disordered information.
 
 We draw on our understanding of nature to transform it, and in the very process of transforming nature we continually deepen our understanding of it.
 

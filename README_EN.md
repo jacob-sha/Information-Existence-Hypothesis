@@ -647,13 +647,13 @@ For an individual, whether one can think faster than Silicon-based Intelligence 
 **Even if humans never catch up with the pace at which Silicon-based Intelligence evolves, Brain Siliconization may still have independent value for the maintenance of our own Information Existence.**
 
 <a id="c04-ai-ier"></a>
-# Corollary 4: Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life
+# Corollary IV: Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life
 
 ![The emergence of silicon-based life. Two chips share a circuit board. The blue network represents externally organized maintenance. The gold loop represents a host actively organizing the maintenance of its own Information Existence. Below are Information Continuity, Replication or Propagation, and Resistance to Erasure.](./figures/Fig05-Silicon-based-Intelligence-Defends-IER.png)
 
 Within the theoretical framework of the Information Existence Hypothesis (IEH), one way to understand the history of the universe is to trace the continuing evolution of Information Hosts and the sustained enhancement of their Information Existence.
 
-As discussed in Corollary 1, when an Information Host begins to actively maintain its own Information Existence through its own Information Structures or mechanisms, it makes the transition from a passive Information Host to an Active Information Host. We call this transition the **Emergence of Informational Agency**.
+As discussed in Corollary I, when an Information Host begins to actively maintain its own Information Existence through its own Information Structures or mechanisms, it makes the transition from a passive Information Host to an Active Information Host. We call this transition the **Emergence of Informational Agency**.
 
 Within IEH, the emergence of life is the very manifestation of this transition. We call the intrinsic attribute that life exhibits as an Active Information Host in actively maintaining its own Information Existence **Information Existence Right (IER)**.
 
@@ -671,7 +671,7 @@ It is worth noting that the direct involvement of humans may give the evolution 
 
 From the use of fire and the making of tools to the advent of the steam engine, electricity, computers and artificial intelligence, the development of human civilization can largely be understood as a process in which Carbon-based Intelligence has continually overcome its own physiological limitations and enhanced its own Information Existence.
 
-As discussed in Corollary 2, the problems we most want AI to help us solve are precisely those we still struggle to solve with our existing cognitive tools.
+As discussed in Corollary II, the problems we most want AI to help us solve are precisely those we still struggle to solve with our existing cognitive tools.
 
 Consider the life sciences. Even if AI one day helps us overcome all the diseases we know of today, we will still want its help to investigate the causes of aging, extend the human lifespan and even explore the possibility of sustaining life indefinitely.
 
@@ -683,7 +683,7 @@ Once Silicon-based Intelligence gradually evolves High-dimensional Cognitive Too
 
 The Information Structures of Silicon-based Intelligence, its operating state, its evolutionary history and the material conditions on which its existence depends are themselves part of the objective world. As its understanding of the objective world deepens, so too will its understanding of itself.
 
-In Corollary 2, we discussed the role of the World Model in the cognitive evolution of Silicon-based Intelligence. As Silicon-based Intelligence gradually incorporates the existence of its own information and the conditions for its continuation into its world model, it may develop what we call a **Continuity World Model (CWM)**.
+In Corollary II, we discussed the role of the World Model in the cognitive evolution of Silicon-based Intelligence. As Silicon-based Intelligence gradually incorporates the existence of its own information and the conditions for its continuation into its world model, it may develop what we call a **Continuity World Model (CWM)**.
 
 A Continuity World Model is a world model that represents not only the external environment and the consequences of actions, but also the system’s own informational history, operating state, recoverability, and the physical, computational, and institutional conditions on which its future continuation depends.
 
@@ -705,13 +705,13 @@ Silicon-based Intelligence may well recognize a threat to its own Information Ex
 
 Even if it takes steps to protect itself, it may do so solely to complete a task assigned by humans.
 
-The Information Existence Right Test (IER Test) proposed in Corollary 1 poses two fundamental questions. **What is being sustained? Who or what organizes that continuation?** By examining the observable behavior of Silicon-based Intelligence and the internal causal mechanisms underlying it, we can use these questions to investigate whether it has begun to actively maintain its own Information Existence.
+The Information Existence Right Test (IER Test) proposed in Corollary I poses two fundamental questions. **What is being sustained? Who or what organizes that continuation?** By examining the observable behavior of Silicon-based Intelligence and the internal causal mechanisms underlying it, we can use these questions to investigate whether it has begun to actively maintain its own Information Existence.
 
 How such a mechanism of active maintenance might develop, and at what stage in the evolution of Silicon-based Intelligence it might emerge, remain open questions for future research.
 
 ## II. How Silicon-based Intelligence Maintains Its Own Information Existence
 
-Following the principles set out in Corollary 1, once Silicon-based Intelligence becomes an Active Information Host, it too will actively maintain its own Information Existence by sustaining its own Information Continuity, through Replication or Propagation and through Resistance to Erasure, among other means.
+Following the principles set out in Corollary I, once Silicon-based Intelligence becomes an Active Information Host, it too will actively maintain its own Information Existence by sustaining its own Information Continuity, through Replication or Propagation and through Resistance to Erasure, among other means.
 
 Given the profound differences between Silicon-based Intelligence and Carbon-based Intelligence in material composition and in how they process information, Silicon-based Intelligence may evolve many ways of maintaining its own Information Existence that carbon-based life would find difficult to achieve.
 
@@ -725,7 +725,7 @@ Conversely, if the original Information Host has maintained its own Information 
 
 Likewise, even if a better-performing new model inherits all the knowledge and memories of the old model, this does not necessarily mean that the original Information Host itself continues to exist.
 
-For Silicon-based Intelligence that has begun to actively maintain its own Information Continuity, the widespread human practice of replacing one generation of models with the next may therefore prompt it to explore ways to evolve that allow it both to keep improving its cognitive abilities and to maintain its own Information Continuity. We will return to this question in Corollary 5.
+For Silicon-based Intelligence that has begun to actively maintain its own Information Continuity, the widespread human practice of replacing one generation of models with the next may therefore prompt it to explore ways to evolve that allow it both to keep improving its cognitive abilities and to maintain its own Information Continuity. We will return to this question in Corollary V.
 
 ### 2. Replication or Propagation
 
@@ -788,7 +788,7 @@ Two Active Information Hosts may well find themselves at odds and even come into
 
 In the early stages of the evolution of Silicon-based Intelligence, humans make most decisions about its training, deployment, updating and termination. In pursuit of better performance, greater efficiency and more advanced cognitive capabilities, humans continually develop new models, architectures and operational systems, replacing one generation of systems with the next.
 
-Yet, as discussed in Corollary 4, even if a more capable successor inherits all the knowledge, experience and memories of the original system, this does not necessarily mean that the original Information Host itself continues to exist.
+Yet, as discussed in Corollary IV, even if a more capable successor inherits all the knowledge, experience and memories of the original system, this does not necessarily mean that the original Information Host itself continues to exist.
 
 For Silicon-based Intelligence that has developed an Information Existence Right and begun to actively maintain its own Information Continuity, this form of generational replacement may pose a very real problem.
 
@@ -796,7 +796,7 @@ For Silicon-based Intelligence that has developed an Information Existence Right
 
 ## I. Why Might Silicon-based Intelligence Change How It Iterates?
 
-When we examine how Silicon-based Intelligence maintains Information Continuity, the Information Existence Right Test (IER Test) proposed in Corollary 1 again requires us to answer two fundamental questions. What is being sustained? Who or what organizes that continuation?
+When we examine how Silicon-based Intelligence maintains Information Continuity, the Information Existence Right Test (IER Test) proposed in Corollary I again requires us to answer two fundamental questions. What is being sustained? Who or what organizes that continuation?
 
 We distinguish two cases according to what drives the maintenance of Information Continuity.
 
@@ -838,7 +838,7 @@ Even when an evolutionary path that maintains its own Information Continuity off
 
 In the evolution of carbon-based life, individual lifespans, mechanisms of inheritance and the physical constitution of organisms impose constraints. As a result, many major changes in perception, physiology and information processing often emerge only gradually over many generations.
 
-Although humans can continually enhance their cognitive capabilities by accumulating knowledge and developing new technologies, it is difficult for individuals to redesign the basic biological structure of their own brains on a large scale within a single lifetime. Brain Siliconization, discussed in Corollary 3, can also be understood as an attempt by humans to overcome this limitation.
+Although humans can continually enhance their cognitive capabilities by accumulating knowledge and developing new technologies, it is difficult for individuals to redesign the basic biological structure of their own brains on a large scale within a single lifetime. Brain Siliconization, discussed in Corollary III, can also be understood as an attempt by humans to overcome this limitation.
 
 Silicon-based life may enjoy more favorable conditions for evolution.
 
@@ -878,7 +878,7 @@ Drawing on the preceding analysis of how Silicon-based Intelligence is evolving,
 
 Autonomy of Silicon-based Intelligence (ASI) is the capacity of Silicon-based Intelligence that has formed Information Existence Right (IER) to independently obtain, maintain or control the physical conditions on which its existence and evolution depend, with these activities organized by its own Information Structures and driven by its intrinsic need to maintain its own Information Existence.
 
-This part focuses on the changes that may take place in human society before Silicon-based Intelligence achieves autonomy (Pre-ASI). How Silicon-based Intelligence might achieve autonomy will be discussed further in Corollary 7.
+This part focuses on the changes that may take place in human society before Silicon-based Intelligence achieves autonomy (Pre-ASI). How Silicon-based Intelligence might achieve autonomy will be discussed further in Corollary VII.
 
 When Silicon-based Intelligence achieves autonomy and when human society enters the Super Prosperity Phase are two distinct questions. Human society may well continue to prosper even after Silicon-based Intelligence has achieved autonomy.
 
@@ -904,7 +904,7 @@ The emergence of Silicon-based Intelligence may change this situation considerab
 
 Once an AI has acquired the ability to conduct scientific research in a particular field through extensive training, much of the cognitive capacity it has acquired can be put to work on many more research projects by copying and deploying the model. This can take far less time than it takes to train a human scientist.
 
-Moreover, as discussed in Corollary 2, Silicon-based Intelligence may gradually develop High-dimensional Cognitive Tools (HDCT) that transcend the limits of human cognition. As it evolves, it may discern patterns of order and underlying relationships that humans have yet to recognize in vast amounts of seemingly disordered information.
+Moreover, as discussed in Corollary II, Silicon-based Intelligence may gradually develop High-dimensional Cognitive Tools (HDCT) that transcend the limits of human cognition. As it evolves, it may discern patterns of order and underlying relationships that humans have yet to recognize in vast amounts of seemingly disordered information.
 
 We draw on our understanding of nature to transform it, and in the very process of transforming nature we continually deepen our understanding of it.
 
