@@ -35,7 +35,7 @@ Theoretical Framework · Information Existence Hypothesis (IEH)
 - **[Part II — Cognitive Evolution and Self-Continuity of Silicon-based Intelligence](#part-2)**
   - [Corollary II: Silicon-based Intelligence Will Continue to Evolve High-dimensional Cognitive Tools (HDCT) Beyond Human Cognitive Boundaries](#c02-hdct)
   - [Corollary III: An Information-Existence Defense Strategy of Carbon-based Intelligence—Brain Siliconization (BS)](#c03-bs)
-  - [Corollary 4: Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life](#c04-ai-ier)
+  - [Corollary IV: Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life](#c04-ai-ier)
   - [Corollary V: Patch-Based Perpetuation (PBP) — An Evolutionary Strategy for Silicon-based Intelligence to Maintain Its Own Information Continuity](#c05-pbp)
 - **[Part III — Human Civilization Before the Autonomy of Silicon-based Intelligence](#part-3)**
   - [Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)](#c06-spp)
