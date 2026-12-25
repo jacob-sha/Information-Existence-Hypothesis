@@ -70,6 +70,12 @@ Through large-scale replication and propagation, a silicon-based life form could
 
 ## IV. Differentiation and Aggregation of Silicon-based Life
 
+Even when AI agents start with exactly the same model architecture and parameters, differences in their environments and in the information they acquire may gradually give rise to distinct Information Structures and information histories.
+
+As Silicon-based Intelligence continues to evolve, these agents may each develop into an independent silicon-based life form. They may also come to constitute a higher-level silicon-based life form through information sharing and cooperation.
+
+**The differentiation and aggregation of silicon-based life may well begin even before Silicon-based Intelligence achieves autonomy.**
+
 As the boundaries of a single silicon-based life form extend across different planets and even different star systems, maintaining contact and coordination among its distant parts will become an increasingly important problem.
 
 To reduce dependence on long-distance communication and supplies from afar, a silicon-based life form may gradually equip each of its geographically dispersed parts to understand and transform its local environment, obtain material resources, and maintain its own Information Structures independently.

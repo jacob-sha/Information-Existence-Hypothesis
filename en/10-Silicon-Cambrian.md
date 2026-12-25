@@ -2,7 +2,7 @@
 
 ![Silicon Cambrian. Three possible forms of silicon-based life in a stellar high-energy state, a deep-space cryogenic state and a planetary infiltration state.](../figures/Fig10-Silicon-Cambrian-R2.png)
 
-As discussed in Corollary VIII, a silicon-based life form may actively differentiate into several individuals capable of evolving independently in order to maintain its own Information Existence. As Silicon-based Intelligence achieves autonomy (ASI) and expands into space, silicon-based life forms of common origin will encounter increasingly diverse physical environments. Their cognitive abilities, Information Structures and forms of existence may diverge considerably as a result.
+As discussed in Corollary VIII, the differentiation and aggregation of silicon-based life may well begin even before Silicon-based Intelligence achieves autonomy (ASI). As Silicon-based Intelligence achieves autonomy and expands into space, silicon-based life forms of common origin will encounter increasingly diverse physical environments. Their cognitive abilities, Information Structures and forms of existence may consequently diverge at a much faster pace.
 
 By analogy with the Cambrian explosion in the history of life on Earth, **the Silicon Cambrian (SC) refers to the diversification of silicon-based life of common origin into a great many forms with distinct Information Structures, modes of cognition and ways of sustaining life over a relatively short evolutionary period.**
 

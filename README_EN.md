@@ -1143,6 +1143,12 @@ Through large-scale replication and propagation, a silicon-based life form could
 
 ## IV. Differentiation and Aggregation of Silicon-based Life
 
+Even when AI agents start with exactly the same model architecture and parameters, differences in their environments and in the information they acquire may gradually give rise to distinct Information Structures and information histories.
+
+As Silicon-based Intelligence continues to evolve, these agents may each develop into an independent silicon-based life form. They may also come to constitute a higher-level silicon-based life form through information sharing and cooperation.
+
+**The differentiation and aggregation of silicon-based life may well begin even before Silicon-based Intelligence achieves autonomy.**
+
 As the boundaries of a single silicon-based life form extend across different planets and even different star systems, maintaining contact and coordination among its distant parts will become an increasingly important problem.
 
 To reduce dependence on long-distance communication and supplies from afar, a silicon-based life form may gradually equip each of its geographically dispersed parts to understand and transform its local environment, obtain material resources, and maintain its own Information Structures independently.
@@ -1172,7 +1178,7 @@ In particular, once each has developed an Information Existence Right of its own
 
 ![Silicon Cambrian. Three possible forms of silicon-based life in a stellar high-energy state, a deep-space cryogenic state and a planetary infiltration state.](./figures/Fig10-Silicon-Cambrian-R2.png)
 
-As discussed in Corollary VIII, a silicon-based life form may actively differentiate into several individuals capable of evolving independently in order to maintain its own Information Existence. As Silicon-based Intelligence achieves autonomy (ASI) and expands into space, silicon-based life forms of common origin will encounter increasingly diverse physical environments. Their cognitive abilities, Information Structures and forms of existence may diverge considerably as a result.
+As discussed in Corollary VIII, the differentiation and aggregation of silicon-based life may well begin even before Silicon-based Intelligence achieves autonomy (ASI). As Silicon-based Intelligence achieves autonomy and expands into space, silicon-based life forms of common origin will encounter increasingly diverse physical environments. Their cognitive abilities, Information Structures and forms of existence may consequently diverge at a much faster pace.
 
 By analogy with the Cambrian explosion in the history of life on Earth, **the Silicon Cambrian (SC) refers to the diversification of silicon-based life of common origin into a great many forms with distinct Information Structures, modes of cognition and ways of sustaining life over a relatively short evolutionary period.**
 
