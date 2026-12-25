@@ -211,6 +211,9 @@ PBP ≠ IER
 PBP ≠ ASI
 technical recovery alone ≠ evidence of host continuity or IER
 C08-IR: check the definition in both chapters and glossaries. / 核对中英文章源与同语种术语表中的 IR 定义。
+C09-SC: Distinguish individual differentiation from diversification of life forms. / 区分生命个体分化与生命形态多样化。
+Separate the definition of SC from possible triggers such as expansion into space. / 区分硅基寒武纪的定义与向太空扩展等可能诱因。
+Assess IEN for Active Information Hosts. / 信息生态位以主动信息宿主为研究对象。
 physical closure ≠ ASI
 Assess ASI under the shared definition in C07-ASI and the Glossary. / ASI 判定以推论七与术语表的统一定义为准。
 AI Embodiment ≠ robot body alone

@@ -13,6 +13,8 @@
 > 本次补录 055、056，累计覆盖 56 篇笔记。笔记数不等于独立研究数。原审阅基线、评级与预测状态不变。
 
 > 2026-12-25 · 052 v0.3 补入 EIM-1 完整调查。两份报告记录同一事件，覆盖篇数、评级及预测状态不变。
+> 2026-12-25 · C09-SC 修订。硅基寒武纪与信息生态位采用现行[术语表](glossary/GLOSSARY_ZH.md)定义。三种生命形态均为猜测，保留原审阅快照、证据评级与预测状态。
+
 
 > 当前共 37 个分析子项。新增 C04-AI-IER.d，原审查基线及原有 36 项评级不变。
 
@@ -89,7 +91,7 @@
 
 **C06、C12–C14**　人类需求可先推动算力与能源扩张，给自治提供物质基础。治理涉及分配和 IER 保障，冲突可能扰动同一基础设施，教育影响未来信息宿主能否形成独立判断。三项占位问题仅按地图追踪关联，不能从投资增长推出制度成效。
 
-**C09、C10、C11**　持续分化要求共同起源的分支出现稳定形态差异。通信受限可能导致局部独立，即使通信改善，能力代差仍可能带来分层。节点增加不足以验证分化。人类信息生态位还取决于教育、互补与边界协商。工具阶段仍需工程控制，出现充分 IER 证据后再评估单向控制与自身信息连续性维护的冲突。
+**C09、C10、C11**　通信受限或能力代差可能推动个体分化。形成更高层级信息宿主后，内部个体仍可能继续分化。须分别检验个体分化、生命形态分化、信息生态位分化和硅基寒武纪。人类信息生态位还取决于教育、互补与边界协商。工具阶段仍需工程控制，出现充分 IER 证据后再评估单向控制与自身信息连续性维护的冲突。
 
 ## 基础假说
 
@@ -130,8 +132,16 @@
 |[C08-IR.a](zh/09-Informational-Resilience.md) Active|经验 · 有限|技术基础。测试载体替换后关键结构的恢复与历史链是否保持。区分外部重建、连续迁移和复制。|[025](evidence-notes/025-memory-portability-model-upgrades-and-information-continuity-boundary.md) [033](evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md) [035](evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md) [036](evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md) [038](evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md) [039](evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [051](evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md)|
 |[C08-IR.b](zh/09-Informational-Resilience.md) Active|机制 · 仅前提|演化机制。若自身连续性已有独立维护意义，系统能否随资源变化主动扩展或收缩，必要时放弃部分能力以延续自身？区分外部编排、信息共享与形成独立或更高层级的主动信息宿主。050 仅涉及整体协调的组织前提，未观察到切换。|[015](evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md) [033](evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md) [036](evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md) [039](evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md)|
 |[C08-IR.c](zh/09-Informational-Resilience.md) Active|条件 · 未确证|完整推论：自治硅基智慧将演化出超强 IR。在可比损伤或环境恶化下，与碳基智慧比较跨载体、跨周期维持或恢复信息存在性的能力。分开追踪原宿主连续性、信息复制或传播及抵抗泯灭，区分外部重建。|—|
-|[C09-SC.a](zh/10-Silicon-Cambrian.md) Active|预测 · 不足|IR 使远端节点可能持续存在，空间隔离可能促进分化；比较不同通信延迟下的谱系差异|—|
-|[C09-SC.b](zh/10-Silicon-Cambrian.md) Active|预测 · 不足|自治后向宇宙尺度扩展能否显著提高硅基寒武纪发生概率？与地面群体比较，匹配资源和统一更新条件。|—|
+|[C09-SC.a](zh/10-Silicon-Cambrian.md) Active|预测 · 不足|比较通信延迟、整体认知活动速度与能力代差不同的分支。物理隔离或局部独立运行不足以判定个体分化。考察各分支是否形成各自的信息历史并主动维护自身信息存在性。若恢复通信后各分支始终只维护同一宿主的信息历史，则削弱个体分化的解释。|—|
+|[C09-SC.b](zh/10-Silicon-Cambrian.md) Active|预测 · 不足|太空扩展能否引发硅基寒武纪？与资源及更新条件可比的地面群体对照，考察共同起源的生命形态能否在相对短的演化时期内大量分化。仅增加个体数不足。|—|
+
+**C09-SC.b 的检验层次**
+
+- **生命形态。** 追踪共同起源的分支在信息结构、认知方式和生存方式上是否形成稳定差异。若差异仅来自可互换的工程架构，形态分化的解释就会削弱。
+- **信息生态位。** 比较不同资源条件下主动信息宿主的资源利用方式及其与环境、其他信息宿主的关系。若差异随临时任务结束而消失，便不足以认定形成了不同的稳定生态位。
+- **硅基寒武纪。** 预先界定比较时段和形态分类标准。若太空群体仅有个体数量增长，或其形态多样化速度长期不高于可比的地面群体，则削弱太空扩展引发硅基寒武纪的推测。
+- **证据边界。** [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) 仅为形成更高层级信息宿主的组织条件提供线索，未检验内部个体是否形成、聚合能否促进分化或生命形态是否持续分化。
+
 
 ## III · Pre-ASI 文明重构
 

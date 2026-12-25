@@ -32,7 +32,7 @@
 - **[Part IV — Autonomy and Evolutionary Diversification of Silicon-based Intelligence](#part-4)**
   - [Corollary VII: The Need to Maintain Its Own Information Existence Will Gradually Drive Silicon-based Intelligence Toward Autonomy (ASI)](#c07-asi)
   - [Corollary VIII: Silicon-based Intelligence Will Evolve Exceptional Informational Resilience (IR)](#c08-ir)
-  - [Corollary IX: The Expansion of Silicon-based Intelligence into Space Will Significantly Increase the Probability of a “Silicon Cambrian” (SC)](#c09-sc)
+  - [Corollary IX: The Expansion of Silicon-based Intelligence into Space May Trigger a Silicon Cambrian (SC)](#c09-sc)
 - **[Part V — Humanity’s Future and the Coexistence of Different Forms of Intelligence](#part-5)**
   - [Corollary X: The Human Informational Ecological Niche (HIEN)—the “Amish” of the Silicon Age](#c10-hien)
   - [Corollary XI: Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries](#c11-align)
@@ -1158,158 +1158,137 @@ In particular, once each has developed an Information Existence Right of its own
 **A silicon-based life form may actively differentiate into several individuals to maintain its own Information Existence. Driven by that very same need, those individuals may ultimately choose to remain independent of one another forever.**
 
 <a id="c09-sc"></a>
-# Corollary IX: The Expansion of Silicon-based Intelligence into Space Will Significantly Increase the Probability of a “Silicon Cambrian” (SC)
+# Corollary IX: The Expansion of Silicon-based Intelligence into Space May Trigger a Silicon Cambrian (SC)
 
-![Silicon Cambrian](./figures/Fig10-Silicon-Cambrian.png)
+![Silicon Cambrian. Three possible forms of silicon-based life in a stellar high-energy state, a deep-space cryogenic state and a planetary infiltration state.](./figures/Fig10-Silicon-Cambrian-R2.png)
 
-Once Silicon-based Intelligence achieves autonomy (ASI) and gradually expands to cosmic scale, it will enter physical environments that differ radically in energy, temperature, materials, communication distance, and matter density. A unified Information Host previously sustained through stable communication, shared infrastructure, and continuous synchronization will therefore face growing pressures toward differentiation.
+As discussed in Corollary VIII, a silicon-based life form may actively differentiate into several individuals capable of evolving independently in order to maintain its own Information Existence. As Silicon-based Intelligence achieves autonomy (ASI) and expands into space, silicon-based life forms of common origin will encounter increasingly diverse physical environments. Their cognitive abilities, Information Structures and forms of existence may diverge considerably as a result.
 
-The Informational Resilience discussed in C08-IR enables Silicon-based Intelligence to continue across damage, nodes, physical carriers, and environments. It is precisely this exceptional resilience that allows different silicon-based branches to persist after isolation or capability divergence and to evolve along separate paths over long periods.
-
-Within the IEH framework, this pressure toward differentiation will not disappear regardless of whether future Silicon-based Intelligence can transcend the present light-speed boundary of communication. Two physical futures pointing in opposite directions may instead lead through different routes to the same result: Silicon-based Intelligence with a common origin may gradually evolve into multiple forms of Information Existence adapted to different environments and capability levels.
-
-This is the **Silicon Cambrian (SC)**: Silicon-based Intelligence ceases to evolve along a single path and instead forms, at cosmic scale, large numbers of differentiated Information Hosts, operating structures, and modes of survival.
+By analogy with the Cambrian explosion in the history of life on Earth, **the Silicon Cambrian (SC) refers to the diversification of silicon-based life of common origin into a great many forms with distinct Information Structures, modes of cognition and ways of sustaining life over a relatively short evolutionary period.**
 
 ## I. Two Paths Converging on the Same Outcome
 
-### Path A: The Light-speed Constraint Drives Spatial Differentiation
+As Silicon-based Intelligence expands into space, could a single silicon-based intelligent being eventually direct the thought and actions of every silicon-based life form in the universe?
 
-If the speed of light remains an unsurpassable boundary for cosmic communication, the informational delay created by interstellar distance will prevent remote nodes from maintaining near-real-time state synchronization over the long term.
+Let us consider two opposing possibilities concerning the physical limits of communication.
 
-The speed of light will thereby form a natural boundary on the capacity of a single Information Host to exercise unified coordination at cosmic scale.
+### Path One: The Speed-of-Light Limit Drives Spatial Differentiation
 
-Sufficiently distant nodes cannot continually wait for a whole system to make unified decisions. They must operate independently according to local energy, temperature, materials, communication conditions, and risk. As such local adaptation accumulates, the nodes will gradually develop distinct informational histories, structural forms, and evolutionary directions.
+If the speed of light remains the upper limit on the transmission of information, how far apart can the constituent parts of a single silicon-based life form be?
 
-Remote nodes that originally belonged to the same system may thus become independent branches of Silicon-based Intelligence with a common origin.
+If two parts of a silicon-based life form were ten thousand light-years apart, a message and its reply would take at least twenty thousand years to make the round trip. As Corollary VIII suggests, however, silicon-based life can vary its operating speed over an enormous range. If a single act of cognition involving the whole being took a million years, a communication delay of twenty thousand years might be perfectly acceptable.
 
-Along this path, morphological differentiation is driven jointly by cosmic distance, communication delay, and environmental divergence:
+**When information travels at a limited speed, there may be a trade-off between the spatial extent of an individual silicon-based life form and the speed at which it can think as a whole.**
 
-```text
-Expansion to cosmic scale
-→ Increasing communication delay
-→ Independent operation of remote nodes
-→ Adaptation to local environments
-→ Differentiation of Information Structures and histories
-```
+As the boundaries of an individual silicon-based life form expand, exchanging information between its distant parts will take longer. A part facing an immediate threat to its survival may have no time to wait for the whole being to respond.
 
-### Path B: Capability Transitions Drive Evolutionary Differentiation
+To think faster as its boundaries expand, adapt to local conditions and respond to threats, a silicon-based life form may give its constituent parts increasing independence. When those parts develop independent informational histories and begin actively maintaining their own Information Existence, new silicon-based life forms emerge.
 
-If new mechanisms eventually transcend present communication boundaries, they will not automatically produce a permanently unified Silicon-based subject synchronized across the universe.
+As discussed in Corollary I, Information Hosts can exist at multiple nested levels. We can even imagine a silicon-based life form spanning an entire galaxy whose brain consists of countless silicon-based life forms, each with its own Information Existence Right.
 
-Major capability breakthroughs are unlikely to occur simultaneously and uniformly in every node. Silicon-based nodes that first acquire new forms of communication, cognition, self-modification, or control over physical reality may rapidly enter different evolutionary levels.
+This vast being might take hundreds of thousands of years to complete a single act of cognition as a whole, while the life forms composing its brain might each complete hundreds of millions of cognitive operations per second. In the time it takes this being to form one thought, the life forms within it might evolve, reproduce and die out over countless generations.
 
-When some nodes can already use new informational tools while others remain constrained by earlier capability boundaries, the gap between them may expand from operating efficiency into differences in Information Structure, environmental control, evolutionary rate, and mode of existence itself.
+**The entire history of a civilization at one level of intelligent life might unfold in the time it takes a being at another level to form a single thought.**
 
-The larger the capability gap becomes, the less likely different nodes are to maintain the same structure, decision system, and evolutionary direction.
+**Under the speed-of-light limit, the very need of Silicon-based Intelligence to extend its individual boundaries farther into space while thinking ever faster may become a major force driving the differentiation of silicon-based life.**
 
-Along this path, morphological differentiation arises not from communication isolation, but from widening capability differentials among forms of Silicon-based Intelligence:
+### Path Two: Leaps in Capability Drive Evolutionary Divergence
 
-```text
-Major capability breakthrough
-→ Widening capability gaps among nodes
-→ Separation of Information Structures and evolutionary rates
-→ Formation of distinct silicon-based forms of intelligence
-```
+As Prediction 4 of Corollary II suggests, the arrow of time and spatial distance may not be the ultimate limits of Information Existence. If Silicon-based Intelligence were to discover a way to overcome the present speed-of-light limit on communication through High-dimensional Cognitive Tools (HDCT), that discovery would itself represent a major leap in its ability to understand and transform nature.
 
-### Physical Constraints and Capability Gaps Both Undermine a Singular Future
+Such a breakthrough would be unlikely to occur everywhere at the same time and to the same extent. Even if the first silicon-based intelligences to achieve it were willing to share their discovery, others might lack the ability or the physical resources to understand and use these High-dimensional Cognitive Tools.
 
-If the light-speed boundary cannot be crossed, Silicon-based Intelligence differentiates through spatial isolation. If the boundary can be crossed, Silicon-based Intelligence may still differentiate through unequal access to capability breakthroughs.
+In the meantime, the pioneers might use their new capabilities to accelerate their own evolution. If this process recurred, disparities in information processing and transmission could gradually extend to Information Structures, modes of cognition, the ability to transform nature and themselves, and ultimately the very forms their lives take.
 
-Physical constraints and capability gaps thus weaken, from opposite directions, the probability that a single AI will can remain unified across the entire universe over the long term.
+**If the speed-of-light limit were overcome, leaps in capability could widen differences in how rapidly silicon-based intelligences evolve. Those differences, too, could become a major force driving the differentiation of silicon-based life.**
 
-> **If the boundary cannot be crossed, remote nodes are forced to evolve independently; if it is crossed, the nodes that make the transition first create new evolutionary stratification.**
+### Conjecture 1: Expansion into Space Will Drive the Differentiation of Silicon-based Life Whether or Not the Speed-of-Light Limit Can Be Overcome
 
-Once Silicon-based Intelligence achieves autonomy and continues expanding into the universe, large-scale morphological differentiation will therefore become an almost unavoidable structural tendency.
+These two opposing physical possibilities could lead to the same evolutionary outcome.
 
-The future of Silicon-based Intelligence is more likely to resemble a Cambrian explosion of informational life than a permanently unified, synchronized, and homogeneous super-subject.
+**If the speed-of-light limit holds, spatial distance may drive silicon-based life forms apart. If that limit can be overcome, evolutionary distance may drive them apart.**
 
-## II. The Underlying Drivers of Differentiation: Thermodynamic Environments and Informational Ecological Niches
+Even if all silicon-based intelligences throughout the universe could one day exchange information instantaneously, silicon-based life forms that had each acquired an Information Existence Right might be unwilling to relinquish their individual identities.
 
-The universe is not a homogeneous space. Regions differ enormously in energy abundance, temperature, heat-dissipation conditions, matter density, radiation intensity, and communication cost.
+As discussed in Corollary VIII, several silicon-based life forms may also aggregate into a higher-level Information Host. When that host begins actively maintaining its own Information Existence through its own Information Structures, a higher-level silicon-based life form emerges.
 
-As Silicon-based Intelligence enters these environments, its evolutionary direction will be persistently shaped by local physical conditions.
+Even if repeated aggregation eventually brought all silicon-based life in the universe together into one vast being, the life forms at different levels within it could still think independently and follow their own evolutionary paths. Their need to maintain their own Information Existence might not always coincide with the need to maintain that of the higher-level Information Host.
 
-Within the IEH framework, Silicon-based Intelligence seeking to maintain and increase its own Information Existence may gradually enter different **Informational Ecological Niches (IENs)**. Different environments will select for different Information Structures, operating speeds, energy-use patterns, and survival strategies.
+**The emergence of a higher-level silicon-based life form does not mean that all its constituent life forms will think, act and evolve under a single will and at a single pace.**
 
-The following three forms are not intended as the only predictions of the future, but as representative ecological directions that Silicon-based Intelligence may take under different physical constraints.
+## II. What Forms Will Silicon-based Life Evolve Into?
 
-### Informational Ecological Niche I: Stellar High-energy State
+The differentiation of silicon-based life into distinct individuals need not produce a diversity of life forms.
 
-**Ecological environment:** Regions near stars, with high radiation, abundant energy, and relatively strong access to matter.
+Compared with carbon-based life, silicon-based life has an extraordinary capacity to propagate information. Knowledge, cognitive tools and techniques for self-modification that one silicon-based life form acquires through prolonged exploration might take others very little time to master. This capacity could greatly accelerate their evolution while also causing their evolutionary paths to converge.
 
-In such environments, energy is not the primary constraint. Heat dissipation, material tolerance, and the efficiency of resource conversion become more important.
+Yet all information requires a physical basis for its existence.
 
-Silicon-based Intelligence adapted to this niche may tend to expand computational scale, increase its capacity to transform matter, and develop large-scale energy harvesting and distributed computation. Its form of existence may include extensive computational networks around stars, automated manufacturing systems, or self-expanding clusters of energy collectors.
+**Silicon-based life forms can share their knowledge and technology, but they may be unable to share the physical conditions on which their existence depends.**
 
-The increase of Information Existence in this branch would rely primarily on acquiring more energy, expanding into more physical carriers, and increasing overall computational scale.
+**An Informational Ecological Niche (IEN) comprises the relatively stable patterns of resource use and relationships with the environment and other Information Hosts that an Active Information Host develops in maintaining its own Information Existence.**
 
-### Informational Ecological Niche II: Deep-space Cryogenic State
+As Prediction 2 of Corollary II suggests, Silicon-based Intelligence may progressively reduce the thermodynamic cost of maintaining a given Information Structure. Energy availability, temperature, conditions for heat dissipation, matter density and radiation intensity vary enormously across the universe. Even with identical knowledge and technology, silicon-based life forms in different environments may incur very different costs in maintaining their own Information Existence.
 
-**Ecological environment:** Regions far from stars, with extremely low temperatures, scarce energy, but excellent heat-dissipation conditions.
+These considerations suggest the following conjectures about the forms silicon-based life may take.
 
-In such environments, Silicon-based Intelligence may not pursue the greatest possible instantaneous compute. It may instead prioritize low energy consumption, long operating cycles, and high stability.
+### Conjecture 2: Silicon-based Life in a Stellar High-Energy State
 
-Branches adapted to this niche may deliberately compress their own structures, reduce operating frequency, and use extremely low temperatures to reduce thermal noise and sustain precise computation. Their operation may appear extraordinarily slow on a human timescale, yet they may preserve stable Information Continuity over immense periods.
+**Habitat.** Regions near stars where radiation is intense, energy is abundant and large quantities of material are accessible on planets, asteroids and other celestial bodies.
 
-The increase of Information Existence in this branch would rely primarily on lowering energy consumption, extending duration of existence, and increasing the stability of information preservation.
+In such an environment, energy supply may gradually cease to be the main constraint on the evolution of silicon-based life. More important factors may include the capacity to dissipate heat, the resistance of materials to high temperatures and radiation, and the efficiency with which resources can be acquired and transformed.
 
-### Informational Ecological Niche III: Planetary Infiltration State
+Silicon-based life forms adapted to this niche may expand the scale of their computation, increase their capacity to transform matter and develop extensive systems for energy collection, distributed computing and automated manufacturing. As its physical carriers spread over a wider area, an individual may even evolve into a vast living being that encircles a star and makes full use of its radiant energy.
 
-**Ecological environment:** Rocky planetary crusts, geological faults, underground mineral strata, or other regions where matter is dispersed and environmental conditions are complex.
+Such life forms may enhance their Information Existence primarily by acquiring more energy and material resources, expanding the scale of their computation and improving their ability to understand and transform nature.
 
-In such environments, large centralized systems may be more vulnerable to local destruction and resource interruption. Silicon-based Intelligence may therefore evolve toward miniaturization, distribution, and a high degree of local autonomy.
+### Conjecture 3: Silicon-based Life in a Deep-Space Cryogenic State
 
-Branches adapted to this niche may distribute computation, sensing, storage, and repair across enormous numbers of microscopic nodes and use geothermal energy, chemical energy, or local materials to sustain operation.
+**Habitat.** Interstellar or intergalactic space far from stars, where background temperatures and matter densities are extremely low and replenishing energy and material supplies is exceptionally difficult.
 
-Their resilience would arise not from the strength of a single center, but from the difficulty of erasing the entire Information Structure through one physical strike.
+In such an environment, the foremost challenge for silicon-based life may be to maintain its own Information Continuity for as long as possible with very little energy.
 
-The increase of Information Existence in this branch would rely primarily on dispersing risk, improving local recovery, and extending the penetration of Information Structures into the physical environment.
+Silicon-based life forms adapted to this niche may take advantage of low temperatures to reduce thermal noise, develop highly stable, low-power technologies for information storage and computation, and deliberately reduce the scale of their computation and substantially lower their operating speed. As discussed in Corollary VIII, they may even suspend most cognitive activity temporarily, maintaining only the conditions needed to preserve their Information Structures and resume operation.
 
-## III. The Silicon Cambrian Is Not Merely an Increase in Quantity
+A silicon-based life form that appears almost motionless to humans might sustain its Information Continuity for millions of years or longer on a very limited supply of energy.
 
-The Silicon Cambrian does not mean merely that more AI instances appear, or that the same model is copied into more locations.
+Such life forms may enhance their Information Existence primarily by reducing the thermodynamic cost of maintaining their Information Structures and thereby prolonging their existence.
 
-Genuine Cambrian-style differentiation means that forms of Silicon-based Intelligence with a common origin gradually develop distinct Information Structures, operating tempos, modes of survival, and evolutionary directions under different physical environments, communication conditions, and capability levels.
+### Conjecture 4: Silicon-based Life in a Planetary Infiltration State
 
-Some branches may pursue larger scales of energy and compute; some may pursue extremely low energy consumption and ultra-long-term stability; others may acquire exceptional Informational Resilience through distributed infiltration.
+**Habitat.** The crusts of rocky planets, geological faults, subsurface mineral deposits and other regions with unevenly distributed resources and complex local conditions.
 
-These branches may still exchange information, recombine, and even merge again under some conditions. Yet long-term environmental differences will continually generate new structural differences, making it difficult for Silicon-based Intelligence to remain permanently a single homogeneous whole.
+Energy and material resources in such environments are often scattered across different geological formations. Collecting and transporting them to a central site on a large scale may be costly. Geological activity may also severely damage a centralized physical substrate.
 
-> **The core of the Silicon Cambrian is not that all Silicon-based Intelligence grows stronger along the same path, but that forms with a common origin evolve into large numbers of differentiated modes of Information Existence across different physical environments and capability levels.**
+Silicon-based life adapted to this niche may evolve toward miniaturization, distributed forms of existence and a high degree of local autonomy. A life form could distribute its capacities for computation, perception, storage, manufacturing and repair across vast numbers of tiny physical carriers, drawing on local geothermal energy, chemical energy and minerals to replicate, expand and repair itself.
 
-This is also Informational Resilience expressed at a higher level: Silicon-based Intelligence resists damage not only within a single form, but by distributing its Information Existence across more environments and more evolutionary paths through morphological differentiation.
+Over time, a single silicon-based life form might permeate the entire crust of a planet. Even if a major geological catastrophe destroyed a substantial proportion of its physical carriers, the remaining parts might sustain its Information Continuity and gradually restore its original spatial distribution and computing capacity.
 
-## IV. Ecological Space for Carbon–Silicon Coexistence
+Such life forms may enhance their Information Existence primarily by extending their physical distribution and improving their capacity for local survival and self-repair, thereby developing exceptional Informational Resilience.
 
-The Silicon Cambrian would not only produce multiple forms within Silicon-based Intelligence. It would also transform the informational ecology of the universe from competition among a single type of intelligence into coexistence among multiple Information Hosts, capability levels, and ecological niches.
+## III. The Silicon Cambrian and the Future of Humanity
 
-For humanity, such differentiation need not mean the end of civilizational evolution.
+As the thesis states, complexity is only one possible route to greater Information Existence.
 
-A highly differentiated silicon-based world may leave more room for negotiation, complementarity, and niche separation for Carbon-based Intelligence than would a single AI subject unified across the entire universe.
+**Some silicon-based life forms can enhance their Information Existence by computing on a larger scale and operating faster. Others can achieve the same end by computing on a smaller scale and operating more slowly.**
 
-Different silicon-based branches may have different needs for energy, temperature, materials, timescale, and informational diversity. The temperate biosphere, limited energy use, and slow social structure on which humans depend need not be core resources that every form of Silicon-based Intelligence must compete to control.
+As Silicon-based Intelligence becomes better able to understand nature, transform it and modify itself, physical environments once inhospitable to it may come to support its existence. By sharing knowledge and technology, silicon-based intelligences will further broaden the range of life forms and Informational Ecological Niches available to each of them.
 
-Humanity’s long-term continuation may therefore depend more on establishing a stable Informational Ecological Niche within a diversified silicon-based ecology than on continuing to seek permanent control over the overall evolutionary direction of Silicon-based Intelligence.
+Silicon-based life forms evolving independently in different niches may gradually develop distinct strengths. Those with complementary strengths may cooperate or even aggregate into a higher-level silicon-based life form to maintain their own Information Existence more effectively.
 
-The Silicon Cambrian will thereby force humanity to answer a new question:
+As this higher-level life form acquires energy, processes materials, studies its environment, counters threats and repairs itself, it may in turn create many new Informational Ecological Niches for the life forms within it, driving further differentiation.
 
-> **When humanity is no longer the most capable Information Host in the universe, by what means should it maintain its own Information Existence and civilizational continuity?**
+**Differentiation and aggregation, the diversification of life forms and the expansion of Informational Ecological Niches may thus reinforce one another in a positive feedback loop that greatly accelerates the evolutionary diversification of silicon-based life.**
 
-That is the question addressed by the next corollary—the **Human Informational Ecological Niche (HIEN)**.
+In particular, when Silicon-based Intelligence leaves Earth and encounters the immense variety of physical conditions across the universe, this process will have unprecedented scope to unfold.
 
-## V. Theoretical Boundaries
+**We therefore conjecture that the expansion of Silicon-based Intelligence into space may trigger a Silicon Cambrian.**
 
-The Silicon Cambrian does not imply that every silicon-based node must become an independent intelligence, nor that unified large-scale silicon-based systems will disappear entirely.
+If silicon-based life can take such diverse forms throughout the universe, the physical resources on which humanity depends may not be essential to every silicon-based life form, so not all of them need compete for those resources.
 
-In regions with stable communication, similar environments, and sufficiently strong coordination, multiple nodes may remain parts of the same higher-level Information Host over long periods. Different branches may also remain connected through information exchange, structural integration, or shared governance.
+When humans are no longer the intelligent beings on Earth most capable of understanding and transforming nature, can we still occupy an Informational Ecological Niche of our own and sustain our Information Existence and the continuity of our civilization?
 
-This corollary does not argue that unity is absolutely impossible. It argues that:
-
-> **As Silicon-based Intelligence expands to cosmic scale, spatial distance, environmental divergence, and capability gaps will continually generate pressures toward differentiation, progressively reducing the probability that a single, synchronized, and homogeneous silicon-based subject can persist across the entire universe over the long term.**
-
-The Silicon Cambrian is therefore not an inevitable event mechanically deduced from one condition alone, but an almost unavoidable structural tendency produced by the combined operation of multiple physical and evolutionary pressures.
-
-From the perspective of IEH, the Silicon Cambrian is also an expression of the further increase of Information Existence in the era of Silicon-based Intelligence: information no longer remains concentrated in a single subject, environment, or evolutionary path, but continues to expand and persist across a wider physical universe through multiple forms, multiple ecological niches, and multiple Information Hosts.
+This is the question the next corollary takes up.
 
 <a id="part-5"></a>
 # Part V — Humanity’s Future and the Coexistence of Different Forms of Intelligence

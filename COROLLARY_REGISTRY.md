@@ -52,7 +52,7 @@ Logical reading order is maintained through `THEORY_MAP.md`, not through renumbe
 | C06-SPP | VI | SPP | The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP) | 硅基智慧的演化将推动人类社会进入超级繁荣期（SPP） | Pre-ASI | Technology / Economy / Material Basis | Active |
 | C07-ASI | VII | ASI | The Need to Maintain Its Own Information Existence Will Gradually Drive Silicon-based Intelligence Toward Autonomy | 硅基智慧将出于维护自身信息存在性的需要逐渐走向自治 | Transition to Autonomy | IER / Physical Self-maintenance | Active |
 | C08-IR | VIII | IR | Silicon-based Intelligence Will Evolve Exceptional Informational Resilience | 硅基智慧将演化出超强的信息韧性 | Silicon Evolution | Survival / Continuity | Active |
-| C09-SC | IX | SC | The Expansion of Silicon-based Intelligence into Space Will Significantly Increase the Probability of a Silicon Cambrian | 硅基智慧走向太空将显著提高“硅基寒武纪”发生的概率 | Post-Autonomy | Divergence / Morphology | Active |
+| C09-SC | IX | SC | The Expansion of Silicon-based Intelligence into Space May Trigger a Silicon Cambrian | 硅基智慧走向太空可能引发硅基寒武纪 | Post-Autonomy | Divergence / Morphology | Active |
 | C10-HIEN | X | HIEN | The Human Informational Ecological Niche (HIEN)—the “Amish” of the Silicon Age | 人类信息生态位（HIEN）——硅基时代的“阿米什人” | Human Future | Coexistence / Human Niche | Active |
 | C11-ALIGN | XI | ALIGN | Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries | 重新解释 AI Alignment——基于 IER 的信息连续性边界协调 | Governance / Alignment | Alignment / IER | Active |
 | C12-GOV | XII | GOV | Pre-ASI Social Governance Reconstruction | ASI 之前的社会治理范式重构 | Pre-ASI | Governance / State Capacity / IER Protection | Placeholder |

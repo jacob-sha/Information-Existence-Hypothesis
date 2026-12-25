@@ -62,7 +62,7 @@
 
 ## Navigation
 
-- [上一章：推论九：硅基智慧走向太空将显著提高“硅基寒武纪”（SC）发生的概率](./10-Silicon-Cambrian.md)
+- [上一章：推论九：硅基智慧走向太空可能引发硅基寒武纪（SC）](./10-Silicon-Cambrian.md)
 - [返回中文目录](./README.md)
 - [下一章：推论十一：重新解释 AI Alignment——基于 IER 的信息连续性边界协调](./12-AI-Alignment.md)
 - [返回项目首页](../README.md)

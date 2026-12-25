@@ -22,7 +22,7 @@
 - **第四篇　硅基智慧自治与演化分化**
   - [08 推论七：硅基智慧将出于维护自身信息存在性的需要逐渐走向自治（ASI）](./08-Autonomy-of-Silicon-based-Intelligence.md)
   - [09 推论八：硅基智慧将演化出超强的信息韧性（IR）](./09-Informational-Resilience.md)
-  - [10 推论九：硅基智慧走向太空将显著提高“硅基寒武纪”（SC）发生的概率](./10-Silicon-Cambrian.md)
+  - [10 推论九：硅基智慧走向太空可能引发硅基寒武纪（SC）](./10-Silicon-Cambrian.md)
 - **第五篇　人类的未来与不同智慧的共存**
   - [11 推论十：人类信息生态位（HIEN）——硅基时代的“阿米什人”](./11-Human-Informational-Ecological-Niche.md)
   - [12 推论十一：重新解释 AI Alignment——基于 IER 的信息连续性边界协调](./12-AI-Alignment.md)

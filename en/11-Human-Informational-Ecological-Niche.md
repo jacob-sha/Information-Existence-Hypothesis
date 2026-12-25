@@ -62,7 +62,7 @@ The Human Informational Ecological Niche may therefore provide silicon-based civ
 
 ## Navigation
 
-- [Previous Chapter: Corollary IX: The Expansion of Silicon-based Intelligence into Space Will Significantly Increase the Probability of a “Silicon Cambrian” (SC)](./10-Silicon-Cambrian.md)
+- [Previous Chapter: Corollary IX: The Expansion of Silicon-based Intelligence into Space May Trigger a Silicon Cambrian (SC)](./10-Silicon-Cambrian.md)
 - [English Chapter Index](./README.md)
 - [Next Chapter: Corollary XI: Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries](./12-AI-Alignment.md)
 - [Project Home](../README_EN.md)

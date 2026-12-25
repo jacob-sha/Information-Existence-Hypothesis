@@ -22,7 +22,7 @@ The chapter collection and the root English full text are maintained as synchron
 - **Part IV — Autonomy and Evolutionary Diversification of Silicon-based Intelligence**
   - [08 Corollary VII: The Need to Maintain Its Own Information Existence Will Gradually Drive Silicon-based Intelligence Toward Autonomy (ASI)](./08-Autonomy-of-Silicon-based-Intelligence.md)
   - [09 Corollary VIII: Silicon-based Intelligence Will Evolve Exceptional Informational Resilience (IR)](./09-Informational-Resilience.md)
-  - [10 Corollary IX: The Expansion of Silicon-based Intelligence into Space Will Significantly Increase the Probability of a “Silicon Cambrian” (SC)](./10-Silicon-Cambrian.md)
+  - [10 Corollary IX: The Expansion of Silicon-based Intelligence into Space May Trigger a Silicon Cambrian (SC)](./10-Silicon-Cambrian.md)
 - **Part V — Humanity’s Future and the Coexistence of Different Forms of Intelligence**
   - [11 Corollary X: The Human Informational Ecological Niche (HIEN)—the “Amish” of the Silicon Age](./11-Human-Informational-Ecological-Niche.md)
   - [12 Corollary XI: Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries](./12-AI-Alignment.md)

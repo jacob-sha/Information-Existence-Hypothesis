@@ -2,6 +2,9 @@
 
 ## Unreleased / 未发布
 
+- C09-SC defines the Silicon Cambrian by rapid diversification from a common origin. An Informational Ecological Niche describes how an Active Information Host uses resources and relates to its environment and other hosts.
+- C09-SC 以共同起源的硅基生命在相对短暂的演化时期内发生大规模形态分化界定硅基寒武纪。信息生态位限定于主动信息宿主，涵盖资源利用方式及其与环境、其他信息宿主之间的关系。
+
 - C08-IR now defines resilience for life generally and examines how silicon-based life can maintain or restore Information Existence under adverse conditions.
 - C08-IR 将信息韧性的适用范围扩展至生命，讨论硅基生命在不利条件下维持或恢复自身信息存在性的方式。
 - Aligned Active Information Host, IER, the IER Test and EIC with C01. The second dimension of IE is Replication or Propagation.

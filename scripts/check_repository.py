@@ -94,6 +94,70 @@ for lang, definition in IR_DEFINITIONS.items():
         if paragraphs.count(definition) != 1:
             error(f'{rel}: missing, duplicate or altered IR definition')
 
+
+# C09 definitions use different introductory wording in the chapter and glossary.
+C09 = {
+    'zh': (
+        '推论九：硅基智慧走向太空可能引发硅基寒武纪（SC）',
+        (
+            '猜测一：无论光速能否突破，硅基智慧向宇宙空间扩展都将推动硅基生命的分化',
+            '猜测二：恒星高能态硅基生命',
+            '猜测三：深空极寒态硅基生命',
+            '猜测四：行星渗透态硅基生命',
+        ),
+    ),
+    'en': (
+        'Corollary IX: The Expansion of Silicon-based Intelligence into Space May Trigger a Silicon Cambrian (SC)',
+        (
+            'Conjecture 1: Expansion into Space Will Drive the Differentiation of Silicon-based Life Whether or Not the Speed-of-Light Limit Can Be Overcome',
+            'Conjecture 2: Silicon-based Life in a Stellar High-Energy State',
+            'Conjecture 3: Silicon-based Life in a Deep-Space Cryogenic State',
+            'Conjecture 4: Silicon-based Life in a Planetary Infiltration State',
+        ),
+    ),
+}
+
+for lang, (title, conjectures) in C09.items():
+    folder = ROOT / lang
+    chapter = folder / '10-Silicon-Cambrian.md'
+    source = chapter.read_text(encoding='utf-8')
+    glossary = (ROOT / f'glossary/GLOSSARY_{lang.upper()}.md').read_text(encoding='utf-8')
+    if source.splitlines()[:1] != ['# ' + title]:
+        error(f'{lang}: unexpected C09 title')
+    actual = re.findall(r'^### ((?:猜测|Conjecture ).*)$', source, re.M)
+    if actual != list(conjectures):
+        error(f'{lang}: check the four C09 conjectures and their order')
+    if re.findall(r'!\[.*?\]\((.*?)\)', source) != ['../figures/Fig10-Silicon-Cambrian-R2.png']:
+        error(f'{lang}: expected the current C09 R2 illustration')
+    full = ROOT / ('README.md' if lang == 'zh' else 'README_EN.md')
+    for path in (folder / 'README.md', folder / '09-Informational-Resilience.md',
+                 folder / '11-Human-Informational-Ecological-Niche.md', full):
+        target = '#c09-sc' if path == full else './' + chapter.name
+        labels = [label for label, dest in re.findall(r'\[([^\]]+)\]\(([^)]+)\)', path.read_text(encoding='utf-8'))
+                  if dest == target]
+        if len(labels) != 1 or not labels[0].endswith(title):
+            error(f'{path.relative_to(ROOT)}: check C09 navigation')
+    body = source.replace('**', '')
+    for term in ('SC', 'IEN'):
+        suffix = f', {term}）' if lang == 'zh' else f' ({term})'
+        entries = [s for s in glossary.split('### ') if s.split('\n', 1)[0].endswith(suffix)]
+        if len(entries) != 1 or not entries[0].partition('\n')[2].strip():
+            error(f'{lang}: expected one {term} glossary entry with a definition')
+            continue
+        definition = entries[0].partition('\n')[2].strip().splitlines()[0]
+        if term == 'IEN':
+            host = '主动信息宿主' if lang == 'zh' else 'an Active Information Host'
+            if host not in definition:
+                error(f'{lang}: IEN must refer to an Active Information Host')
+            expected = definition
+        elif lang == 'zh':
+            core = definition.removeprefix('硅基寒武纪（Silicon Cambrian，SC）是指').removesuffix('。')
+            expected = f'本文将{core}，称为硅基寒武纪（Silicon Cambrian，SC）。'
+        else:
+            expected = definition[0].lower() + definition[1:]
+        if body.count(expected) != 1:
+            error(f'{lang}: check C09 {term} definition against the glossary')
+
 # Known legacy, malformed, or conceptually superseded strings.
 checks = {
     '推论八：推论八': 'duplicated Corollary VIII label',

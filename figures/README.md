@@ -25,7 +25,8 @@ These figures constitute the official visual references for the IEH framework. A
 | [Fig08 (historical)](./Fig08-Autonomy-of-Silicon-based-Intelligence.png) | Autonomy of Silicon-based Intelligence | 硅基智慧自治（历史版本） | Historical version only |
 | [Fig09](./Fig09-Informational-Resilience-R2.png) | Informational Resilience | 信息韧性（IR） | Corollary VIII |
 | [Fig09 (historical)](./Fig09-Informational-Resilience.png) | Informational Resilience | 信息韧性（历史版本） | Historical version only |
-| Fig10 | Silicon Cambrian | 硅基寒武纪（SC） | Corollary IX |
+| [Fig10](./Fig10-Silicon-Cambrian-R2.png) | Silicon Cambrian | 硅基寒武纪（SC） | Corollary IX |
+| [Fig10 (historical)](./Fig10-Silicon-Cambrian.png) | Silicon Cambrian | 硅基寒武纪（历史版本） | Historical version only |
 | Fig11 | Human Informational Ecological Niche | 人类信息生态位（HIEN） | Corollary X |
 | Fig12 | AI Alignment | AI Alignment 的重新解释 | Corollary XI |
 | Fig13 | Epilogue: Human Dignity | 尾声：人类尊严 | Epilogue |
@@ -43,7 +44,7 @@ Examples:
 - Figure 5 presents the distinction between instrumental self-preservation and the active maintenance of a system’s own Information Continuity.
 - Figure 8 illustrates one possible way Silicon-based Intelligence may organize access to energy, compute and manufacturing to maintain its own Information Existence.
 - Figure 9 illustrates Information Continuity as a distributed network contracts and expands across worlds.
-- Figure 10 depicts the Silicon Cambrian (SC).
+- Figure 10 illustrates three conjectured forms of silicon-based life in the Silicon Cambrian (SC) in a stellar high-energy state, a deep-space cryogenic state and a planetary infiltration state.
 - Figure 13 concludes the IEH framework with the Human Dignity proposition.
 
 ---

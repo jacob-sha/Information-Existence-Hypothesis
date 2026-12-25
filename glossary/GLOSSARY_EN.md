@@ -218,7 +218,7 @@ A typical behavioral form of Externally Driven Continuity. A system may preserve
 
 ### Informational Ecological Niche (IEN)
 
-A relatively stable niche in which an information host or information system can maintain its information existence under specific environmental, thermodynamic, technological, or evolutionary constraints.
+An Informational Ecological Niche (IEN) comprises the relatively stable patterns of resource use and relationships with the environment and other Information Hosts that an Active Information Host develops in maintaining its own Information Existence.
 
 ### Informational Resilience (IR)
 
@@ -324,9 +324,9 @@ Intelligence instantiated primarily in silicon-based or non-biological computati
 
 ### Silicon Cambrian (SC)
 
-A possible large-scale evolutionary differentiation in which, after Silicon-based Intelligence achieves autonomy and expands toward cosmic scale, spatial distance, communication constraints, thermodynamic environments, and capability gaps produce large numbers of differentiated Information Hosts, operating structures, and modes of survival.
+The Silicon Cambrian (SC) refers to the diversification of silicon-based life of common origin into a great many forms with distinct Information Structures, modes of cognition and ways of sustaining life over a relatively short evolutionary period.
 
-SC is not merely an increase in the number of identical AI instances. It is the differentiation of commonly originated Silicon-based Intelligence into distinct structures, histories, and evolutionary directions across different Informational Ecological Niches.
+An increase in the number of individuals alone does not constitute a Silicon Cambrian. Expansion into space is a possible trigger. Differentiation and aggregation can occur together.
 
 ### Super Prosperity Phase (SPP)
 
