@@ -1,4 +1,14 @@
-# The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories
+# A Brief Future History of Silicon-based Intelligence
+
+### Exploring Paths to Human Survival Based on the Information Existence Hypothesis
+
+**硅基智慧未来简史**
+
+*——基于信息存在性假说的人类生存路径推演*
+
+**Jacob Sha**
+
+Theoretical Framework · Information Existence Hypothesis (IEH)
 
 🌐 English Version | [中文版](./README.md)
 
@@ -94,7 +104,7 @@ In testing corollaries about the future, we therefore also need to examine wheth
 
 The subsequent discussions in this essay on **High-dimensional Cognitive Tools (HDCT)**, **Brain Siliconization (BS)**, **Patch-Based Perpetuation (PBP)**, the **Super Prosperity Phase (SPP)**, **Autonomy of Silicon-based Intelligence (ASI)**, **Informational Resilience (IR)**, the **Silicon Cambrian (SC)**, the **Human Informational Ecological Niche (HIEN)**, and the reinterpretation of AI Alignment can all be regarded as stress tests of this hypothesis.
 
-If IEH holds true, biological survival can be understood as a specific manifestation of Information Existence during the stage of life, and the development of life, human civilization, and future silicon-based intelligence will all be re-examined within a single, unified framework. All subsequent deductions discussed in this essay regarding silicon-based intelligence and human defensive trajectories will begin from here.
+If IEH holds true, biological survival can be understood as a specific manifestation of Information Existence during the stage of life, and the development of life, human civilization, and future silicon-based intelligence will all be re-examined within a single, unified framework. This is the starting point for this book’s exploration of the future evolution of Silicon-based Intelligence and the paths to human survival.
 
 <a id="part-1"></a>
 # Part I — Information Existence and Life

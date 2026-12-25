@@ -1,6 +1,10 @@
 # Predictions Archive
 
-This directory serves as the official prediction index for **The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories**.
+This directory links to the archive of predictions derived from the **Information Existence Hypothesis (IEH)**.
+
+**Related Work / 关联著作**
+
+[*A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis*](../README_EN.md) · [《硅基智慧未来简史——基于信息存在性假说的人类生存路径推演》](../README.md)
 
 The full falsifiable prediction archive is maintained in a dedicated companion repository:
 

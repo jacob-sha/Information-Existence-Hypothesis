@@ -2,6 +2,11 @@
 
 ## [Unreleased] — IEH v1.3
 
+### 2026-12-25 — Book title / 著作更名
+
+- Renamed the book *A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis*. The theoretical framework retains its name, Information Existence Hypothesis (IEH).
+- 著作更名为《硅基智慧未来简史——基于信息存在性假说的人类生存路径推演》。理论名称仍为信息存在性假说（IEH）。
+
 ### 2026-11-15 — Note 019 method reference / 019方法参照
 
 - Added EmbodiedLab to Note 019 v0.10 (§4.14) as a simulated, externally tasked act-to-know method reference; withdrew the uncommitted standalone 041 draft. Directory remains 40 notes; evidence grades and prediction status unchanged.

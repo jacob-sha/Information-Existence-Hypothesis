@@ -10,6 +10,15 @@
 
 ---
 
+### Book and theory names / 书名与理论名称
+
+- **Book / 著作** · *A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis* / 《硅基智慧未来简史——基于信息存在性假说的人类生存路径推演》
+- **Theoretical framework / 理论框架** · Information Existence Hypothesis (IEH) / 信息存在性假说（IEH）
+
+Keep both title pages, chapter indexes and prediction archive introductions in sync. Use IEH for theory and research materials. Keep repository names, stable IDs and historical release titles intact. Update citation metadata with the corresponding release.
+
+同步维护双语扉页、章节目录和预测档案入口。理论与研究资料沿用 IEH。保留仓库名、稳定编号和历史发布时的书名。引用元数据随对应版本发布更新。
+
 ## 1. Canonical Source Hierarchy / 规范来源层级
 
 | Content / 内容 | Canonical source / 规范来源 | Generated or secondary output / 生成或次级文件 |

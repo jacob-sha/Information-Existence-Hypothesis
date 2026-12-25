@@ -11,6 +11,10 @@
 **Effective date:** 2026-10-02<br>
 **Maintainer:** Jacob Sha  
 
+**Related Work / 关联著作**
+
+[*A Brief Future History of Silicon-based Intelligence*](../README_EN.md) · [《硅基智慧未来简史》](../README.md)
+
 > **Core rule:** An Evidence Note records what the most authoritative primary source establishes, how that result may relate to IEH, what it does not establish, and how the proposed connection could be tested. It is not a publication draft and must not be written as proof of IEH.
 
 > **Primary-source-only rule:** News reports, institutional news releases, newsletters, social-media posts, search snippets, videos, podcasts, and other secondary materials may be used to discover an event, but they must not be archived, cited, linked, dated, or listed as evidence sources in an Evidence Note. The note must trace the lead back to the most authoritative original source and record the minimum authoritative primary-source set needed to support the findings and judgments included in the note. A note may contain multiple original studies addressing the same evidence question.

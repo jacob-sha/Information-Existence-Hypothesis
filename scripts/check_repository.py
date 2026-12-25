@@ -52,6 +52,28 @@ for lang, files in (('zh', zh_files), ('en', en_files)):
 if [p.name for p in zh_files] != [p.name for p in en_files]:
     error('Chinese and English chapter collections do not contain matching filenames.')
 
+# Check current book entries only. Release records retain their original titles.
+BOOK_ZH = '硅基智慧未来简史'
+SUBTITLE_ZH = '——基于信息存在性假说的人类生存路径推演'
+BOOK_EN = 'A Brief Future History of Silicon-based Intelligence'
+SUBTITLE_EN = 'Exploring Paths to Human Survival Based on the Information Existence Hypothesis'
+for rel, required_titles in {
+    'README.md': (f'# {BOOK_ZH}', f'### {SUBTITLE_ZH}', f'**{BOOK_EN}**', f'*{SUBTITLE_EN}*'),
+    'README_EN.md': (f'# {BOOK_EN}', f'### {SUBTITLE_EN}', f'**{BOOK_ZH}**', f'*{SUBTITLE_ZH}*'),
+    'zh/README.md': (BOOK_ZH + SUBTITLE_ZH,),
+    'en/README.md': (BOOK_EN + ': ' + SUBTITLE_EN,),
+    'predictions/README.md': (BOOK_ZH + SUBTITLE_ZH, BOOK_EN + ': ' + SUBTITLE_EN),
+    'evidence-notes/README.md': (BOOK_ZH, BOOK_EN),
+}.items():
+    intro = (ROOT / rel).read_text(encoding='utf-8').split('\n---\n', 1)[0]
+    for title in required_titles:
+        if title not in intro:
+            error(f'{rel}: missing book title or subtitle: {title}')
+    if 'Information Existence Hypothesis' not in intro or 'IEH' not in intro:
+        error(f'{rel}: missing framework name or abbreviation')
+    if 'Human Defensive Trajectories' in intro or '人类防卫路径' in intro:
+        error(f'{rel}: obsolete book title in current introduction')
+
 # Stable anchors in root full text.
 anchors = (
     'abstract', 'project-extensions', 'preface', 'thesis', 'c01-ier', 'c02-hdct',
