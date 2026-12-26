@@ -34,40 +34,12 @@ Do not use alternative forms such as:
 
 ---
 
-## Conceptual Chain
+## Core Concepts and Their Relationships
 
-```text
-Information
-        │
-        ▼
-Information Structure (IS)
-        │
-        ▼
-Information Host (IH)
-        │
-        ▼
-Information Existence (IE)
-        │
-        ▼
-Information Existence Right (IER)
-```
-
-## ASI Definition Rule
-
-Within IEH, **Autonomy of Silicon-based Intelligence (ASI)** requires the combination of:
-
-```text
-Information Existence Right (IER)
-        +
-Physical self-maintenance capacity
-        =
-Autonomy of Silicon-based Intelligence (ASI)
-```
-
-Highly autonomous operation without IER is not ASI in the IEH sense.
+See the [Chinese glossary](./GLOSSARY_ZH.md) and the [English glossary](./GLOSSARY_EN.md).
 
 ---
 
 ## Status
 
-**IEH Terminology Standard v1.2**
+**Current terminology standard — see [CHANGELOG.md](./CHANGELOG.md) for revision history.**

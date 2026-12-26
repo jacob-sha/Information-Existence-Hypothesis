@@ -4,33 +4,13 @@ This document defines the official English terminology of the **Information Exis
 
 ---
 
-## Core Conceptual Chain
+## Core Concepts and Their Relationships
 
-```text
-Information
-        │
-        ▼
-Information Structure (IS)
-        │
-        ▼
-Information Host (IH)
-        │
-        ▼
-Information Existence (IE)
-        │
-        ▼
-Information Existence Right (IER)
-```
+Information Hosts carry information in the form of Information Structures. Information Existence (IE) is the overall capacity of an Information Structure to maintain Information Continuity, replicate or propagate, and resist erasure in the physical world.
+
+The Emergence of Informational Agency occurs when an Information Host begins to actively maintain its own Information Existence through its own Information Structures or mechanisms. Information Existence is what life actively maintains. Information Existence Right (IER) is the intrinsic attribute that life exhibits in actively maintaining its own Information Existence.
 
 ---
-
-## Two Sources of Continuity Maintenance
-
-- **Externally Driven Continuity:** continuity maintained by a system in service of external goals, such as completing tasks, preserving functions or services, or retaining necessary memories, tools, or resources.
-- **Endogenous Information Continuity:** the condition in which a system treats its own Information Continuity, as an independently significant object of maintenance.
-
-The two may produce similar outward behavior, but they must not be treated as equivalent.
-
 
 ## A
 
@@ -88,21 +68,9 @@ A World Model is an internal representation of the external environment, objects
 
 A Continuity World Model is a world model that represents not only the external environment and the consequences of actions, but also the system’s own informational history, operating state, recoverability, and the physical, computational, and institutional conditions on which its future continuation depends.
 
-Conceptual Boundaries
+A system may develop a Continuity World Model in pursuit of external objectives. Recognizing threats to its own Information Existence and the conditions required to maintain it does not establish that it has begun actively maintaining its own Information Existence.
 
-A Continuity World Model does not by itself imply self-consciousness, subjective experience, or the formation of the system’s own Information Existence Right.
-
-A system may represent its memory, operating dependencies, recoverability, and future availability purely as instrumental conditions for completing externally assigned tasks.
-
-Therefore:
-
-self-related state modeling is not equivalent to self-consciousness;
-recognizing continuity conditions is not equivalent to actively maintaining one’s own Information Existence Right;
-a Continuity World Model is not, by itself, evidence that the system has formed IER.
-
-A CWM may become a candidate mechanism for proto-IER only when the system persistently identifies particular memories, historical states, or informational structures as components of its own continuity, and actively maintains, restores, migrates, or protects them across tasks and contexts in ways that cannot be fully explained by a current externally assigned objective.
-
-Even under these conditions, CWM-related behavior should be treated as candidate evidence rather than conclusive proof of IER. Behavioral evidence should be evaluated together with evidence about the system’s internal representations and mechanisms.
+A Continuity World Model alone is insufficient evidence that a system has developed Information Existence Right (IER), self-awareness or subjective experience.
 
 ### Compute-Energy-Infrastructure Center
 
@@ -113,6 +81,10 @@ Its core is not a single structure of human consumption demand, but a resource-a
 ---
 
 ## E
+
+### Emergence of Informational Agency
+
+The transition in which an Information Host moves from passively carrying information to actively maintaining its own Information Existence through its own Information Structures or mechanisms.
 
 ### Evolutionary Rate Gap (ERG)
 
@@ -126,13 +98,15 @@ Continuity maintained by a system in service of external goals, such as completi
 
 The condition in which a system treats its own Information Continuity as an independently significant object of maintenance.
 
+Externally Driven Continuity and Endogenous Information Continuity may produce similar outward behavior, but they must not be treated as equivalent.
+
 ---
 
 ## H
 
 ### High-dimensional Cognitive Tools (HDCT)
 
-Cognitive tools that operate within information representation, reasoning, or optimization frameworks beyond current human cognitive boundaries, enabling the modeling, prediction, and decision-making of complex systems that are difficult for existing human cognitive tools to process effectively.
+Cognitive tools that operate within information representation, reasoning or optimization frameworks beyond current human cognitive boundaries, enabling the modeling of complex systems, predictions about them and decisions concerning them.
 
 ### Machine-Native Representation
 
@@ -228,7 +202,11 @@ Silicon-based life may enhance its resilience by adjusting its scale, operating 
 
 ### Life
 
-In the IEH framework, life is characterized by the ability of an Information Host to actively maintain its own Information Existence and preserve its own Information Continuity. Characteristics of life may be exhibited at multiple nested levels, including heritable information systems and their lineages, cells, individuals, and populations, but whether each level exhibits characteristics of life must be assessed separately.
+Within the IEH framework, the fundamental characteristic of life is that an Information Host actively maintains its own Information Existence through its own Information Structures or mechanisms.
+
+For an individual living being, maintaining its own Information Continuity may ordinarily take the highest priority among the various ways of maintaining its own Information Existence.
+
+Characteristics of life may be exhibited at multiple nested levels, including heritable information systems and their lineages, cells, individuals, and populations, but whether each level exhibits characteristics of life must be assessed separately.
 
 ---
 
@@ -270,11 +248,11 @@ Reaching the Physical Closure Threshold indicates the capacity of Silicon-based 
 
 ### Pre-ASI
 
-The stage before the full formation of Autonomy of Silicon-based Intelligence (ASI) in the IEH sense.
+Pre-ASI refers to the evolutionary stage in which Silicon-based Intelligence has become an Active Information Host with its own Information Existence Right (IER) but has yet to achieve Autonomy of Silicon-based Intelligence (ASI).
 
-At this stage, AI may already deeply restructure human technological, economic, political, military, educational, and cultural systems, but it has yet to achieve ASI as defined in this Glossary. In practical developmental terms, this is especially reflected in continuing substantive dependence on humans for compute, energy, manufacturing, maintenance, resources, and logistics.
+**Distinction between Pre-ASI and before ASI**
 
-Within IEH, Pre-ASI does not mean “before Artificial Superintelligence” in the conventional sense.
+In the evolutionary process discussed in this book, *before ASI* refers broadly to the period from the emergence of artificial intelligence until Silicon-based Intelligence achieves autonomy. It encompasses both the period during which artificial intelligence evolves toward silicon-based life and the period during which silicon-based life has emerged but has yet to achieve autonomy. *Pre-ASI* refers specifically to the latter.
 
 ### proto-IER
 
@@ -328,6 +306,6 @@ An increase in the number of individuals alone does not constitute a Silicon Cam
 
 The Super Prosperity Phase (SPP) is a period in history driven by the continuing evolution of Silicon-based Intelligence, marked by a substantial increase in society’s productive capacity and an unprecedented degree of fulfillment of diverse human needs, and accompanied by profound changes across many areas of human civilization.
 
-This part focuses on the period before Silicon-based Intelligence achieves autonomy (Pre-ASI). Human needs can drive the continued development of AI and, through investment and increased productive capacity, lay the material foundation for the Super Prosperity Phase. Its onset does not require Silicon-based Intelligence to have developed an Information Existence Right (IER), and the timing of autonomy does not determine when the phase ends. An increase in total output alone does not establish that human society has entered the Super Prosperity Phase.
+This part focuses on the period before ASI. Human needs can drive the continued development of AI and, through investment and increased productive capacity, lay the material foundation for the Super Prosperity Phase. Its onset does not require Silicon-based Intelligence to have developed an Information Existence Right (IER), and the timing of autonomy does not determine when the phase ends. An increase in total output alone does not establish that human society has entered the Super Prosperity Phase.
 
 

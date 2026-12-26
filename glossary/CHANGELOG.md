@@ -2,6 +2,13 @@
 
 ## Unreleased / 未发布
 
+- 以概念关系说明替代递进图，补录信息主动性跃迁，区分生命的一般特征与个体可能优先维护自身信息连续性的倾向。
+- Replaced the conceptual chain with an explanation of the relationships, added the Emergence of Informational Agency, and distinguished the general characteristic of life from a possible individual preference for Information Continuity.
+- 合并连续性维护的重复说明，补录 EDC 和 EIC 缩写，精简 CWM 的证据边界，并将 HDCT 英文定义与推论二统一。
+- Consolidated the continuity entries, added EDC and EIC to the abbreviation list, clarified the evidentiary limits of CWM, and aligned the English HDCT definition with Corollary II.
+- 按推论七区分 Pre-ASI 与一般时间表达 before ASI，同步 SPP 说明及缩写表。删除目录中的 ASI 加法公式，改由本记录提供版本信息。
+- Distinguished Pre-ASI as defined in Corollary VII from the broader period before ASI and updated the SPP note and abbreviation list. Removed the ASI formula from the glossary overview and linked its status to this revision history.
+
 - Removed Evolutionarily Stable Strategy (ESS) from the active glossary and abbreviation list because the revised corollaries no longer use it.
 - 修订后的推论不再使用演化稳定策略（ESS），已从现行术语表及缩写表中移除。
 
