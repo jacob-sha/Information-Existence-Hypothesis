@@ -35,7 +35,7 @@ GROUPS = [
         'part-3',
         {
             'zh': '第三篇\u3000硅基智慧自治之前的人类文明重构',
-            'en': 'Part III — Human Civilization Before the Autonomy of Silicon-based Intelligence',
+            'en': 'Part III — The Reshaping of Human Civilization Before the Autonomy of Silicon-based Intelligence',
         },
         [
             # Add approved Pre-ASI chapters after C06 in reading order.

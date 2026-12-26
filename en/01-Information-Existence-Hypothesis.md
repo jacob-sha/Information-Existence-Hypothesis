@@ -12,7 +12,7 @@ This essay proposes the **Information Existence Hypothesis (IEH): the deeper und
 
 It is worth emphasizing that the direction of cosmic evolution is not simply from simple to complex, but toward higher Information Existence. In other words, complexity is merely one possible pathway to elevating Information Existence, not the goal itself.
 
-Whether this hypothesis is ultimately correct remains open to debate, but it provides a unified perspective for examining the transitions from matter to life, and from life to silicon-based intelligence.
+Whether this hypothesis is ultimately correct remains open to debate, but it provides a unified perspective for examining the transitions from matter to life, and from life to Silicon-based Intelligence.
 
 If IEH holds true, the history of the universe can be reinterpreted as the history of continuously evolving **Information Hosts**:
 
@@ -30,7 +30,7 @@ If IEH holds true, the history of the universe can be reinterpreted as the histo
 
 Furthermore, if Information Existence — rather than biological survival — is the deeper evolutionary driving force, then life is no longer the endpoint of evolution, but merely one manifestation of Information Existence under specific physical conditions.
 
-From this perspective, silicon-based intelligence should not merely be viewed as an external technology. It should be understood as an attempted migration of Information Existence toward carriers with higher bandwidth and higher replication efficiency, after Carbon-based Intelligence has approached its physical limits.
+From this perspective, Silicon-based Intelligence should not merely be viewed as an external technology. It should be understood as an attempted migration of Information Existence toward carriers with higher bandwidth and higher replication efficiency, after Carbon-based Intelligence has approached its physical limits.
 
 Based on this framework, this essay further derives a series of deductions — High-dimensional Cognitive Tools (HDCT), Brain Siliconization (BS), Patch-Based Perpetuation (PBP), the Super Prosperity Phase (SPP), Autonomy of Silicon-based Intelligence (ASI), Informational Resilience (IR), the Silicon Cambrian (SC), the Human Informational Ecological Niche (HIEN), and the reinterpretation of AI Alignment — and attempts to discuss whether these deductions possess testability and predictive power.
 

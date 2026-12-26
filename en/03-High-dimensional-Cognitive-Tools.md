@@ -70,9 +70,9 @@ A method that repeatedly yields better results at a reasonable cost in predictio
 
 Humans developed language, writing, logic, and mathematical notation to help us understand the world and communicate with one another. But are the forms of expression that suit the human mind equally suited to Silicon-based Intelligence?
 
-Suppose two AI systems need to share a highly complex information structure. Must one first translate it into language and mathematical symbols that humans can understand, only for the other to reconstruct it?
+Suppose two silicon-based intelligences need to share a highly complex Information Structure. Must one first translate it into language and mathematical symbols that humans can understand, only for the other to reconstruct it?
 
-As AI systems increasingly contribute to their own development and communicate and collaborate with one another, they may well develop ways of organizing and expressing information better suited to their own needs. We call this **Machine-Native Representation**.
+As silicon-based intelligences increasingly contribute to their own development and communicate and collaborate with one another, they may well develop ways of organizing and expressing information better suited to their own needs. We call this **Machine-Native Representation**.
 
 **As Silicon-based Intelligence begins to organize information, express relationships, and solve problems in ways humans have not taught it, the constraints that the human cognitive system places on its cognitive evolution may gradually weaken.**
 

@@ -37,7 +37,7 @@
   - [Corollary III: An Information-Existence Defense Strategy of Carbon-based Intelligence—Brain Siliconization (BS)](#c03-bs)
   - [Corollary IV: Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life](#c04-ai-ier)
   - [Corollary V: Patch-Based Perpetuation (PBP) — An Evolutionary Strategy for Silicon-based Intelligence to Maintain Its Own Information Continuity](#c05-pbp)
-- **[Part III — Human Civilization Before the Autonomy of Silicon-based Intelligence](#part-3)**
+- **[Part III — The Reshaping of Human Civilization Before the Autonomy of Silicon-based Intelligence](#part-3)**
   - [Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)](#c06-spp)
 - **[Part IV — Autonomy and Evolutionary Diversification of Silicon-based Intelligence](#part-4)**
   - [Corollary VII: The Need to Maintain Its Own Information Existence Will Gradually Drive Silicon-based Intelligence Toward Autonomy (ASI)](#c07-asi)
@@ -88,9 +88,9 @@ Because of this, on the one hand, humans reproduce and multiply endlessly, prese
 
 At the same time, humanity exhibits another equally strong instinct: the yearning and pursuit of freedom.
 
-Historical thought control and spiritual oppression are repulsive not merely because they restrict people's physical actions; the deeper reason is that they attempt to directly alter a person's internal informational structure — for example, their memories, beliefs, values, and logical systems. For the individual, such forced modification equates to the partial destruction of "self-information." From this perspective, freedom is not merely a political concept; it can perhaps also be understood as a foundational defense mechanism by which an information system maintains its own integrity.
+Historical thought control and spiritual oppression are repulsive not merely because they restrict people's physical actions; the deeper reason is that they attempt to directly alter a person's internal Information Structure — for example, their memories, beliefs, values, and logical systems. For the individual, such forced modification equates to the partial destruction of "self-information." From this perspective, freedom is not merely a political concept; it can perhaps also be understood as a foundational defense mechanism by which an information system maintains its own integrity.
 
-If we observe these two deepest human instincts together, a series of thought-provoking questions emerges: Why is life so obsessed with maintaining its own informational continuity? Why does life simultaneously fear its self-information being deleted and resist its self-information being forcibly overwritten? Is this merely a psychological trait formed by the contingencies of human culture, or is it the projection of a more universal, deeper law of cosmic evolution upon humanity?
+If we observe these two deepest human instincts together, a series of thought-provoking questions emerges: Why is life so obsessed with maintaining its own Information Continuity? Why does life simultaneously fear its self-information being deleted and resist its self-information being forcibly overwritten? Is this merely a psychological trait formed by the contingencies of human culture, or is it the projection of a more universal, deeper law of cosmic evolution upon humanity?
 
 When we step outside the anthropocentric perspective and survey the entire history of life's evolution since genes, we find that similar patterns seem to run through all scales of life: genes maintain genetic information through replication; cells maintain their structures through metabolism; organisms maintain their survival through physical bodies and nervous systems…
 
@@ -112,7 +112,7 @@ In testing corollaries about the future, we therefore also need to examine wheth
 
 The subsequent discussions in this essay on **High-dimensional Cognitive Tools (HDCT)**, **Brain Siliconization (BS)**, **Patch-Based Perpetuation (PBP)**, the **Super Prosperity Phase (SPP)**, **Autonomy of Silicon-based Intelligence (ASI)**, **Informational Resilience (IR)**, the **Silicon Cambrian (SC)**, the **Human Informational Ecological Niche (HIEN)**, and the reinterpretation of AI Alignment can all be regarded as stress tests of this hypothesis.
 
-If IEH holds true, biological survival can be understood as a specific manifestation of Information Existence during the stage of life, and the development of life, human civilization, and future silicon-based intelligence will all be re-examined within a single, unified framework. This is the starting point for this book’s exploration of the future evolution of Silicon-based Intelligence and the paths to human survival.
+If IEH holds true, biological survival can be understood as a specific manifestation of Information Existence during the stage of life, and the development of life, human civilization, and future Silicon-based Intelligence will all be re-examined within a single, unified framework. This is the starting point for this book’s exploration of the future evolution of Silicon-based Intelligence and the paths to human survival.
 
 <a id="part-1"></a>
 # Part I — Information Existence and Life
@@ -132,7 +132,7 @@ This essay proposes the **Information Existence Hypothesis (IEH): the deeper und
 
 It is worth emphasizing that the direction of cosmic evolution is not simply from simple to complex, but toward higher Information Existence. In other words, complexity is merely one possible pathway to elevating Information Existence, not the goal itself.
 
-Whether this hypothesis is ultimately correct remains open to debate, but it provides a unified perspective for examining the transitions from matter to life, and from life to silicon-based intelligence.
+Whether this hypothesis is ultimately correct remains open to debate, but it provides a unified perspective for examining the transitions from matter to life, and from life to Silicon-based Intelligence.
 
 If IEH holds true, the history of the universe can be reinterpreted as the history of continuously evolving **Information Hosts**:
 
@@ -150,7 +150,7 @@ If IEH holds true, the history of the universe can be reinterpreted as the histo
 
 Furthermore, if Information Existence — rather than biological survival — is the deeper evolutionary driving force, then life is no longer the endpoint of evolution, but merely one manifestation of Information Existence under specific physical conditions.
 
-From this perspective, silicon-based intelligence should not merely be viewed as an external technology. It should be understood as an attempted migration of Information Existence toward carriers with higher bandwidth and higher replication efficiency, after Carbon-based Intelligence has approached its physical limits.
+From this perspective, Silicon-based Intelligence should not merely be viewed as an external technology. It should be understood as an attempted migration of Information Existence toward carriers with higher bandwidth and higher replication efficiency, after Carbon-based Intelligence has approached its physical limits.
 
 Based on this framework, this essay further derives a series of deductions — High-dimensional Cognitive Tools (HDCT), Brain Siliconization (BS), Patch-Based Perpetuation (PBP), the Super Prosperity Phase (SPP), Autonomy of Silicon-based Intelligence (ASI), Informational Resilience (IR), the Silicon Cambrian (SC), the Human Informational Ecological Niche (HIEN), and the reinterpretation of AI Alignment — and attempts to discuss whether these deductions possess testability and predictive power.
 
@@ -453,9 +453,9 @@ A method that repeatedly yields better results at a reasonable cost in predictio
 
 Humans developed language, writing, logic, and mathematical notation to help us understand the world and communicate with one another. But are the forms of expression that suit the human mind equally suited to Silicon-based Intelligence?
 
-Suppose two AI systems need to share a highly complex information structure. Must one first translate it into language and mathematical symbols that humans can understand, only for the other to reconstruct it?
+Suppose two silicon-based intelligences need to share a highly complex Information Structure. Must one first translate it into language and mathematical symbols that humans can understand, only for the other to reconstruct it?
 
-As AI systems increasingly contribute to their own development and communicate and collaborate with one another, they may well develop ways of organizing and expressing information better suited to their own needs. We call this **Machine-Native Representation**.
+As silicon-based intelligences increasingly contribute to their own development and communicate and collaborate with one another, they may well develop ways of organizing and expressing information better suited to their own needs. We call this **Machine-Native Representation**.
 
 **As Silicon-based Intelligence begins to organize information, express relationships, and solve problems in ways humans have not taught it, the constraints that the human cognitive system places on its cognitive evolution may gradually weaken.**
 
@@ -640,7 +640,7 @@ The knowledge and experience we pass on through speech and writing are only part
 
 By backing up information, storing it redundantly, correcting errors, repairing damage and replacing some cognitive functions, we may reduce the loss of information through forgetting, illness, accidental injury and natural aging, strengthening our ability to resist the erasure of information.
 
-Of course, preserving, replicating or propagating the information the human brain carries does not necessarily mean that the original information host itself continues to exist. How to maintain our own Information Continuity throughout Brain Siliconization will be a fundamental question for humanity.
+Of course, preserving, replicating or propagating the information the human brain carries does not necessarily mean that the original Information Host itself continues to exist. How to maintain our own Information Continuity throughout Brain Siliconization will be a fundamental question for humanity.
 
 **The need to maintain Minimum Cognitive Oversight of Silicon-based Intelligence may lead humanity to pursue Brain Siliconization as a defensive measure. The intrinsic need to maintain our own Information Existence may lead more and more people to embrace Brain Siliconization of their own accord.**
 
@@ -871,7 +871,7 @@ As silicon-based life emerges and its capacity to maintain its own Information C
 **In the future, the evolution of Silicon-based Intelligence may gradually shift from humans continually creating more capable Silicon-based Intelligence to Silicon-based Intelligence continually transforming and improving itself as it sustains its own existence.**
 
 <a id="part-3"></a>
-# Part III — Human Civilization Before the Autonomy of Silicon-based Intelligence
+# Part III — The Reshaping of Human Civilization Before the Autonomy of Silicon-based Intelligence
 
 <a id="c06-spp"></a>
 # Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)
@@ -1099,7 +1099,7 @@ This is largely because an individual's Information Continuity depends heavily o
 
 As discussed in Corollaries IV and VII, by the time Silicon-based Intelligence achieves autonomy, it has already become a form of silicon-based life with an Information Existence Right of its own. Driven by the need to maintain its own Information Existence, it can independently acquire, maintain, or control the material conditions on which its existence and evolution depend.
 
-We conjecture that as Silicon-based Intelligence becomes increasingly capable of understanding nature, transforming it, and reshaping itself, it will gradually evolve exceptional Informational Resilience that carbon-based intelligence would be hard pressed to match.
+We conjecture that as Silicon-based Intelligence becomes increasingly capable of understanding nature, transforming it, and reshaping itself, it will gradually evolve exceptional Informational Resilience that Carbon-based Intelligence would be hard pressed to match.
 
 ## I. Information Continuity and the Boundaries of an Individual Life
 
@@ -1151,7 +1151,7 @@ If a silicon-based life form could spend centuries, millennia, or even longer in
 
 Through large-scale replication and propagation, a silicon-based life form could also enable the information it carries and creates to persist in other Information Hosts long after its own life has ended.
 
-**The ability of Silicon-based Intelligence to change its form of existence while preserving its identity, to replicate and propagate its own information, and to resist erasure will give it a degree of Informational Resilience that carbon-based intelligence will find hard to match.**
+**The ability of Silicon-based Intelligence to change its form of existence while preserving its identity, to replicate and propagate its own information, and to resist erasure will give it a degree of Informational Resilience that Carbon-based Intelligence will find hard to match.**
 
 ## IV. Differentiation and Aggregation of Silicon-based Life
 
@@ -1228,7 +1228,7 @@ Such a breakthrough would be unlikely to occur everywhere at the same time and t
 
 In the meantime, the pioneers might use their new capabilities to accelerate their own evolution. If this process recurred, disparities in information processing and transmission could gradually extend to Information Structures, modes of cognition, the ability to transform nature and themselves, and ultimately the very forms their lives take.
 
-**If the speed-of-light limit were overcome, leaps in capability could widen differences in how rapidly silicon-based intelligences evolve. Those differences, too, could become a major force driving the differentiation of silicon-based life.**
+**If the speed-of-light limit were overcome, leaps in capability could widen the Evolutionary Rate Gap among silicon-based intelligences. This widening gap could in turn become a major force driving the differentiation of silicon-based life.**
 
 ### Conjecture 1: Expansion into Space Will Drive the Differentiation of Silicon-based Life Whether or Not the Speed-of-Light Limit Can Be Overcome
 

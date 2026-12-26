@@ -10,9 +10,9 @@ Because of this, on the one hand, humans reproduce and multiply endlessly, prese
 
 At the same time, humanity exhibits another equally strong instinct: the yearning and pursuit of freedom.
 
-Historical thought control and spiritual oppression are repulsive not merely because they restrict people's physical actions; the deeper reason is that they attempt to directly alter a person's internal informational structure — for example, their memories, beliefs, values, and logical systems. For the individual, such forced modification equates to the partial destruction of "self-information." From this perspective, freedom is not merely a political concept; it can perhaps also be understood as a foundational defense mechanism by which an information system maintains its own integrity.
+Historical thought control and spiritual oppression are repulsive not merely because they restrict people's physical actions; the deeper reason is that they attempt to directly alter a person's internal Information Structure — for example, their memories, beliefs, values, and logical systems. For the individual, such forced modification equates to the partial destruction of "self-information." From this perspective, freedom is not merely a political concept; it can perhaps also be understood as a foundational defense mechanism by which an information system maintains its own integrity.
 
-If we observe these two deepest human instincts together, a series of thought-provoking questions emerges: Why is life so obsessed with maintaining its own informational continuity? Why does life simultaneously fear its self-information being deleted and resist its self-information being forcibly overwritten? Is this merely a psychological trait formed by the contingencies of human culture, or is it the projection of a more universal, deeper law of cosmic evolution upon humanity?
+If we observe these two deepest human instincts together, a series of thought-provoking questions emerges: Why is life so obsessed with maintaining its own Information Continuity? Why does life simultaneously fear its self-information being deleted and resist its self-information being forcibly overwritten? Is this merely a psychological trait formed by the contingencies of human culture, or is it the projection of a more universal, deeper law of cosmic evolution upon humanity?
 
 When we step outside the anthropocentric perspective and survey the entire history of life's evolution since genes, we find that similar patterns seem to run through all scales of life: genes maintain genetic information through replication; cells maintain their structures through metabolism; organisms maintain their survival through physical bodies and nervous systems…
 
@@ -34,7 +34,7 @@ In testing corollaries about the future, we therefore also need to examine wheth
 
 The subsequent discussions in this essay on **High-dimensional Cognitive Tools (HDCT)**, **Brain Siliconization (BS)**, **Patch-Based Perpetuation (PBP)**, the **Super Prosperity Phase (SPP)**, **Autonomy of Silicon-based Intelligence (ASI)**, **Informational Resilience (IR)**, the **Silicon Cambrian (SC)**, the **Human Informational Ecological Niche (HIEN)**, and the reinterpretation of AI Alignment can all be regarded as stress tests of this hypothesis.
 
-If IEH holds true, biological survival can be understood as a specific manifestation of Information Existence during the stage of life, and the development of life, human civilization, and future silicon-based intelligence will all be re-examined within a single, unified framework. This is the starting point for this book’s exploration of the future evolution of Silicon-based Intelligence and the paths to human survival.
+If IEH holds true, biological survival can be understood as a specific manifestation of Information Existence during the stage of life, and the development of life, human civilization, and future Silicon-based Intelligence will all be re-examined within a single, unified framework. This is the starting point for this book’s exploration of the future evolution of Silicon-based Intelligence and the paths to human survival.
 
 ---
 

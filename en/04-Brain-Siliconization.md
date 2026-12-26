@@ -48,7 +48,7 @@ The knowledge and experience we pass on through speech and writing are only part
 
 By backing up information, storing it redundantly, correcting errors, repairing damage and replacing some cognitive functions, we may reduce the loss of information through forgetting, illness, accidental injury and natural aging, strengthening our ability to resist the erasure of information.
 
-Of course, preserving, replicating or propagating the information the human brain carries does not necessarily mean that the original information host itself continues to exist. How to maintain our own Information Continuity throughout Brain Siliconization will be a fundamental question for humanity.
+Of course, preserving, replicating or propagating the information the human brain carries does not necessarily mean that the original Information Host itself continues to exist. How to maintain our own Information Continuity throughout Brain Siliconization will be a fundamental question for humanity.
 
 **The need to maintain Minimum Cognitive Oversight of Silicon-based Intelligence may lead humanity to pursue Brain Siliconization as a defensive measure. The intrinsic need to maintain our own Information Existence may lead more and more people to embrace Brain Siliconization of their own accord.**
 

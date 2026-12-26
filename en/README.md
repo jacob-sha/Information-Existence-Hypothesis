@@ -17,7 +17,7 @@ The chapter collection and the root English full text are maintained as synchron
   - [04 Corollary III: An Information-Existence Defense Strategy of Carbon-based Intelligence—Brain Siliconization (BS)](./04-Brain-Siliconization.md)
   - [05 Corollary IV: Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life](./05-Silicon-based-Intelligence-Defends-IER.md)
   - [06 Corollary V: Patch-Based Perpetuation (PBP) — An Evolutionary Strategy for Silicon-based Intelligence to Maintain Its Own Information Continuity](./06-Patch-Based-Perpetuation.md)
-- **Part III — Human Civilization Before the Autonomy of Silicon-based Intelligence**
+- **Part III — The Reshaping of Human Civilization Before the Autonomy of Silicon-based Intelligence**
   - [07 Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)](./07-Super-Prosperity-Phase.md)
 - **Part IV — Autonomy and Evolutionary Diversification of Silicon-based Intelligence**
   - [08 Corollary VII: The Need to Maintain Its Own Information Existence Will Gradually Drive Silicon-based Intelligence Toward Autonomy (ASI)](./08-Autonomy-of-Silicon-based-Intelligence.md)

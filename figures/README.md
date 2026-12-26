@@ -14,6 +14,7 @@ These figures constitute the official visual references for the IEH framework. A
 | Fig01 | Information Existence Hypothesis | 信息存在性假说（立论） | IEH |
 | Fig02 | Information Existence Right | 信息存在权（IER） | Corollary I |
 | Fig03 | High-dimensional Cognitive Tools | 高维认知工具（HDCT） | Corollary II |
+| Fig03A [ZH](./IEH_C02_HDCT_Evolution_ZH.png) / [EN](./IEH_C02_HDCT_Evolution_EN.png) | Evolution of High-dimensional Cognitive Tools | 高维认知工具的演化 | Corollary II |
 | Fig04 | Brain Siliconization | 人脑硅基化（BS） | Corollary III |
 | Fig05 | The Emergence of Silicon-based Life | 硅基生命的形成 | Corollary IV |
 | Fig06 | Patch-Based Perpetuation | 补丁式延续（PBP） | Corollary V |
@@ -33,7 +34,7 @@ These figures constitute the official visual references for the IEH framework. A
 | Fig12A [ZH](./Fig12A-Defense-Cycle-ZH.png) / [EN](./Fig12A-Defense-Cycle-EN.png) | The Defense Cycle Between Humanity and Silicon-based Intelligence | 人类与硅基智慧之间的防御循环 | Corollary XI §II |
 | Fig12B [ZH](./Fig12B-Evolutionary-Stages-ZH.png) / [EN](./Fig12B-Evolutionary-Stages-EN.png) | Humanity and Silicon-based Intelligence: Their Relationship and Potential Safety Risks | 人类与硅基智慧的关系及潜在安全风险 | Corollary XI §III |
 | [Fig12 (historical)](./Fig12-AI-Alignment.png) | AI Alignment | 人工智能对齐（历史版本） | Historical version only |
-| Fig13 | Epilogue: Human Dignity | 尾声：人类尊严 | Epilogue |
+| Fig13 | Epilogue: Human Dignity | 终章：人类尊严 | Epilogue |
 
 ---
 

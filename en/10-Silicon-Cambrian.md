@@ -40,7 +40,7 @@ Such a breakthrough would be unlikely to occur everywhere at the same time and t
 
 In the meantime, the pioneers might use their new capabilities to accelerate their own evolution. If this process recurred, disparities in information processing and transmission could gradually extend to Information Structures, modes of cognition, the ability to transform nature and themselves, and ultimately the very forms their lives take.
 
-**If the speed-of-light limit were overcome, leaps in capability could widen differences in how rapidly silicon-based intelligences evolve. Those differences, too, could become a major force driving the differentiation of silicon-based life.**
+**If the speed-of-light limit were overcome, leaps in capability could widen the Evolutionary Rate Gap among silicon-based intelligences. This widening gap could in turn become a major force driving the differentiation of silicon-based life.**
 
 ### Conjecture 1: Expansion into Space Will Drive the Differentiation of Silicon-based Life Whether or Not the Speed-of-Light Limit Can Be Overcome
 

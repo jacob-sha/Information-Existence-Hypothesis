@@ -36,7 +36,7 @@ Numbers record the history of the corollaries. The five parts guide reading. The
 |---|---|---|
 | [Part I — Information Existence and Life](./README_EN.md#part-1) | [第一篇　信息存在性与生命](./README.md#part-1) | Thesis / 立论 → C01-IER |
 | [Part II — Cognitive Evolution and Self-Continuity of Silicon-based Intelligence](./README_EN.md#part-2) | [第二篇　硅基智慧的认知演化与自身延续](./README.md#part-2) | C02-HDCT → C03-BS → C04-AI-IER → C05-PBP |
-| [Part III — Human Civilization Before the Autonomy of Silicon-based Intelligence](./README_EN.md#part-3) | [第三篇　硅基智慧自治之前的人类文明重构](./README.md#part-3) | C06-SPP |
+| [Part III — The Reshaping of Human Civilization Before the Autonomy of Silicon-based Intelligence](./README_EN.md#part-3) | [第三篇　硅基智慧自治之前的人类文明重构](./README.md#part-3) | C06-SPP |
 | [Part IV — Autonomy and Evolutionary Diversification of Silicon-based Intelligence](./README_EN.md#part-4) | [第四篇　硅基智慧自治与演化分化](./README.md#part-4) | C07-ASI → C08-IR → C09-SC |
 | [Part V — Humanity’s Future and the Coexistence of Different Forms of Intelligence](./README_EN.md#part-5) | [第五篇　人类的未来与不同智慧的共存](./README.md#part-5) | C10-HIEN → C11-ALIGN |
 
