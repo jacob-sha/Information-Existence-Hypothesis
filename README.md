@@ -62,6 +62,8 @@
 
 在 IEH 的解释下，当碳基智慧维护信息存在性的能力逐渐接近其物理限制时，硅基智慧可以被理解为信息存在性向更高带宽、更高复制效率的信息宿主的一次迁移尝试。
 
+如果我们沿着信息宿主演化的历史继续向未来推演，硅基智慧将如何演化？它是否会成为一种独立的生命形态？人类文明又将因此发生怎样的变化？当人类不再是地球上认知能力最强的智慧生命时，人类将如何维护自身的信息存在性？这正是本书试图勾勒的硅基智慧未来简史，也是本书探寻人类未来生存路径的出发点。
+
 基于这一框架，本文进一步推导出关于信息存在权（Information Existence Right，IER）、高维认知工具（High-dimensional Cognitive Tools，HDCT）、人脑硅基化（Brain Siliconization，BS）、硅基智慧补丁式延续（Patch-Based Perpetuation，PBP）、超级繁荣期（Super Prosperity Phase，SPP）、硅基智慧自治（Autonomy of Silicon-based Intelligence，ASI）、信息韧性（Informational Resilience，IR）、硅基寒武纪（Silicon Cambrian，SC）、人类信息生态位（Human Informational Ecological Niche, HIEN）以及 AI Alignment的重新解释等一系列推论，并通过公开预测档案持续接受未来的观察与证伪。
 
 无论 IEH 最终是否得到支持、修正或被否证，本文都希望为生命、人类文明与硅基智慧演化提供一个具有统一解释力（Unified explanatory power）、可产生经验预测（Empirical predictions）并能够接受持续检验（Continuous empirical testing）的理论框架。
@@ -73,6 +75,8 @@
 # 序言
 
 ![Preface](./figures/Fig00-Preface.png)
+
+《硅基智慧未来简史》该从何时写起？从第一台计算机诞生之日，还是从生命开始主动维护自身信息存在性的那一刻？要推演硅基智慧的未来，探寻人类可能的生存路径，不妨先从我们自己说起。
 
 人类自古以来便对死亡怀有深刻恐惧。在许多文化、宗教与历史叙事中，这种恐惧往往不仅指向肉体的消亡，更指向另一种更深层的不安——自身存在过的痕迹最终被世界彻底抹去。
 

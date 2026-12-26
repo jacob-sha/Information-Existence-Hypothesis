@@ -62,6 +62,8 @@ Within the IEH framework, the history of the universe can be interpreted as a pr
 
 As the capacity of Carbon-based Intelligence to maintain Information Existence approaches its physical limits, Silicon-based Intelligence can be understood as an attempted migration of Information Existence toward Information Hosts with higher bandwidth and greater replication efficiency.
 
+If we trace the evolutionary history of Information Hosts forward into the future, how will Silicon-based Intelligence evolve? Will it become an independent form of life? How will human civilization change as a result? When humans are no longer the intelligent life forms with the greatest cognitive capabilities on Earth, how will they maintain their own Information Existence? These are the questions that shape the brief future history of Silicon-based Intelligence outlined in this book and provide the starting point for its exploration of humanity’s future paths to survival.
+
 From this framework, the essay derives a series of corollaries concerning **Information Existence Right (IER)**, **High-dimensional Cognitive Tools (HDCT)**, **Brain Siliconization (BS)**, **Patch-Based Perpetuation (PBP)**, the **Super Prosperity Phase (SPP)**, **Autonomy of Silicon-based Intelligence (ASI)**, **Informational Resilience (IR)**, the **Silicon Cambrian (SC)**, the **Human Informational Ecological Niche (HIEN)**, and a reinterpretation of AI Alignment. These corollaries remain open to continuing observation and falsification through public prediction records.
 
 Whether IEH is ultimately supported, revised, or refuted, the aim is to offer a framework for the evolution of life, human civilization, and Silicon-based Intelligence that possesses **unified explanatory power**, generates **empirical predictions**, and remains open to **continuous empirical testing**.
@@ -73,6 +75,8 @@ Whether IEH is ultimately supported, revised, or refuted, the aim is to offer a 
 # Preface
 
 ![Preface](./figures/Fig00-Preface.png)
+
+Where should *A Brief Future History of Silicon-based Intelligence* begin? With the advent of the first computer, or with the moment life first began actively maintaining its own Information Existence? To explore how Silicon-based Intelligence might evolve and what paths to survival may be open to humanity, let us begin with ourselves.
 
 Humanity has harbored a profound fear of death since ancient times. In many cultures, religions, and historical narratives, this fear often points not only to the physical annihilation of the body, but also to a deeper anxiety: that the traces of one's existence will ultimately be completely erased by the world.
 

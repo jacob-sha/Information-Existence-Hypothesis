@@ -2,6 +2,8 @@
 
 ![Preface](../figures/Fig00-Preface.png)
 
+Where should *A Brief Future History of Silicon-based Intelligence* begin? With the advent of the first computer, or with the moment life first began actively maintaining its own Information Existence? To explore how Silicon-based Intelligence might evolve and what paths to survival may be open to humanity, let us begin with ourselves.
+
 Humanity has harbored a profound fear of death since ancient times. In many cultures, religions, and historical narratives, this fear often points not only to the physical annihilation of the body, but also to a deeper anxiety: that the traces of one's existence will ultimately be completely erased by the world.
 
 Because of this, on the one hand, humans reproduce and multiply endlessly, preserving memories and affections of themselves in the world through their descendants; on the other hand, they write books, establish theories, and build legacies, hoping to pass down their thoughts, works, influence, and evidence of their existence through various means. From ancient emperors building mausoleums to modern individuals disseminating information via social media, a great deal of human civilizational behavior seems to share a common tendency: prolonging the existence of one's own information and resisting "information zeroing."
