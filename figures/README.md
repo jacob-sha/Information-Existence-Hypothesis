@@ -45,7 +45,7 @@ Examples:
 
 - Figure 2 illustrates the formation of Information Existence Right (IER).
 - Figure 3 illustrates the emergence of High-dimensional Cognitive Tools (HDCT).
-- Figure 5 presents the distinction between instrumental self-preservation and the active maintenance of a system’s own Information Continuity.
+- Figure 5 contrasts externally organized maintenance with active maintenance of its own Information Existence by Silicon-based Intelligence.
 - Figure 8 illustrates one possible way Silicon-based Intelligence may organize access to energy, compute and manufacturing to maintain its own Information Existence.
 - Figure 9 illustrates Information Continuity as a distributed network contracts and expands across worlds.
 - Figure 10 illustrates three conjectured forms of silicon-based life in the Silicon Cambrian (SC) in a stellar high-energy state, a deep-space cryogenic state and a planetary infiltration state.

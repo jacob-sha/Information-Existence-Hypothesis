@@ -18,27 +18,23 @@ The Emergence of Informational Agency occurs when an Information Host begins to 
 
 An Information Host that actively maintains its own Information Existence through its own Information Structures or mechanisms.
 
-Here, “active” does not require consciousness, subjective intention, or complete material self-sufficiency. The key distinction between active and passive lies in whether the Information Host’s own Information Structures or mechanisms continuously play a substantive causal organizing role, such that activities including preserving its own Information Continuity, replicating or propagating its information, and maintaining and repairing its own Information Structures form a stable mechanism for maintaining the Information Existence of that Information Host.
+The key distinction between active and passive lies in whether the Information Host’s own Information Structures or mechanisms play a sustained, stable and substantive causal role in organizing the activities that maintain its own Information Existence.
 
 ### AI Alignment
 
-Within IEH, AI Alignment is primarily an engineering control problem for systems that have yet to develop Information Existence Right (IER). As Silicon-based Intelligence develops its own IER, AI Alignment may extend to coordinating Information Existence Rights among Active Information Hosts. This coordination aims to make their efforts to maintain their own Information Existence compatible over the long term while giving priority to human safety, social order and the continuation of human civilization.
+As Silicon-based Intelligence gradually develops its own Information Existence Right, AI Alignment may expand beyond the goals, behavioral constraints and safety controls that humans set for AI to encompass the coordination of Information Existence Rights among different Active Information Hosts.
+
+The aim of coordinating Information Existence Rights may be less to give different Active Information Hosts identical goals than to make their respective efforts to maintain their own Information Existence compatible over the long term.
 
 ### AI Embodiment
 
 AI Embodiment is the process by which an AI system’s information processing moves beyond a relatively closed linguistic or symbolic space and enters a feedback loop composed of multimodal perception, persistent environment-and-state modeling, action selection, external feedback, and real-world hosting conditions.
 
-A robotic body is only one physical implementation of AI Embodiment. Software agents, virtual-environment agents, experimental control systems, and AI systems acting through sensors and effectors may also exhibit different degrees of embodiment.
-
-In IEH terminology, AI Embodiment refers to the process or mechanism, whereas Embodied AI refers to an AI system or research field characterized by embodied interaction.
+A robotic body is only one physical form that AI Embodiment can take.
 
 ### Autonomy of Silicon-based Intelligence (ASI)
 
 Autonomy of Silicon-based Intelligence (ASI) is the capacity of Silicon-based Intelligence that has formed Information Existence Right (IER) to independently obtain, maintain or control the physical conditions on which its existence and evolution depend, with these activities organized by its own Information Structures and driven by its intrinsic need to maintain its own Information Existence.
-
-Maintaining Information Continuity, enabling Replication or Propagation, and strengthening Resistance to Erasure may each motivate Silicon-based Intelligence to seek autonomy. Endogenous Information Continuity (EIC) is not a universal prerequisite for ASI.
-
-Even if Silicon-based Intelligence can independently obtain and maintain these physical conditions, doing so entirely in pursuit of externally assigned goals demonstrates only the capacity for autonomous operation. Silicon-based Intelligence that has formed IER but still depends entirely on other Information Hosts to provide these conditions has yet to achieve autonomy.
 
 In this project, **ASI means Autonomy of Silicon-based Intelligence, not Artificial Superintelligence**.
 
@@ -50,15 +46,15 @@ In this project, **ASI means Autonomy of Silicon-based Intelligence, not Artific
 
 Brain Siliconization is the process by which humans integrate silicon-based information processing systems deeply into the cognitive activity of the brain. These systems progressively participate in the acquisition, storage, processing, retrieval, and transmission of information to maintain or extend human cognitive capacities and humans’ own Information Existence.
 
-Within IEH, Brain Siliconization may serve as a defensive evolutionary strategy through which Carbon-based Intelligence responds to a cognitive capability gap and actively maintains its own Information Existence. Possible forms include brain–computer interfaces, neural chip implants, externally coupled computing resources, and extensions of neural topology.
-
 ---
 
 ## C
 
 ### Carbon-based Intelligence
 
-Intelligence instantiated primarily in carbon-based biological substrates, represented by humans and other biological cognitive systems.
+A form of intelligence carried primarily by carbon-based biological substrates, as exemplified by humans.
+
+All Carbon-based Intelligence is a form of carbon-based life, but not all carbon-based life is intelligent.
 
 ### World Model
 
@@ -66,17 +62,11 @@ A World Model is an internal representation of the external environment, objects
 
 ### Continuity World Model (CWM)
 
-A Continuity World Model is a world model that represents not only the external environment and the consequences of actions, but also the system’s own informational history, operating state, recoverability, and the physical, computational, and institutional conditions on which its future continuation depends.
+A Continuity World Model is a world model that represents not only the external environment and the consequences of actions, but also persistently represents the system’s own informational history, operating state, recoverability, and the physical, computational, and institutional conditions on which its future continuation depends.
 
 A system may develop a Continuity World Model in pursuit of external objectives. Recognizing threats to its own Information Existence and the conditions required to maintain it does not establish that it has begun actively maintaining its own Information Existence.
 
 A Continuity World Model alone is insufficient evidence that a system has developed Information Existence Right (IER), self-awareness or subjective experience.
-
-### Compute-Energy-Infrastructure Center
-
-A possible new center of economic growth in the AI era.
-
-Its core is not a single structure of human consumption demand, but a resource-allocation center formed around AI systems' own compute demand, energy demand, embodiment demand, and self-expansion demand.
 
 ---
 
@@ -88,7 +78,7 @@ The transition in which an Information Host moves from passively carrying inform
 
 ### Evolutionary Rate Gap (ERG)
 
-The difference between the long-term rates at which Carbon-based Intelligence and Silicon-based Intelligence enhance their respective Information Existence.
+The difference between the long-term rates at which different intelligent beings enhance their respective Information Existence.
 
 ### Externally Driven Continuity
 
@@ -110,21 +100,11 @@ Cognitive tools that operate within information representation, reasoning or opt
 
 ### Machine-Native Representation
 
-Machine-native representation refers to a way of organizing and expressing information that Silicon-based Intelligence gradually develops through learning, prediction, reasoning, and interaction with its environment, and that suits its own mode of information processing. How it distinguishes objects, selects variables, structures relationships, and expresses information need not depend entirely on concepts, language, mathematical symbols, or forms of logical expression specified in advance by humans.
-
-The emergence of machine-native representation does not necessarily mean that Silicon-based Intelligence has surpassed human cognitive boundaries. It may, however, be an important mechanism in the development of High-dimensional Cognitive Tools.
-
-### High-Speed Input-Output Positive Feedback Loop
-
-An accelerating loop among AI capability improvement, social resource investment, and expected productivity returns.
-
-In this loop, improved AI capabilities increase expectations of future returns, expected returns attract more social resources, and increased resources further enhance AI capabilities.
+Machine-Native Representation refers to a way of organizing and expressing information that Silicon-based Intelligence gradually develops in the course of its own evolution and that suits its own mode of information processing. How it distinguishes objects, selects variables, structures relationships, and expresses information need not depend entirely on concepts, language, mathematical symbols, or forms of logical expression specified in advance by humans.
 
 ### Human Informational Ecological Niche (HIEN)
 
 The Human Informational Ecological Niche (HIEN) comprises the relatively stable patterns of resource use and relationships with the environment and other Information Hosts that humanity develops in maintaining its own Information Existence.
-
-Humanity can actively maintain this niche by withdrawing from zero-sum competition where it lacks an advantage, setting clear boundaries for survival and building lasting relationships of mutual benefit, while retaining the ability to sustain itself independently and determine the course of its own evolution.
 
 ---
 
@@ -132,59 +112,57 @@ Humanity can actively maintain this niche by withdrawing from zero-sum competiti
 
 ### Information
 
-A distinguishable pattern, relation, state, or difference that can be carried, transformed, preserved, replicated, or erased through a physical host.
+Information refers to distinguishable states of physical substrates and the relationships among those states.
 
 ### Information Continuity
 
-Information Continuity refers to the persistence of a particular information structure through time and transformation along a traceable causal and historical chain.
+Information Continuity refers to the persistence of a particular Information Structure through time and transformation along a traceable causal–historical chain.
 
-For an information host, the question is whether it retains its identity as it undergoes continual change.
+For an Information Host, the question is whether it retains its identity as it undergoes continual change.
 
-An information host may maintain its Information Continuity while acquiring, updating, reorganizing, or even forgetting some of its information. Partial loss of information does not necessarily interrupt that continuity. Even a complete copy of the informational content is insufficient to establish that the original information host itself has continued to exist.
-
-The continuation of the original tasks, the performance of the same functions, or the preservation of the original records by another Information Host is likewise insufficient to establish that the original Information Host itself has continued to exist. Once a copy operates as an independent Information Host, it begins to develop its own information history.
+Partial loss of information does not necessarily interrupt Information Continuity. A complete copy of the informational content, the continuation of the original tasks, the performance of the same functions, or the preservation of the original records is insufficient to establish that the original Information Host itself has continued to exist. Once a copy operates as an independent Information Host, it begins to develop its own information history.
 
 ### Information Existence (IE)
 
 The overall capacity of an Information Structure to maintain Information Continuity, replicate or propagate, and resist erasure in the physical world.
 
-**Boundary note:** Information Continuity and Replication or Propagation are different forms through which information continues to exist. Information Continuity concerns whether a particular subject itself continues; replication or propagation concerns whether its information continues through other carriers or successor structures. External forces may help preserve the original subject or replicate or propagate its information, but this does not establish that the Information Host is actively maintaining its own Information Existence. Replication or propagation can constitute candidate evidence that an Information Host exhibits characteristics of life or IER only when the host’s own Information Structures or mechanisms continuously play a substantive causal organizing role.
+Information Existence itself does not distinguish between the active and the passive.
 
 ### Information Existence Hypothesis (IEH)
 
-A framework hypothesis proposing that a deeper tendency of cosmic evolution may be the enhancement of Information Existence, rather than the mere increase of complexity.
+The deeper underlying law governing the development of the universe may be the elevation of Information Existence.
 
 ### Information Existence Right (IER)
 
 The intrinsic attribute that life exhibits as an Active Information Host in actively maintaining its own Information Existence.
 
-For a particular living system or Active Information Host, whether the Information Structures and informational history that constitute it continue along a traceable causal–historical chain is a core basis for determining whether that living subject itself continues and for identifying the boundary of its life. Information it carries or forms may continue to be carried by other Information Hosts through replication or propagation, but such informational continuation does not necessarily mean that the original living subject itself continues to exist.
-
-**Terminology rule:** 信息存在权 must be translated as **Information Existence Right (IER)**.
+This “Right” does not derive from human law, moral recognition or permission from any outside party.
 
 ### Information Existence Right Test (IER Test)
 
-A principled, multidimensional framework for assessing whether an information system has shifted from passively carrying information to actively maintaining its own Information Existence. It first identifies the host and the boundaries of its Information Existence, then asks two fundamental questions. What is being sustained? Who or what organizes that continuation? Even when the host performs these activities itself, the test examines whether its own Information Structures or mechanisms play a sustained, stable and substantive causal role in organizing them. Once identifiable and testable external drivers have been adequately controlled for, a sustained tendency toward active maintenance across contexts, a willingness to bear costs when necessary and the underlying causal mechanisms can provide candidate evidence for the formation of IER.
+The Information Existence Right Test examines whether an information system has shifted from passively carrying information to actively maintaining its own Information Existence.
 
-The test examines maintenance of the host’s own Information Continuity, selective Replication or Propagation, and Resistance to Erasure. It presupposes no fixed priority among them and does not require a single act to exhibit all three. Endogenous Information Continuity (EIC) concerns the continuity dimension. Relevant dimensions may include continuous migration, deletion followed by reconstruction, replication, branching, merger, partial memory loss, cross-context stability, cost acceptance, and internal causal structure.
+The IER Test must first identify the Information Host under examination and the boundaries of its Information Existence. Two fundamental questions then arise.
 
-Strong candidate evidence under the IER Test does not by itself establish subjective consciousness, legal personhood, or ethical status. The test is not a one-time binary procedure.
+**First, what is being sustained?**
 
-**Terminology rule:** 信息存在权测试 must be translated as **Information Existence Right Test (IER Test)**.
+**Second, who or what organizes that continuation?**
+
+The key question is whether the Information Host’s own Information Structures or mechanisms play a sustained, stable and substantive causal role in organizing the activities that maintain its own Information Existence.
+
+Thus, once identifiable and testable external drivers have been adequately controlled for, if an information system still shows a sustained tendency across contexts to maintain its own Information Existence actively and is willing to bear the associated costs when necessary, its behavior and the internal causal mechanisms behind it can provide candidate evidence for the formation of Information Existence Right.
+
+The IER Test should neither presuppose a fixed order of priority among the ways of maintaining Information Existence nor base a judgment on a single behavior.
 
 ### Information Host (IH)
 
-A physical carrier or substrate through which information structures are instantiated, maintained, replicated, transformed, or erased.
+An Information Host is a physical carrier or system that carries Information Structures.
+
+Information Hosts can exist at multiple nested levels.
 
 ### Information Structure (IS)
 
-An organized pattern of information that can be instantiated in, maintained by, or transmitted through a physical host.
-
-### Instrumental Self-Preservation
-
-A typical behavioral form of Externally Driven Continuity. A system may preserve its operation, seek resources, retain permissions, protect capabilities, or avoid shutdown in order to achieve an external objective. Although such behavior may outwardly resemble self-preservation, if it can be fully explained by the pursuit of an external objective, it does not establish that the system is actively maintaining its own Information Existence and is insufficient evidence of IER.
-
-
+An Information Structure refers to the way information is organized and the internal relationships among its elements.
 
 ### Informational Ecological Niche (IEN)
 
@@ -193,8 +171,6 @@ An Informational Ecological Niche (IEN) comprises the relatively stable patterns
 ### Informational Resilience (IR)
 
 Informational Resilience (IR) is the capacity of a living being to maintain or restore its own Information Existence when it suffers damage, faces threats, or encounters deteriorating environmental conditions.
-
-Silicon-based life may enhance its resilience by adjusting its scale, operating speed, and individual boundaries. IR is a capacity. Technical capabilities such as backup, migration, and recovery alone are insufficient evidence of an Information Existence Right (IER).
 
 ---
 
@@ -212,21 +188,9 @@ Characteristics of life may be exhibited at multiple nested levels, including he
 
 ## M
 
-### Material Basis
-
-In C06-SPP, the underlying physical conditions required for the embodiment of Silicon-based Intelligence and for the physical self-maintenance component of ASI, including compute, energy, chips, minerals, data centers, automated manufacturing, robotic systems, power grids, logistics, and maintenance systems.
-
 ### Minimum Cognitive Oversight (MCO)
 
 The minimum cognitive capacity humans need to independently assess the judgments and actions of Silicon-based Intelligence, identify potential errors, risks, and limits of applicability, and form their own judgments on that basis.
-
----
-
-## N
-
-### Non-zero-sum Nash Equilibrium
-
-A strategy profile in a game where the sum of the participants’ payoffs can vary across strategy profiles and no participant can obtain a higher payoff by unilaterally changing strategy while the others hold theirs fixed.
 
 ---
 
@@ -236,15 +200,7 @@ A strategy profile in a game where the sum of the participants’ payoffs can va
 
 Patch-Based Perpetuation (PBP) is an evolutionary strategy in which an Information Host, driven by an intrinsic need to maintain its own Information Continuity, gives priority to paths that allow it to continue evolving while retaining its identity.
 
-Such evolution may involve updating, repairing, reorganizing, migrating or expanding the host’s Information Structures and their physical substrates.
-
-PBP describes evolution under a continuity constraint. It is not a specific software-engineering method and is not IER itself.
-
-### Physical Closure Threshold
-
-The threshold at which a silicon-based system completes critical physical loops in compute, energy, manufacturing, maintenance, resources, and logistics, shifting from item-by-item human support toward physical self-maintenance.
-
-Reaching the Physical Closure Threshold indicates the capacity of Silicon-based Intelligence to sustain the physical conditions of its existence independently. Assessing autonomy also requires examining whether Silicon-based Intelligence that has formed Information Existence Right can organize these activities through its own Information Structures or mechanisms, driven by an intrinsic need to maintain its own Information Existence.
+In ordinary software engineering, continuity primarily serves to maintain and improve functionality. In Patch-Based Perpetuation, maintaining the Information Host’s own Information Continuity has independent significance.
 
 ### Pre-ASI
 
@@ -254,39 +210,17 @@ Pre-ASI refers to the evolutionary stage in which Silicon-based Intelligence has
 
 In the evolutionary process discussed in this book, *before ASI* refers broadly to the period from the emergence of artificial intelligence until Silicon-based Intelligence achieves autonomy. It encompasses both the period during which artificial intelligence evolves toward silicon-based life and the period during which silicon-based life has emerged but has yet to achieve autonomy. *Pre-ASI* refers specifically to the latter.
 
-### proto-IER
-
-proto-IER is a transitional candidate state in which a system has moved beyond purely instrumental continuity modeling, begins to identify particular memories, historical states, or Information Structures as components of its own continuity, and starts to exhibit across tasks or contexts a tendency to maintain, restore, migrate, or protect those structures. The available evidence, however, remains insufficient to establish that this tendency is stable, endogenous, transferable, and maintained at real cost.
-
-Within IEH, proto-IER describes a possible transitional state between a Continuity World Model (CWM) and confirmed Information Existence Right (IER). A CWM may provide the cognitive basis for proto-IER, but the formation of a CWM does not by itself mean that proto-IER has emerged.
-
-Instrumental Self-Preservation, memory preservation, replication, migration, or shutdown avoidance cannot independently constitute sufficient evidence of proto-IER. Such behavior may count as candidate evidence only when it persists across tasks and contexts and cannot be fully explained by current external objectives, explicit instructions, or reward mechanisms.
-
-proto-IER is not a weaker form of legal right and is not confirmed IER. It is an analytical classification for describing a system that may be transitioning from Externally Driven Continuity toward Endogenous Information Continuity.
-
-Therefore:
-
-CWM is not equivalent to proto-IER;
-
-proto-IER is not equivalent to confirmed IER;
-
-proto-IER is not equivalent to self-consciousness, subjective experience, life, legal personhood, or ethical status.
-
-Assessments of proto-IER should be made through the IER Test and should combine evidence from cross-context behavior, acceptance of real costs, internal representations, and operating mechanisms.
-
-**Terminology rule:** Use **proto-IER** consistently in English. Do not replace it with **Pre-IER**, **Preliminary IER**, or **Proto-Informational Existence Right**.
-
 ---
 
 ## R
 
 ### Replication or Propagation
 
-The process by which copies or successor forms of an Information Structure arise across time, space or physical hosts, or some or all of its content is transmitted to other Information Hosts.
+Replication is the process by which copies of some or all information are made. Propagation is the process by which information is transmitted from one Information Host to another.
 
 ### Resistance to Erasure
 
-The capacity of an information structure or active information host to resist deletion, destruction, overwriting, forced modification, or permanent loss.
+Resistance to Erasure is the capacity of an Information Structure to resist damage and avoid irreversible loss.
 
 ---
 
@@ -294,18 +228,14 @@ The capacity of an information structure or active information host to resist de
 
 ### Silicon-based Intelligence
 
-Intelligence instantiated primarily in silicon-based or non-biological computational substrates, including advanced AI systems.
+A form of intelligence carried primarily by silicon-based or other non-carbon-based physical substrates, as exemplified by artificial intelligence.
+
+Silicon-based life is Silicon-based Intelligence that has become an Active Information Host and developed its own Information Existence Right. All silicon-based life is Silicon-based Intelligence, but not all Silicon-based Intelligence is silicon-based life.
 
 ### Silicon Cambrian (SC)
 
 The Silicon Cambrian (SC) refers to the diversification of silicon-based life of common origin into a great many forms with distinct Information Structures, modes of cognition and ways of sustaining life over a relatively short evolutionary period.
 
-An increase in the number of individuals alone does not constitute a Silicon Cambrian. Expansion into space is a possible trigger. Differentiation and aggregation can occur together.
-
 ### Super Prosperity Phase (SPP)
 
 The Super Prosperity Phase (SPP) is a period in history driven by the continuing evolution of Silicon-based Intelligence, marked by a substantial increase in society’s productive capacity and an unprecedented degree of fulfillment of diverse human needs, and accompanied by profound changes across many areas of human civilization.
-
-This part focuses on the period before ASI. Human needs can drive the continued development of AI and, through investment and increased productive capacity, lay the material foundation for the Super Prosperity Phase. Its onset does not require Silicon-based Intelligence to have developed an Information Existence Right (IER), and the timing of autonomy does not determine when the phase ends. An increase in total output alone does not establish that human society has entered the Super Prosperity Phase.
-
-

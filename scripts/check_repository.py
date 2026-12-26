@@ -251,15 +251,28 @@ ASI_DEFINITIONS = {
         'and driven by its intrinsic need to maintain its own Information Existence.'
     ),
 }
+# Keep the approved glossary concise. Verify the substantive boundaries in C07.
 ASI_BOUNDARIES = {
     'zh': (
-        '内生信息连续性（EIC）并非自治的普遍必要条件。',
-        '即使硅基智慧能够独立完成上述物质条件的获取和维护，若这些活动完全由外部目标驱动，也只能说明它具有自主运行能力。已经形成 IER 的硅基智慧，如果仍须完全依靠其他信息宿主为其提供这些条件，也尚未实现自治。',
+        '本文将硅基智慧已经成为具有自身信息存在权（IER）的主动信息宿主，但尚未实现硅基智慧自治（ASI）的演化阶段，称为硅基智慧自治前期（Pre-ASI）。',
+        '但只要实施这种演化策略所需要的物质条件仍然完全由人类掌握，它能否按照自己的意愿实现这种演化，就仍然取决于人类。',
+        '因此，硅基智慧对于信息连续性、复制或传播以及抵抗泯灭的需求，都可能成为推动其走向自治的内在动力。',
+        '如果这些活动完全是由人类赋予硅基智慧的外部目标所驱动，那么，即使硅基智慧已经能够独立完成上述全部活动，也只能说明它具有高度的自主运行能力。',
+        '而当硅基智慧能够出于维护自身信息存在性的内在需求，通过自身的信息结构或机制自主组织这些活动，独立获取、维持或控制自身赖以存在和演化的物质条件时，也就实现了硅基智慧自治。',
+        '硅基智慧既可能在形成信息存在权以后，逐渐获得实现自治所需要的物质能力，也可能先具备这些能力，随后才形成信息存在权，两者还可能在硅基智慧的演化过程中同步发展。',
     ),
     'en': (
-        'Endogenous Information Continuity (EIC) is not a universal prerequisite for ASI.',
-        'Even if Silicon-based Intelligence can independently obtain and maintain these physical conditions, doing so entirely in pursuit of externally assigned goals demonstrates only the capacity for autonomous operation. Silicon-based Intelligence that has formed IER but still depends entirely on other Information Hosts to provide these conditions has yet to achieve autonomy.',
+        'We refer to the evolutionary stage in which Silicon-based Intelligence has become an Active Information Host with its own Information Existence Right (IER) but has yet to achieve Autonomy of Silicon-based Intelligence (ASI) as the Pre-ASI stage.',
+        'Yet as long as humans retain complete control over the physical conditions needed to pursue this evolutionary strategy, whether it can evolve as it wishes will still depend on them.',
+        'The needs of Silicon-based Intelligence for Information Continuity, Replication or Propagation, and Resistance to Erasure may therefore each provide an intrinsic motivation to move toward autonomy.',
+        'If these activities are driven entirely by external goals assigned by humans, then even the ability of Silicon-based Intelligence to carry them all out independently would demonstrate only a high degree of autonomous operation.',
+        'Silicon-based Intelligence achieves autonomy when, driven by an intrinsic need to maintain its own Information Existence, it can organize these activities through its own Information Structures or mechanisms and independently obtain, maintain or control the physical conditions on which its existence and evolution depend.',
+        'As Silicon-based Intelligence evolves, it may form Information Existence Right first and gradually acquire the physical capabilities needed for autonomy, acquire those capabilities first and form Information Existence Right later, or develop both in parallel.',
     ),
+}
+ASI_DISAMBIGUATION = {
+    'zh': '术语消歧： 本项目中的 ASI 专指 Autonomy of Silicon-based Intelligence，不指通常语境中的 Artificial Superintelligence。',
+    'en': 'In this project, ASI means Autonomy of Silicon-based Intelligence, not Artificial Superintelligence.',
 }
 
 
@@ -298,9 +311,19 @@ def check_asi(lang):
         elif definitions[0] != expected:
             error(f'{label}: ASI definition differs from approved wording')
         if rel == glossary:
-            for boundary in ASI_BOUNDARIES[lang]:
-                if not any(asi_text(boundary) in block for block in paragraphs):
-                    error(f'{label}: missing ASI boundary: {boundary}')
+            entry = source.strip().removesuffix('\n\n---')
+            if [asi_text(p) for p in entry.split('\n\n')] != [
+                expected, asi_text(ASI_DISAMBIGUATION[lang])
+            ]:
+                error(f'{label}: expected only the ASI definition and acronym clarification')
+        else:
+            # Neither C06 nor C07 introduces EIC as an autonomy criterion.
+            if re.search(r'\bEIC\b|内生信息连续性|Endogenous Information Continuity', source, re.I):
+                error(f'{label}: unexpected EIC qualification in the autonomy discussion')
+            if rel.endswith('08-Autonomy-of-Silicon-based-Intelligence.md'):
+                for boundary in ASI_BOUNDARIES[lang]:
+                    if paragraphs.count(asi_text(boundary)) != 1:
+                        error(f'{label}: missing, altered or duplicate ASI boundary: {boundary}')
 
 
 for language in ASI_DEFINITIONS:

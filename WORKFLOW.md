@@ -191,7 +191,7 @@ Use:
 - **Externally Driven Continuity (EDC)** — 外源驱动连续性
 - **Endogenous Information Continuity (EIC)** — 内生信息连续性
 - **Continuity World Model (CWM)** — 连续性世界模型
-- **proto-IER** — 前信息存在权
+- **proto-IER** — 前信息存在权（历史研究及候选机制用语 / historical research and candidate mechanisms only）
 - **Patch-Based Perpetuation (PBP)** — 硅基智慧补丁式延续
 - **Autonomy of Silicon-based Intelligence (ASI)** — 硅基智慧自治
 - **High-dimensional Cognitive Tools (HDCT)** — 高维认知工具
@@ -214,8 +214,8 @@ The following distinctions must remain explicit:
 ```text
 Externally Driven Continuity ≠ Endogenous Information Continuity
 HDCT ≠ CWM
-CWM ≠ proto-IER
-proto-IER ≠ confirmed IER
+CWM ≠ IER
+Historical research / 历史研究：CWM ≠ proto-IER, proto-IER ≠ confirmed IER
 PBP ≠ IER
 PBP ≠ ASI
 technical recovery alone ≠ evidence of host continuity or IER
@@ -523,10 +523,10 @@ Example:
 
 ```text
 Summary:
-Align C04 and C05 with the CWM–proto-IER–IER hierarchy
+Clarify the distinction between CWM and IER in C04 and C05
 
 Description:
-Integrates the updated C02-HDCT conceptual hierarchy into C04 and C05, adds the bilingual proto-IER glossary definition, clarifies the boundaries among CWM, IER, PBP, and ASI, and regenerates the bilingual full-text editions.
+Distinguishes modeling capacity from active maintenance and retains proto-IER for research on possible mechanisms. Clarifies how PBP differs from IER and ASI and regenerates the bilingual full-text editions.
 ```
 
 Do not combine unrelated theory revisions, repository restructuring, evidence-note additions, and release metadata changes in one commit unless they form one deliberate version release.

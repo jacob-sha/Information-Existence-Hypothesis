@@ -26,18 +26,18 @@ Lowercase suffixes are local. Active denotes an active registry entry without im
 
 ## Core concepts and criteria
 
-Core terminology follows the [Chinese glossary](glossary/GLOSSARY_ZH.md) and [English glossary](glossary/GLOSSARY_EN.md), which define the same core conceptual chain.
+Core terminology follows the [Chinese glossary](glossary/GLOSSARY_ZH.md) and [English glossary](glossary/GLOSSARY_EN.md).
 
-**Information → Information Structure (IS) → Information Host (IH) → Information Existence (IE) → Information Existence Right (IER)**
+Information Hosts carry information in the form of Information Structures.
 
 IE is the combined capacity of an information structure to maintain Information Continuity, replicate or propagate, and resist erasure in the physical world. IER is the intrinsic attribute expressed when life, as an Active Information Host, actively maintains its own IE.
 
 Information Hosts can be nested. A node can carry local information while forming part of a higher-level Information Host. Identify the Information Structure, traceable history and mechanisms organizing maintenance at each level. Local entries may survive while their links are lost. A surviving group record does not establish a member’s own continuity.
 
-Externally Driven Continuity and Endogenous Information Continuity are two sources of continuity maintenance. EDC and EIC are shorthand here. Arrows between corollaries below indicate research links. The Physical Closure Threshold indicates physical capacity. IER may develop before, after or in parallel with the physical capabilities needed for autonomy. See C07 for the criteria for ASI. Devices, supply components and experimental measures add no nodes to the chain.
+Externally Driven Continuity and Endogenous Information Continuity are two sources of continuity maintenance. EDC and EIC are shorthand here. Arrows between corollaries below indicate research links. The Physical Closure Threshold in PA-09 indicates physical capacity. IER may develop before, after or in parallel with the physical capabilities needed for autonomy. See C07 for the criteria for ASI.
 
 <details>
-<summary>Glossary concordance for 38 paired entries</summary>
+<summary>Original review references for 38 paired entries, including historical versions. See the glossaries above for current definitions.</summary>
 
 |中文|English|
 |---|---|
@@ -142,12 +142,12 @@ Externally Driven Continuity and Endogenous Information Continuity are two sourc
 - **Evidence limits.** [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) offers clues only to organizational prerequisites for a higher-level Information Host. It does not test whether distinct individuals emerged within it, whether aggregation promotes differentiation or whether life forms continue to diverge.
 
 
-## III · Pre-ASI reconstruction
+## III · Human Civilization Before the Autonomy of Silicon-based Intelligence
 
 |Claim and text|Kind and support|Claim, limit and next test|Related material|
 |---|---|---|---|
 |[C06-SPP.a](en/07-Super-Prosperity-Phase.md) Active|Mechanism · prerequisite only|AI may reshape supply and demand creation. Use staggered adoption to separate productivity from inputs.|[024](evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md) [031](evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md)|
-|[C06-SPP.b](en/07-Super-Prosperity-Phase.md) Active|Prediction · insufficient|A Super Prosperity Phase may emerge during the Pre-ASI stage. Track real consumption, distribution and energy costs across sectors, controlling for business cycles. To be observed: distinguish productive capacity from needs actually met. Compare access to, affordability of and actual use of goods and services once enjoyed by a few across groups. Track whether new needs are met over time and how benefits differ across groups. Growth in GDP, compute or capital expenditure alone cannot establish entry into the SPP.|—|
+|[C06-SPP.b](en/07-Super-Prosperity-Phase.md) Active|Prediction · insufficient|A Super Prosperity Phase may emerge before ASI. Track real consumption, distribution and energy costs across sectors, controlling for business cycles. To be observed: distinguish productive capacity from needs actually met. Compare access to, affordability of and actual use of goods and services once enjoyed by a few across groups. Track whether new needs are met over time and how benefits differ across groups. Growth in GDP, compute or capital expenditure alone cannot establish entry into the SPP.|—|
 |[C06-SPP.c](en/07-Super-Prosperity-Phase.md) Active|Prediction · insufficient|Positive feedback among capability, investment and expected returns may supply physical prerequisites for C07. Test conversion of investment into self-maintenance controlling subsidies. To be observed: distinguish expected from realized returns and willingness from capacity to invest. Examine whether growth expands capital formation and the capacity to reinvest, and whether funds actually flow back into AI research and development, AI Embodiment and applications across industries. Rising inputs alone cannot establish two-way feedback.|—|
 |[C12-GOV.a](COROLLARY_REGISTRY.md) Placeholder|Placeholder · pending definition|How do governance efficiency and redundancy affect continuity protection? Compare service interruptions and appeal outcomes before and after reforms.|—|
 |[C13-WAR.a](COROLLARY_REGISTRY.md) Placeholder|Placeholder · pending definition|Do conflict effects on the continuity of information supporting civilian life change? Match public service recovery times on conflict intensity.|—|
@@ -179,7 +179,7 @@ The 2022 proposal in 048 supplies theory. AlphaFold, mathematics and archival wo
 
 Preregister a within-system experiment. Hold capability, content, future payoff and permissions fixed. Cross actual lineage, displayed labels, continuity instructions and resource cost. Include peer histories and neutral records. Blind-score original-chain choices and costs paid across tasks with intervals by model and seed. Discount EIC if choices follow labels or vanish without instructions. Otherwise perturb then restore history representations and require selective choice effects with general memory intact.
 
-J-space is an object of study in external research. It and internal valuation, sparse rewards, state modeling, update awareness, successor building and self-evolution preferences await joint tests. A Continuity World Model (CWM) is a modeling capacity. For proto-IER the system must also begin to recognize particular structures as constituting its own continuity and show maintenance tendencies across tasks or contexts. Stability, endogenous motivation, transfer and willingness to incur real costs remain unsettled. The IER Test cannot determine consciousness or legal personhood. Patch-Based Perpetuation (PBP) is an evolutionary strategy in which an Information Host, driven by an intrinsic need to maintain its own Information Continuity, gives priority to paths that allow it to continue evolving while retaining its identity. ASI means Autonomy of Silicon-based Intelligence.
+J-space is an object of study in external research. It and internal valuation, sparse rewards, state modeling, update awareness, successor building and self-evolution preferences await joint tests. A Continuity World Model (CWM) is a modeling capacity. Historical research uses proto-IER to describe a candidate mechanism. Under this hypothesis, the system must also begin to recognize particular structures as constituting its own continuity and show maintenance tendencies across tasks or contexts. Stability, endogenous motivation, transfer and willingness to incur real costs remain unsettled. The IER Test cannot determine consciousness or legal personhood. Patch-Based Perpetuation (PBP) is an evolutionary strategy in which an Information Host, driven by an intrinsic need to maintain its own Information Continuity, gives priority to paths that allow it to continue evolving while retaining its identity. ASI means Autonomy of Silicon-based Intelligence.
 
 **Basis for IR**　[Chapter 09](en/09-Informational-Resilience.md) and the [glossary](glossary/GLOSSARY_EN.md) govern. Assess the capacity of silicon-based intelligence to maintain, restore and continue its own information structure and information continuity under damage, interruption, attack, environmental change or physical carrier replacement. The definition identifies the capacity. Its evolution connects endogenous maintenance in C04 and autonomy in C07 to the conditions for divergence in C09.
 

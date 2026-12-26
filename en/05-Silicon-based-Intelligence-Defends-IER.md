@@ -36,7 +36,7 @@ The Information Structures of Silicon-based Intelligence, its operating state, i
 
 In Corollary II, we discussed the role of the World Model in the cognitive evolution of Silicon-based Intelligence. As Silicon-based Intelligence gradually incorporates the existence of its own information and the conditions for its continuation into its world model, it may develop what we call a **Continuity World Model (CWM)**.
 
-A Continuity World Model is a world model that represents not only the external environment and the consequences of actions, but also the system’s own informational history, operating state, recoverability, and the physical, computational, and institutional conditions on which its future continuation depends.
+A Continuity World Model is a world model that represents not only the external environment and the consequences of actions, but also persistently represents the system’s own informational history, operating state, recoverability, and the physical, computational, and institutional conditions on which its future continuation depends.
 
 With a Continuity World Model, Silicon-based Intelligence can assess how a model update would change its own Information Structures, what information it would lose if data were overwritten and whether it could maintain its own Information Continuity after damage to its physical carrier.
 

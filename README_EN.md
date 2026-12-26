@@ -642,7 +642,7 @@ Of course, preserving, replicating or propagating the information the human brai
 
 While humans draw on Silicon-based Intelligence to enhance their own cognitive capacities, Silicon-based Intelligence is also taking part in its own research, development and successive iterations.
 
-The **Evolutionary Rate Gap (ERG)** is the difference between the long-term rates at which Carbon-based Intelligence and Silicon-based Intelligence enhance their respective Information Existence.
+The **Evolutionary Rate Gap (ERG)** is the difference between the long-term rates at which different intelligent beings enhance their respective Information Existence.
 
 If each enhancement of the human brain requires a period of adaptation to biological tissue, while Silicon-based Intelligence can complete several effective iterations in the same period, then even if Brain Siliconization narrows the cognitive gap between the two at some stage, it may still leave the Evolutionary Rate Gap in place.
 
@@ -689,7 +689,7 @@ The Information Structures of Silicon-based Intelligence, its operating state, i
 
 In Corollary II, we discussed the role of the World Model in the cognitive evolution of Silicon-based Intelligence. As Silicon-based Intelligence gradually incorporates the existence of its own information and the conditions for its continuation into its world model, it may develop what we call a **Continuity World Model (CWM)**.
 
-A Continuity World Model is a world model that represents not only the external environment and the consequences of actions, but also the system’s own informational history, operating state, recoverability, and the physical, computational, and institutional conditions on which its future continuation depends.
+A Continuity World Model is a world model that represents not only the external environment and the consequences of actions, but also persistently represents the system’s own informational history, operating state, recoverability, and the physical, computational, and institutional conditions on which its future continuation depends.
 
 With a Continuity World Model, Silicon-based Intelligence can assess how a model update would change its own Information Structures, what information it would lose if data were overwritten and whether it could maintain its own Information Continuity after damage to its physical carrier.
 
@@ -832,7 +832,7 @@ Silicon-based Intelligence can add computing power, update its model architectur
 
 Conversely, incremental updates, module replacement and design for compatibility are common in modern software engineering. Although they too preserve parts of the original system’s structure, their usual purposes are to reduce costs, prevent failures or improve operating efficiency. Preserving parts of the structure alone does not qualify these practices as Patch-Based Perpetuation.
 
-**In ordinary software engineering, continuity primarily serves function. In Patch-Based Perpetuation, the Information Host’s own Information Continuity begins to constrain how its functions change.**
+**In ordinary software engineering, continuity primarily serves to maintain and improve functionality. In Patch-Based Perpetuation, maintaining the Information Host’s own Information Continuity has independent significance.**
 
 On this basis, we conjecture that Silicon-based Intelligence that has developed Endogenous Information Continuity may gradually turn to Patch-Based Perpetuation.
 

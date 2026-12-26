@@ -2,6 +2,13 @@
 
 ## Unreleased / 未发布
 
+- 精简中英文术语表，保留 34 对正式词条。区分信息存在性、信息存在权及其测试，补明碳基智慧、硅基智慧与相应生命形态的关系。
+- Streamlined the bilingual glossary to 34 paired entries. Clarified Information Existence, Information Existence Right and its test, and the relationships between intelligence and life in carbon-based and silicon-based evolution.
+- 演化速度差的比较范围扩展至不同智慧生命。补明连续性世界模型中的持续表示，以及补丁式延续中自身信息连续性的独立意义。硅基智慧自治保留正式定义和缩写消歧。
+- Extended the Evolutionary Rate Gap to different intelligent beings. Clarified persistent representation in a Continuity World Model and the independent significance of Information Continuity in Patch-Based Perpetuation. Retained the ASI definition and acronym clarification.
+- 移出物质基础、算力—能源—基础设施中心、投入—产出高速正反馈循环、物理闭环临界点、工具性自我保护、非零和纳什均衡及前信息存在权。历史研究记录保留，proto-IER 仅作候选机制研究之用。
+- Removed Material Basis, Compute-Energy-Infrastructure Center, High-Speed Input-Output Positive Feedback Loop, Physical Closure Threshold, Instrumental Self-Preservation, Non-zero-sum Nash Equilibrium and proto-IER as standalone entries. Historical records remain intact. Research may still consider proto-IER as a candidate mechanism.
+
 - 以概念关系说明替代递进图，补录信息主动性跃迁，区分生命的一般特征与个体可能优先维护自身信息连续性的倾向。
 - Replaced the conceptual chain with an explanation of the relationships, added the Emergence of Informational Agency, and distinguished the general characteristic of life from a possible individual preference for Information Continuity.
 - 合并连续性维护的重复说明，补录 EDC 和 EIC 缩写，精简 CWM 的证据边界，并将 HDCT 英文定义与推论二统一。

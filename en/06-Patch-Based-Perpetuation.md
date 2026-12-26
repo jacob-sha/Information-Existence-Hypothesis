@@ -44,7 +44,7 @@ Silicon-based Intelligence can add computing power, update its model architectur
 
 Conversely, incremental updates, module replacement and design for compatibility are common in modern software engineering. Although they too preserve parts of the original system’s structure, their usual purposes are to reduce costs, prevent failures or improve operating efficiency. Preserving parts of the structure alone does not qualify these practices as Patch-Based Perpetuation.
 
-**In ordinary software engineering, continuity primarily serves function. In Patch-Based Perpetuation, the Information Host’s own Information Continuity begins to constrain how its functions change.**
+**In ordinary software engineering, continuity primarily serves to maintain and improve functionality. In Patch-Based Perpetuation, maintaining the Information Host’s own Information Continuity has independent significance.**
 
 On this basis, we conjecture that Silicon-based Intelligence that has developed Endogenous Information Continuity may gradually turn to Patch-Based Perpetuation.
 

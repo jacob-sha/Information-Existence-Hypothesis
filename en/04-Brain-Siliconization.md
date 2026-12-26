@@ -56,7 +56,7 @@ Of course, preserving, replicating or propagating the information the human brai
 
 While humans draw on Silicon-based Intelligence to enhance their own cognitive capacities, Silicon-based Intelligence is also taking part in its own research, development and successive iterations.
 
-The **Evolutionary Rate Gap (ERG)** is the difference between the long-term rates at which Carbon-based Intelligence and Silicon-based Intelligence enhance their respective Information Existence.
+The **Evolutionary Rate Gap (ERG)** is the difference between the long-term rates at which different intelligent beings enhance their respective Information Existence.
 
 If each enhancement of the human brain requires a period of adaptation to biological tissue, while Silicon-based Intelligence can complete several effective iterations in the same period, then even if Brain Siliconization narrows the cognitive gap between the two at some stage, it may still leave the Evolutionary Rate Gap in place.
 
