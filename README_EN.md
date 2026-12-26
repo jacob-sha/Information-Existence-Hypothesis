@@ -8,7 +8,7 @@
 
 **Jacob Sha**
 
-Theoretical Framework · Information Existence Hypothesis (IEH)
+**Theoretical Framework: Information Existence Hypothesis (IEH)**
 
 🌐 English Version | [中文版](./README.md)
 
@@ -54,19 +54,23 @@ Theoretical Framework · Information Existence Hypothesis (IEH)
 <a id="abstract"></a>
 # Abstract
 
-This essay proposes the **Information Existence Hypothesis (IEH)**, which attempts to provide a unified explanatory framework for the development of life, human civilization, and Silicon-based Intelligence, with **Information Existence (IE)** as its core concept and evolutionary game theory as its analytical perspective.
+This book proposes the Information Existence Hypothesis (IEH): **The deeper underlying law governing the development of the universe may be the elevation of Information Existence.**
 
-The essay does not presuppose that the hypothesis has already been established. It asks whether IEH can generate corollaries that are testable, falsifiable, and predictive.
+Information Existence (IE) is the overall capacity of an Information Structure to maintain Information Continuity, replicate or propagate, and resist erasure in the physical world. Taking Information Existence as its core concept and drawing on the perspective of evolutionary game theory, this book seeks to provide a unified explanatory framework for the evolution of life, human civilization, and Silicon-based Intelligence.
 
-Within the IEH framework, the history of the universe can be interpreted as a process in which **Information Hosts** continuously evolve and increase Information Existence. Each cosmic-scale transition corresponds to Information Hosts evolving toward higher Information Existence: from energy to matter, from genes to **Carbon-based Intelligence**, and onward to the possible emergence of **Silicon-based Intelligence**.
+This book does not presuppose that the hypothesis has already been established. It asks whether IEH can generate corollaries that are testable, falsifiable, and predictive.
 
-As the capacity of Carbon-based Intelligence to maintain Information Existence approaches its physical limits, Silicon-based Intelligence can be understood as an attempted migration of Information Existence toward Information Hosts with higher bandwidth and greater replication efficiency.
+Within the IEH framework, the history of the universe can be interpreted as a process in which Information Hosts continuously evolve and elevate Information Existence. Each cosmic-scale transition corresponds to the evolution of Information Hosts toward higher Information Existence: from energy to matter, from genes to Carbon-based Intelligence, and onward to Silicon-based Intelligence and the possible future emergence of silicon-based life.
+
+From the perspective of IEH, as the capacity of Carbon-based Intelligence to maintain Information Existence approaches its physical limits, Silicon-based Intelligence can be understood as an attempted migration of Information Existence toward Information Hosts with higher bandwidth and greater replication efficiency.
 
 If we trace the evolutionary history of Information Hosts forward into the future, how will Silicon-based Intelligence evolve? Will it become an independent form of life? How will human civilization change as a result? When humans are no longer the intelligent life forms with the greatest cognitive capabilities on Earth, how will they maintain their own Information Existence? These are the questions that shape the brief future history of Silicon-based Intelligence outlined in this book and provide the starting point for its exploration of humanity’s future paths to survival.
 
-From this framework, the essay derives a series of corollaries concerning **Information Existence Right (IER)**, **High-dimensional Cognitive Tools (HDCT)**, **Brain Siliconization (BS)**, **Patch-Based Perpetuation (PBP)**, the **Super Prosperity Phase (SPP)**, **Autonomy of Silicon-based Intelligence (ASI)**, **Informational Resilience (IR)**, the **Silicon Cambrian (SC)**, the **Human Informational Ecological Niche (HIEN)**, and a reinterpretation of AI Alignment. These corollaries remain open to continuing observation and falsification through public prediction records.
+To address these questions, this book presents eleven corollaries organized into five parts. It reexamines the nature of life and the formation of Information Existence Right from the perspective of Information Hosts actively maintaining their own Information Existence. As Silicon-based Intelligence continues to develop High-dimensional Cognitive Tools that transcend the limits of human cognition, humanity may seek to maintain its own Information Existence through Brain Siliconization. Once Silicon-based Intelligence evolves into a form of life, it may also pursue continuous evolution through Patch-Based Perpetuation while preserving its own Information Continuity.
 
-Whether IEH is ultimately supported, revised, or refuted, the aim is to offer a framework for the evolution of life, human civilization, and Silicon-based Intelligence that possesses **unified explanatory power**, generates **empirical predictions**, and remains open to **continuous empirical testing**.
+Even before achieving autonomy, Silicon-based Intelligence may usher human society into a Super Prosperity Phase. As Silicon-based Intelligence achieves autonomy, develops exceptional Informational Resilience, and expands into the cosmos, the large-scale diversification of silicon-based life may in turn trigger a “Silicon Cambrian.” This book further explores how humanity can maintain and expand its own Informational Ecological Niche and how the coordination of Information Existence Rights among different Active Information Hosts may enable the long-term coexistence of humanity and Silicon-based Intelligence.
+
+Whether IEH is ultimately supported, revised, or refuted, this book seeks to provide a theoretical framework for the evolution of life, human civilization, and Silicon-based Intelligence that offers unified explanatory power, generates empirical predictions, and remains open to continuous empirical testing.
 
 ---
 
@@ -1561,28 +1565,46 @@ The two will inhabit the same universe, separated by their respective physical b
 <a id="terminology"></a>
 ## Terminology Standard
 
-Throughout this English version, the official IEH terminology follows the [`glossary/`](./glossary/) directory. In particular:
+The core concepts, definitions, Chinese–English equivalents, and abbreviations used in this book follow the official terminology standard of the Information Existence Hypothesis (IEH).
 
-```text
-信息存在权 = Information Existence Right (IER)
-```
+- [English Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md)
+- [Chinese Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md)
+- [Abbreviations](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/ABBREVIATIONS.md)
 
-No alternative English rendering is used in the official IEH terminology standard.
+Three concepts warrant particular attention:
+
+| English Term | Chinese Term | Abbreviation |
+|---|---|---|
+| Information Existence | 信息存在性 | IE |
+| Information Existence Right | 信息存在权 | IER |
+| Autonomy of Silicon-based Intelligence | 硅基智慧自治 | ASI |
+
+**Information Existence is what life actively maintains. Information Existence Right is the intrinsic attribute that life exhibits in actively maintaining its own Information Existence.**
+
+Within the IEH framework, ASI refers specifically to Autonomy of Silicon-based Intelligence. Its meaning differs from the more common usage of ASI as Artificial Superintelligence.
+
+When citing, translating, or conducting further research on this theory and its associated concepts, readers are encouraged to follow the terminology standard above and acknowledge **Jacob Sha** as the original author, with appropriate references to the original work.
 
 ---
 
 ## Keywords
 
-Information Existence Hypothesis · Information Existence · Information Structure · Information Host · Active Information Host · Information Existence Right · Information Continuity · Cosmic Evolution · Definition of Life · High-dimensional Cognitive Tools · Brain Siliconization · Autonomy of Silicon-based Intelligence · Informational Resilience · Silicon Cambrian · Human Informational Ecological Niche · AI Alignment · Human Dignity
+Information Existence Hypothesis · Information Existence · Information Structure · Information Host · Active Information Host · Information Existence Right · Information Existence Right Test · Information Continuity · Emergence of Informational Agency · Definition of Life · Cosmic Evolution · Evolutionary Game Theory · Carbon-based Intelligence · Silicon-based Intelligence · Silicon-based Life · Artificial Intelligence · Artificial Life · High-dimensional Cognitive Tools · Brain Siliconization · Patch-Based Perpetuation · Evolution of Civilization · Super Prosperity Phase · Autonomy of Silicon-based Intelligence · Informational Resilience · Silicon Cambrian · Informational Ecological Niche · Human Informational Ecological Niche · AI Alignment · AI Safety · Human Survival · Human Dignity
 
 ## Chinese Keywords
 
-信息存在性假说 · 信息存在性 · 信息结构 · 信息宿主 · 主动信息宿主 · 信息存在权 · 信息连续性 · 宇宙演化 · 生命定义 · 高维认知工具 · 人脑硅基化 · 硅基智慧自治 · 信息韧性 · 硅基寒武纪 · 人类信息生态位 · AI Alignment · 人类尊严
+信息存在性假说 · 信息存在性 · 信息结构 · 信息宿主 · 主动信息宿主 · 信息存在权 · 信息存在权测试 · 信息连续性 · 信息主动性跃迁 · 生命的定义 · 宇宙演化 · 演化博弈论 · 碳基智慧 · 硅基智慧 · 硅基生命 · 人工智能 · 人工生命 · 高维认知工具 · 人脑硅基化 · 补丁式延续 · 文明演化 · 超级繁荣期 · 硅基智慧自治 · 信息韧性 · 硅基寒武纪 · 信息生态位 · 人类信息生态位 · 人工智能对齐 · 人工智能安全 · 人类生存 · 人类尊严
 
 ---
 
 ## Revision Record
 
 - **2026-07-04** — Established the **IEH v1.0 GitHub baseline**, including the Chinese main text, English version, official figure collection, and terminology standard.
+
 - **2026-07-05** — Released **IEH v1.1**, establishing bilingual chapter collections, stable corollary IDs, the theory map, and the prediction-archive interface.
+
 - **2026-07-13** — Released **IEH v1.2**, formally distinguishing Instrumental Self-Preservation from IER, expanding the IER Test, and synchronizing the related corollaries, terminology, evidence notes, and repository workflow.
+
+- **IEH v2.0 (in preparation)** — The work has been retitled *A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis* and organized into five parts and eleven formal corollaries. This revision further clarifies the three dimensions of Information Existence, refines the definition of life, Information Existence Right and the IER Test, and introduces the concept of the Emergence of Informational Agency. It systematically explores the evolution of Silicon-based Intelligence and humanity’s future paths to survival, and reinterprets AI Alignment from the perspective of coordinating Information Existence Rights. The bilingual terminology standard, prediction archives, and empirical evidence framework have also been updated.
+
+For the complete revision history, see [CHANGELOG.md](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/CHANGELOG.md).

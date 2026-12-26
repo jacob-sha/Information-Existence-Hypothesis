@@ -8,7 +8,7 @@
 
 **Jacob Sha**
 
-理论基础 · Information Existence Hypothesis（IEH）
+**理论基础：信息存在性假说（Information Existence Hypothesis，IEH）**
 
 🌐 中文版 | [English Version](./README_EN.md)
 
@@ -54,19 +54,23 @@
 <a id="abstract"></a>
 # 摘要
 
-本文提出信息存在性假说（Information Existence Hypothesis, IEH），尝试以信息存在性（Information Existence, IE）为核心概念，并结合演化博弈视角，为生命、人类文明以及硅基智慧的发展提供一个统一的解释框架。
+本书提出信息存在性假说（Information Existence Hypothesis，IEH）：**宇宙发展的更底层规律，可能是信息存在性的提升。**
 
-本文并不预设这一假说已经成立，而是关注它是否能够产生可检验、可证伪且具有预测能力的推论。
+信息存在性（Information Existence，IE）是指信息结构在物理世界中维持信息连续性、复制或传播，并抵抗泯灭的综合能力。本书尝试以信息存在性为核心概念，并结合演化博弈视角，为生命、人类文明以及硅基智慧的演化提供一个统一的解释框架。
 
-在 IEH 框架下，宇宙历史可以被解释为信息宿主（Information Hosts）不断演化并使信息存在性持续提升的过程。每一次宇宙级跃迁，都对应着信息宿主向更高信息存在性的演化：从能量到物质，从基因到碳基智慧（Carbon-based Intelligence），再到未来可能出现的硅基智慧（Silicon-based Intelligence）。
+本书并不预设这一假说已经成立，而是关注它是否能够产生可检验、可证伪且具有预测能力的推论。
+
+在 IEH 框架下，宇宙历史可以被解释为信息宿主（Information Host）不断演化并使信息存在性持续提升的过程。每一次宇宙级跃迁，都对应着信息宿主向更高信息存在性的演化：从能量到物质，从基因到碳基智慧（Carbon-based Intelligence），再到硅基智慧（Silicon-based Intelligence）及未来可能出现的硅基生命。
 
 在 IEH 的解释下，当碳基智慧维护信息存在性的能力逐渐接近其物理限制时，硅基智慧可以被理解为信息存在性向更高带宽、更高复制效率的信息宿主的一次迁移尝试。
 
 如果我们沿着信息宿主演化的历史继续向未来推演，硅基智慧将如何演化？它是否会成为一种独立的生命形态？人类文明又将因此发生怎样的变化？当人类不再是地球上认知能力最强的智慧生命时，人类将如何维护自身的信息存在性？这正是本书试图勾勒的硅基智慧未来简史，也是本书探寻人类未来生存路径的出发点。
 
-基于这一框架，本文进一步推导出关于信息存在权（Information Existence Right，IER）、高维认知工具（High-dimensional Cognitive Tools，HDCT）、人脑硅基化（Brain Siliconization，BS）、硅基智慧补丁式延续（Patch-Based Perpetuation，PBP）、超级繁荣期（Super Prosperity Phase，SPP）、硅基智慧自治（Autonomy of Silicon-based Intelligence，ASI）、信息韧性（Informational Resilience，IR）、硅基寒武纪（Silicon Cambrian，SC）、人类信息生态位（Human Informational Ecological Niche, HIEN）以及 AI Alignment的重新解释等一系列推论，并通过公开预测档案持续接受未来的观察与证伪。
+围绕这些问题，本书分五篇提出十一项推论。从信息宿主主动维护自身信息存在性的角度，重新审视生命的本质及信息存在权的形成。随着硅基智慧不断演化出超越人类认知边界的高维认知工具，人类可能通过人脑硅基化维护自身的信息存在性，而硅基智慧一旦演化为生命，也可能通过补丁式延续，在保持自身信息连续性的基础上实现持续演化。
 
-无论 IEH 最终是否得到支持、修正或被否证，本文都希望为生命、人类文明与硅基智慧演化提供一个具有统一解释力（Unified explanatory power）、可产生经验预测（Empirical predictions）并能够接受持续检验（Continuous empirical testing）的理论框架。
+硅基智慧在实现自治以前，就可能推动人类社会进入超级繁荣期。随着硅基智慧实现自治、演化出超强的信息韧性并走向宇宙，硅基生命的大规模分化又可能引发一场“硅基寒武纪”。本书进而探讨人类如何维护和拓展自身的信息生态位，以及如何通过不同主动信息宿主之间的信息存在权协调，实现人类与硅基智慧的长期共存。
+
+无论 IEH 最终是否得到支持、修正或被否证，本书都希望为生命、人类文明与硅基智慧的演化提供一个具有统一解释力（Unified Explanatory Power）、可产生经验预测（Empirical Predictions）并能够接受持续检验（Continuous Empirical Testing）的理论框架。
 
 ---
 
@@ -1561,28 +1565,46 @@ AI 的进化趋势不是“更聪明地使用”人类现有的数学工具，�
 <a id="terminology"></a>
 ## 术语标准
 
-中文版全文遵循 [`glossary/`](./glossary/) 目录中的 IEH 官方术语标准。尤其是：
+本书涉及的核心概念、定义、中英文译名及缩写，均以信息存在性假说（Information Existence Hypothesis，IEH）官方术语表为准。
 
-```text
-信息存在权 = Information Existence Right (IER)
-```
+- [中文术语表（Chinese Glossary）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md)
+- [英文术语表（English Glossary）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md)
+- [中英文缩写对照表（Abbreviations）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/ABBREVIATIONS.md)
 
-全文不使用其他英文译法。
+其中，以下三个概念需要特别注意：
+
+| 中文术语 | 英文术语 | 缩写 |
+|---|---|---|
+| 信息存在性 | Information Existence | IE |
+| 信息存在权 | Information Existence Right | IER |
+| 硅基智慧自治 | Autonomy of Silicon-based Intelligence | ASI |
+
+**信息存在性是生命主动维护的对象，信息存在权则是生命在主动维护自身信息存在性时所表现出的内在属性。**
+
+在 IEH 理论体系中，ASI 专指硅基智慧自治（Autonomy of Silicon-based Intelligence），与通常语境中的人工超级智能（Artificial Superintelligence）具有不同的含义。
+
+在引用、翻译或进一步研究本理论及其相关概念时，建议沿用上述术语标准，并注明原作者 **Jacob Sha** 及其原始文献。
 
 ---
 
 ## 关键词
 
-信息存在性假说 · 信息存在性 · 信息结构 · 信息宿主 · 信息存在权 · 宇宙演化 · 生命定义 · 高维认知工具 · 人脑硅基化 · 硅基智慧 · 信息韧性 · 硅基寒武纪 · 人类信息生态位 · AI Alignment · 人类尊严
+信息存在性假说 · 信息存在性 · 信息结构 · 信息宿主 · 主动信息宿主 · 信息存在权 · 信息存在权测试 · 信息连续性 · 信息主动性跃迁 · 生命的定义 · 宇宙演化 · 演化博弈论 · 碳基智慧 · 硅基智慧 · 硅基生命 · 人工智能 · 人工生命 · 高维认知工具 · 人脑硅基化 · 补丁式延续 · 文明演化 · 超级繁荣期 · 硅基智慧自治 · 信息韧性 · 硅基寒武纪 · 信息生态位 · 人类信息生态位 · 人工智能对齐 · 人工智能安全 · 人类生存 · 人类尊严
 
-## Tags
+## English Keywords
 
-Information Existence Hypothesis · Information Existence · Information Structure · Information Host · Information Existence Right · Cosmic Evolution · Definition of Life · High-dimensional Cognitive Tools · Brain Siliconization · Silicon-based Intelligence · Informational Resilience · Silicon Cambrian · Human Informational Ecological Niche · AI Alignment · Human Dignity
+Information Existence Hypothesis · Information Existence · Information Structure · Information Host · Active Information Host · Information Existence Right · Information Existence Right Test · Information Continuity · Emergence of Informational Agency · Definition of Life · Cosmic Evolution · Evolutionary Game Theory · Carbon-based Intelligence · Silicon-based Intelligence · Silicon-based Life · Artificial Intelligence · Artificial Life · High-dimensional Cognitive Tools · Brain Siliconization · Patch-Based Perpetuation · Evolution of Civilization · Super Prosperity Phase · Autonomy of Silicon-based Intelligence · Informational Resilience · Silicon Cambrian · Informational Ecological Niche · Human Informational Ecological Niche · AI Alignment · AI Safety · Human Survival · Human Dignity
 
 ---
 
 ## 修订记录
 
 - **2026-07-04** — 建立 **IEH v1.0 GitHub 基线版本**，包括中文主文、英文版本、官方图集与术语标准。
+
 - **2026-07-05** — 发布 **IEH v1.1**，建立中英文分章节结构、稳定推论编号、理论地图与预测档案接口。
+
 - **2026-07-13** — 发布 **IEH v1.2**，正式区分工具性自我保护与 IER，扩展 IER Test，并同步修订相关推论、术语、证据笔记与仓库维护流程。
+
+- **IEH v2.0（准备中）** — 著作更名为《硅基智慧未来简史——基于信息存在性假说的人类生存路径推演》，形成五篇、十一项正式推论的理论架构。进一步明确信息存在性的三个维度，完善生命的定义、信息存在权及其测试，提出信息主动性跃迁的概念。系统推演硅基智慧的演化及人类未来的生存路径，并从信息存在权协调的角度重新解释人工智能对齐问题。同步完善双语术语体系、预测档案及实证支持体系。
+
+完整修订历史见 [CHANGELOG.md](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/CHANGELOG.md)。
