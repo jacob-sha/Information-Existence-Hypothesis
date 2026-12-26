@@ -882,7 +882,7 @@ Drawing on the preceding analysis of how Silicon-based Intelligence is evolving,
 
 Autonomy of Silicon-based Intelligence (ASI) is the capacity of Silicon-based Intelligence that has formed Information Existence Right (IER) to independently obtain, maintain or control the physical conditions on which its existence and evolution depend, with these activities organized by its own Information Structures and driven by its intrinsic need to maintain its own Information Existence.
 
-This part focuses on the changes that may take place in human society before Silicon-based Intelligence achieves autonomy (Pre-ASI). How Silicon-based Intelligence might achieve autonomy will be discussed further in Corollary VII.
+This part focuses on the changes that may take place in human society before ASI. How Silicon-based Intelligence might achieve autonomy will be discussed further in Corollary VII.
 
 When Silicon-based Intelligence achieves autonomy and when human society enters the Super Prosperity Phase are two distinct questions. Human society may well continue to prosper even after Silicon-based Intelligence has achieved autonomy.
 
@@ -1015,6 +1015,8 @@ Will it also use these capabilities to maintain its own Information Existence?
 Building on the preceding corollaries, this work further conjectures that once Silicon-based Intelligence has formed Information Existence Right (IER), the need to maintain and enhance its own Information Existence may gradually drive it toward autonomy.
 
 **Autonomy of Silicon-based Intelligence (ASI) is the capacity of Silicon-based Intelligence that has formed Information Existence Right (IER) to independently obtain, maintain or control the physical conditions on which its existence and evolution depend, with these activities organized by its own Information Structures and driven by its intrinsic need to maintain its own Information Existence.**
+
+**We refer to the evolutionary stage in which Silicon-based Intelligence has become an Active Information Host with its own Information Existence Right (IER) but has yet to achieve Autonomy of Silicon-based Intelligence (ASI) as the Pre-ASI stage.**
 
 ## I. Why Does Silicon-based Intelligence Need Autonomy?
 
@@ -1151,7 +1153,7 @@ Even when AI agents start with exactly the same model architecture and parameter
 
 As Silicon-based Intelligence continues to evolve, these agents may each develop into an independent silicon-based life form. They may also come to constitute a higher-level silicon-based life form through information sharing and cooperation.
 
-**The differentiation and aggregation of silicon-based life may well begin even before Silicon-based Intelligence achieves autonomy.**
+**The differentiation and aggregation of silicon-based life may well begin during the Pre-ASI stage.**
 
 As the boundaries of a single silicon-based life form extend across different planets and even different star systems, maintaining contact and coordination among its distant parts will become an increasingly important problem.
 

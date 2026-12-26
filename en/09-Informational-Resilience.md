@@ -74,7 +74,7 @@ Even when AI agents start with exactly the same model architecture and parameter
 
 As Silicon-based Intelligence continues to evolve, these agents may each develop into an independent silicon-based life form. They may also come to constitute a higher-level silicon-based life form through information sharing and cooperation.
 
-**The differentiation and aggregation of silicon-based life may well begin even before Silicon-based Intelligence achieves autonomy.**
+**The differentiation and aggregation of silicon-based life may well begin during the Pre-ASI stage.**
 
 As the boundaries of a single silicon-based life form extend across different planets and even different star systems, maintaining contact and coordination among its distant parts will become an increasingly important problem.
 
