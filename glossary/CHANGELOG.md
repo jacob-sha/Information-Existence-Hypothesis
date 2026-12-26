@@ -2,6 +2,9 @@
 
 ## Unreleased / 未发布
 
+- 取消信息连续性（IC）和信息结构（IS）的正式缩写。中英文词条按英文名称排序，在外源驱动连续性和内生信息连续性标题中分别标明 EDC 和 EIC，并保留原有锚点。
+- Retired IC and IS as official abbreviations for Information Continuity and Information Structure. Sorted both glossaries by English term, added EDC and EIC to the headings for Externally Driven Continuity and Endogenous Information Continuity, and preserved the previous anchors.
+
 - 精简中英文术语表，保留 34 对正式词条。区分信息存在性、信息存在权及其测试，补明碳基智慧、硅基智慧与相应生命形态的关系。
 - Streamlined the bilingual glossary to 34 paired entries. Clarified Information Existence, Information Existence Right and its test, and the relationships between intelligence and life in carbon-based and silicon-based evolution.
 - 演化速度差的比较范围扩展至不同智慧生命。补明连续性世界模型中的持续表示，以及补丁式延续中自身信息连续性的独立意义。硅基智慧自治保留正式定义和缩写消歧。

@@ -1,14 +1,6 @@
-# IEH Glossary — English
+# Information Existence Hypothesis (IEH) Glossary
 
-This document defines the official English terminology of the **Information Existence Hypothesis (IEH)**.
-
----
-
-## Core Concepts and Their Relationships
-
-Information Hosts carry information in the form of Information Structures. Information Existence (IE) is the overall capacity of an Information Structure to maintain Information Continuity, replicate or propagate, and resist erasure in the physical world.
-
-The Emergence of Informational Agency occurs when an Information Host begins to actively maintain its own Information Existence through its own Information Structures or mechanisms. Information Existence is what life actively maintains. Information Existence Right (IER) is the intrinsic attribute that life exhibits in actively maintaining its own Information Existence.
+Entries in both the Chinese and English glossaries are arranged alphabetically by their English names.
 
 ---
 
@@ -56,10 +48,6 @@ A form of intelligence carried primarily by carbon-based biological substrates, 
 
 All Carbon-based Intelligence is a form of carbon-based life, but not all carbon-based life is intelligent.
 
-### World Model
-
-A World Model is an internal representation of the external environment, objects, states, and the regularities governing their changes, which enables an intelligent system to predict future states and the possible consequences of alternative actions, thereby supporting planning and decision-making.
-
 ### Continuity World Model (CWM)
 
 A Continuity World Model is a world model that represents not only the external environment and the consequences of actions, but also persistently represents the system’s own informational history, operating state, recoverability, and the physical, computational, and institutional conditions on which its future continuation depends.
@@ -76,19 +64,23 @@ A Continuity World Model alone is insufficient evidence that a system has develo
 
 The transition in which an Information Host moves from passively carrying information to actively maintaining its own Information Existence through its own Information Structures or mechanisms.
 
-### Evolutionary Rate Gap (ERG)
+<a id="endogenous-information-continuity"></a>
 
-The difference between the long-term rates at which different intelligent beings enhance their respective Information Existence.
-
-### Externally Driven Continuity
-
-Continuity maintained by a system in service of external goals, such as completing tasks, preserving functions or services, or retaining necessary memories, tools, or resources.
-
-### Endogenous Information Continuity
+### Endogenous Information Continuity (EIC)
 
 The condition in which a system treats its own Information Continuity as an independently significant object of maintenance.
 
 Externally Driven Continuity and Endogenous Information Continuity may produce similar outward behavior, but they must not be treated as equivalent.
+
+### Evolutionary Rate Gap (ERG)
+
+The difference between the long-term rates at which different intelligent beings enhance their respective Information Existence.
+
+<a id="externally-driven-continuity"></a>
+
+### Externally Driven Continuity (EDC)
+
+Continuity maintained by a system in service of external goals, such as completing tasks, preserving functions or services, or retaining necessary memories, tools, or resources.
 
 ---
 
@@ -97,10 +89,6 @@ Externally Driven Continuity and Endogenous Information Continuity may produce s
 ### High-dimensional Cognitive Tools (HDCT)
 
 Cognitive tools that operate within information representation, reasoning or optimization frameworks beyond current human cognitive boundaries, enabling the modeling of complex systems, predictions about them and decisions concerning them.
-
-### Machine-Native Representation
-
-Machine-Native Representation refers to a way of organizing and expressing information that Silicon-based Intelligence gradually develops in the course of its own evolution and that suits its own mode of information processing. How it distinguishes objects, selects variables, structures relationships, and expresses information need not depend entirely on concepts, language, mathematical symbols, or forms of logical expression specified in advance by humans.
 
 ### Human Informational Ecological Niche (HIEN)
 
@@ -160,7 +148,9 @@ An Information Host is a physical carrier or system that carries Information Str
 
 Information Hosts can exist at multiple nested levels.
 
-### Information Structure (IS)
+<a id="information-structure-is"></a>
+
+### Information Structure
 
 An Information Structure refers to the way information is organized and the internal relationships among its elements.
 
@@ -187,6 +177,10 @@ Characteristics of life may be exhibited at multiple nested levels, including he
 ---
 
 ## M
+
+### Machine-Native Representation
+
+Machine-Native Representation refers to a way of organizing and expressing information that Silicon-based Intelligence gradually develops in the course of its own evolution and that suits its own mode of information processing. How it distinguishes objects, selects variables, structures relationships, and expresses information need not depend entirely on concepts, language, mathematical symbols, or forms of logical expression specified in advance by humans.
 
 ### Minimum Cognitive Oversight (MCO)
 
@@ -239,3 +233,11 @@ The Silicon Cambrian (SC) refers to the diversification of silicon-based life of
 ### Super Prosperity Phase (SPP)
 
 The Super Prosperity Phase (SPP) is a period in history driven by the continuing evolution of Silicon-based Intelligence, marked by a substantial increase in society’s productive capacity and an unprecedented degree of fulfillment of diverse human needs, and accompanied by profound changes across many areas of human civilization.
+
+---
+
+## W
+
+### World Model
+
+A World Model is an internal representation of the external environment, objects, states, and the regularities governing their changes, which enables an intelligent system to predict future states and the possible consequences of alternative actions, thereby supporting planning and decision-making.

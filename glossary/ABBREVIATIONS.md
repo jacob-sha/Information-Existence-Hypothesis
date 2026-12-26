@@ -2,28 +2,26 @@
 
 | Abbreviation | English Term | Chinese Term |
 |---|---|---|
-| IEH | Information Existence Hypothesis | 信息存在性假说 |
-| IE | Information Existence | 信息存在性 |
-| IS | Information Structure | 信息结构 |
-| IH | Information Host | 信息宿主 |
-| IER | Information Existence Right | 信息存在权 |
-| IER Test | Information Existence Right Test | 信息存在权测试 |
-| IC | Information Continuity | 信息连续性 |
+| ASI | Autonomy of Silicon-based Intelligence | 硅基智慧自治 |
+| BS | Brain Siliconization | 人脑硅基化 |
+| CWM | Continuity World Model | 连续性世界模型 |
 | EDC | Externally Driven Continuity | 外源驱动连续性 |
 | EIC | Endogenous Information Continuity | 内生信息连续性 |
-| CWM | Continuity World Model | 连续性世界模型 |
-| HDCT | High-dimensional Cognitive Tools | 高维认知工具 |
 | ERG | Evolutionary Rate Gap | 演化速度差 |
-| BS | Brain Siliconization | 人脑硅基化 |
+| HDCT | High-dimensional Cognitive Tools | 高维认知工具 |
+| HIEN | Human Informational Ecological Niche | 人类信息生态位 |
+| IE | Information Existence | 信息存在性 |
+| IEH | Information Existence Hypothesis | 信息存在性假说 |
+| IEN | Informational Ecological Niche | 信息生态位 |
+| IER | Information Existence Right | 信息存在权 |
+| IER Test | Information Existence Right Test | 信息存在权测试 |
+| IH | Information Host | 信息宿主 |
+| IR | Informational Resilience | 信息韧性 |
 | MCO | Minimum Cognitive Oversight | 最低认知监督能力 |
 | PBP | Patch-Based Perpetuation | 补丁式延续 |
-| SPP | Super Prosperity Phase | 超级繁荣期 |
 | Pre-ASI | Stage after the emergence of silicon-based life and before ASI | 硅基智慧自治前期 |
-| ASI | Autonomy of Silicon-based Intelligence | 硅基智慧自治 |
-| IR | Informational Resilience | 信息韧性 |
 | SC | Silicon Cambrian | 硅基寒武纪 |
-| IEN | Informational Ecological Niche | 信息生态位 |
-| HIEN | Human Informational Ecological Niche | 人类信息生态位 |
+| SPP | Super Prosperity Phase | 超级繁荣期 |
 
 
 ---

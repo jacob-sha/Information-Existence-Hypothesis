@@ -122,6 +122,8 @@ The problem brought about by AI actually far exceeds AI itself — it is an inev
 
 This essay proposes the **Information Existence Hypothesis (IEH): the deeper underlying law governing the development of the universe may be the elevation of Information Existence.**
 
+**Information Hosts carry information in the form of Information Structures.**
+
 **Information Existence (IE) refers to the comprehensive capacity of an Information Structure in the physical world across three dimensions: Information Continuity, Replication or Propagation, and Resistance to Erasure.**
 
 It is worth emphasizing that the direction of cosmic evolution is not simply from simple to complex, but toward higher Information Existence. In other words, complexity is merely one possible pathway to elevating Information Existence, not the goal itself.

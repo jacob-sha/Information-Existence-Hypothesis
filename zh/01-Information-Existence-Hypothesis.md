@@ -6,13 +6,15 @@ AI 所带来的问题其实远超 AI 本身——它是涉及宇宙演化的一�
 
 本文提出信息存在性假说（Information Existence Hypothesis, IEH）：宇宙发展的更底层规律，可能是信息存在性的提升。
 
-信息存在性（Information Existence）是指信息结构（Information Structure）在物理世界中维持其信息连续性（Information Continuity）、复制或传播（Replication or Propagation）以及抵抗泯灭（Resistance to Erasure）的综合能力。
+**信息（Information）以信息结构（Information Structure）的形式，由信息宿主（Information Host）承载。**
+
+信息存在性（Information Existence）是指信息结构在物理世界中维持其信息连续性（Information Continuity）、复制或传播（Replication or Propagation）以及抵抗泯灭（Resistance to Erasure）的综合能力。
 
 值得强调的是，宇宙演化的方向，并非单纯地由简单走向复杂，而是走向更高的信息存在性。换言之，复杂性只是实现信息存在性提升的一种可能途径，而不是目标本身。
 
 这一假说是否正确虽然目前有待商榷，但它提供了一个统一的视角，可用于考察从物质到生命，再从生命到硅基智慧的过渡。
 
-如果 IEH 成立，那么宇宙历史可以被重新解释为信息宿主（Information Host）不断演化的历史：
+如果 IEH 成立，那么宇宙历史可以被重新解释为信息宿主不断演化的历史：
 
 1. **能量阶段：** 大爆炸初期的纯能量稍纵即逝，信息存在性极低。
 
