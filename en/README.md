@@ -25,7 +25,7 @@ The chapter collection and the root English full text are maintained as synchron
   - [10 Corollary IX: The Expansion of Silicon-based Intelligence into Space May Trigger a Silicon Cambrian (SC)](./10-Silicon-Cambrian.md)
 - **Part V — Humanity’s Future and the Coexistence of Different Forms of Intelligence**
   - [11 Corollary X: The Human Informational Ecological Niche (HIEN)—the “Amish” of the Silicon Age](./11-Human-Informational-Ecological-Niche.md)
-  - [12 Corollary XI: Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries](./12-AI-Alignment.md)
+  - [12 Corollary XI: Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights](./12-AI-Alignment.md)
 - [13 Epilogue: The Ultimate Self-consistency of Human Dignity](./13-Epilogue-Human-Dignity.md)
 
 ---

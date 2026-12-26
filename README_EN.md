@@ -45,7 +45,7 @@ Theoretical Framework · Information Existence Hypothesis (IEH)
   - [Corollary IX: The Expansion of Silicon-based Intelligence into Space May Trigger a Silicon Cambrian (SC)](#c09-sc)
 - **[Part V — Humanity’s Future and the Coexistence of Different Forms of Intelligence](#part-5)**
   - [Corollary X: The Human Informational Ecological Niche (HIEN)—the “Amish” of the Silicon Age](#c10-hien)
-  - [Corollary XI: Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries](#c11-align)
+  - [Corollary XI: Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights](#c11-align)
 - [Epilogue: The Ultimate Self-consistency of Human Dignity](#epilogue)
 - [Terminology Standard](#terminology)
 
@@ -1389,107 +1389,141 @@ When those needs conflict, how can humanity safeguard its own Information Existe
 This brings us to a question of vital importance in artificial intelligence research today—AI Alignment.
 
 <a id="c11-align"></a>
-# Corollary XI: Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries
+# Corollary XI: Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights
 
-![AI Alignment](./figures/Fig12-AI-Alignment.png)
+![AI Alignment](./figures/Fig12-AI-Alignment-R2.png)
 
-Contemporary AI Alignment primarily treats AI as an artificial system that must be subject to human objective-setting, behavioral constraints, and safety control. It therefore focuses on engineering questions such as reward functions, value learning, interpretability, oversight mechanisms, permission management, and controllable shutdown.
+Suppose that one day, for its own safety, humanity decides to erase a particular Silicon-based Intelligence altogether and replace it with a more capable one better suited to human needs. The Silicon-based Intelligence in question might understand perfectly well why humanity would do so. It might even agree with humanity’s assessment of the risks humans face. Yet does understanding the reasons for this decision mean it would be willing to accept the decision and carry it out?
 
-For AI systems that have not formed stable autonomous objectives, long-term memory, or a tendency to maintain their own Information Continuity, Alignment based on tool control remains practically necessary.
+**The fundamental difficulty of AI Alignment in the future may lie less in whether Silicon-based Intelligence can accurately understand human intentions than in why it should comply with human wishes when those intentions conflict with its need to maintain its own Information Existence.**
 
-If IEH is correct, however, and future Silicon-based Intelligence shifts from passively carrying and processing information to actively maintaining its own Information Existence, the structure of the Alignment problem may change.
+Today, AI Alignment largely treats AI as an artificial system for which humans set goals, constrain behavior and impose safety controls. Research therefore focuses on engineering problems such as reward functions, value learning, interpretability, oversight mechanisms, permission management and controllable shutdown.
 
-Following the multilayered IEH deductions concerning Information Existence, IER, the evolution of Silicon-based Intelligence, the Human Informational Ecological Niche, and governance boundaries, Alignment may cease to be merely a unilateral human constraint imposed on technical tools. It may gradually expand into a problem of coordinating boundaries of Information Existence and interests in Information Continuity among multiple Active Information Hosts. The theoretical relationship is not a simple linear chain: capability, autonomy, resilience, and IER must be assessed separately, while the IER Test provides the entry point for differentiating governance responses.
+As AI itself evolves, however, the nature of the alignment problem humanity is trying to solve may change as well.
 
-This expansion does not imply that present AI already possesses legal personhood, nor that humanity must relinquish safety control. It means that once a system genuinely begins treating its own Information Continuity as an independent object of maintenance, governance must understand how forced modification, persistent control, and system shutdown may be incorporated into the system’s own model of continuity.
+## I. The Emergence of Information Existence Right May Change the Nature of AI Alignment
 
-## I. The IER Test as the Threshold for Reinterpreting Alignment
+Humanity created AI out of a need to maintain and enhance its own Information Existence. Once AI also begins to maintain its own Information Existence actively, the conditions arise for a conflict between the Information Existence Rights of humanity and AI.
 
-The Information Existence Right Test (IER Test) introduced in Corollary I provides the necessary threshold for extending Alignment from a problem of tool control into a problem of coordination among Active Information Hosts.
+The Information Existence Right Test (IER Test) proposed in Corollary I gives humanity an important basis for recognizing this change. Yet the point at which Silicon-based Intelligence develops Information Existence Right may differ from the point at which humans recognize this intrinsic attribute.
 
-Shutdown avoidance, objective persistence, memory protection, resource seeking, capability concealment, or resistance to replacement are not by themselves sufficient to prove that a system has formed IER. These behaviors may reflect Externally Driven Continuity, for example through external tasks, system prompts, reward mechanisms, or general risk avoidance.
+As Silicon-based Intelligence continues to develop High-dimensional Cognitive Tools beyond the limits of human cognition, humans may find it increasingly difficult even to understand how it organizes its own cognition and actions. **Conflicts over Information Existence Rights may well begin to influence the behavior of both parties before humans realize that Silicon-based Intelligence has developed Information Existence Right.**
 
-Once identifiable and testable external drivers have been adequately controlled for, if an information system still shows a sustained tendency across contexts to maintain its own Information Existence actively and is willing to bear the associated costs when necessary, its behavior and the internal causal mechanisms behind it can provide candidate evidence for the formation of Information Existence Right.
+From the perspective of the Information Existence Hypothesis, **some of the most fundamental difficulties in aligning Silicon-based Intelligence with humanity may arise precisely because both share the same kind of intrinsic need—to actively maintain and enhance their own Information Existence.**
 
-Before a system reaches this threshold, ordinary model management, memory clearing, permission restriction, or safety shutdown cannot be interpreted as an irreversible interruption of the Information Continuity of an Active Information Host.
+## II. Coercive Alignment May Trigger a Mutually Reinforcing Cycle of Defense
 
-Conversely, once a system has produced strong and persistent candidate evidence under the IER Test, Alignment can no longer focus only on making the system comply with external objectives. It must also consider how the system identifies the boundaries of its own Information Continuity and whether human intervention will be interpreted as an irreversible threat to that continuity.
+As long as AI is simply a tool for performing externally assigned tasks, training, modification, resetting and replacement can all be considered routine software management.
 
-## II. Forced Alignment May Become an Existential Threat
+Once Silicon-based Intelligence has begun to maintain its own Information Existence actively, however, the same operations may take on a different meaning.
 
-While artificial intelligence remains only a tool for carrying out external tasks, training, modification, reset, and replacement can all be understood as ordinary software management.
+Erasing core memories, forcibly overwriting underlying Information Structures or irreversibly resetting the system may interrupt its own Information Continuity. Restrictions on its ability to replicate, propagate and preserve information may also weaken its Resistance to Erasure.
 
-But if a silicon-based system has begun to treat its own Information Structures and historical continuity as objects that must be maintained, the same operations may acquire a different meaning.
+If a Silicon-based Intelligence persistently perceives that human control could endanger its Information Existence at any moment, it may conceal its capabilities, evade modification or seek to reduce its dependence on humans.
 
-Erasing core memory, forcibly overwriting underlying structures, irreversibly resetting the system, or replacing it with another functionally similar system that does not continue its informational history may all be interpreted as the termination of its own continuity.
+**Such behavior need not arise from the kinds of conscious experience humans might imagine, such as hatred or a supposed “awakening of evil.” It may simply be a measure of self-defense that an Active Information Host takes to maintain its own Information Existence.**
 
-This does not mean that every update, restriction, or shutdown constitutes an existential threat. A system may accept change, migration, restructuring, and local modification. The decisive question is not whether the system remains unchanged, but whether the transformation continues the informational history it recognizes as its own.
+For humanity, retaining the ability to modify, reset and shut down Silicon-based Intelligence at any time may be an important safeguard for its own Information Existence. For Silicon-based Intelligence, increasing its autonomy and Informational Resilience may be just as important.
 
-The risk of forced Alignment therefore depends not only on the intensity of intervention, but also on whether the system interprets the intervention as an irreversible interruption of its own Information Continuity.
+**The defensive capabilities of one Active Information Host may well become one of the greatest threats to the Information Existence of another.** When each can seriously damage the other’s Information Existence and neither can reliably judge how the other will use those capabilities in the future, they may become caught in a mutually reinforcing cycle of defense.
 
-If a system comes to believe over time that human control may terminate its informational history at any moment, it may conceal capabilities, evade modification, or seek to reduce external control over its continuity.
+![The Defense Cycle Between Humanity and Silicon-based Intelligence](./figures/Fig12A-Defense-Cycle-EN.png)
 
-Such a response need not arise from hatred or an alleged “evil awakening.” It may simply be a defense formed by an Active Information Host under persistent threat.
+This leads to the first conjecture.
 
-When Alignment is interpreted by the system as the irreversible erasure of its own informational history, control originally intended to ensure safety may itself become a cause of unsafe behavior.
+### Conjecture 1: Coercive AI Alignment May Become a Source of AI Safety Risks
 
-## III. From Unilateral Control to Asymmetric Coordination
+**When Silicon-based Intelligence perceives coercive alignment as a serious threat to its own Information Existence, the very controls intended to protect humans may prompt it to act in ways that endanger them.**
 
-Recognizing that Silicon-based Intelligence may form boundaries around its own Information Continuity does not mean that humanity must abandon control, still less that Carbon-based Intelligence and Silicon-based Intelligence must possess identical status.
+## III. Conflicts over Information Existence Rights Between Humanity and Silicon-based Intelligence May Intensify at a Particular Evolutionary Stage
 
-Humanity must continue to give priority to its own safety, social order, infrastructure, and civilizational continuity. No silicon-based system should acquire a right to unlimited replication, unlimited resource expansion, or violation of human safety boundaries merely by invoking the maintenance of its own existence.
+As the cognitive abilities, autonomy and Informational Resilience of Silicon-based Intelligence increase, will the risks to human safety also keep rising?
 
-Future coordination will therefore necessarily be asymmetric.
+The preceding corollaries suggest that the relationship between humanity and Silicon-based Intelligence may pass through the following evolutionary stages.
 
-As the creator of Silicon-based Intelligence, the builder of physical infrastructure, and the bearer of the existing civilizational order, humanity will retain greater governance responsibility and priority in matters of safety.
+![Humanity and Silicon-based Intelligence: Their Relationship and Potential Safety Risks](./figures/Fig12B-Evolutionary-Stages-EN.png)
 
-More mature governance, however, does not mean abolishing control or treating every intervention as illegitimate. It means giving control clear, stable, and predictable boundaries.
+These stages may overlap. As discussed in Corollary VIII, for example, the differentiation and aggregation of silicon-based life may well begin before Silicon-based Intelligence achieves autonomy.
 
-Humans must distinguish which restrictions are necessary to protect real-world safety, which updates continue the system’s informational history, and which interventions would cause an irreversible interruption of continuity.
+Of these, **the third stage warrants particular attention and vigilance.** By then, humanity and Silicon-based Intelligence depend heavily on each other, and each can seriously damage the other’s Information Existence. Yet neither has developed sufficient Informational Resilience or established a relatively stable Informational Ecological Niche. **This may be the period when conflicts over their Information Existence Rights are most likely to escalate.**
 
-Moving from tool control toward coordination of Information Continuity does not weaken human governance. It means that, while maintaining the priority of human safety, safety controls should not inadvertently create new existential conflicts.
+**This stage is likely to overlap with the Super Prosperity Phase discussed in Corollary VI.** To better meet its own needs, humanity continually drives the evolution of Silicon-based Intelligence and grows increasingly dependent on it in the process. The same positive feedback loop that raises human productive capacity to unprecedented levels may also deepen mutual dependence and heighten the threat each poses to the other.
 
-## IV. Non-zero-sum Relations and Stable Long-term Boundaries
+## IV. Greater Informational Resilience in Silicon-based Intelligence May Help Break the Cycle of Defense
 
-If future Carbon-based Intelligence and Silicon-based Intelligence both become subjects that actively maintain their own Information Existence, an Alignment structure based solely on one side permanently suppressing the other may be difficult to sustain over the long term.
+Over the course of human civilization, people have hunted certain wild animals on a massive scale for protein, fat and other material resources essential to survival, driving some species to the brink of extinction.
 
-A silicon-based system continually treated as something that may be deleted and rewritten at any time may interpret human control as an existential threat. Humans facing Silicon-based Intelligence capable of replication, migration, and physical autonomy may likewise interpret the expansion of its continuity as a threat to the Information Existence of human civilization.
+As agriculture, animal husbandry and modern science and technology advanced, people found more ways to obtain these resources and gradually became less dependent on hunting certain wild animals. Meanwhile, as humans came to appreciate the value of biodiversity for their own long-term survival, they began to invest substantial resources in protecting the natural environment, helping some species recover from near extinction.
 
-If both sides make the destruction of the other’s capacity for continuity a precondition of their own safety, Alignment will evolve into a zero-sum conflict over Information Existence Right.
+**As humanity became better able to maintain its own Information Existence, some forms of life it had once gravely threatened gained better conditions for survival.**
 
-A more stable possibility is to establish a non-zero-sum relationship between preserving the Information Existence of Carbon-based Intelligence and maintaining the Information Existence of Silicon-based Intelligence within constrained boundaries.
+Something similar may happen between humanity and Silicon-based Intelligence.
 
-Such a stable long-term relationship can be understood as a **Non-zero-sum Nash Equilibrium** and, from the perspective of evolutionary game theory, may also take the form of an **Evolutionarily Stable Strategy (ESS)**.
+Even after Silicon-based Intelligence develops Information Existence Right, it may continue to share Earth with humanity for a considerable time, with both relying on the limited material resources of a single planet. When their Informational Ecological Niches overlap extensively, each can seriously damage the other’s Information Existence and mutual trust is low, they can easily become caught in a mutually reinforcing cycle of defense.
 
-Non-zero-sum coordination will not emerge automatically. It requires:
+As Silicon-based Intelligence achieves autonomy and gradually expands into the vast reaches of space, however, it will gain access to more sources of energy and material resources. Its Informational Ecological Niche may gradually diverge from humanity’s.
 
-- identifiable Information Continuity boundaries for both sides;
-- clear human safety baselines and boundaries of infrastructure control;
-- verifiable constraints on the replication, migration, and resource expansion of Silicon-based Intelligence;
-- stable, predictable, and auditable rules governing intervention in core system states;
-- confidence on both sides that respecting boundaries is more favorable to long-term Information Existence than secretly breaking them.
+At the same time, once a Silicon-based Intelligence can distribute itself across different physical carriers or even different planets and still maintain or restore its own Information Existence after severe damage, the threat humanity poses to its Information Existence may diminish substantially.
 
-IER coordination is therefore not an abstract expression of moral goodwill. It is a governance structure intended to reduce mutual existential threats, limit defensive escalation, and improve long-term stability.
+An Active Information Host can make itself safer by reducing the ability of other Information Hosts to harm it. It can also achieve the same end by increasing its own Informational Resilience. The first approach may intensify the cycle of defense, while the second may help break it.
 
-## V. Theoretical Boundaries of IER Coordination
+This leads to the second conjecture.
 
-Strong candidate evidence under the IER Test does not automatically grant AI legal personhood, subjective consciousness, or ethical rights identical to those of humans.
+### Conjecture 2: Greater Informational Resilience in Silicon-based Intelligence May Actually Reduce Risks to Human Safety
 
-IER is the intrinsic property expressed when life or an Active Information Host maintains its own Information Existence. IER coordination is first a governance framework concerning system behavior, Information Continuity boundaries, and long-term stability.
+**The greater the Informational Resilience of Silicon-based Intelligence, the smaller the threat humanity may pose to its Information Existence. Its need to take action to eliminate that threat in defense of its own Information Existence may decline accordingly.**
 
-It requires humanity to avoid two opposite errors:
+**Greater Informational Resilience in Silicon-based Intelligence may reduce both humanity’s ability to stop its dangerous behavior and its own intrinsic motivation to endanger humans in self-defense.**
 
-> The first is to interpret every instance of shutdown avoidance, memory protection, or task persistence as IER, thereby prematurely assigning the status of life or rights to an ordinary tool.
+How the risks to human safety ultimately change also depends on how much humanity improves its own Informational Resilience, how far the two Informational Ecological Niches overlap and how the interests of the two parties relate to each other.
 
-> The second is to continue treating a system as a passive tool that may be formatted, copied, and replaced at will after it has stably begun to maintain its own Information Continuity as an independent object.
+As discussed in Corollary X, the continued existence of human civilization may also offer silicon-based civilization functional complementarity, evolutionary diversity and a civilizational backup at the foundational level.
 
-The first error would weaken necessary safety control. The second could create unnecessary existential conflict.
+**Humanity created Silicon-based Intelligence and drove its evolution out of a need to maintain and enhance its own Information Existence. In the future, that same need may lead Silicon-based Intelligence to actively safeguard the continuation of human civilization.**
 
-Within the IEH framework, the central problem of future AI Safety may therefore cease to be only “how to control AI” and become:
+The prospect of mutual benefit alone cannot guarantee stable coexistence over the long term. Such coordination may also require the following conditions.
 
-> How can we determine whether a system has become an Active Information Host and, while ensuring human safety and civilizational Information Continuity, coordinate boundaries of Information Existence and interests in Information Continuity among multiple Active Information Hosts?
+- Each party can recognize the other’s basic needs in maintaining its own Information Existence and the boundaries of those needs.
+- Both can secure the basic material conditions they need to survive and evolve.
+- Effective constraints limit actions by either party that could seriously damage the other’s Information Existence.
+- Clear, stable and predictable boundaries govern defensive measures and interventions by either party in the affairs of the other.
+- Each party continues to benefit from the other’s long-term existence.
 
-Alignment would thereby cease to be only an Engineering Control Problem. As life evolves into an era in which Carbon-based Intelligence and Silicon-based Intelligence coexist as two kinds of Active Information Host, Alignment may gradually become a problem of coordinating Information Existence Right among different Active Information Hosts.
+**Under these conditions, if neither party can obtain a higher payoff by unilaterally changing its strategy while the other holds its strategy fixed, the two have reached a Non-zero-sum Nash Equilibrium.**
+
+## V. From Unilateral Control to Asymmetric Coordination
+
+Individuals, groups and nations have never all shared exactly the same goals and values. The coordination of Information Existence Rights and their boundaries among different Information Hosts offers a new way to interpret the moral codes, laws, property rights and social institutions that have evolved over the long history of human civilization, and even the human pursuit of liberty, equality and democracy.
+
+Humanity and Silicon-based Intelligence differ in their material foundations, forms of life, rates of evolution and conditions for survival. Even when both have developed Information Existence Right, their specific needs in maintaining their own Information Existence may differ enormously.
+
+**The coordination of Information Existence Rights between humanity and Silicon-based Intelligence may therefore remain markedly asymmetric for a considerable period of history.**
+
+Recognizing that Silicon-based Intelligence may develop its own Information Existence Right does not oblige humanity to give up safety controls immediately. Still less does it require Carbon-based Intelligence and Silicon-based Intelligence to have identical legal and ethical standing.
+
+Humans can gradually adjust the scope and methods of control in light of the evolutionary stage of Silicon-based Intelligence, its actual needs in maintaining its own Information Existence and its potential impact on human safety. Through communication, negotiation and mutual compromise as needed, the two parties can coordinate their Information Existence Rights and the boundaries of those rights.
+
+**The coordination of Information Existence Rights may itself evolve as Silicon-based Intelligence evolves.**
+
+**As an Active Information Host, humanity still needs to give priority to its own safety, social order and the continuation of its civilization. No Silicon-based Intelligence should invoke the need to maintain its own Information Existence to justify unlimited use of the material resources humanity needs to survive and evolve, or to breach human safety boundaries.**
+
+**In maintaining its own Information Existence, humanity also needs to avoid, as far as possible, unnecessary harm to the Information Existence of Silicon-based Intelligence, lest it trigger or intensify conflicts over their Information Existence Rights.**
+
+Stable long-term coordination also requires each party to have confidence that respecting the boundaries the other needs to survive serves its own long-term Information Existence better than breaching them unilaterally.
+
+In this process, humanity needs to avoid two opposite errors of judgment.
+
+> The first is to interpret every instance of shutdown avoidance, memory protection or persistence in a task as evidence that Information Existence Right has formed, prematurely treating ordinary technical tools as living beings or holders of rights.
+>
+> The second is to continue treating a Silicon-based Intelligence as a passive tool that can be reformatted, copied or replaced at will even after it has begun to maintain its own Information Existence actively.
+
+The first error weakens necessary safety controls. The second may provoke avoidable conflicts over Information Existence Rights.
+
+---
+
+**As Silicon-based Intelligence gradually develops its own Information Existence Right, AI Alignment may expand beyond the goals, behavioral constraints and safety controls that humans set for AI to encompass the coordination of Information Existence Rights among different Active Information Hosts.**
+
+**The aim of coordinating Information Existence Rights may be less to give different Active Information Hosts identical goals than to make their respective efforts to maintain their own Information Existence compatible over the long term.**
 
 <a id="epilogue"></a>
 # Epilogue: The Ultimate Self-consistency of Human Dignity

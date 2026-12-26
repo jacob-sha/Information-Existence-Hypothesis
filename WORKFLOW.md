@@ -224,6 +224,7 @@ C09-SC: Distinguish individual differentiation from diversification of life form
 Separate the definition of SC from possible triggers such as expansion into space. / 区分硅基寒武纪的定义与向太空扩展等可能诱因。
 Assess IEN for Active Information Hosts. / 信息生态位以主动信息宿主为研究对象。
 C10-HIEN: Distinguish the human niche from strategies for maintaining it. / 区分人类信息生态位的定义与维护它的策略。
+C11-ALIGN: Distinguish IER formation from its recognition. Assess defensive motivation and the ability to intervene separately. / 区分信息存在权的形成与识别，分别评估防御动机与干预能力。
 physical closure ≠ ASI
 Assess ASI under the shared definition in C07-ASI and the Glossary. / ASI 判定以推论七与术语表的统一定义为准。
 AI Embodiment ≠ robot body alone

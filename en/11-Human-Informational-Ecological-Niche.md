@@ -82,5 +82,5 @@ This brings us to a question of vital importance in artificial intelligence rese
 
 - [Previous Chapter: Corollary IX: The Expansion of Silicon-based Intelligence into Space May Trigger a Silicon Cambrian (SC)](./10-Silicon-Cambrian.md)
 - [English Chapter Index](./README.md)
-- [Next Chapter: Corollary XI: Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries](./12-AI-Alignment.md)
+- [Next Chapter: Corollary XI: Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights](./12-AI-Alignment.md)
 - [Project Home](../README_EN.md)

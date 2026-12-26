@@ -23,6 +23,6 @@ The two may inhabit the same universe, separated by their respective physical bo
 
 ## Navigation
 
-- [Previous Chapter: Corollary XI: Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries](./12-AI-Alignment.md)
+- [Previous Chapter: Corollary XI: Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights](./12-AI-Alignment.md)
 - [English Chapter Index](./README.md)
 - [Project Home](../README_EN.md)

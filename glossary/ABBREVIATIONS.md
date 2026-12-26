@@ -22,7 +22,6 @@
 | SC | Silicon Cambrian | 硅基寒武纪 |
 | IEN | Informational Ecological Niche | 信息生态位 |
 | HIEN | Human Informational Ecological Niche | 人类信息生态位 |
-| ESS | Evolutionarily Stable Strategy | 演化稳定策略 |
 
 
 ---

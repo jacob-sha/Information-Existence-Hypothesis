@@ -23,6 +23,6 @@
 
 ## Navigation
 
-- [上一章：推论十一：重新解释 AI Alignment——基于 IER 的信息连续性边界协调](./12-AI-Alignment.md)
+- [上一章：推论十一：重新解释人工智能对齐（AI Alignment）——从目标对齐到信息存在权协调](./12-AI-Alignment.md)
 - [返回中文目录](./README.md)
 - [返回项目首页](../README.md)

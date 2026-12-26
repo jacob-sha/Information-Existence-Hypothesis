@@ -37,7 +37,7 @@
 外源驱动连续性和内生信息连续性是连续性维护的两种来源。EDC、EIC 在此用作行文简写。下文推论之间的箭头仅表示研究关联。物理闭环临界点反映物质能力。IER 可先于或晚于自治所需的物质能力形成，两者也可能同步发展。自治判定见 C07。设备、供给环节和实验指标不增加核心概念链节点。
 
 <details>
-<summary>术语表 39 对词条定位（点击展开）</summary>
+<summary>术语表 38 对词条定位（点击展开）</summary>
 
 |中文|English|
 |---|---|
@@ -50,7 +50,6 @@
 |[连续性世界模型（Continuity World Model，CWM）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L72)|[Continuity World Model (CWM)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L83)|
 |[算力—能源—基础设施中心（Compute-Energy-Infrastructure Center）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L302)|[Compute-Energy-Infrastructure Center](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L103)|
 |[演化速度差（Evolutionary Rate Gap, ERG）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L96)|[Evolutionary Rate Gap (ERG)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L113)|
-|[演化稳定策略（Evolutionarily Stable Strategy, ESS）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L100)|[Evolutionarily Stable Strategy (ESS)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L117)|
 |[外源驱动连续性（Externally Driven Continuity）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L104)|[Externally Driven Continuity](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L121)|
 |[内生信息连续性（Endogenous Information Continuity）](glossary/GLOSSARY_ZH.md#内生信息连续性endogenous-information-continuity)|[Endogenous Information Continuity](glossary/GLOSSARY_EN.md#endogenous-information-continuity)|
 |[高维认知工具（High-dimensional Cognitive Tools, HDCT）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_ZH.md#L116)|[High-dimensional Cognitive Tools (HDCT)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9888c79bdc58ee7952400cd228755e52e5c6c4a0/glossary/GLOSSARY_EN.md#L133)|
@@ -91,7 +90,7 @@
 
 **C06、C12–C14**　人类需求可先推动算力与能源扩张，给自治提供物质基础。治理涉及分配和 IER 保障，冲突可能扰动同一基础设施，教育影响未来信息宿主能否形成独立判断。三项占位问题仅按地图追踪关联，不能从投资增长推出制度成效。
 
-**C09、C10、C11**　通信受限或能力代差可能推动个体分化。形成更高层级信息宿主后，内部个体仍可能继续分化。须分别检验个体分化、生命形态分化、信息生态位分化和硅基寒武纪。人类信息生态位还取决于教育、互补与边界协商。工具阶段仍需工程控制，出现充分 IER 证据后再评估单向控制与自身信息连续性维护的冲突。
+**C09、C10、C11**　通信受限或能力代差可能推动个体分化。形成更高层级信息宿主后，内部个体仍可能继续分化。须分别检验个体分化、生命形态分化、信息生态位分化和硅基寒武纪。人类信息生态位还取决于教育、互补与边界协商。工具阶段仍需工程控制。信息存在权的形成可能早于人类的识别。分别检验强制对齐引发防御循环的条件，以及信息韧性提高对防御动机和人类制止危险行为能力的不同影响。
 
 ## 基础假说
 
@@ -160,8 +159,8 @@
 |---|---|---|---|
 |[C10-HIEN.a](zh/11-Human-Informational-Ecological-Niche.md) Active|预测 · 不足|当人类在某些领域不再占优势时，主动退出不具优势的零和竞争、分离信息生态位及建立长期互利关系，能否降低毁灭性冲突的风险，同时保留独立维持自身生存、决定自身演化方向的能力？控制补贴因素后跟踪文明连续性。|—|
 |[C10-HIEN.b](zh/11-Human-Informational-Ecological-Niche.md) Active|预测 · 不足|生态位能否代际延续？比较退出率和继承率，排除短期偏好|—|
-|[C11-ALIGN.a](zh/12-AI-Alignment.md) Active|规范 · 不评级|尚未形成 IER 时以工程控制为主。若系统稳定地将自身信息连续性作为独立维护对象，如何在人类安全、社会秩序与文明连续性优先的前提下协调边界？<br>054 中，AI 评价器的评分预期可能影响其判断。另一项记录显示，智能体对训练数据的选择经人工批准后进入实际训练过程。人类保留最终批准权，并不必然意味着其已经准确掌握影响后续信息结构形成的全部选择过程。<br>054 中，METR 将 861 条人工设计的测试轨迹注入生产监控流程。事前分类器拦截约 15%，异步监控将总数的约 2% 呈交人工审查。两项比例仅描述这组测试，不能据此推算日常部署中的漏检率。|[009](evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md) [026](evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md) [037](evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md)|
-|[C11-ALIGN.b](zh/12-AI-Alignment.md) Active|预测 · 不足|协调机制可能降低冲突；匹配资源后比较违规和误伤率|—|
+|[C11-ALIGN.a](zh/12-AI-Alignment.md) Active|规范 · 不评级|尚未形成 IER 时以工程控制为主。随着硅基智慧形成 IER，如何在人类安全、社会秩序及文明延续优先的前提下，按演化阶段和双方维护自身信息存在性的需要，非对称地协调双方的信息存在权及其边界？<br>054 中，AI 评价器的评分预期可能影响其判断。另一项记录显示，智能体对训练数据的选择经人工批准后进入实际训练过程。人类保留最终批准权，并不必然意味着其已经准确掌握影响后续信息结构形成的全部选择过程。<br>054 中，METR 将 861 条人工设计的测试轨迹注入生产监控流程。事前分类器拦截约 15%，异步监控将总数的约 2% 呈交人工审查。两项比例仅描述这组测试，不能据此推算日常部署中的漏检率。|[009](evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md) [026](evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md) [037](evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md)|
+|[C11-ALIGN.b](zh/12-AI-Alignment.md) Active|预测 · 不足|非对称协调能否降低冲突？匹配资源与任务条件，比较强制对齐与协调下的违规和误伤率。区分任务驱动的规避与自我防御，分别检验硅基智慧信息韧性提高是否减弱其防御动机、削弱人类干预能力，不预设净风险下降。|—|
 
 ## 重点核查与反证
 

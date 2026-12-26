@@ -192,6 +192,20 @@ for lang in ('zh', 'en'):
     if re.findall(r'!\[.*?\]\((.*?)\)', source) != ['../figures/Fig11-Human-Informational-Ecological-Niche-R2.png']:
         error(f'{lang}: expected the current C10 R2 illustration')
 
+# C11 shares a title image and uses language-specific explanatory figures.
+for lang, book in (('zh', 'README.md'), ('en', 'README_EN.md')):
+    source = (ROOT / lang / '12-AI-Alignment.md').read_text(encoding='utf-8')
+    title = source.splitlines()[0].removeprefix('# ')
+    if f'[{title}](#c11-align)' not in (ROOT / book).read_text(encoding='utf-8'):
+        error(f'{book}: check C11 title in the table of contents')
+    expected = [
+        '../figures/Fig12-AI-Alignment-R2.png',
+        f'../figures/Fig12A-Defense-Cycle-{lang.upper()}.png',
+        f'../figures/Fig12B-Evolutionary-Stages-{lang.upper()}.png',
+    ]
+    if re.findall(r'!\[.*?\]\((.*?)\)', source) != expected:
+        error(f'{lang}: check C11 figure order and language')
+
 # Known legacy, malformed, or conceptually superseded strings.
 checks = {
     '推论八：推论八': 'duplicated Corollary VIII label',

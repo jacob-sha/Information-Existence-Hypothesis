@@ -25,7 +25,7 @@
   - [10 推论九：硅基智慧走向太空可能引发硅基寒武纪（SC）](./10-Silicon-Cambrian.md)
 - **第五篇　人类的未来与不同智慧的共存**
   - [11 推论十：人类信息生态位（HIEN）——硅基时代的“阿米什人”](./11-Human-Informational-Ecological-Niche.md)
-  - [12 推论十一：重新解释 AI Alignment——基于 IER 的信息连续性边界协调](./12-AI-Alignment.md)
+  - [12 推论十一：重新解释人工智能对齐（AI Alignment）——从目标对齐到信息存在权协调](./12-AI-Alignment.md)
 - [13 终章：人类尊严的终极自洽](./13-Epilogue-Human-Dignity.md)
 
 ---

@@ -29,7 +29,10 @@ These figures constitute the official visual references for the IEH framework. A
 | [Fig10 (historical)](./Fig10-Silicon-Cambrian.png) | Silicon Cambrian | 硅基寒武纪（历史版本） | Historical version only |
 | [Fig11](./Fig11-Human-Informational-Ecological-Niche-R2.png) | Human Informational Ecological Niche | 人类信息生态位（HIEN） | Corollary X |
 | [Fig11 (historical)](./Fig11-Human-Informational-Ecological-Niche.png) | Human Informational Ecological Niche | 人类信息生态位（历史版本） | Historical version only |
-| Fig12 | AI Alignment | AI Alignment 的重新解释 | Corollary XI |
+| [Fig12](./Fig12-AI-Alignment-R2.png) | AI Alignment | 人工智能对齐 | Corollary XI |
+| Fig12A [ZH](./Fig12A-Defense-Cycle-ZH.png) / [EN](./Fig12A-Defense-Cycle-EN.png) | The Defense Cycle Between Humanity and Silicon-based Intelligence | 人类与硅基智慧之间的防御循环 | Corollary XI §II |
+| Fig12B [ZH](./Fig12B-Evolutionary-Stages-ZH.png) / [EN](./Fig12B-Evolutionary-Stages-EN.png) | Humanity and Silicon-based Intelligence: Their Relationship and Potential Safety Risks | 人类与硅基智慧的关系及潜在安全风险 | Corollary XI §III |
+| [Fig12 (historical)](./Fig12-AI-Alignment.png) | AI Alignment | 人工智能对齐（历史版本） | Historical version only |
 | Fig13 | Epilogue: Human Dignity | 尾声：人类尊严 | Epilogue |
 
 ---

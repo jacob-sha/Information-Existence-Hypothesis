@@ -42,7 +42,7 @@ Here, “active” does not require consciousness, subjective intention, or comp
 
 ### AI Alignment
 
-Within the IEH framework, AI Alignment remains primarily an Engineering Control Problem for systems that have not formed IER. For a system that stably treats its Information Continuity as an independent object of maintenance, Alignment may also develop into a problem of coordinating Information Continuity boundaries: while preserving the priority of human safety, social order, and civilizational continuity, governance should reduce the probability that different Active Information Hosts come to regard one another as existential threats.
+Within IEH, AI Alignment is primarily an engineering control problem for systems that have yet to develop Information Existence Right (IER). As Silicon-based Intelligence develops its own IER, AI Alignment may extend to coordinating Information Existence Rights among Active Information Hosts. This coordination aims to make their efforts to maintain their own Information Existence compatible over the long term while giving priority to human safety, social order and the continuation of human civilization.
 
 ### AI Embodiment
 
@@ -117,10 +117,6 @@ Its core is not a single structure of human consumption demand, but a resource-a
 ### Evolutionary Rate Gap (ERG)
 
 The difference between the long-term rates at which Carbon-based Intelligence and Silicon-based Intelligence enhance their respective Information Existence.
-
-### Evolutionarily Stable Strategy (ESS)
-
-A strategy that, once adopted by a population or system, cannot easily be displaced by competing strategies under long-term evolutionary conditions. In IEH, stable coexistence between active information hosts may be interpreted as an ESS.
 
 ### Externally Driven Continuity
 
@@ -252,7 +248,7 @@ The minimum cognitive capacity humans need to independently assess the judgments
 
 ### Non-zero-sum Nash Equilibrium
 
-A stable strategic relationship in which active information hosts can coexist without requiring one side to destroy, overwrite, or fully dominate the other. In IEH, long-term carbon-silicon coexistence may be interpreted as a non-zero-sum Nash equilibrium.
+A strategy profile in a game where the sum of the participants’ payoffs can vary across strategy profiles and no participant can obtain a higher payoff by unilaterally changing strategy while the others hold theirs fixed.
 
 ---
 

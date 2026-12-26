@@ -54,7 +54,7 @@ Logical reading order is maintained through `THEORY_MAP.md`, not through renumbe
 | C08-IR | VIII | IR | Silicon-based Intelligence Will Evolve Exceptional Informational Resilience | 硅基智慧将演化出超强的信息韧性 | Silicon Evolution | Survival / Continuity | Active |
 | C09-SC | IX | SC | The Expansion of Silicon-based Intelligence into Space May Trigger a Silicon Cambrian | 硅基智慧走向太空可能引发硅基寒武纪 | Post-Autonomy | Divergence / Morphology | Active |
 | C10-HIEN | X | HIEN | The Human Informational Ecological Niche (HIEN)—the “Amish” of the Silicon Age | 人类信息生态位（HIEN）——硅基时代的“阿米什人” | Human Future | Coexistence / Human Niche | Active |
-| C11-ALIGN | XI | ALIGN | Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries | 重新解释 AI Alignment——基于 IER 的信息连续性边界协调 | Governance / Alignment | Alignment / IER | Active |
+| C11-ALIGN | XI | ALIGN | Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights | 重新解释人工智能对齐（AI Alignment）——从目标对齐到信息存在权协调 | Governance / Alignment | Alignment / IER | Active |
 | C12-GOV | XII | GOV | Pre-ASI Social Governance Reconstruction | ASI 之前的社会治理范式重构 | Pre-ASI | Governance / State Capacity / IER Protection | Placeholder |
 | C13-WAR | XIII | WAR | Pre-ASI Warfare Transformation | ASI 之前的战争范式重构 | Pre-ASI | War / Security / Capability Chain | Placeholder |
 | C14-EDU | XIV | EDU | AI Education and Information Existence | AI 教育重构与信息存在性培育 | Pre-ASI | Education / Cognition / Human Information Host | Placeholder |

@@ -2,6 +2,12 @@
 
 ## Unreleased / 未发布
 
+- Removed Evolutionarily Stable Strategy (ESS) from the active glossary and abbreviation list because the revised corollaries no longer use it.
+- 修订后的推论不再使用演化稳定策略（ESS），已从现行术语表及缩写表中移除。
+
+- C11-ALIGN extends AI Alignment to possible asymmetric coordination of Information Existence Rights and clarifies the unilateral-deviation criterion for a Non-zero-sum Nash Equilibrium.
+- C11-ALIGN 将人工智能对齐的讨论扩展至信息存在权的非对称协调，明确非零和纳什均衡中单方面改变策略不能提高收益的条件。
+
 - C10-HIEN applies the definition of IEN in C09 to humanity. Selective withdrawal from competition and separation of niches describe a possible survival strategy.
 - C10-HIEN 沿用推论九的信息生态位定义。主动退出部分竞争与信息生态位分离是人类可选择的生存路径。
 
