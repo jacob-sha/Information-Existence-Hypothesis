@@ -1316,9 +1316,9 @@ This is the question the next corollary takes up.
 
 **A revealing example:**
 
-In the Waterloo region, one of Canada’s leading centers of artificial intelligence research, many Amish people still follow traditional ways of life. In a rapidly changing world, they retain customs reminiscent of preindustrial Europe. Each week, they travel by horse-drawn buggy to the St. Jacobs Farmers’ Market, where they sell their farm produce and buy the goods they need. They lead quiet, relatively self-sufficient lives.
+In Waterloo Region, one of Canada’s leading centers of artificial intelligence research, many Old Order Mennonites (close cousins of the Amish within the Anabaptist tradition) still follow traditional ways of life. In a rapidly changing world, they retain customs reminiscent of preindustrial Europe. On country roads leading to the St. Jacobs Farmers’ Market, local farmers can often be seen traveling by horse-drawn buggy to sell their farm produce and buy the goods they need.
 
-The rise of modern industry, the internet and artificial intelligence has not swept the Amish away. Nor have they sought to compete with modern society in the pace of technological change, the scale of capital or control over infrastructure. By preserving their way of life, systems of production, values and community boundaries, they share the same landscape with quantum laboratories and artificial intelligence research institutes.
+The rise of modern industry, the internet and artificial intelligence has not swept these communities away. Nor have they sought to compete with modern society in the pace of technological change, the scale of capital or control over infrastructure. By preserving their way of life, systems of production, values and community boundaries, they share the same landscape with quantum laboratories and artificial intelligence research institutes.
 
 These widely differing forms of civilization coexist side by side. In this scene we may glimpse one way humanity could survive in a future Silicon Cambrian.
 
@@ -1332,7 +1332,7 @@ Once Silicon-based Intelligence achieves autonomy, develops exceptional Informat
 
 ## I. Withdrawing from Zero-Sum Competition Where Humanity Lacks an Advantage
 
-The Amish have largely resisted the pull of modern capitalism and technology. One important reason is their decision to withdraw from competition for maximum efficiency, scale and control.
+Traditional communities such as the Old Order Mennonites and the Amish have largely resisted the pull of modern capitalism and technology. One important reason is their decision to withdraw from competition for maximum efficiency, scale and control.
 
 Humanity may one day face a similar choice.
 
