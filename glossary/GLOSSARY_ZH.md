@@ -48,7 +48,9 @@ AI 具身化是指 AI 的信息处理逐步从相对封闭的语言与符号空�
 
 碳基智慧属于碳基生命，但碳基生命不一定具有智慧。
 
-### 连续性世界模型（Continuity World Model，CWM）
+<a id="连续性世界模型continuity-world-modelcwm"></a>
+
+### 连续性世界模型（Continuity World Model, CWM）
 
 连续性世界模型是一种不仅表示外部环境及行动后果，而且持续表示系统自身的信息历史、运行状态、可恢复性，以及其未来延续所依赖的物理、计算与制度条件的世界模型。
 
@@ -241,3 +243,7 @@ IER Test 不应预设不同信息存在性维护方式之间具有固定的优�
 ### 世界模型（World Model）
 
 世界模型是指智能系统在内部形成的关于外部环境、对象、状态及其变化规律的信息表示，系统可以借此预测未来状态以及不同行动可能产生的后果，并据此进行规划和决策。
+
+---
+
+[Terminology index / 术语导航](./README.md) · [Theory map / 理论地图](../THEORY_MAP.md) · [Corollary registry / 推论登记表](../COROLLARY_REGISTRY.md)

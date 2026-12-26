@@ -36,3 +36,5 @@ The chapter collection and the root English full text are maintained as synchron
 - [Chinese Version](../zh/)
 - [Official Figures](../figures/)
 - [Terminology Standard](../glossary/)
+- [Theory Map](../THEORY_MAP.md)
+- [Corollary Registry](../COROLLARY_REGISTRY.md)

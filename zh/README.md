@@ -36,3 +36,5 @@
 - [English Version](../en/)
 - [官方图集](../figures/)
 - [术语标准](../glossary/)
+- [理论地图](../THEORY_MAP.md)
+- [推论登记表](../COROLLARY_REGISTRY.md)

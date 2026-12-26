@@ -241,3 +241,7 @@ The Super Prosperity Phase (SPP) is a period in history driven by the continuing
 ### World Model
 
 A World Model is an internal representation of the external environment, objects, states, and the regularities governing their changes, which enables an intelligent system to predict future states and the possible consequences of alternative actions, thereby supporting planning and decision-making.
+
+---
+
+[Terminology index / 术语导航](./README.md) · [Theory map / 理论地图](../THEORY_MAP.md) · [Corollary registry / 推论登记表](../COROLLARY_REGISTRY.md)

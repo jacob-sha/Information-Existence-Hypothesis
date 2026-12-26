@@ -31,3 +31,7 @@
 In this project, **ASI** means **Autonomy of Silicon-based Intelligence**. It does **not** mean the more common term **Artificial Superintelligence**.
 
 在本项目中，**ASI** 专指 **Autonomy of Silicon-based Intelligence（硅基智慧自治）**，不指通常语境中的 **Artificial Superintelligence（人工超级智能）**。
+
+---
+
+[Terminology index / 术语导航](./README.md) · [Theory map / 理论地图](../THEORY_MAP.md) · [Corollary registry / 推论登记表](../COROLLARY_REGISTRY.md)

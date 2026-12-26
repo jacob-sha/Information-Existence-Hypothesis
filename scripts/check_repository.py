@@ -351,6 +351,127 @@ for path in substantive:
         if term in text:
             error(f'Noncanonical terminology in {path.relative_to(ROOT)}: {term}')
 
+# Check the live navigation pages independently of historical evidence snapshots.
+def check_navigation():
+    from build_fulltext import GROUPS
+    from urllib.parse import unquote
+
+    registry = 'COROLLARY_REGISTRY.md'
+    theory = 'THEORY_MAP.md'
+    index = 'glossary/README.md'
+    abbreviations = 'glossary/ABBREVIATIONS.md'
+    glossaries = ['glossary/GLOSSARY_ZH.md', 'glossary/GLOSSARY_EN.md']
+    pages = {name: (ROOT / name).read_text(encoding='utf-8')
+             for name in [registry, theory, index, abbreviations, *glossaries,
+                          'zh/README.md', 'en/README.md', 'README.md', 'README_EN.md']}
+
+    def slug(title):
+        return re.sub(r'[^\w\- ]', '', title.lower()).replace(' ', '-')
+
+    anchors = {}
+    for name, text in pages.items():
+        ids = re.findall(r'<a id="([^"]+)"></a>', text)
+        if len(ids) != len(set(ids)):
+            error(f'{name}: duplicate explicit anchor')
+        anchors[name] = set(ids) | {slug(h) for h in re.findall(r'^#+ (.+)$', text, re.M)}
+
+    for name, text in pages.items():
+        if name in ('README.md', 'README_EN.md'):
+            continue  # Full-text anchors and generated content are checked separately.
+        width = None
+        for number, line in enumerate(text.splitlines(), 1):
+            if line.startswith('|'):
+                cells = re.split(r'(?<!\\)\|', line.strip('|'))
+                if width is not None and len(cells) != width:
+                    error(f'{name}:{number}: expected {width} table columns')
+                width = len(cells)
+            else:
+                width = None
+        for url in link_re.findall(text):
+            target, _, fragment = unquote(url).partition('#')
+            if not fragment or '://' in target:
+                continue
+            dest = ((ROOT / name).parent / target).resolve() if target else ROOT / name
+            key = dest.relative_to(ROOT.resolve()).as_posix()
+            if key in anchors and fragment not in anchors[key]:
+                error(f'{name}: invalid anchor {url}')
+
+    zh, en = [re.findall(r'^### (.+)$', pages[n], re.M) for n in glossaries]
+    if len(zh) != len(en) or len(en) != len(set(en)) or not en:
+        error('Glossary size or uniqueness mismatch')
+    expected = {}
+    for z, e in zip(zh, en):
+        label, _, equivalent = z.partition('（')
+        term, _, code = e.partition(' (')
+        if equivalent.rstrip('）') != e.replace(' (', ', ').rstrip(')'):
+            error(f'Glossary names or order differ: {z} / {e}')
+        if code:
+            expected[code.rstrip(')')] = (term, label)
+        if e == 'Pre-ASI':
+            expected[e] = ('Stage after the emergence of silicon-based life and before ASI', label)
+        for name, heading in zip(glossaries, (z, e)):
+            if f"{name.split('/')[-1]}#{slug(heading)})" not in pages[index]:
+                error(f'Missing terminology index link: {heading}')
+    rows = [tuple(c.strip() for c in l.strip('|').split('|'))
+            for l in pages[abbreviations].splitlines() if l.startswith('| ')][1:]
+    if sorted(rows) != sorted((key, *pair) for key, pair in expected.items()):
+        error('Abbreviation list differs from the bilingual glossary')
+    definitions = (
+        '硅基智慧自治前期（Pre-ASI）是指硅基智慧已经成为具有自身信息存在权（IER）的主动信息宿主，但尚未实现硅基智慧自治（ASI）的演化阶段。',
+        'Pre-ASI refers to the evolutionary stage in which Silicon-based Intelligence has become '
+        'an Active Information Host with its own Information Existence Right (IER) but has yet '
+        'to achieve Autonomy of Silicon-based Intelligence (ASI).',
+    )
+    for name, definition in zip(glossaries, definitions):
+        if definition not in pages[name]:
+            error(f'{name}: check the IER and autonomy boundaries of Pre-ASI')
+    for name in (theory, registry):
+        if re.search(r'Pre-ASI (?:Human Civilization Reconstruction|Social Governance|Warfare)|\| Pre-ASI \|', pages[name]):
+            error(f'{name}: use Before ASI for the wider historical period')
+
+    chapters = {key.upper(): file for _, _, group in GROUPS for key, file in group
+                if re.match(r'c\d+-', key)}
+    registered, numbers, active = set(), set(), set()
+    for line in pages[registry].split('## 推论登记表 / Corollary Registry', 1)[-1].split('### ', 1)[0].splitlines():
+        if not line.startswith('| C'):
+            continue
+        fields = [c.strip() for c in line.strip('|').split('|')]
+        if len(fields) != 8:
+            error('Malformed registry row: ' + line[:30])
+            continue
+        key, roman, code, english, chinese, context, _, status = fields
+        number = key.split('-')[0]
+        if not re.fullmatch(r'C\d{2,}-[A-Z0-9-]+', key) or key != number + '-' + code or number in numbers:
+            error(f'Duplicate or malformed stable ID: {key}')
+        registered.add(key)
+        numbers.add(number)
+        if status != 'Active':
+            if status not in ('Draft', 'Placeholder', 'Proposed', 'Deprecated', 'Superseded'):
+                error(f'Unknown registry status: {status}')
+            continue
+        active.add(key)
+        if key not in chapters:
+            error(f'No chapter for {key}')
+            continue
+        for lang, title, book, sep in [('zh', chinese, 'README.md', '：'),
+                                        ('en', english, 'README_EN.md', ': ')]:
+            heading = (ROOT / lang / chapters[key]).read_text(encoding='utf-8').splitlines()[0]
+            target = f'./{book}#{key.lower()}'
+            if title != f'[{heading.partition(sep)[2]}]({target})':
+                error(f'{key}: {lang} registry title or target differs from the chapter')
+            if lang == 'en' and not heading.startswith(f'# Corollary {roman}: '):
+                error(f'{key}: inconsistent Roman numeral')
+            if f']({target})' not in pages[theory] or key.lower() not in anchors[book]:
+                error(f'{key}: missing {lang} theory map link or full-text anchor')
+    if active != set(chapters):
+        error('Active registry IDs and full-text chapters differ')
+    for key in set(re.findall(r'\bC\d+-[A-Z0-9-]+', pages[theory] + '\n' + pages[registry])) - registered:
+        error(f'Unregistered corollary: {key}')
+
+
+check_navigation()
+
+
 # Chapter titles must match the bilingual chapter indexes.
 def first_heading(path):
     for line in path.read_text(encoding='utf-8').splitlines():
