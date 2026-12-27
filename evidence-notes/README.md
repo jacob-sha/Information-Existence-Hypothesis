@@ -2,6 +2,10 @@
 
 # IEH 证据笔记——写作与入库规范
 
+[按主题 / Topics](#topics) · [按编号 / Index](#repository-index) · [同源关系 / Shared sources](#shared-sources) · [正在跟踪 / Follow-up](#follow-up) · [如何引用 / Cite](#cite-note)
+
+[中文问题索引](../RESEARCH_OVERVIEW_ZH.md) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [中文证据边界](../IEH_EVIDENCE_MATRIX_ZH.md#claims) · [Evidence limits](../IEH_EVIDENCE_MATRIX_EN.md#claims)
+
 **Repository:** Information Existence Hypothesis (IEH)  
 **Directory:** `evidence-notes/`  
 **Document function:** Research record and evidence index  
@@ -34,6 +38,8 @@ This directory currently contains **56 bilingual Evidence Notes (001–056)**. T
 
 本目录现有 **56 篇中英双语证据笔记（001–056）**。本 README 同时承担目录入口与写作／入库规范两项功能。可按下列主题寻找相关笔记，或在完整双语索引中查看标题、证据层级与当前版本。Supporting / Follow-up Evidence 保留在所属笔记内，不另占编号。
 
+<a id="follow-up"></a>
+
 **Active follow-up / 持续跟踪入口：** [005 §4A — PSI Aaronson–Ambainis](./005-openai-erdos-unit-distance-disproof-and-hdct.md#4a4-continuing-review-checklist--持续跟踪事项)。登记／最近来源核验：2026-11-09；待独立数学审核及AI贡献审计。后续IEH简报、HDCT检索或本仓扫描时，复查截至检索当日的原始进展，报告其是否增强／削弱证据与拟更新内容；**经用户明确同意后再入库，不自动追加或升级。** / Recheck during subsequent searches; report material developments and obtain approval before updating.
 
 **Additional active follow-ups / 其他待核验跟踪项（2026-11-09登记）：**
@@ -48,6 +54,8 @@ This directory currently contains **56 bilingual Evidence Notes (001–056)**. T
 
 **Quick navigation / 快速导航：** [Complete index / 完整索引](#repository-index) · [Purpose / 目录目的](#evidence-purpose) · [Incremental Evidence Principle / 增量原则](#incremental-evidence-principle) · [Evidence classification / 证据分级](#evidence-classification) · [Update workflow / 更新流程](#update-workflow) · [IER Test / 信息存在权测试](#ier-review) · [Checklist / 核查清单](#qc)
 
+<a id="topics"></a>
+
 | Topic / 主题 | Existing notes / 既有笔记 |
 |---|---|
 | Internal organization / HDCT and scientific capability<br>内部组织／HDCT 与科学能力 | [001](./001-anthropic-global-workspace-and-ieh.md) · [003](./003-score-smoothing-generative-interpolation-and-hdct.md) · [005](./005-openai-erdos-unit-distance-disproof-and-hdct.md) · [006](./006-massive-metal-cluster-matter-wave-interference-and-hdct.md) · [007](./007-jacobian-counterexample-ai-assisted-verification-and-hdct.md) · [023](./023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md) · [024](./024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md) · [040](./040-ai-generated-eth-refutation-formal-verification-and-hdct.md) · [041](./041-counterfactual-world-models-residual-reuse-and-hdct.md) · [042](./042-alpoge-claude-riemann-hypothesis-and-hdct.md) · [043](./043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md) · [044](./044-freehand-human-designed-scaffolding-reversal-and-hdct.md) · [048](./048-jepa-representation-learning-world-constraints-and-hdct.md) |
@@ -60,6 +68,14 @@ This directory currently contains **56 bilingual Evidence Notes (001–056)**. T
 Topic groups are navigation aids, not evidence grades; each note retains its own scope and boundaries. Note 019 includes physical-feedback engineering and S8 systems-biology laboratory validation; Note 020 concerns representation convergence; Note 035 provides a recursive-training degradation baseline. These address related questions without establishing the same claim.
 
 主题分组仅用于检索，不代表证据分级；每篇笔记仍保留自身范围与边界。其中，019 包含物理反馈工程及 S8 系统生物学实验室验证，020 讨论表征趋同，035 提供递归训练退化的基线；三者关联不同环节，不能视为建立了同一结论。
+
+<a id="cite-note"></a>
+
+### Citing an evidence note / 如何引用证据笔记
+
+Cite the original study or report for its findings. For the IEH interpretation, cite Jacob Sha, the note number and title, version, date and permanent link to the revision consulted. Identify the relevant matrix item when quoting a rating.
+
+引用研究发现时请注明原作者与原始出处。引用 IEH 分析时请注明 Jacob Sha、笔记编号与题名、版本、日期及所读修订的固定链接。引用评级时另列矩阵子项编号。
 
 <a id="shared-sources"></a>
 

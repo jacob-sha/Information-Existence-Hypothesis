@@ -17,11 +17,13 @@
 <a id="project-extensions"></a>
 ## 项目入口
 
-[中文实证矩阵](./IEH_EVIDENCE_MATRIX_ZH.md) · [Evidence matrix](./IEH_EVIDENCE_MATRIX_EN.md)
+[摘要](#abstract) · [研究概览与问题索引](./RESEARCH_OVERVIEW_ZH.md) · [预测与检验](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md) · [证据边界](./IEH_EVIDENCE_MATRIX_ZH.md#claims) · [如何引用](./RESEARCH_OVERVIEW_ZH.md#cite)
 
-[中文分章节](./zh/) · [English Chapters](./en/) · [推论索引](./COROLLARY_REGISTRY.md) · [理论地图](./THEORY_MAP.md) · [证据笔记](./evidence-notes/) · [预测档案](https://github.com/jacob-sha/IEH-predictions) · [术语表](./glossary/) · [形式化建模](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization)
+[中文分章节](./zh/) · [English Chapters](./en/) · [推论索引](./COROLLARY_REGISTRY.md) · [理论地图](./THEORY_MAP.md) · [术语表](./glossary/)
 
-> 本页为中文完整正文；其余链接用于分章节阅读、理论索引和研究附件。
+[中文实证矩阵](./IEH_EVIDENCE_MATRIX_ZH.md) · [Evidence matrix](./IEH_EVIDENCE_MATRIX_EN.md) · [证据笔记](./evidence-notes/) · [预测档案](https://github.com/jacob-sha/IEH-predictions)
+
+扩展阅读　[作者公开作品](https://github.com/jacob-sha/Publications-and-Essays) · [硅基寒武纪探索性模型 v0.3](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization)
 
 ---
 

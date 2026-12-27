@@ -17,11 +17,13 @@
 <a id="project-extensions"></a>
 ## Project Links
 
-[中文实证矩阵](./IEH_EVIDENCE_MATRIX_ZH.md) · [Evidence matrix](./IEH_EVIDENCE_MATRIX_EN.md)
+[Abstract](#abstract) · [Research questions](./RESEARCH_OVERVIEW_EN.md) · [Predictions and tests](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md) · [Evidence limits](./IEH_EVIDENCE_MATRIX_EN.md#claims) · [Cite](./RESEARCH_OVERVIEW_EN.md#cite)
 
-[English Chapters](./en/) · [中文分章节](./zh/) · [Corollary Registry](./COROLLARY_REGISTRY.md) · [Theory Map](./THEORY_MAP.md) · [Evidence Notes](./evidence-notes/) · [Prediction Archive](https://github.com/jacob-sha/IEH-predictions) · [Glossary](./glossary/) · [Formalization](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization)
+[English Chapters](./en/) · [中文分章节](./zh/) · [Corollary Registry](./COROLLARY_REGISTRY.md) · [Theory Map](./THEORY_MAP.md) · [Glossary](./glossary/)
 
-> This page contains the complete English text. The links above provide chapter-based reading, theory indexes, and supporting research materials.
+[中文实证矩阵](./IEH_EVIDENCE_MATRIX_ZH.md) · [Evidence matrix](./IEH_EVIDENCE_MATRIX_EN.md) · [Evidence Notes](./evidence-notes/) · [Prediction Archive](https://github.com/jacob-sha/IEH-predictions)
+
+Further reading　[Published essays](https://github.com/jacob-sha/Publications-and-Essays) · [Exploratory Silicon Cambrian model v0.3](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization)
 
 ---
 
