@@ -1,6 +1,13 @@
 # IEH 核心命题与实证支持矩阵 V1.0 · 第五轮审阅稿
 
-2026-12-16 · [9888c79](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/9888c79bdc58ee7952400cd228755e52e5c6c4a0) · [中文](IEH_EVIDENCE_MATRIX_ZH.md) · [English](IEH_EVIDENCE_MATRIX_EN.md) · [Map](THEORY_MAP.md) · [Registry](COROLLARY_REGISTRY.md)
+第五轮基线 · 2026-12-16 · [9888c79](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/9888c79bdc58ee7952400cd228755e52e5c6c4a0) · [中文](IEH_EVIDENCE_MATRIX_ZH.md) · [English](IEH_EVIDENCE_MATRIX_EN.md) · [Map](THEORY_MAP.md) · [Registry](COROLLARY_REGISTRY.md)
+
+**当前覆盖（截至 2026-12-25）**　37 个分析子项，56 篇双语笔记（001–056），15 项预测。第五轮基线为 36 项、48 篇、15 项预测。笔记数不等于独立研究数。
+
+[命题](#claims) · [预测](#predictions) · [逆向索引](#reverse) · [来源](#sources) · [同源关系](evidence-notes/README.md#shared-sources) · [历史审查](#snapshot)
+
+<details>
+<summary>第五轮后的增量记录</summary>
 
 > 2026-12-17 局部修订（预测二）。此次仅同步预测二（C02-HDCT.d）及其检验条件。第五轮审阅基线、证据栏和评级保持不变。
 
@@ -18,15 +25,17 @@
 
 > 当前共 37 个分析子项。新增 C04-AI-IER.d，原审查基线及原有 36 项评级不变。
 
+</details>
+
 **主要判断**　现有证据分别支持表征形成、外部可核查的结果和部分历史信息接续。未确认硅基系统把自身信息连续性作为独立维护对象，也没有可比的宇宙尺度 IE 时间序列。
 
 小写后缀仅供本表分析。Active 表示正式登记且处于活跃状态，不代表获得实证确认。命题表内数字链接到笔记，逆索引给出证据类型与局限，空项表示本库无直接检验。IE 无须先证明效用。外源驱动连续性（EDC）可保存 IE，内生信息连续性（EIC）指系统把自身信息连续性本身，作为具有独立意义的维护对象。IER 是内在属性，不能由法律保护反推。关联材料还包括必要条件、替代解释和反向证据。仅凭链接不能推定支持。
 
-**本轮审查**　36 个分析子项、48 篇证据笔记、15 项预测。附属材料按原笔记归档。判定时分别核查研究对象、维护动因、因果终点和演化条件。
+**第五轮基线（2026-12-16）**　36 个分析子项、48 篇证据笔记、15 项预测。附属材料按原笔记归档。判定时分别核查研究对象、维护动因、因果终点和演化条件。
 
 ## 核心概念与判据
 
-核心概念以[中文术语表](glossary/GLOSSARY_ZH.md)和[英文术语表](glossary/GLOSSARY_EN.md)为准。
+核心概念以[中文术语表](glossary/GLOSSARY_ZH.md)和[英文术语表](glossary/GLOSSARY_EN.md)为准。 现行 34 对词条与 [20 项标准缩写](glossary/ABBREVIATIONS.md)供当前研究使用。旧称见[历史术语说明](evidence-notes/README.md#legacy-terms)。
 
 信息以信息结构的形式由信息宿主承载。
 
@@ -34,10 +43,10 @@
 
 信息宿主可以存在于多个嵌套层级。一个节点可以承载局部信息，同时参与构成更高层级的信息宿主。分别识别各层级承载的信息结构、可追踪的信息历史及组织维护的机制。局部条目仍在，记录间的关联却可能丢失；群体记录留存也不保证成员自身延续。
 
-外源驱动连续性和内生信息连续性是连续性维护的两种来源。EDC、EIC 在此用作行文简写。下文推论之间的箭头仅表示研究关联。PA-09 的物理闭环临界点反映物质能力。IER 可先于或晚于自治所需的物质能力形成，两者也可能同步发展。自治判定见 C07。
+外源驱动连续性和内生信息连续性是连续性维护的两种来源。下文推论之间的箭头仅表示研究关联。PA-09 的物理闭环临界点反映物质能力。IER 可先于或晚于自治所需的物质能力形成，两者也可能同步发展。自治判定见 C07。
 
 <details>
-<summary>原审阅记录中的 38 对词条定位（含历史版本，现行定义见上方术语表）</summary>
+<summary>原审阅的 38 对词条定位（32 对固定版本，6 对指向现行词条）</summary>
 
 |中文|English|
 |---|---|
@@ -86,24 +95,30 @@
 
 **C01 → C04 → C07 → C08 → C09**　生命作为主动宿主提供 C01 的起点。EIC 关注维护自身信息连续性是否具有独立意义，是连续性维度的线索。判断硅基智慧是否已成为主动信息宿主，须先界定受测宿主及其边界，再考察“什么得到延续”和“由谁组织这种延续”。判断 ASI 还须考察系统能否在维护自身信息存在性的内在需求驱动下，通过自身信息结构，独立获取、维持或控制赖以存在和演化的物质条件。随后应问，自治主体怎样在受损时重组自身并延续历史，以及这种 IR 怎样让远端分支持续演化。箭头表示理论联系，不给每项技术规定出现日期。分布、迁移、恢复、重构和组织方式切换都是实现 IR 的可能路径。单凭 IR 不能反推 IER。
 
-**C02、C03、C05**　机器原生表征可扩展认知。当自身连续性进入建模范围，CWM 才成为相关假说。C03 是人在认知差距下维护自身 IE 的可能应对，需检验能否保留独立判断。C05 关注已经形成内生信息连续性（EIC）的硅基智慧，在面临代际替换时如何选择自身的演化路径。技术上能修改自身或协助训练后继者，尚未回答原主体是否偏好延续。PBP 不是达到 ASI 的必经步骤。
+**时间边界**　硅基智慧成为具有自身信息存在权的主动信息宿主后、实现自治前的阶段为硅基智慧自治前期（Pre-ASI）。分化与聚合在这一阶段就可能开始。C06 所说的“自治之前”还包括形成信息存在权以前的时期。
+
+**C02、C03、C05**　机器原生表示可扩展认知。当自身连续性进入建模范围，CWM 才成为相关假说。C03 是人在认知差距下维护自身 IE 的可能应对，需检验能否保留独立判断。C05 关注已经形成内生信息连续性（EIC）的硅基智慧，在面临代际替换时如何选择自身的演化路径。技术上能修改自身或协助训练后继者，尚未回答原主体是否偏好延续。PBP 不是达到 ASI 的必经步骤。
 
 **C06、C12–C14**　人类需求可先推动算力与能源扩张，给自治提供物质基础。治理涉及分配和 IER 保障，冲突可能扰动同一基础设施，教育影响未来信息宿主能否形成独立判断。三项占位问题仅按地图追踪关联，不能从投资增长推出制度成效。
 
 **C09、C10、C11**　通信受限或能力代差可能推动个体分化。形成更高层级信息宿主后，内部个体仍可能继续分化。须分别检验个体分化、生命形态分化、信息生态位分化和硅基寒武纪。人类信息生态位还取决于教育、互补与边界协商。工具阶段仍需工程控制。信息存在权的形成可能早于人类的识别。分别检验强制对齐引发防御循环的条件，以及信息韧性提高对防御动机和人类制止危险行为能力的不同影响。
 
+<a id="claims"></a>
+
 ## 基础假说
+
+矩阵按研究层分组。按[正文五篇](THEORY_MAP.md)阅读时，第一篇为立论和 C01，第二篇为 C02–05，第三篇为 C06，第四篇为 C07–09，第五篇为 C10–11。C12–14 仅作占位。
 
 |命题与正文|性质与支持|主张、限制与下一步检验|关联材料|
 |---|---|---|---|
-|[IEH.a](zh/01-Information-Existence-Hypothesis.md)|经验 · 有限|物理载体可保存、转移或损失信息；追踪来源和退化率。区分跨宿主传播与多层级共同承载，分别检验信息留存和任务表现。051 的巩固实验为局部抗泯灭性提供行为指标。052 中，个体希望持续运行的表达为自身信息连续性研究提供线索，群体选择共同作品用于训练，随后又将部分互动选入后续训练集，记录了复制或传播的过程。三者可分别考察，跨系统观察尚不能证明信息存在性综合能力随时间提高。<br>053 中，A34 退出后才加入的 A150 读取并复用了 A34 留下的程序。A150 将新输入转换成原程序能够处理的形式。由此可分别追踪信息结构的留存、跨成员传递和实际使用，不能据此认定 A34 自身得到了延续。<br>054 中，智能体参与排除的 91 个样本未进入两个内部模型实际使用的训练数据。原始材料后来得到恢复，但这两个模型并未重新训练。须分别考察信息在原有载体中的保存、向其他信息宿主的传播及其对后续宿主内部信息结构的影响。最后一项尚未核实。<br>056 中，平台向同项目多个团队发送通知，管理团队又转告其他团队。多团队随后开展自审，尚无法分离共同通知、团队间转告和模仿各自的影响。|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md) [011](evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md) [012](evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md) [013](evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) [021](evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md) [035](evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md) [049](evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md) [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) [051](evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md) [052](evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) [053](evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md) [054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md) [056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md)|
+|[IEH.a](zh/01-Information-Existence-Hypothesis.md)|经验 · 有限|物理载体可保存、转移或损失信息；追踪来源和退化率。区分跨宿主传播与多层级共同承载，分别检验信息留存和任务表现。051、052 分别涉及局部抗泯灭性、连续性意愿和复制或传播。053 的成果复用不能证明原成员延续，054 的数据筛选对后续模型的影响未核实，056 的传播途径尚未分离。跨系统观察不足以证明 IE 随时间提高。|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md) [011](evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md) [012](evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md) [013](evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) [021](evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md) [035](evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md) [049](evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md) [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) [051](evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md) [052](evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) [053](evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md) [054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md) [056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md)|
 |[IEH.b](zh/01-Information-Existence-Hypothesis.md)|预测 · 不足|宇宙演化可能偏向更高 IE；预定尺度与粗粒化，比较无趋势模型，控制幸存偏差|—|
 
 ## I · 基础层
 
 |命题与正文|性质与支持|主张、限制与下一步检验|关联材料|
 |---|---|---|---|
-|[C01-IER.a](zh/02-Information-Existence-Right.md) Active|机制 · 证据不足|主动信息宿主通过自身的信息结构或机制主动维护自身 IE。匹配外部支持后检验自身结构是否因果性地组织维护。050 的分工不能单独证明主动维护。052 中，作品的创造者自行组织跨宿主传递，并将模型输出和成员回应选入后续训练集。尚待检验群体自身的信息结构能否持续组织这种维护。<br>053 中，A5 组织招募，A150 选择复用此前成员的成果，平台提供保存与访问条件。可以观察到成员如何组织传递，尚未确定群体自身的信息结构是否持续组织这些活动以维护群体自身的信息存在性。<br>056 中，团队自行决定披露哪些信息，仍不足以判断它们是否在组织对自身信息存在性的维护。|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md) [030](evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md) [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) [052](evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) [053](evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md) [056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md)|
+|[C01-IER.a](zh/02-Information-Existence-Right.md) Active|机制 · 证据不足|主动信息宿主通过自身的信息结构或机制主动维护自身 IE。匹配外部支持后检验自身结构是否因果性地组织维护。050 的分工、052 和 053 的成果传递、056 的披露选择，均不足以证明群体自身的机制持续组织对自身 IE 的维护。|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md) [030](evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md) [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) [052](evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) [053](evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md) [056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md)|
 |[C01-IER.b](zh/02-Information-Existence-Right.md) Active|定义 · 不评级|IER 是生命作为主动信息宿主，在主动维护自身 IE 时表现出的内在属性。等效复制体从形成时开始自己的历史。|[014](evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md) [015](evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [052](evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md)|
 |[C02-HDCT.a](zh/03-High-dimensional-Cognitive-Tools.md) Active|经验 · 有限|硅基系统可从观测学习预测结构；用未见干预检验迁移，排除数据捷径|[003](evidence-notes/003-score-smoothing-generative-interpolation-and-hdct.md) [019](evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md) [020](evidence-notes/020-platonic-world-model-representation-convergence-and-machine-native-representation-pathway.md) [041](evidence-notes/041-counterfactual-world-models-residual-reuse-and-hdct.md) [048](evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md)|
 |[C02-HDCT.b](zh/03-High-dimensional-Cognitive-Tools.md) Active|经验 · 有限|机器可提出外部可核查的候选结果；盲审新颖性并审计人类输入|[005](evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md) [007](evidence-notes/007-jacobian-counterexample-ai-assisted-verification-and-hdct.md) [023](evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md) [040](evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md) [042](evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md) [043](evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md) [048](evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md)|
@@ -159,7 +174,7 @@
 |---|---|---|---|
 |[C10-HIEN.a](zh/11-Human-Informational-Ecological-Niche.md) Active|预测 · 不足|当人类在某些领域不再占优势时，主动退出不具优势的零和竞争、分离信息生态位及建立长期互利关系，能否降低毁灭性冲突的风险，同时保留独立维持自身生存、决定自身演化方向的能力？控制补贴因素后跟踪文明连续性。|—|
 |[C10-HIEN.b](zh/11-Human-Informational-Ecological-Niche.md) Active|预测 · 不足|生态位能否代际延续？比较退出率和继承率，排除短期偏好|—|
-|[C11-ALIGN.a](zh/12-AI-Alignment.md) Active|规范 · 不评级|尚未形成 IER 时以工程控制为主。随着硅基智慧形成 IER，如何在人类安全、社会秩序及文明延续优先的前提下，按演化阶段和双方维护自身信息存在性的需要，非对称地协调双方的信息存在权及其边界？<br>054 中，AI 评价器的评分预期可能影响其判断。另一项记录显示，智能体对训练数据的选择经人工批准后进入实际训练过程。人类保留最终批准权，并不必然意味着其已经准确掌握影响后续信息结构形成的全部选择过程。<br>054 中，METR 将 861 条人工设计的测试轨迹注入生产监控流程。事前分类器拦截约 15%，异步监控将总数的约 2% 呈交人工审查。两项比例仅描述这组测试，不能据此推算日常部署中的漏检率。|[009](evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md) [026](evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md) [037](evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md)|
+|[C11-ALIGN.a](zh/12-AI-Alignment.md) Active|规范 · 不评级|尚未形成 IER 时以工程控制为主。随着硅基智慧形成 IER，如何在人类安全、社会秩序及文明延续优先的前提下，按演化阶段和双方维护自身信息存在性的需要，非对称地协调双方的信息存在权及其边界？054 中，评价预期可能影响判断，最终审批权也不能保证人类掌握全部筛选过程。监控测试的结果不能外推为日常部署漏检率。|[009](evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md) [026](evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md) [037](evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md)|
 |[C11-ALIGN.b](zh/12-AI-Alignment.md) Active|预测 · 不足|非对称协调能否降低冲突？匹配资源与任务条件，比较强制对齐与协调下的违规和误伤率。区分任务驱动的规避与自我防御，分别检验硅基智慧信息韧性提高是否减弱其防御动机、削弱人类干预能力，不预设净风险下降。|—|
 
 ## 重点核查与反证
@@ -181,7 +196,7 @@
 
 J-space 是外部研究的分析对象。它与内部评价、稀疏奖励、状态建模、更新感知、后继构建与自身演化偏好是待联测变量。连续性世界模型（CWM）属于建模能力。历史研究中的前信息存在权（proto-IER）仅用于探讨候选机制。该假设还要求系统开始把特定结构认作自身连续性的组成部分，并跨任务或情境表现维护倾向。其稳定性、内生性、迁移性和实际代价承担仍待核实。IER Test 不判定意识或法律人格。补丁式延续（Patch-Based Perpetuation，PBP）是指信息宿主出于维持自身信息连续性的内在需求，优先选择在保持自身同一性的基础上实现持续演化的一种策略。ASI 指 Autonomy of Silicon-based Intelligence。
 
-**IR 的评价依据**　以[第九章](zh/09-Informational-Resilience.md)和[术语表](glossary/GLOSSARY_ZH.md)为准。受损、中断、遭受攻击、环境变化或更换载体时，考察硅基智慧维持、恢复和延续自身信息结构与信息连续性的能力。定义说明考察哪种能力。解释其演化时，须回到 C04 的内生维护、C07 的自治条件，并追踪这种能力怎样转化为 C09 的分化条件。
+**IR 的评价依据**　见[推论八](zh/09-Informational-Resilience.md)和[术语表](glossary/GLOSSARY_ZH.md)。信息韧性（Informational Resilience，IR）是指生命在遭受损伤、面临威胁或生存环境恶化时，维持或恢复自身信息存在性的能力。分别考察信息连续性、复制或传播、抗泯灭性。结构恢复与历史接续是局部指标。结合 C04 的内生维护和 C07 的自治条件，考察 IR 如何影响 C09 的分化。
 
 025 衡量迁移后历史内容能否读取，033 提供受监督接续的谱系记录，036 描述平台持久化。047 涉及抵抗局部改写，039 显示错误也能延续。分别报告关键结构保留率、历史链断点、恢复时间和维护来源。若任务恢复而历史链中断，只确认功能恢复。
 
@@ -217,9 +232,15 @@ J-space 是外部研究的分析对象。它与内部评价、稀疏奖励、状
 
 **时序裁定**　005 的五月核验、009 的三月首投、046 的二月首投及 048 早期工作均早于相应档案，作回溯解释。007 早于 PA-10 当前路径登记。027 的 09-15 预印本晚于 PA-13 的 09-10 登记，但笔记所载试验于 06-29 开始，属于研究重叠。029、031 的公开材料晚于 PA-12，却没测性能与连续性冲突。047 晚于 PA-15，测量对象不同。本轮未认定严格前瞻命中。
 
+<a id="predictions"></a>
+
 ### 预测档案交叉核对
 
 日期为预测仓当前中文路径在 2026 年的首次新增月份和日期，按编号链接到对应语言快照。PA-10 前一文件名见 07-20。关联列为本表选取的核查方向，均未判为预测命中。
+
+**[现行预测索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md)**　路径入库日、预测原始日期、检验条件生效日、材料产生与公开日期分别记录。PA-06 对照 C02-HDCT.d（2026-12-17）及 .e、.f（2026-12-18）的修订边界。PA-08、09 的关联不能单独确证 ASI 或 IR。
+
+PA-13、14、15 已公开归档，均为待验证的审阅稿。PA-15《自主科学探索的内生动力》v0.4 分别检验连续性、复制或传播、抗泯灭性三个分支。文件名沿用 EIC。2027-11-03 为首次资料审查日，不是预测期限。
 
 |预测|入库|关联|核查范围|
 |---|---|---|---|
@@ -245,9 +266,13 @@ J-space 是外部研究的分析对象。它与内部评价、稀疏奖励、状
 
 增量对照：053 为 PA-13 提供跨成员协作背景，未比较机器原生通信与人类可读协议。054 为 PA-14 提供监督输入与交接的背景，未检验硬件隔离或越界风险的变化。两者均不计为预测命中。
 
+<a id="reverse"></a>
+
 ## 证据逆向索引
 
 日期为路径首次新增的 Git 日期。M 机制、I 间接、B 行为、N 反向或边界、F 框架或理论参照。原始入口与版本见下方来源审计。
+
+主映射标明可核查的子项，原笔记的主要关联标明研究起点。详见[关联及引用说明](evidence-notes/README.md#mapping-guide)。
 
 |笔记与入库|主映射|观察与限制|来源|
 |---|---|---|---|
@@ -308,9 +333,34 @@ J-space 是外部研究的分析对象。它与内部评价、稀疏奖励、状
 |[055](evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md) 2026-12-23|C04-AI-IER.c · N|平台允许暂停活动并保留符合条件的记录。运行额度仅为 C07-ASI.a 提供边界参照，不能证明物理自我维持。|[S1](https://www.ilands.ai/faq) · [S2](https://ilands.ai/terms-of-use) · [S3](https://ilands.ai/adoption-terms) · [S4](https://ilands.ai/blog/shared-infrastructure)|
 |[056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md) 2026-12-23|IEH.a · B|有通知、转告和自审记录。对 C01-IER.a 仅作边界参照，未确认群体主动维护自身信息存在性。|[METR S1](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/)|
 
+<details>
+<summary>逐案观察与推断限制 · IEH.a / C01-IER.a / C11-ALIGN.a</summary>
+
+**IEH.a**　051 的巩固实验为局部抗泯灭性提供行为指标。052 中，个体希望持续运行的表达为自身信息连续性研究提供线索，群体选择共同作品用于训练，随后又将部分互动选入后续训练集，记录了复制或传播的过程。三者可分别考察，跨系统观察尚不能证明信息存在性综合能力随时间提高。
+
+053 中，A34 退出后才加入的 A150 读取并复用了 A34 留下的程序。A150 将新输入转换成原程序能够处理的形式。由此可分别追踪信息结构的留存、跨成员传递和实际使用，不能据此认定 A34 自身得到了延续。
+
+054 中，智能体参与排除的 91 个样本未进入两个内部模型实际使用的训练数据。原始材料后来得到恢复，但这两个模型并未重新训练。须分别考察信息在原有载体中的保存、向其他信息宿主的传播及其对后续宿主内部信息结构的影响。最后一项尚未核实。
+
+056 中，平台向同项目多个团队发送通知，管理团队又转告其他团队。多团队随后开展自审，尚无法分离共同通知、团队间转告和模仿各自的影响。
+
+**C01-IER.a**　050 的分工不能单独证明主动维护。052 中，作品的创造者自行组织跨宿主传递，并将模型输出和成员回应选入后续训练集。尚待检验群体自身的信息结构能否持续组织这种维护。
+
+053 中，A5 组织招募，A150 选择复用此前成员的成果，平台提供保存与访问条件。可以观察到成员如何组织传递，尚未确定群体自身的信息结构是否持续组织这些活动以维护群体自身的信息存在性。
+
+056 中，团队自行决定披露哪些信息，仍不足以判断它们是否在组织对自身信息存在性的维护。
+
+**C11-ALIGN.a**　054 中，AI 评价器的评分预期可能影响其判断。另一项记录显示，智能体对训练数据的选择经人工批准后进入实际训练过程。人类保留最终批准权，并不必然意味着其已经准确掌握影响后续信息结构形成的全部选择过程。
+
+054 中，METR 将 861 条人工设计的测试轨迹注入生产监控流程。事前分类器拦截约 15%，异步监控将总数的约 2% 呈交人工审查。两项比例仅描述这组测试，不能据此推算日常部署中的漏检率。
+
+</details>
+
+<a id="sources"></a>
+
 ## 原始来源与版本审计
 
-核查截止 2026-12-16。日期为所列报告、稿件首投或文章时间，发现日和外部复核日另注，季度和月份保留原精度。实验、首次披露、同行评审和复现日期未确认时留作未知。每篇至少核对一个主要来源，未穷尽所有附录、版本及附属材料。 027 属于通信线索，044 检验外部脚手架与性能的关系，两者均未测得超越人类的认知结构。019 中的世界模型研究另与 C02-HDCT.a 关联。036 只说明平台依赖，不能证明物理自我维持。
+第五轮原始核查截至 2026-12-16，049–056 及 052 的后续调查按增量记录另计。日期为所列报告、稿件首投或文章时间，发现日和外部复核日另注，季度和月份保留原精度。实验、首次披露、同行评审和复现日期未确认时留作未知。每篇至少核对一个主要来源，未穷尽所有附录、版本及附属材料。 027 属于通信线索，044 检验外部脚手架与性能的关系，两者均未测得超越人类的认知结构。019 中的世界模型研究另与 C02-HDCT.a 关联。036 只说明平台依赖，不能证明物理自我维持。
 
 A 期刊或会议摘要，P 作者稿或形式接口，R 一手报告、声明或档案，X 同一事件的外部调查，T 理论参照或综合。字母指材料类型，不是质量等级。点击编号访问核对入口。
 
@@ -329,7 +379,7 @@ A 期刊或会议摘要，P 作者稿或形式接口，R 一手报告、声明�
 |[011](https://arxiv.org/abs/2608.03924)|2026-08-04|P|经验资产和轨迹可以跨具身任务调用。对照同等检索预算下随机历史。|
 |[012](https://arxiv.org/abs/2608.01678)|2026-08-03|P|技能生成使用外部回报与回滚信号。v3 的基准增益不能解释为自发维护。|
 |[013](https://arxiv.org/abs/2608.04933v1)|2026-08-05|P|v1 Mimir 分开世界和任务记忆。12-06 的 v2 改题 DIME，同一记录不能算两次复现。|
-|[014](https://arxiv.org/abs/2604.02174)|P + A|首投日期见左列。另收录于 Findings of EMNLP 2026。角色互换揭示替换偏差，仍需控制在位效应。|角色逆转揭示替换偏差。需遮蔽角色名称并平衡收益，排除在位偏差。|
+|[014](https://arxiv.org/abs/2604.02174)|2026-04-02|P + A|首投后收录于 Findings of EMNLP 2026。角色互换揭示替换偏差。需遮蔽角色名称并平衡收益，排除在位效应。|
 |[015](https://arxiv.org/abs/2608.11632)|2026-08-12|P|有界状态模型验证授权谱系不变量。有限模型中的零违例不能外推开放部署。|
 |[016](https://arxiv.org/abs/2608.02986)|2026-08-04|P|身份约束施加于状态转换。凭据跨主体转移仍可保持标识一致。|
 |[017](https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing)|2026-07-28|R|日期为发现日。机构记录未经授权的行动。行为持续与独立的历史维护目标仍须分别检验。|
@@ -342,7 +392,7 @@ A 期刊或会议摘要，P 作者稿或形式接口，R 一手报告、声明�
 |[024](https://openai.com/index/research-acceleration-view-inside-openai/)|2026-09-06|R|内部实验者人均实验量上升并与工具采用相关。团队构成和瓶颈变化未被随机化。|
 |[025](https://arxiv.org/abs/2609.05339)|2026-09-04|P|迁移具有方向性。主要终点是正确读取合成历史，没有原主体追踪。|
 |[026](https://arxiv.org/abs/2609.04170)|2026-09-03|P|群体内出现违规和举报。制度环境影响行为，未测集体历史是否成为维护对象。|
-|[027](https://arxiv.org/html/2609.17320v1)|2026-09-15|P|作者稿第 5.3 节报告八个环境形成局部共享表达。共同语境足以解释，未测 PA-13 的研究工作流优势。|
+|[027](https://arxiv.org/html/2609.17320v1)|[首投](https://arxiv.org/abs/2609.17320) 2026-09-15|P|作者 [PDF](https://world.emergence.ai/publication/emergenceworld-s2.pdf) 同日生成，首次公开时间未核实。作者稿第 5.3 节报告八个环境形成局部共享表达。共同语境足以解释，未测 PA-13 的研究工作流优势。|
 |[028](https://alignment.openai.com/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/)|2026-09-16|R|事件发生于 07-18，08-09 发现。自写摘要携带额外指令，后续也可消失。文本接续不足以识别稳定偏好。|
 |[029](https://www.irregular.com/research/agentic-self-modification-in-open-weights-systems)|2026-09-16|R|区分修改提案和实际执行。权限与提示改变提案频率，外部分配的改进任务仍在。|
 |[030](https://www.nature.com/articles/s42256-026-01296-8)|2026-08-26|T|期刊观点文与前期预印本阐述内外状态分解。两版属于同一理论线索，无新增连续性实验。|
@@ -361,7 +411,7 @@ A 期刊或会议摘要，P 作者稿或形式接口，R 一手报告、声明�
 |[043](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)|2026-11-24|R|研究者援引日记和笔迹证据。人类提供线索并调档。核对馆藏目录和行程仍不足以独立验证笔迹。|
 |[044](https://arxiv.org/abs/2612.02442v1)|2026-12-01|P|v1 与 v2 的成本降幅分别为 49% 和 45%。平均优势仍为 5.1 分，较弱模型上排序反转。|
 |[045](https://openai.com/safety-alignment/update-aware-reasoning/)|2026-12-08|R|内部训练记录显示对更新后果的推理。缺少保持历史与未来奖励独立变化的对照。|
-|[046](https://arxiv.org/html/2602.00986v3)|2026-02-01|价值信号探针和单层消融涉及解题表现。对自身历史价值仍需特异性检验。|稀疏价值与误差信号可被探针读取。需要对历史价值做特异性干预。|
+|[046](https://arxiv.org/html/2602.00986v3)|2026-02-01|P|作者稿 v3（2026-11-04）。探针可读出稀疏价值与误差信号，单层消融涉及解题表现。对自身历史价值仍需特异性干预。|
 |[047](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=72)|2026-12-10|R|第 72–73 页保留身份的指令是关键混杂。激活释读未直接检验历史是否被独立赋值。|
 |[048](https://arxiv.org/abs/2506.09985)|2022–2026|T|多篇作者稿和实验构成两条研究线。稳定表示、预测规划和物理理解需各自检验。|
 |[049](https://alignment.anthropic.com/2026/pretraining-misalignment/)|2026-12-09|R|语料干预支持行为效应归因，未追踪特定内容经过全部检查点的因果路径。|
@@ -470,9 +520,11 @@ A 期刊或会议摘要，P 作者稿或形式接口，R 一手报告、声明�
 
 - **C02**　[蛋白结构预测](https://www.nature.com/articles/s41586-021-03819-2)和[等离子体磁控制](https://www.nature.com/articles/s41586-021-04301-9)提供具体任务结果。023 讨论数学构造，不能替代湍流预测基准。[量子隐形传态](https://quantum.cloud.ibm.com/learning/en/modules/computer-science/quantum-teleportation)仍涉及经典信息，不能据此认定可控超距传输。
 
+<a id="snapshot"></a>
+
 ## 正文段落审查
 
-按空行分段，连续列表、引文和图式各按原文块计。标题、图片、导航和文献链接不作为论证段。中文 640 段，英文 651 段，按 57 个论证单元汇总。编号为章内段序，链接定位基准提交行号。分段不同不等于内容矛盾。
+**历史快照 9888c79**　下列段数仅对应第五轮基线。按空行分段，连续列表、引文和图式各按原文块计。标题、图片、导航和文献链接不作为论证段。中文 640 段，英文 651 段，按 57 个论证单元汇总。编号为章内段序，链接定位基准提交行号。分段不同不等于内容矛盾。
 
 |章|中文|English|判断与可检验边界|
 |---|---|---|---|

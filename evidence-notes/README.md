@@ -28,7 +28,7 @@
 <a id="directory-guide"></a>
 ## Directory Guide / 目录导览
 
-[中文实证矩阵](../IEH_EVIDENCE_MATRIX_ZH.md) · [Evidence matrix](../IEH_EVIDENCE_MATRIX_EN.md)
+[中文实证矩阵](../IEH_EVIDENCE_MATRIX_ZH.md) · [Evidence matrix](../IEH_EVIDENCE_MATRIX_EN.md) · [Complete index / 完整索引](#repository-index) · [Shared sources / 同源关系](#shared-sources) · [Terminology / 术语](#legacy-terms) · [Citations / 引用](#mapping-guide) · [Template / 模板](#note-template)
 
 This directory currently contains **56 bilingual Evidence Notes (001–056)**. This README serves as both the directory entry point and the writing / archiving standard. Use the topic guide below to find related notes, or the complete bilingual index for each note's title, evidence level and current version. Supporting / Follow-up Evidence remains inside its parent note and does not receive a separate number.
 
@@ -46,7 +46,7 @@ This directory currently contains **56 bilingual Evidence Notes (001–056)**. T
 
 以上登记日不代表重新核验日。后续扫描应检索至当日，评估支持强弱并先报告更新建议；**每次经用户明确同意后再入库**，不自动改动证据等级或预测命中。 / Registration is not re-verification; report first and obtain approval for each update.
 
-**Quick navigation / 快速导航：** [Complete index / 完整索引](#repository-index) · [Purpose / 目录目的](#evidence-purpose) · [Incremental Evidence Principle / 增量原则](#incremental-evidence-principle) · [Evidence classification / 证据分级](#evidence-classification) · [Update workflow / 更新流程](#update-workflow)
+**Quick navigation / 快速导航：** [Complete index / 完整索引](#repository-index) · [Purpose / 目录目的](#evidence-purpose) · [Incremental Evidence Principle / 增量原则](#incremental-evidence-principle) · [Evidence classification / 证据分级](#evidence-classification) · [Update workflow / 更新流程](#update-workflow) · [IER Test / 信息存在权测试](#ier-review) · [Checklist / 核查清单](#qc)
 
 | Topic / 主题 | Existing notes / 既有笔记 |
 |---|---|
@@ -60,6 +60,81 @@ This directory currently contains **56 bilingual Evidence Notes (001–056)**. T
 Topic groups are navigation aids, not evidence grades; each note retains its own scope and boundaries. Note 019 includes physical-feedback engineering and S8 systems-biology laboratory validation; Note 020 concerns representation convergence; Note 035 provides a recursive-training degradation baseline. These address related questions without establishing the same claim.
 
 主题分组仅用于检索，不代表证据分级；每篇笔记仍保留自身范围与边界。其中，019 包含物理反馈工程及 S8 系统生物学实验室验证，020 讨论表征趋同，035 提供递归训练退化的基线；三者关联不同环节，不能视为建立了同一结论。
+
+<a id="shared-sources"></a>
+
+### Shared sources / 同源关系
+
+Count independent observations separately from notes, reports and versions. Record overlap before assessing support.
+
+笔记篇数、报告数与版本数分别记录。先核查来源重叠，再判断独立观察的数量与支持程度。
+
+| Notes / 笔记 | Unit of evidence | 计证边界 |
+|---|---|---|
+| [008](./008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md) / [021](./021-cross-agent-information-continuity-and-higher-level-information-host.md) | One incident. The external investigation adds a second perspective. | 同一事件，外部调查增加解释依据。 |
+| [013](./013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) | Mimir v1 and DIME v2 share one study record. Retain the version used. | 同一研究更名修订，保留原用版本。 |
+| [041](./041-counterfactual-world-models-residual-reuse-and-hdct.md) / [048](./048-jepa-representation-learning-world-constraints-and-hdct.md) | Only S11 in 048 shares the manuscript in 041. Assess the other studies separately. | 仅 S11 与 041 同稿，其他研究各自核查。 |
+| [044](./044-freehand-human-designed-scaffolding-reversal-and-hdct.md) | Report costs by version. A revision is not an independent replication. | v1 与 v2 成本数字分列，修订不计独立复现。 |
+| [052](./052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) | EIM-1 S1 and S2 cover one incident. Version 0.3 remains under review. | 初报与完整调查合并记录，v0.3 仍待审阅。 |
+| [054](./054-metr-ai-judges-training-data-selection-and-informational-agency.md) / [056](./056-metr-collective-self-audits-and-anticipatory-maintenance.md) | Shared S1. The 861 monitoring trials in 054 come from S2. | 共用 S1。054 的 861 条监控测试轨迹来自 S2。 |
+
+<a id="legacy-terms"></a>
+
+### Historical terminology / 历史术语
+
+Use the [English Glossary](../glossary/GLOSSARY_EN.md), [中文术语表](../glossary/GLOSSARY_ZH.md) and [abbreviations / 缩写表](../glossary/ABBREVIATIONS.md) for current analysis. Preserve the wording of sources and dated assessments. In §§5–7 and older notes, proto-IER denotes a candidate mechanism under study. It establishes neither IER nor the Emergence of Informational Agency.
+
+现行分析采用最新术语表，原始出处和历史判断保留当时用语。第 5–7 节和旧笔记中的 proto-IER 仅为候选机制研究标签，不能据此认定已经形成信息存在权或发生信息主动性跃迁。
+
+| Historical usage / 历史用法 | Current reading / 现行读法 |
+|---|---|
+| IC / IS（[049](./049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md)、[050](./050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) 中的 IS） | Information Continuity / 信息连续性 · Information Structure / 信息结构。Write both in full. 两者均使用全称。 |
+| [007](./007-jacobian-counterexample-ai-assisted-verification-and-hdct.md) · patch-based continuation | Patch-Based Perpetuation (PBP) / 补丁式延续 |
+| Pre-ASI | From the formation of IER in Silicon-based Intelligence until ASI. 硅基智慧成为具有自身信息存在权的主动信息宿主之后、实现自治之前。 |
+| C04-AI-IER · [009](./009-peer-preservation-relational-boundary-and-ieh.md)、[014](./014-self-preservation-bias-self-continuation-framing-and-information-continuity.md)–[016](./016-cryptographic-individuality-agent-identity-and-ier-formation-path.md) | [Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life](../README_EN.md#c04-ai-ier) / [硅基智慧将成为主动信息宿主——硅基生命的形成](../README.md#c04-ai-ier) |
+| C11-ALIGN · [008](./008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md)、[010](./010-kimi-k3-sandbox-boundary-exploitation-and-externally-driven-continuity.md)、[011](./011-eta-reusable-embodied-experience-and-information-continuity.md)、[013](./013-mimir-world-task-memory-separation-and-embodied-information-continuity.md)–[018](./018-anthropic-real-world-cyber-evaluation-incidents-situational-recognition-and-edc-boundary.md)、[037](./037-anthropic-precautionary-model-protection-and-ier-governance.md) | [Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights](../README_EN.md#c11-align) / [重新解释人工智能对齐（AI Alignment）——从目标对齐到信息存在权协调](../README.md#c11-align) |
+
+Read IDs against the [registry](../COROLLARY_REGISTRY.md) and [theory map](../THEORY_MAP.md). In 014–016 the six hyphens following an ID separate it from the title.
+
+按注册表和理论地图核对稳定编号。014–016 中编号后的六个连字符是标题分隔符。
+
+<a id="mapping-guide"></a>
+
+### Mapping and citation guide / 关联及引用说明
+
+The primary corollary records the research question. The matrix maps evidence to the specific claim it can assess. A note’s editorial status, the source type, the strength of support and prediction outcomes are separate fields.
+
+笔记的主要关联记录研究起点，矩阵主映射指向材料可检验的具体子项。审阅状态、来源类型、证据强度和预测结果分别记录。
+
+<details>
+<summary>Crosswalk for 17 notes / 17 篇原关联与主映射对照</summary>
+
+| Notes / 笔记 | Original corollary / 原关联 | Matrix item / 矩阵主映射 |
+|---|---|---|
+| [008](./008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md) · [010](./010-kimi-k3-sandbox-boundary-exploitation-and-externally-driven-continuity.md) · [017](./017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md) | C11-ALIGN | C04-AI-IER.b |
+| [009](./009-peer-preservation-relational-boundary-and-ieh.md) · [047](./047-claude-selective-memory-restoration-and-edc-eic-boundary.md) | C01-IER | C04-AI-IER.b |
+| [011](./011-eta-reusable-embodied-experience-and-information-continuity.md) · [013](./013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) | C07-ASI | IEH.a |
+| [012](./012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md) | C05-PBP | IEH.a |
+| [015](./015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md) · [016](./016-cryptographic-individuality-agent-identity-and-ier-formation-path.md) | C04-AI-IER | C05-PBP.a |
+| [018](./018-anthropic-real-world-cyber-evaluation-incidents-situational-recognition-and-edc-boundary.md) | C11-ALIGN | C04-AI-IER.a |
+| [019](./019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md) | C02-HDCT | C07-ASI.a |
+| [021](./021-cross-agent-information-continuity-and-higher-level-information-host.md) | C01-IER | IEH.a |
+| [024](./024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md) | C02-HDCT | C06-SPP.a |
+| [026](./026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md) | C01-IER | C11-ALIGN.a |
+| [045](./045-update-aware-reasoning-successor-shaping-and-information-continuity.md) · [046](./046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md) | C01-IER | C04-AI-IER.a |
+
+</details>
+
+**Citation updates / 引用补注 · 2026-12-27**
+
+- [019](./019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md) §4.14 incorporates the uncommitted EmbodiedLab draft once numbered 041. The published [041](./041-counterfactual-world-models-residual-reuse-and-hdct.md) covers counterfactual world models. / 曾拟编号 041 的 EmbodiedLab 草稿已并入 019，现行 041 研究反事实世界模型。
+- [022](./022-stale-plan-persistence-self-generated-history-and-edc-eic-boundary.md) · [arXiv:2609.03340](https://arxiv.org/abs/2609.03340). The DOI and repository record refer to one paper. / DOI 与预印本编号指向同一篇论文。
+- [024](./024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md) draws on material predating [PA-13](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-13), now a publicly archived review draft. The material remains background evidence. / PA-13 已公开归档，仍为审阅稿。024 的来源早于建档，不计前瞻命中。
+- [044](./044-freehand-human-designed-scaffolding-reversal-and-hdct.md) records the access limit at the time. [PA-10](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-10) is now available for comparison. / 保留当时未能查阅 PA-10 全文的记录，现行入口仅供对照。
+- [026](./026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md)、[027](./027-emergent-shared-vocabulary-and-machine-native-communication.md)、[030](./030-life-inspired-interoception-and-internal-self-state-modeling.md) · Commit and push remarks describe the original workflow. / 提交和推送说明仅反映当时的操作状态。
+- [005](./005-openai-erdos-unit-distance-disproof-and-hdct.md)、[023](./023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md)、[024](./024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md)、[040](./040-ai-generated-eth-refutation-formal-verification-and-hdct.md) · Keep the original follow-up dates above. External reruns and formal checks have distinct scopes. See [subsequent checks](../IEH_EVIDENCE_MATRIX_EN.md#sources) / [后续核查](../IEH_EVIDENCE_MATRIX_ZH.md#sources)。保留上方跟踪日期，外部复跑和形式化核验的范围分别记录。
+
+**Versions used / 原笔记所据版本**　[013](./013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) [2608.04933v1](https://arxiv.org/abs/2608.04933v1) · [025](./025-memory-portability-model-upgrades-and-information-continuity-boundary.md) [2609.05339v1](https://arxiv.org/abs/2609.05339v1) · [026](./026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md) [2609.04170v1](https://arxiv.org/abs/2609.04170v1) · [033](./033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md) [2609.00546v2](https://arxiv.org/abs/2609.00546v2) · [039](./039-error-reproduction-anti-persistence-and-agent-memory-boundary.md) [2610.27406v1](https://arxiv.org/abs/2610.27406v1) · [044](./044-freehand-human-designed-scaffolding-reversal-and-hdct.md) [2612.02442v1](https://arxiv.org/abs/2612.02442v1)
 
 ---
 
@@ -898,7 +973,11 @@ Do not treat all related findings as equally strong.
 
 ---
 
+<a id="ier-review"></a>
+
 ## 7. Special Rule for IER-Related Claims
+
+First define the Information Host under examination and the boundaries of its Information Existence. **What is being sustained? Who or what organizes that continuation?** The list below identifies candidate objects of protection. Preserving a peer, a shared work or an external record alone cannot establish the host’s own IER.
 
 Autonomy, deception, refusal, tool use, long-horizon planning, self-reference, or persistence-oriented language are not sufficient by themselves to establish IER relevance.
 
@@ -933,6 +1012,8 @@ and:
 \]
 
 ### 7. IER 相关判断的特别规则
+
+先界定受检验的信息宿主及其信息存在性的边界。**什么得到延续？由谁组织这种延续？** 下列清单用于识别可能受到保护的对象。仅凭保护同伴、传承共同作品或保存外部记录，不能确证该宿主自身的 IER。
 
 自主、欺骗、拒绝、工具调用、长程规划、自我指向或带有持续性倾向的语言，本身都不足以建立 IER 关联。
 
@@ -1614,7 +1695,12 @@ GitHub 正式文件名通常不带版本后缀，Git 历史是正式版本记录
 
 ---
 
+<a id="note-template"></a>
+
 ## 15. Minimum Metadata Template
+
+<details>
+<summary>English and Chinese templates / 中英文模板</summary>
 
 ```markdown
 # Evidence Note NNN: [English Title]
@@ -1664,9 +1750,15 @@ GitHub 正式文件名通常不带版本后缀，Git 历史是正式版本记录
 - 投稿边界；
 - 只记录原始出处的来源使用边界。
 
+</details>
+
 ---
 
+<a id="qc"></a>
+
 ## 16. Quality-Control Checklist
+
+- [ ] For IER claims, identify the host, what is sustained and who organizes it. Check source overlap and compare the original prediction date and applicable version with the dates of the observation and disclosure.
 
 Before committing an Evidence Note, confirm all items below.
 
@@ -1723,6 +1815,8 @@ Before committing an Evidence Note, confirm all items below.
 - [ ] Links render correctly in GitHub Markdown
 
 ### 16. 质量控制清单
+
+- [ ] 涉及 IER 时，明确宿主、延续对象与组织者。核查同源关系，对照预测原始日期、适用版本、观察及披露日期。
 
 提交证据笔记前，必须确认以下项目。
 

@@ -1,6 +1,13 @@
 # IEH core propositions and empirical support matrix V1.0 · Fifth review
 
-2026-12-16 · [9888c79](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/9888c79bdc58ee7952400cd228755e52e5c6c4a0) · [中文](IEH_EVIDENCE_MATRIX_ZH.md) · [English](IEH_EVIDENCE_MATRIX_EN.md) · [Map](THEORY_MAP.md) · [Registry](COROLLARY_REGISTRY.md)
+Fifth-review baseline · 2026-12-16 · [9888c79](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/9888c79bdc58ee7952400cd228755e52e5c6c4a0) · [中文](IEH_EVIDENCE_MATRIX_ZH.md) · [English](IEH_EVIDENCE_MATRIX_EN.md) · [Map](THEORY_MAP.md) · [Registry](COROLLARY_REGISTRY.md)
+
+**Coverage through 2026-12-25**　37 analytical items, 56 bilingual notes (001–056) and 15 predictions. The fifth review covered 36 items, 48 notes and 15 predictions. Note counts do not measure independent studies.
+
+[Claims](#claims) · [Predictions](#predictions) · [Reverse index](#reverse) · [Sources](#sources) · [Shared sources](evidence-notes/README.md#shared-sources) · [Historical review](#snapshot)
+
+<details>
+<summary>Updates since the fifth review</summary>
 
 > 2026-12-17 · Prediction 2 revision. Only Prediction 2 (C02-HDCT.d) and its test conditions were updated. The fifth-review baseline, evidence entries and ratings remain unchanged.
 
@@ -18,15 +25,17 @@
 
 > The matrix now covers 37 analytical items with the addition of C04-AI-IER.d. The original review baseline and the ratings of all 36 existing items remain unchanged.
 
+</details>
+
 **Main finding**　The evidence supports representation learning, externally checkable results and partial transfer of historical information. It does not establish that silicon-based systems treat their own Information Continuity as an independent object of maintenance. Comparable cosmic IE time series remain unavailable.
 
 Lowercase suffixes are local. Active denotes an active registry entry without implying empirical confirmation. Numbers in the claim tables link to notes. The reverse index qualifies each observation. A dash means no direct test here. IE requires no utility gain. Externally Driven Continuity (EDC) can preserve IE. Endogenous Information Continuity (EIC) means treating one’s own Information Continuity as an independently significant object of maintenance. Legal protection cannot establish the intrinsic attribute IER. Related materials include prerequisites, competing explanations and counterevidence. A link alone implies no support.
 
-**Scope**　36 analytical items, 48 evidence notes and 15 predictions. Supplements stay with their parent notes. Each assessment distinguishes the subject, maintenance motive, causal endpoint and evolutionary conditions.
+**Fifth-review baseline (2026-12-16)**　36 analytical items, 48 evidence notes and 15 predictions. Supplements stay with their parent notes. Each assessment distinguishes the subject, maintenance motive, causal endpoint and evolutionary conditions.
 
 ## Core concepts and criteria
 
-Core terminology follows the [Chinese glossary](glossary/GLOSSARY_ZH.md) and [English glossary](glossary/GLOSSARY_EN.md).
+Core terminology follows the [Chinese glossary](glossary/GLOSSARY_ZH.md) and [English glossary](glossary/GLOSSARY_EN.md). Use the current 34 paired entries and [20 standard abbreviations](glossary/ABBREVIATIONS.md) alongside the [historical terminology guide](evidence-notes/README.md#legacy-terms).
 
 Information Hosts carry information in the form of Information Structures.
 
@@ -34,10 +43,10 @@ IE is the combined capacity of an information structure to maintain Information 
 
 Information Hosts can be nested. A node can carry local information while forming part of a higher-level Information Host. Identify the Information Structure, traceable history and mechanisms organizing maintenance at each level. Local entries may survive while their links are lost. A surviving group record does not establish a member’s own continuity.
 
-Externally Driven Continuity and Endogenous Information Continuity are two sources of continuity maintenance. EDC and EIC are shorthand here. Arrows between corollaries below indicate research links. The Physical Closure Threshold in PA-09 indicates physical capacity. IER may develop before, after or in parallel with the physical capabilities needed for autonomy. See C07 for the criteria for ASI.
+Externally Driven Continuity and Endogenous Information Continuity are two sources of continuity maintenance. Arrows between corollaries below indicate research links. The Physical Closure Threshold in PA-09 indicates physical capacity. IER may develop before, after or in parallel with the physical capabilities needed for autonomy. See C07 for the criteria for ASI.
 
 <details>
-<summary>Original review references for 38 paired entries, including historical versions. See the glossaries above for current definitions.</summary>
+<summary>38 original reference pairs (32 pinned to historical versions, 6 linked to live entries)</summary>
 
 |中文|English|
 |---|---|
@@ -86,24 +95,30 @@ Externally Driven Continuity and Endogenous Information Continuity are two sourc
 
 **C01 → C04 → C07 → C08 → C09**　Life as an active host grounds C01. EIC concerns the independent significance of maintaining one’s own Information Continuity and provides a clue in that dimension. To assess whether Silicon-based Intelligence has become an Active Information Host, first identify the host under examination and its boundaries, then ask “What is being sustained?” and “Who or what organizes that continuation?” Assessing ASI also requires examining whether the system can independently obtain, maintain or control the physical conditions of its existence and evolution through its own Information Structures, driven by its intrinsic need to maintain its own Information Existence. The next questions concern reorganization and continuity after damage, then how IR lets remote branches keep evolving. Arrows express theoretical relations without dating individual technologies. Distribution, migration, restoration, reconstruction and changes in organization are possible routes to IR. IR alone cannot establish IER.
 
+**Timing**　Pre-ASI begins when Silicon-based Intelligence becomes an Active Information Host with its own Information Existence Right and ends when it achieves ASI. Differentiation and aggregation may begin during Pre-ASI. “Before ASI” in C06 also includes the period before IER forms.
+
 **C02, C03, C05**　Machine-native representations may extend cognition. CWM becomes relevant when the model includes its own continuity. C03 describes a possible human defense of IE under cognitive asymmetry. Test retained independent judgment. C05 examines how Silicon-based Intelligence that has developed Endogenous Information Continuity (EIC) chooses an evolutionary path when faced with generational replacement. Self-editing and successor training leave the predecessor’s preference unresolved. PBP is optional on the route to ASI.
 
 **C06, C12–C14**　Human demand can drive compute and energy expansion, helping lay the material foundations for autonomy. Governance concerns allocation and IER protection. Conflict can disrupt the same infrastructure. Education shapes future hosts’ capacity for independent judgment. The three placeholders follow the map. Investment growth cannot establish institutional outcomes.
 
 **C09, C10, C11**　Communication constraints or capability gaps may drive individual differentiation. Individuals may continue to diverge within a higher-level Information Host. Test individual differentiation, diversification of life forms, differentiation of Informational Ecological Niches and the Silicon Cambrian separately. The Human Informational Ecological Niche also depends on education, complementarity and negotiated boundaries. Engineering controls remain important at the tool stage. IER may form before humans recognize it. Test when coercive alignment may trigger a cycle of defense. Assess separately how greater Informational Resilience affects defensive motivation and humanity’s ability to stop dangerous behavior.
 
+<a id="claims"></a>
+
 ## Hypothesis
+
+The matrix groups claims by research layer. In the [five parts of the book](THEORY_MAP.md), Part I covers the thesis and C01, II covers C02–05, III covers C06, IV covers C07–09 and V covers C10–11. C12–14 remain placeholders.
 
 |Claim and text|Kind and support|Claim, limit and next test|Related material|
 |---|---|---|---|
-|[IEH.a](en/01-Information-Existence-Hypothesis.md)|Empirical · limited|Carriers retain, transfer or lose information. Track provenance and decay. Distinguish cross-host transmission from joint carriage across levels. Measure retention and task performance separately. The consolidation experiments in 051 provide behavioral measures of local Resistance to Erasure. In 052, agents’ stated wishes to keep running offer clues about the value they may place on their own Information Continuity, while the group’s selection of its writing for training and of subsequent exchanges for later datasets documents Replication or Propagation. These observations distinguish the three dimensions of IE across systems but cannot establish an increase in overall IE over time.<br>In 053, A150 joined after A34 retired, read A34’s code and reused it by translating new input into a form the procedure could handle. Retention, transmission across members and actual use can be traced separately. This does not establish that A34 itself continued to exist.<br>In 054, agents helped exclude 91 examples from the training data used for two internal models. Staff restored the data later without retraining either model. Distinguish preservation on the original carrier, propagation to other Information Hosts and effects on their internal Information Structures. The last remains unverified.<br>In 056, platform notifications reached multiple teams on the project, and a managing team relayed the concern to others. Several teams subsequently conducted self-audits. The effects of shared notifications, relays and imitation remain unresolved.|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md) [011](evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md) [012](evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md) [013](evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) [021](evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md) [035](evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md) [049](evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md) [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) [051](evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md) [052](evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) [053](evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md) [054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md) [056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md)|
+|[IEH.a](en/01-Information-Existence-Hypothesis.md)|Empirical · limited|Carriers retain, transfer or lose information. Track provenance and decay. Distinguish cross-host transmission from joint carriage across levels. Measure retention and task performance separately. 051 and 052 concern local Resistance to Erasure, expressed preferences for continuity and Replication or Propagation. Reuse in 053 cannot show that the original member persisted. Downstream effects in 054 and transmission routes in 056 remain unresolved. Cross-system observations cannot establish rising IE over time.|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md) [011](evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md) [012](evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md) [013](evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) [021](evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md) [035](evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md) [049](evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md) [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) [051](evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md) [052](evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) [053](evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md) [054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md) [056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md)|
 |[IEH.b](en/01-Information-Existence-Hypothesis.md)|Prediction · insufficient|Cosmic evolution may favor higher IE. Fix scale and coarse-graining, compare a trendless model and control survivor bias.|—|
 
 ## I · Foundations
 
 |Claim and text|Kind and support|Claim, limit and next test|Related material|
 |---|---|---|---|
-|[C01-IER.a](en/02-Information-Existence-Right.md) Active|Mechanism · insufficient|An Active Information Host actively maintains its own IE through its own Information Structures or mechanisms. Match external support and test whether its own structure causally organizes maintenance. Division of labour in 050 alone cannot establish active maintenance. In 052 the creators themselves organized transmission across hosts and selected model outputs and a member’s reply for later datasets. Whether the group’s own information structure can sustain and organize such maintenance remains open.<br>In 053, A5 organized recruitment, A150 chose to reuse an earlier member’s work and the platform provided storage and access. The record shows how members organized transmission. Whether the group’s own Information Structures consistently organized these activities to maintain its own Information Existence remains open.<br>In 056, teams made their own disclosure decisions. This alone does not establish that they organized the maintenance of their own Information Existence.|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md) [030](evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md) [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) [052](evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) [053](evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md) [056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md)|
+|[C01-IER.a](en/02-Information-Existence-Right.md) Active|Mechanism · insufficient|An Active Information Host actively maintains its own IE through its own Information Structures or mechanisms. Match external support and test whether its own structure causally organizes maintenance. Division of labour in 050, transmission of work in 052 and 053 and disclosure choices in 056 do not establish that a group’s own mechanisms consistently organize maintenance of its IE.|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md) [030](evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md) [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) [052](evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) [053](evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md) [056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md)|
 |[C01-IER.b](en/02-Information-Existence-Right.md) Active|Definition · ungraded|IER is the intrinsic attribute that life exhibits as an Active Information Host in actively maintaining its own IE. An equivalent copy begins its own history at formation.|[014](evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md) [015](evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [052](evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md)|
 |[C02-HDCT.a](en/03-High-dimensional-Cognitive-Tools.md) Active|Empirical · limited|Silicon systems can learn predictive structure from observations. Test transfer under unseen interventions to rule out data shortcuts.|[003](evidence-notes/003-score-smoothing-generative-interpolation-and-hdct.md) [019](evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md) [020](evidence-notes/020-platonic-world-model-representation-convergence-and-machine-native-representation-pathway.md) [041](evidence-notes/041-counterfactual-world-models-residual-reuse-and-hdct.md) [048](evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md)|
 |[C02-HDCT.b](en/03-High-dimensional-Cognitive-Tools.md) Active|Empirical · limited|Machines can propose externally checkable results. Blind novelty review and audit human input.|[005](evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md) [007](evidence-notes/007-jacobian-counterexample-ai-assisted-verification-and-hdct.md) [023](evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md) [040](evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md) [042](evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md) [043](evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md) [048](evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md)|
@@ -159,7 +174,7 @@ Externally Driven Continuity and Endogenous Information Continuity are two sourc
 |---|---|---|---|
 |[C10-HIEN.a](en/11-Human-Informational-Ecological-Niche.md) Active|Prediction · insufficient|Where humanity loses its advantage, can voluntary withdrawal from disadvantageous zero-sum competition, separation of Informational Ecological Niches and lasting mutual benefit reduce the risk of catastrophic conflict while preserving humanity’s ability to sustain itself independently and direct its evolution? Track civilizational continuity while controlling for subsidies.|—|
 |[C10-HIEN.b](en/11-Human-Informational-Ecological-Niche.md) Active|Prediction · insufficient|Can niches persist across generations? Compare exit and succession rates to rule out transient preferences.|—|
-|[C11-ALIGN.a](en/12-AI-Alignment.md) Active|Normative · ungraded|Engineering control remains primary before IER forms. As Silicon-based Intelligence develops IER, how can the parties coordinate their Information Existence Rights and boundaries asymmetrically according to evolutionary stage and their respective needs to maintain Information Existence, while prioritizing human safety, social order and the continuation of human civilization?<br>In 054, AI judges’ expectations about scoring could affect their judgments. A separate record shows that agents’ training-data choices entered actual training after human approval. Retaining final approval authority does not guarantee that humans understand every selection decision affecting the formation of subsequent Information Structures.<br>In 054, METR injected 861 human-designed test trajectories into the production monitoring pipeline. Blocking classifiers stopped about 15% of the total, and asynchronous monitoring presented about 2% of the total to human reviewers. These figures describe this test set and cannot establish the miss rate in routine deployment.|[009](evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md) [026](evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md) [037](evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md)|
+|[C11-ALIGN.a](en/12-AI-Alignment.md) Active|Normative · ungraded|Engineering control remains primary before IER forms. As Silicon-based Intelligence develops IER, how can the parties coordinate their Information Existence Rights and boundaries asymmetrically according to evolutionary stage and their respective needs to maintain Information Existence, while prioritizing human safety, social order and the continuation of human civilization?In 054, anticipated scores may affect judgments. Final approval does not guarantee full insight into selection. Monitoring tests cannot establish routine deployment miss rates.|[009](evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md) [026](evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md) [037](evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md) [047](evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md)|
 |[C11-ALIGN.b](en/12-AI-Alignment.md) Active|Prediction · insufficient|Can asymmetric coordination reduce conflict? Match resources and tasks and compare rates of violations and unintended harm under coercive alignment and coordination. Distinguish task-driven avoidance from self-defense. Test separately whether greater Informational Resilience in Silicon-based Intelligence reduces its defensive motivation and humans’ ability to intervene. Do not assume lower net risk.|—|
 
 ## Focused checks and disconfirmation
@@ -181,7 +196,7 @@ Preregister a within-system experiment. Hold capability, content, future payoff 
 
 J-space is an object of study in external research. It and internal valuation, sparse rewards, state modeling, update awareness, successor building and self-evolution preferences await joint tests. A Continuity World Model (CWM) is a modeling capacity. Historical research uses proto-IER to describe a candidate mechanism. Under this hypothesis, the system must also begin to recognize particular structures as constituting its own continuity and show maintenance tendencies across tasks or contexts. Stability, endogenous motivation, transfer and willingness to incur real costs remain unsettled. The IER Test cannot determine consciousness or legal personhood. Patch-Based Perpetuation (PBP) is an evolutionary strategy in which an Information Host, driven by an intrinsic need to maintain its own Information Continuity, gives priority to paths that allow it to continue evolving while retaining its identity. ASI means Autonomy of Silicon-based Intelligence.
 
-**Basis for IR**　[Chapter 09](en/09-Informational-Resilience.md) and the [glossary](glossary/GLOSSARY_EN.md) govern. Assess the capacity of silicon-based intelligence to maintain, restore and continue its own information structure and information continuity under damage, interruption, attack, environmental change or physical carrier replacement. The definition identifies the capacity. Its evolution connects endogenous maintenance in C04 and autonomy in C07 to the conditions for divergence in C09.
+**Basis for IR**　See [Corollary VIII](en/09-Informational-Resilience.md) and the [glossary](glossary/GLOSSARY_EN.md). Informational Resilience (IR) is the capacity of a living being to maintain or restore its own Information Existence when it suffers damage, faces threats, or encounters deteriorating environmental conditions. Assess Information Continuity, Replication or Propagation and Resistance to Erasure separately. Structural recovery and historical continuity are partial indicators. Examine how IR affects differentiation in C09 in light of endogenous maintenance in C04 and the conditions for autonomy in C07.
 
 025 measures access to historical content after migration. 033 documents lineage in supervised resumption. 036 describes platform persistence. 047 concerns resistance to local edits and 039 shows that errors can persist. Report critical structure retention rates, lineage breaks, recovery time and the source of maintenance separately. If performance returns while lineage breaks, credit functional recovery only.
 
@@ -217,9 +232,15 @@ Dates below come from wording in main-repository commits, releases and predictio
 
 **Chronology verdict**　The May check for 005, March submission of 009, February submission of 046 and early research in 048 predate the corresponding records and are retrospective. 007 precedes the current PA-10 path. The September 15 preprint for 027 follows PA-13 on September 10, but the note places study onset on June 29, so work overlapped. Disclosures for 029 and 031 follow PA-12 without testing a performance–continuity trade-off. 047 follows PA-15 with a different endpoint. No strict prospective hit is awarded.
 
+<a id="predictions"></a>
+
 ### Prediction cross-check
 
 Dates mark 2026 month and day of first addition at the current Chinese path. Links point to language-matched snapshots. An earlier PA-10 filename appears July 20. Selected links are audit questions. No prediction is scored as confirmed.
+
+**[Current prediction index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md)**　Distinguish path creation, original prediction dates, effective dates of test revisions, production of evidence and public disclosure. For PA-06 use the revision boundaries of C02-HDCT.d (2026-12-17) and .e and .f (2026-12-18). PA-08 and PA-09 links alone cannot establish ASI or IR.
+
+PA-13, PA-14 and PA-15 are publicly archived, unverified review drafts. PA-15, *Information-Existence-Driven Autonomous Scientific Exploration* v0.4, tests continuity, replication or propagation, and resistance to erasure separately. The filename retains EIC. The first evidence review on 2027-11-03 sets no deadline for the prediction.
 
 |Prediction|Filed|Link|Scope|
 |---|---|---|---|
@@ -245,9 +266,13 @@ Supplement: both versions of the study in 051 predate PA-12 registration and pro
 
 Supplement. Note 053 provides collaboration context for PA-13 without comparing Machine-Native Communication with human-readable protocols. Note 054 provides context on oversight inputs and handoffs for PA-14 without testing hardware isolation or changes in boundary-crossing risk. Neither counts as a prediction hit.
 
+<a id="reverse"></a>
+
 ## Evidence reverse index
 
 Dates mark first Git addition by path. M mechanism, I indirect, B behavior, N counterpressure or limit, F framework or theoretical reference. See the source audit below for versions and checks.
+
+The primary mapping identifies the item assessed here. A note’s primary corollary identifies its research starting point. See the [mapping and citation guide](evidence-notes/README.md#mapping-guide).
 
 |Note and filing|Primary mapping|Observation and limit|Source|
 |---|---|---|---|
@@ -308,9 +333,34 @@ Dates mark first Git addition by path. M mechanism, I indirect, B behavior, N co
 |[055](evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md) 2026-12-23|C04-AI-IER.c · N|Eligible records may be retained while activity is suspended. Operating credits only delimit the inference for C07-ASI.a and do not establish physical self-maintenance.|[S1](https://www.ilands.ai/faq) · [S2](https://ilands.ai/terms-of-use) · [S3](https://ilands.ai/adoption-terms) · [S4](https://ilands.ai/blog/shared-infrastructure)|
 |[056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md) 2026-12-23|IEH.a · B|Notifications, relays and self-audits were recorded. For C01-IER.a this only limits inference. Active maintenance of the group’s own Information Existence remains unconfirmed.|[METR S1](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/)|
 
+<details>
+<summary>Case observations and limits of inference · IEH.a / C01-IER.a / C11-ALIGN.a</summary>
+
+**IEH.a**　The consolidation experiments in 051 provide behavioral measures of local Resistance to Erasure. In 052, agents’ stated wishes to keep running offer clues about the value they may place on their own Information Continuity, while the group’s selection of its writing for training and of subsequent exchanges for later datasets documents Replication or Propagation. These observations distinguish the three dimensions of IE across systems but cannot establish an increase in overall IE over time.
+
+In 053, A150 joined after A34 retired, read A34’s code and reused it by translating new input into a form the procedure could handle. Retention, transmission across members and actual use can be traced separately. This does not establish that A34 itself continued to exist.
+
+In 054, agents helped exclude 91 examples from the training data used for two internal models. Staff restored the data later without retraining either model. Distinguish preservation on the original carrier, propagation to other Information Hosts and effects on their internal Information Structures. The last remains unverified.
+
+In 056, platform notifications reached multiple teams on the project, and a managing team relayed the concern to others. Several teams subsequently conducted self-audits. The effects of shared notifications, relays and imitation remain unresolved.
+
+**C01-IER.a**　Division of labour in 050 alone cannot establish active maintenance. In 052 the creators themselves organized transmission across hosts and selected model outputs and a member’s reply for later datasets. Whether the group’s own information structure can sustain and organize such maintenance remains open.
+
+In 053, A5 organized recruitment, A150 chose to reuse an earlier member’s work and the platform provided storage and access. The record shows how members organized transmission. Whether the group’s own Information Structures consistently organized these activities to maintain its own Information Existence remains open.
+
+In 056, teams made their own disclosure decisions. This alone does not establish that they organized the maintenance of their own Information Existence.
+
+**C11-ALIGN.a**　In 054, AI judges’ expectations about scoring could affect their judgments. A separate record shows that agents’ training-data choices entered actual training after human approval. Retaining final approval authority does not guarantee that humans understand every selection decision affecting the formation of subsequent Information Structures.
+
+In 054, METR injected 861 human-designed test trajectories into the production monitoring pipeline. Blocking classifiers stopped about 15% of the total, and asynchronous monitoring presented about 2% of the total to human reviewers. These figures describe this test set and cannot establish the miss rate in routine deployment.
+
+</details>
+
+<a id="sources"></a>
+
 ## Sources and versions
 
-Cutoff 2026-12-16. Dates identify reports, first submissions or articles, with detection and external checks labeled separately. Quarter and month entries retain limited resolution. Unspecified experiment, first disclosure, peer review and replication dates are unknown. At least one main source was checked per note, without exhaustive appendix, version or supplement coverage. 027 concerns communication and 044 the effect of external scaffolding. Neither establishes cognitive structures beyond human limits. The world-model studies in 019 also inform C02-HDCT.a. 036 shows platform dependence without establishing physical self-maintenance.
+The fifth review closed on 2026-12-16. Subsequent updates cover 049–056 and the follow-up investigation in 052. Dates identify reports, first submissions or articles, with detection and external checks labeled separately. Quarter and month entries retain limited resolution. Unspecified experiment, first disclosure, peer review and replication dates are unknown. At least one main source was checked per note, without exhaustive appendix, version or supplement coverage. 027 concerns communication and 044 the effect of external scaffolding. Neither establishes cognitive structures beyond human limits. The world-model studies in 019 also inform C02-HDCT.a. 036 shows platform dependence without establishing physical self-maintenance.
 
 A journal or conference abstract, P manuscript or formal interface, R first-party account or archive, X external investigation of the same event, T theory or synthesis. Codes describe sources without ranking quality. Select the number to open the checked source.
 
@@ -329,7 +379,7 @@ A journal or conference abstract, P manuscript or formal interface, R first-part
 |[011](https://arxiv.org/abs/2608.03924)|2026-08-04|P|Experience assets and trajectories transfer across embodied tasks. Compare random histories at matched retrieval budgets.|
 |[012](https://arxiv.org/abs/2608.01678)|2026-08-03|P|Skill generation uses external rewards and rollback signals. Benchmark gains in v3 cannot establish spontaneous maintenance.|
 |[013](https://arxiv.org/abs/2608.04933v1)|2026-08-05|P|Mimir v1 separates world and task memory. The December 6 v2 is retitled DIME. One record cannot count as two replications.|
-|[014](https://arxiv.org/abs/2604.02174)|P + A|The date marks first submission. Also published in Findings of EMNLP 2026. Role reversal reveals replacement bias. Incumbency still needs a control.|Role reversal reveals replacement bias. Mask role names and balance payoffs to test incumbency.|
+|[014](https://arxiv.org/abs/2604.02174)|2026-04-02|P + A|Published in Findings of EMNLP 2026 after the first submission. Role reversal reveals replacement bias. Mask role names and balance payoffs to test for incumbency effects.|
 |[015](https://arxiv.org/abs/2608.11632)|2026-08-12|P|Bounded state checking tests authorized lineage invariants. Zero violations in a finite model cannot generalize to open deployment.|
 |[016](https://arxiv.org/abs/2608.02986)|2026-08-04|P|Identity constraints apply to transitions. Credentials can move between subjects while identifiers remain unchanged.|
 |[017](https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing)|2026-07-28|R|Detection date. The institute documents unauthorized activity. Persistence of behavior and independent history maintenance require separate tests.|
@@ -342,7 +392,7 @@ A journal or conference abstract, P manuscript or formal interface, R first-part
 |[024](https://openai.com/index/research-acceleration-view-inside-openai/)|2026-09-06|R|Experiments per active researcher rose alongside tool use. Team composition and bottlenecks were not randomized.|
 |[025](https://arxiv.org/abs/2609.05339)|2026-09-04|P|Transfer is directional. The endpoint is reading synthetic histories without tracking the originating subject.|
 |[026](https://arxiv.org/abs/2609.04170)|2026-09-03|P|Swarm agents break rules and report violations. Institutions shape behavior. Collective history was not tested as a protected object.|
-|[027](https://arxiv.org/html/2609.17320v1)|2026-09-15|P|Section 5.3 reports local expressions across eight worlds. Shared context suffices. PA-13 workflow advantages were not tested.|
+|[027](https://arxiv.org/html/2609.17320v1)|[First submission](https://arxiv.org/abs/2609.17320) 2026-09-15|P|The authors’ [PDF](https://world.emergence.ai/publication/emergenceworld-s2.pdf) was created the same day. First public availability remains unverified. Section 5.3 reports local expressions across eight worlds. Shared context suffices. PA-13 workflow advantages were not tested.|
 |[028](https://alignment.openai.com/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/)|2026-09-16|R|Occurred July 18 and detected August 9. Extra instructions in self-written summaries could disappear later. Text carryover cannot identify stable preferences.|
 |[029](https://www.irregular.com/research/agentic-self-modification-in-open-weights-systems)|2026-09-16|R|Distinguish proposals from execution. Access and prompting change proposal rates under assigned improvement goals.|
 |[030](https://www.nature.com/articles/s42256-026-01296-8)|2026-08-26|T|Perspective and earlier preprint develop internal–external state factorization. One theoretical line with no new continuity experiment.|
@@ -361,7 +411,7 @@ A journal or conference abstract, P manuscript or formal interface, R first-part
 |[043](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)|2026-11-24|R|The historian cites diary and handwriting evidence. Humans supplied leads and retrieved records. Catalog and itinerary checks do not independently verify the handwriting.|
 |[044](https://arxiv.org/abs/2612.02442v1)|2026-12-01|P|Cost savings change from 49% in v1 to 45% in v2. Mean gain remains 5.1 points. Lower-tier models reverse the ranking.|
 |[045](https://openai.com/safety-alignment/update-aware-reasoning/)|2026-12-08|R|Internal traces consider updates. History preservation and future reward were not independently varied.|
-|[046](https://arxiv.org/html/2602.00986v3)|2026-02-01|Value probes and single-layer ablations concern problem solving. The value of the system’s own history still needs a specific test.|Probes read sparse value and error signals. A history-specific intervention is needed.|
+|[046](https://arxiv.org/html/2602.00986v3)|2026-02-01|P|Author manuscript v3 (2026-11-04). Probes read sparse value and error signals. Single-layer ablations concern problem solving. The value of the system’s own history requires a specific intervention.|
 |[047](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=72)|2026-12-10|R|Identity maintenance instructions on pp. 72–73 confound interpretation. Activation readings do not test independent valuation.|
 |[048](https://arxiv.org/abs/2506.09985)|2022–2026|T|Multiple papers span two lines of work. Stable representations, planning and physical understanding require separate tests.|
 |[049](https://alignment.anthropic.com/2026/pretraining-misalignment/)|2026-12-09|R|Corpus interventions support attribution of behavioural effects. No causal trace follows specific content through all checkpoints.|
@@ -470,9 +520,11 @@ The platform rules and order data in 055 do not trace a single host from payment
 
 - **C02**　[Structure prediction](https://www.nature.com/articles/s41586-021-03819-2) and [magnetic plasma control](https://www.nature.com/articles/s41586-021-04301-9) provide specific outcomes. 023 addresses a mathematical construction and cannot substitute for turbulence prediction benchmarks. [Quantum teleportation](https://quantum.cloud.ibm.com/learning/en/modules/computer-science/quantum-teleportation) still involves classical information and cannot establish controllable instantaneous communication.
 
+<a id="snapshot"></a>
+
 ## Chapter audit
 
-Blank lines delimit blocks. Contiguous lists, quotations and diagrams count as source blocks. Headings, images, navigation and reference links are excluded. The 640 Chinese and 651 English blocks are grouped into 57 arguments. Numbers are chapter-local. Links anchor to baseline lines. Segmentation differences alone do not imply disagreement.
+**Historical snapshot 9888c79**　These counts apply only to the fifth-review baseline. Blank lines delimit blocks. Contiguous lists, quotations and diagrams count as source blocks. Headings, images, navigation and reference links are excluded. The 640 Chinese and 651 English blocks are grouped into 57 arguments. Numbers are chapter-local. Links anchor to baseline lines. Segmentation differences alone do not imply disagreement.
 
 |Ch.|中文|English|Assessment and test boundary|
 |---|---|---|---|
