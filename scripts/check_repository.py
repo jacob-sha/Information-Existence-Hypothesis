@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Run structural, link, terminology, title, and synchronization checks."""
+from datetime import date
 from pathlib import Path
 import re
 import sys
 
 sys.dont_write_bytecode = True
-from build_fulltext import render_fulltext
+from build_fulltext import GROUPS, render_fulltext
 
 ROOT = Path(__file__).resolve().parents[1]
 ERRORS = []
@@ -46,11 +47,18 @@ for md in ROOT.rglob('*.md'):
 # Expected bilingual chapters and matching file sets.
 zh_files = sorted((ROOT / 'zh').glob('[0-9][0-9]-*.md'))
 en_files = sorted((ROOT / 'en').glob('[0-9][0-9]-*.md'))
+ordered = [name for _, _, group in GROUPS for _, name in group]
+expected = set(ordered)
+if not ordered or len(ordered) != len(expected):
+    error('Empty or duplicate chapter filenames in build_fulltext.GROUPS')
 for lang, files in (('zh', zh_files), ('en', en_files)):
-    if len(files) != 14:
-        error(f'{lang}/ contains {len(files)} chapter files; expected 14.')
-if [p.name for p in zh_files] != [p.name for p in en_files]:
-    error('Chinese and English chapter collections do not contain matching filenames.')
+    actual = {p.name for p in files}
+    if expected != actual:
+        error(f'{lang}/ differs from GROUPS: missing {sorted(expected-actual)}, extra {sorted(actual-expected)}')
+if ERRORS and any(not (ROOT / lang / name).is_file() for lang in ('zh', 'en') for name in expected):
+    # Rendering the books needs all chapter sources.
+    sys.exit('\\n'.join(ERRORS))
+
 
 # Check current book entries only. Release records retain their original titles.
 BOOK_ZH = '硅基智慧未来简史'
@@ -353,7 +361,6 @@ for path in substantive:
 
 # Check the live navigation pages independently of historical evidence snapshots.
 def check_navigation():
-    from build_fulltext import GROUPS
     from urllib.parse import unquote
 
     registry = 'COROLLARY_REGISTRY.md'
@@ -486,10 +493,27 @@ for lang, files in (('zh', zh_files), ('en', en_files)):
         if not title or title not in index:
             error(f'{lang}/README.md does not contain exact chapter title from {path.name}: {title}')
 
-# Version consistency.
+# Compare the citation with the first formal release, skipping Unreleased.
 cff = (ROOT / 'CITATION.cff').read_text(encoding='utf-8')
-if 'version: "1.2"' not in cff or 'date-released: 2026-07-13' not in cff:
-    error('CITATION.cff version/date are not v1.2 / 2026-07-13.')
+history = (ROOT / 'CHANGELOG.md').read_text(encoding='utf-8')
+release = re.search(r'^## IEH v(\d+(?:\.\d+)+)\b[^\n]*$', history, re.M)
+if not release:
+    error('CHANGELOG.md: missing formal IEH release')
+else:
+    version = release[1]
+    section = history[release.end():].split('\n## ', 1)[0]
+    dates = re.findall(r'^Released:[ \t]*(.*)$', section, re.M)
+    try:
+        if len(dates) != 1 or date.fromisoformat(dates[0]).isoformat() != dates[0]:
+            raise ValueError
+    except ValueError:
+        error(f'CHANGELOG.md: expected one valid Released: YYYY-MM-DD for v{version}')
+    else:
+        released = dates[0]
+        for field, value in (('version', version), ('date-released', released)):
+            values = re.findall(rf'^{field}:[ \t]*(.*)$', cff, re.M)
+            if len(values) != 1 or values[0] not in (value, f'"{value}"'):
+                error(f'CITATION.cff: {field} must match CHANGELOG.md ({value})')
 
 print(f'Checked repository: {len(ERRORS)} error(s), {len(WARNINGS)} warning(s).')
 for item in WARNINGS:

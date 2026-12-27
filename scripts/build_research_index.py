@@ -465,6 +465,8 @@ def datasets(g, main, cross):
     for lang in LANG:
         q="IEH_EVIDENCE_MATRIX_"+lang.upper()+".md"
         s=main[q]
+        baseline=one(r"(?m)^.*? · (\d{4}-\d\d-\d\d · \[[0-9a-f]+\])\(https://github.com/[^)]+/commit/",s,q+" baseline")
+        require(coverage.setdefault("baseline_ref",baseline)==baseline,"Bilingual review baseline drift")
         current=next(l for l in s.splitlines() if l.startswith(("**Coverage through","**当前覆盖")))
         cutoff=one(r"(\d{4}-\d\d-\d\d)",current,q)
         counts=[int(v) for v in re.findall(r"\d+",re.sub(r"\(\d+–\d+\)|（\d+–\d+）","",current.split(cutoff)[1]))]
@@ -486,7 +488,7 @@ def datasets(g, main, cross):
             legends[lang][name]=dict(text=line,basis=at(q,n))
     return dict(legends=legends,coverage_through=coverage["through"],
                 current={k:len(g.data[k]) for k in keys},
-                historical=dict(date="2026-12-16",matrix_snapshot="9888c79",
+                historical=dict(date=baseline.split()[0],matrix_snapshot=baseline.split()[-1].strip("[]"),
                                 **dict(zip(keys,coverage["baseline"]))),
                 original_mapping_differences=cross,
                 note_links=sum(len(c["notes"]) for c in g.data["claims"].values()),
@@ -505,6 +507,24 @@ def compile_data(main,pa):
     return {k:[v[i] for i in sorted(v)] for k,v in graph.data.items()},info
 
 
+def versions(main,docs,reader=read_public):
+    """Report only the release declared in the citation file. Never set a release date."""
+    cff=reader(main,"CITATION.cff")
+    released=one(r'^version: *"?([0-9]+(?:\.[0-9]+)+)"? *$',cff,"CITATION.cff version")
+    matrix={one(r"^# .*? V([0-9.]+) ",docs["IEH_EVIDENCE_MATRIX_"+l.upper()+".md"],"matrix version") for l in LANG}
+    require(len(matrix)==1,"Matrix version drift")
+    pending=[]
+    for book,label in (("README.md","（准备中）"),("README_EN.md"," (in preparation)")):
+        text=reader(main,book)
+        matches=re.findall(r"(?m)^- \*\*IEH v([0-9.]+)"+re.escape(label),text)
+        require(len(matches)<=1,"Multiple pending releases "+book)
+        pending.append(matches)
+    require(pending[0]==pending[1],"Bilingual preparation version drift")
+    require(released not in pending[0],"Released version marked as pending")
+    return dict(matrix_version=matrix.pop(),released_version=released,
+                preparation=pending[0][0]+" (unreleased)" if pending[0] else "none")
+
+
 def package(main, pred, contract):
     docs,pa=files(main),files(pred,True)
     primary=provenance(main,docs,MAIN)
@@ -514,10 +534,18 @@ def package(main, pred, contract):
     validate(data,info,docs,pa)
     output={k+".json":encode(v) for k,v in data.items()}
     titles=read_public(main,"RESEARCH_OVERVIEW_EN.md").splitlines()
+    labels=versions(main,docs)
+    # Front matter and citation metadata live outside the chapter inputs. Editing
+    # a generated book alone must not mark an otherwise stable snapshot dirty.
+    if git(main,"status","--porcelain","--","CITATION.cff","README.md","README_EN.md"):
+        def committed(repo,path):
+            return git(repo,"show","HEAD:"+path)
+        if labels!=versions(main,docs,committed):
+            primary["dirty"]=True
     manifest=dict(format_version=FORMAT,author="Jacob Sha", theory="Information Existence Hypothesis",
                   titles=pair(titles[5],titles[4].strip("*").split("*")[0]),
-                  languages=list(LANG),matrix_version="1.0",released_version="1.2",
-                  preparation="2.0 (unreleased)",theory_status="hypothesis",
+                  languages=list(LANG),**labels,
+                  theory_status="hypothesis",
                   status="local_preview" if primary["dirty"] or archive["dirty"] else "committed_inputs",
                   origins={"main":primary,"predictions":archive}, coverage=info,
                   build="python scripts/build_research_index.py", schema="schema.json",

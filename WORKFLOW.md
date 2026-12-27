@@ -19,6 +19,52 @@ Keep both title pages, chapter indexes and prediction archive introductions in s
 
 同步维护双语扉页、章节目录和预测档案入口。理论与研究资料沿用 IEH。保留仓库名、稳定编号和历史发布时的书名。引用元数据随对应版本发布更新。
 
+### Routine commands / 日常维护入口
+
+Run from the theory root with Python 3.10+ and Git. Keep IEH-predictions beside this checkout or pass --predictions-repo PATH after the action. No network, third-party dependency, staging or publishing is required. Use the [data guide](./machine-readable/README.md) for citations and [§17–18](./evidence-notes/README.md#repository-index) for evidence intake.
+
+在主仓根目录运行。默认读取同级预测仓，位置不同时在命令末尾加 --predictions-repo 路径。命令不联网，不暂存、不提交、不推送。日常先看计划，核对原档后再刷新。检索与引用见[机器数据说明](./machine-readable/README.md)。
+
+~~~sh
+python -B scripts/maintain_ieh.py plan
+python -B scripts/maintain_ieh.py check
+python -B scripts/maintain_ieh.py check --offline
+python -B scripts/maintain_ieh.py refresh
+python -B scripts/maintain_ieh.py audit
+~~~
+
+|Command / 命令|Use / 用途|
+|---|---|
+|plan|Read-only projection of input changes, review fields and derived file paths. 只读列出输入变化、影响字段和待更新文件，校验拟生成结果。|
+|check|Require current books, clean research inputs, exact snapshots and prediction checkout. 检查全文、两仓来源、数据、导航和登记关系。|
+|check --offline|Validate local theory and the saved prediction snapshot. 不读取预测仓，不能确认预测仓是否有更新。|
+|refresh|Rebuild only changed outputs after preflight. Run plan first. 仅替换有差异的派生文件，遇到缺源、校验失败或无变化时不写入。|
+|audit|Run check, fault injections, bilingual retrieval, citation checks, isolated maintenance exercises and repeat builds. 包含常规检查、异常注入、双语检索、引用检查、隔离演练和重复构建。|
+
+**研究输入还在修改时**，使用 plan 核对影响。需要在本地实际试用时，可运行 refresh --preview。它会在工作区替换有差异的派生文件，未提交的研究输入会标为 local_preview。预览不得发布。先审定原档，按作者授权提交相关输入，随后刷新、核对、提交派生文件，最终推送前执行 audit。仅改工具或说明且输出无变化时无需单独提交数据。提交始终列明路径、Summary 和 Description。不要夹带其他待审文件。
+
+**While inputs are in review**, use plan. An optional refresh --preview replaces local outputs and marks uncommitted research inputs local_preview. Do not publish a preview. With author approval, commit reviewed inputs first to establish the source revision, then refresh, inspect and commit any changed outputs. Run audit before pushing. For tooling-only edits with unchanged output, no data commit is needed. Keep unrelated drafts separate.
+
+The write scope is limited to generated book text, the seven datasets and their manifest. The tool checks a temporary copy, replaces changed files with the manifest last and restores prior bytes on handled write errors. If interrupted, inspect any .ieh-recovery directory and compare the old-* files with the working tree before proceeding. A failed check is not permission to overwrite a source.
+
+写入范围限于两份书稿首页的生成区、七张数据表和清单。跨文件更新不具有数据库式原子性。若突然断电或进程被终止，请先核对 .ieh-recovery 中的备份。上次预览已改动生成区时，先复核差异，避免覆盖手工修改。
+
+### Evidence intake / 证据笔记查重与登记
+
+~~~sh
+python -B scripts/maintain_ieh.py note
+python -B scripts/maintain_ieh.py note --source "arXiv:2604.02174" --claim IEH.a
+python -B scripts/maintain_ieh.py note --draft PATH --source URL --claim ID
+~~~
+
+用真实的草稿路径、原始报告网址和矩阵子项编号替换 PATH、URL、ID。按 §2A 比较研究问题、样本、事件及新增信息。支持重复 --source。工具读取当前原档和快照，显示候选号、同源候选与既有关联。提供三项参数会打印 §18 双语索引、命题链接、反向索引、来源及解释限制的 Markdown 草稿。模板仅列第一条来源。花括号内容需审定，新增笔记与原笔记补充须先作选择。查无匹配仍需人工核查。
+
+Replace PATH, URL and ID with a draft path, canonical report URL and matrix item. Supply multiple --source values for comparison. The read-only scaffold uses the first URL. Review all brace-marked fields, additional reports, dates, source scope, §18, topic links and current coverage counts. A matching URL is a lead. Different URLs can report one event. Follow §2A before assigning a permanent number.
+
+- **Predictions / 预测**　Edit the original pair and archive index together. Preserve historical conditions and separate review dates from deadlines. 同步两版原档和档案索引，核对窗口、三类映射、反证条款及历史记录。
+- **Theory / 理论**　Edit the paired chapters, review shared terms and check the projected books. 先改章源，检查双语和术语，再看全文差异。新推论还要同步阅读顺序、两版目录、研究导览、理论地图、注册表、矩阵及预测映射。章源文件须与 build_fulltext.GROUPS 逐一对应。
+- **Release / 发布**　Read the release from CITATION.cff, pending labels from both books and the review baseline from both matrices. Match CITATION.cff against the latest formal CHANGELOG.md heading (## IEH vX.Y) and its Released: YYYY-MM-DD line. 版本切换须另经作者批准。引用信息须与更新日志中首个正式版本标题及其发布日期一致。历史审阅基线不得被当前计数替换。
+
 ## 1. Canonical Source Hierarchy / 规范来源层级
 
 | Content / 内容 | Canonical source / 规范来源 | Generated or secondary output / 生成或次级文件 |
@@ -109,7 +155,9 @@ When revising a corollary:
 
 ### Full-text build / 全文生成
 
-Run from the repository root:
+For chapter-only work, run the read-only plan first. After review, regenerate the books with the source chapters before committing them together. Refresh the machine snapshot against that commit before pushing.
+
+修订章源时，先用 plan 查看预计变化。按本节同步两份全文，章源与全文一并提交后，再按新提交刷新机器快照。
 
 ```bash
 python scripts/build_fulltext.py
@@ -143,7 +191,7 @@ Commit the revised chapter files together with the regenerated `README.md` and `
 
 When adding a new corollary:
 
-1. Assign the next unused stable ID in `COROLLARY_REGISTRY.md`.
+1. Activate the corresponding reserved ID if approved for that topic. Otherwise assign the next unused stable ID in `COROLLARY_REGISTRY.md`.
 2. Do not insert or recycle an earlier number.
 3. Add the corollary to the correct logical layer in `THEORY_MAP.md`.
 4. Create matching Chinese and English chapter files.
@@ -155,7 +203,7 @@ When adding a new corollary:
 
 新增推论时：
 
-1. 在 `COROLLARY_REGISTRY.md` 中分配下一个未使用的稳定 ID；
+1. 经作者审定的预留研究方向沿用对应编号，其他方向在 `COROLLARY_REGISTRY.md` 中分配下一个未使用的稳定 ID；
 2. 不插号、不复用旧编号；
 3. 在 `THEORY_MAP.md` 中将其放入正确理论层级；
 4. 建立对应的中英文章节文件；
@@ -442,11 +490,13 @@ For a major theory version:
 
 ## 11. Pre-Commit and Pre-Release Checklist / 提交与发布前检查
 
-Before every substantive commit:
+For source revisions use the read-only plan above while inputs are pending. Run the integrated audit after refreshing the snapshot.
+
+原档待审时先运行上方的只读计划。刷新完成后执行综合验收。
 
 ```bash
-python scripts/build_fulltext.py
-python scripts/check_repository.py
+python -B scripts/maintain_ieh.py plan
+python -B scripts/maintain_ieh.py audit
 git diff --check
 git status
 ```

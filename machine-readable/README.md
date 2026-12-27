@@ -98,6 +98,15 @@ Mapping roles describe prediction links. Research context and matrix listings im
 
 ## 更新与复核 · Refresh and verify
 
+日常入口见[双语维护流程](../WORKFLOW.md)。用 plan 预览影响，check 验证两仓，note 查重，refresh 更新派生文件，audit 全面验收。没有预测仓时可用 check --offline 检查本地快照。下方保留单项底层命令。
+
+See the [maintenance workflow](../WORKFLOW.md) for intake, preview and recovery. Use the integrated commands first. The individual index commands below remain available.
+
+~~~sh
+python -B scripts/maintain_ieh.py plan
+python -B scripts/maintain_ieh.py audit
+~~~
+
 只维护两仓权威原档及既有人工索引。核对新编号、来源、评级、同源范围和双语版本。按维护规范完成原档审查后，在主仓运行以下命令。路径可改。生成结果须复核差异，勿手改 JSON 数据。schema.json 是独立维护的格式约定。
 
 Edit the authoritative sources and existing curated indexes. Review IDs, attribution, assessments, shared sources and both languages. Use local Git checkouts. Review generated changes. Maintain the schema separately from generated data.
