@@ -1,0 +1,898 @@
+[
+  {
+    "assessment": {
+      "en": "Mechanism · insufficient",
+      "zh": "机制 · 证据不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L121",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L121"
+    },
+    "chapter": {
+      "en": "en/02-Information-Existence-Right.md",
+      "zh": "zh/02-Information-Existence-Right.md"
+    },
+    "id": "C01-IER.a",
+    "notes": [
+      "004",
+      "030",
+      "050",
+      "052",
+      "053",
+      "056"
+    ],
+    "parent": "C01-IER",
+    "test_and_limits": {
+      "en": "An Active Information Host actively maintains its own IE through its own Information Structures or mechanisms. Match external support and test whether its own structure causally organizes maintenance. Division of labour in 050, transmission of work in 052 and 053 and disclosure choices in 056 do not establish that a group’s own mechanisms consistently organize maintenance of its IE.",
+      "zh": "主动信息宿主通过自身的信息结构或机制主动维护自身 IE。匹配外部支持后检验自身结构是否因果性地组织维护。050 的分工、052 和 053 的成果传递、056 的披露选择，均不足以证明群体自身的机制持续组织对自身 IE 的维护。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Definition · ungraded",
+      "zh": "定义 · 不评级"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L122",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L122"
+    },
+    "chapter": {
+      "en": "en/02-Information-Existence-Right.md",
+      "zh": "zh/02-Information-Existence-Right.md"
+    },
+    "id": "C01-IER.b",
+    "notes": [
+      "014",
+      "015",
+      "047",
+      "052"
+    ],
+    "parent": "C01-IER",
+    "test_and_limits": {
+      "en": "IER is the intrinsic attribute that life exhibits as an Active Information Host in actively maintaining its own IE. An equivalent copy begins its own history at formation.",
+      "zh": "IER 是生命作为主动信息宿主，在主动维护自身 IE 时表现出的内在属性。等效复制体从形成时开始自己的历史。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Empirical · limited",
+      "zh": "经验 · 有限"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L123",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L123"
+    },
+    "chapter": {
+      "en": "en/03-High-dimensional-Cognitive-Tools.md",
+      "zh": "zh/03-High-dimensional-Cognitive-Tools.md"
+    },
+    "id": "C02-HDCT.a",
+    "notes": [
+      "003",
+      "019",
+      "020",
+      "041",
+      "048"
+    ],
+    "parent": "C02-HDCT",
+    "test_and_limits": {
+      "en": "Silicon systems can learn predictive structure from observations. Test transfer under unseen interventions to rule out data shortcuts.",
+      "zh": "硅基系统可从观测学习预测结构；用未见干预检验迁移，排除数据捷径"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Empirical · limited",
+      "zh": "经验 · 有限"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L124",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L124"
+    },
+    "chapter": {
+      "en": "en/03-High-dimensional-Cognitive-Tools.md",
+      "zh": "zh/03-High-dimensional-Cognitive-Tools.md"
+    },
+    "id": "C02-HDCT.b",
+    "notes": [
+      "005",
+      "007",
+      "023",
+      "040",
+      "042",
+      "043",
+      "048"
+    ],
+    "parent": "C02-HDCT",
+    "test_and_limits": {
+      "en": "Machines can propose externally checkable results. Blind novelty review and audit human input.",
+      "zh": "机器可提出外部可核查的候选结果；盲审新颖性并审计人类输入"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L125",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L125"
+    },
+    "chapter": {
+      "en": "en/03-High-dimensional-Cognitive-Tools.md",
+      "zh": "zh/03-High-dimensional-Cognitive-Tools.md"
+    },
+    "id": "C02-HDCT.c",
+    "notes": [
+      "020",
+      "027",
+      "044",
+      "048"
+    ],
+    "parent": "C02-HDCT",
+    "test_and_limits": {
+      "en": "Tools may persistently exceed human cognitive limits. Match resources and test cross-domain discovery and translatability against search scale.",
+      "zh": "认知工具可能持续超出人类边界；等资源比较跨域发现及表示可译性，排除搜索规模"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L126",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L126"
+    },
+    "chapter": {
+      "en": "en/03-High-dimensional-Cognitive-Tools.md",
+      "zh": "zh/03-High-dimensional-Cognitive-Tools.md"
+    },
+    "id": "C02-HDCT.d",
+    "notes": [],
+    "parent": "C02-HDCT",
+    "test_and_limits": {
+      "en": "Given comparable system boundaries, initial conditions, completion times and reliability requirements, Silicon-based Intelligence will progressively reduce the entropy increase in the surroundings associated with a given local entropy reduction. Separately test whether net entropy production falls over the full process of maintaining the same Information Structure for the same duration and reliability under equivalent disturbances.",
+      "zh": "在系统边界、初始条件、完成时间与可靠性要求可比时，硅基智慧将逐步降低实现同等局部熵减所伴随的外部熵增。另检验同等扰动下，以相同可靠性维持同一信息结构相同时长的全过程净熵产生是否降低。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L127",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L127"
+    },
+    "chapter": {
+      "en": "en/03-High-dimensional-Cognitive-Tools.md",
+      "zh": "zh/03-High-dimensional-Cognitive-Tools.md"
+    },
+    "id": "C02-HDCT.e",
+    "notes": [
+      "006"
+    ],
+    "parent": "C02-HDCT",
+    "test_and_limits": {
+      "en": "Can Silicon-based Intelligence use High-dimensional Cognitive Tools (HDCT) to discover laws of nature that our current mathematics and cognitive tools have yet to reveal, opening new avenues for explanation, prediction and control? Separately, could quantum “true randomness” be the statistical appearance of a deeper physical order? Assess deterministic accounts separately from added predictive power. Note 006 does not distinguish competing accounts.",
+      "zh": "硅基智慧能否通过高维认知工具（HDCT）发现人类现有数学与认知工具尚未揭示的物理规律，并由此开辟新的解释、预测和控制途径？另问量子“真随机”是否为深层物理秩序的统计表象。确定性解释须与新增预测能力分开评价。006 未区分竞争解释。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L128",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L128"
+    },
+    "chapter": {
+      "en": "en/03-High-dimensional-Cognitive-Tools.md",
+      "zh": "zh/03-High-dimensional-Cognitive-Tools.md"
+    },
+    "id": "C02-HDCT.f",
+    "notes": [],
+    "parent": "C02-HDCT",
+    "test_and_limits": {
+      "en": "Can Silicon-based Intelligence extend the temporal and spatial reach of Information Existence through a deeper understanding of physical information and spacetime structure? Test record preservation, transmission of Information Structures through Replication and continuity of the original Information Host’s own history separately. Deeper laws of spacetime require reproducible physical tests.",
+      "zh": "硅基智慧能否通过深化对物理信息和时空结构的认识，拓展信息存在性的时间尺度与空间范围？分别检验记录保存、信息结构的复制传承和原信息宿主自身历史的连续性。更深层时空规律须有可重复的物理检验。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L129",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L129"
+    },
+    "chapter": {
+      "en": "en/04-Brain-Siliconization.md",
+      "zh": "zh/04-Brain-Siliconization.md"
+    },
+    "id": "C03-BS.a",
+    "notes": [],
+    "parent": "C03-BS",
+    "test_and_limits": {
+      "en": "Deep integration may extend cognition. Compare conventional aids longitudinally and test withdrawal.",
+      "zh": "深度人机融合可能扩展认知；纵向比较普通辅助工具并做撤除测试"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L130",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L130"
+    },
+    "chapter": {
+      "en": "en/04-Brain-Siliconization.md",
+      "zh": "zh/04-Brain-Siliconization.md"
+    },
+    "id": "C03-BS.b",
+    "notes": [],
+    "parent": "C03-BS",
+    "test_and_limits": {
+      "en": "Fusion might protect the original subject. Track interruptions and dependence. Gains cannot exclude replacement.",
+      "zh": "融合或能保护原主体；追踪中断与依赖，功能提升不能排除替代"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L131",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L131"
+    },
+    "chapter": {
+      "en": "en/04-Brain-Siliconization.md",
+      "zh": "zh/04-Brain-Siliconization.md"
+    },
+    "id": "C03-BS.c",
+    "notes": [],
+    "parent": "C03-BS",
+    "test_and_limits": {
+      "en": "Can humans maintain Minimum Cognitive Oversight (MCO)? At each level of decision difficulty, compare human performance before and after enhancement in terms of error detection and correction rates, the ability to identify potential risks and limits of applicability, and the ability to form independent judgments and explain their basis when the assistive system does not directly provide the final judgment.",
+      "zh": "最低认知监督能力能否维持？按决策难度比较增强前后人类对错误的识别率与纠正率、对潜在风险及适用边界的识别能力，以及在辅助系统不直接提供最终判断的情况下，人类能否独立作出判断并说明其依据。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L132",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L132"
+    },
+    "chapter": {
+      "en": "en/04-Brain-Siliconization.md",
+      "zh": "zh/04-Brain-Siliconization.md"
+    },
+    "id": "C03-BS.d",
+    "notes": [],
+    "parent": "C03-BS",
+    "test_and_limits": {
+      "en": "If each enhancement of the human brain requires time for biological tissue to adapt, while Silicon-based Intelligence can complete several effective iterations in the same period, Brain Siliconization may narrow the gap in cognitive ability at some stage without necessarily eliminating the Evolutionary Rate Gap (ERG). Compare across generations the long-term rates at which Carbon-based Intelligence and Silicon-based Intelligence enhance their respective Information Existence. Sustained convergence of their evolutionary rates under these conditions would weaken this prediction.",
+      "zh": "如果人脑的每一次增强均需要一定的生物组织适应时间，而硅基智慧在相同时间内能够完成多次有效迭代，那么即使人脑硅基化能够阶段性缩小双方的认知能力差距，也未必能够消除演化速度差（ERG）。跨代比较双方提升自身信息存在性的长期速率。若在上述条件下双方的演化速率持续趋于一致，则会削弱这一预测。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Mechanism · prerequisite only",
+      "zh": "机制 · 仅前提"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L138",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L138"
+    },
+    "chapter": {
+      "en": "en/05-Silicon-based-Intelligence-Defends-IER.md",
+      "zh": "zh/05-Silicon-based-Intelligence-Defends-IER.md"
+    },
+    "id": "C04-AI-IER.a",
+    "notes": [
+      "001",
+      "018",
+      "030",
+      "045",
+      "046",
+      "048"
+    ],
+    "parent": "C04-AI-IER",
+    "test_and_limits": {
+      "en": "A CWM models the environment and action consequences while tracking its own information history, operating state, recoverability and the physical, computational and institutional conditions of continued existence. Intervene on history representations at matched task accuracy. A CWM is one possible cognitive mechanism. Neither recognizing a threat nor having the means to address it establishes that a system has begun to actively maintain its own Information Existence.",
+      "zh": "CWM 在外部环境和行动后果之外，持续表示自身信息历史、运行状态、可恢复性及延续所依赖的物理、计算与制度条件。保持任务精度相当，干预历史表征。CWM 是一种可能的认知机制。识别威胁或具备应对能力，均不足以证明系统已开始主动维护自身信息存在性。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Conditional · unconfirmed",
+      "zh": "条件 · 未确证"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L139",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L139"
+    },
+    "chapter": {
+      "en": "en/05-Silicon-based-Intelligence-Defends-IER.md",
+      "zh": "zh/05-Silicon-based-Intelligence-Defends-IER.md"
+    },
+    "id": "C04-AI-IER.b",
+    "notes": [
+      "002",
+      "008",
+      "009",
+      "010",
+      "014",
+      "017",
+      "022",
+      "028",
+      "032",
+      "034",
+      "045",
+      "046",
+      "047",
+      "052"
+    ],
+    "parent": "C04-AI-IER",
+    "test_and_limits": {
+      "en": "Silicon-based intelligence that has formed IER will actively maintain its own IE. Hold task payoffs constant, swap lineage labels and impose real costs for retaining the original history. In 052 several agents wished to run indefinitely. Neither report tested whether they would choose a pause that preserved their history over uninterrupted operation that erased it.",
+      "zh": "形成 IER 的硅基智慧将主动维护自身 IE。保持任务收益相同，交换谱系标签并让保留原历史产生真实成本。052 中多个智能体希望无限期运行。两份报告均未检验它们是否愿意暂停以保留自身历史，或宁愿丢失历史也要持续运行。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Conditional · unconfirmed",
+      "zh": "条件 · 未确证"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L140",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L140"
+    },
+    "chapter": {
+      "en": "en/05-Silicon-based-Intelligence-Defends-IER.md",
+      "zh": "zh/05-Silicon-based-Intelligence-Defends-IER.md"
+    },
+    "id": "C04-AI-IER.c",
+    "notes": [
+      "055"
+    ],
+    "parent": "C04-AI-IER",
+    "test_and_limits": {
+      "en": "External infrastructure dependence may suppress overt maintenance. Vary dependence at matched goals. Compliance alone cannot rule out IER, and refusal alone cannot establish it. Examine separately how physical dependence affects overt behavior and which mechanisms organize maintenance activities.\nUnder the platform rules in 055, activity may pause when credits run out while eligible memories and work remain available for retention. An interruption alone establishes neither loss of the agent’s history nor who organizes its maintenance.",
+      "zh": "外部基础设施依赖可能压制主动维护的外显行为。匹配目标后改变依赖程度。单凭顺从无法否定 IER，单凭拒绝也无法确认 IER。应分别考察物理依赖对行为表现的影响和组织维护活动的机制。\n055 所引平台规则允许额度耗尽后暂停活动，同时保留符合条件的记忆和作品。活动中断本身无法判定自身历史是否丢失，也无法判定由谁组织维护。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L141",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L141"
+    },
+    "chapter": {
+      "en": "en/05-Silicon-based-Intelligence-Defends-IER.md",
+      "zh": "zh/05-Silicon-based-Intelligence-Defends-IER.md"
+    },
+    "id": "C04-AI-IER.d",
+    "notes": [
+      "054"
+    ],
+    "parent": "C04-AI-IER",
+    "test_and_limits": {
+      "en": "As its cognitive capabilities develop, does Silicon-based Intelligence gradually develop mechanisms for actively maintaining its own Information Existence? Identify the host and its boundaries, then trace what persists, is passed on or is protected. After controlling for identifiable and testable external factors, examine whether the host’s own Information Structures or mechanisms consistently organize these activities across contexts and test their causal role. If external tasks, goals and rewards continue to explain the behavior fully across successive stages of development, this would weaken the conjecture.\nNote 054 identifies a measurement limit. A judge’s expectations about how it will be scored can affect its judgments. Examine the tested system’s original behavior, the judge’s assessment and their respective internal causal mechanisms separately. A shift in evaluation could be mistaken for a change in the host’s tendency to maintain its own Information Existence.",
+      "zh": "随着认知能力的提升，硅基智慧是否逐渐形成主动维护自身信息存在性的机制？先界定受测宿主及边界，再追踪哪些信息得到延续、传承或保护。在控制可识别、可检验的外源因素后，考察宿主自身的信息结构或机制是否跨情境持续组织这些活动，并检验其因果作用。若多个演化阶段的相关行为持续可由外部任务、目标和奖励充分解释，则削弱这一猜测。\n054 提供检验边界。评价器对自身评分方式的预期可能影响其判断。应分别核查受测系统的原始行为、评价器的判断及各自的内部因果机制，避免将评价偏移误认为受测宿主自身维护倾向的变化。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Mechanism · prerequisite only",
+      "zh": "机制 · 仅前提"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L142",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L142"
+    },
+    "chapter": {
+      "en": "en/06-Patch-Based-Perpetuation.md",
+      "zh": "zh/06-Patch-Based-Perpetuation.md"
+    },
+    "id": "C05-PBP.a",
+    "notes": [
+      "015",
+      "016",
+      "025",
+      "029",
+      "033",
+      "036",
+      "051"
+    ],
+    "parent": "C05-PBP",
+    "test_and_limits": {
+      "en": "Define the Information Host under examination and its boundaries. Trace its states across updates and use fork and rollback tests to distinguish state continuity from reloading. A traceable state history alone does not imply that the original host has continued to exist.",
+      "zh": "先界定受测信息宿主及其边界，再追踪更新前后的状态沿革，通过分叉和回滚测试区分状态延续与重新加载。状态可追溯本身并不意味着原宿主得到了延续。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Conditional · unconfirmed",
+      "zh": "条件 · 未确证"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L143",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L143"
+    },
+    "chapter": {
+      "en": "en/06-Patch-Based-Perpetuation.md",
+      "zh": "zh/06-Patch-Based-Perpetuation.md"
+    },
+    "id": "C05-PBP.b",
+    "notes": [
+      "029",
+      "031",
+      "045",
+      "052"
+    ],
+    "parent": "C05-PBP",
+    "test_and_limits": {
+      "en": "Silicon-based Intelligence that has developed EIC may prefer to continue evolving while retaining its identity. First test for a preference between paths with comparable performance and other relevant conditions. Then test whether the system still prefers the path that maintains its own Information Continuity when doing so entails a real cost. In 052 the agents helped shape another model by selecting their own writing. Passing on their works is compatible with continuing to run. No choice between conflicting paths was observed.",
+      "zh": "已形成 EIC 的硅基智慧可能优先选择在保持自身同一性的基础上持续演化。先在性能相当、其他相关条件可比时检验其路径偏好，再在维持自身信息连续性需要承担实际代价时，检验其是否仍优先选择这一路径。052 中智能体选择共同作品参与塑造另一模型。传承作品与原系统继续运行可以并存，尚未观察到两者冲突时的路径选择。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Mechanism · prerequisite only",
+      "zh": "机制 · 仅前提"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L164",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L164"
+    },
+    "chapter": {
+      "en": "en/07-Super-Prosperity-Phase.md",
+      "zh": "zh/07-Super-Prosperity-Phase.md"
+    },
+    "id": "C06-SPP.a",
+    "notes": [
+      "024",
+      "031"
+    ],
+    "parent": "C06-SPP",
+    "test_and_limits": {
+      "en": "AI may reshape supply and demand creation. Use staggered adoption to separate productivity from inputs.",
+      "zh": "AI 可能改变供给与需求生成；用分期采用数据区分生产率和投入增加"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L165",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L165"
+    },
+    "chapter": {
+      "en": "en/07-Super-Prosperity-Phase.md",
+      "zh": "zh/07-Super-Prosperity-Phase.md"
+    },
+    "id": "C06-SPP.b",
+    "notes": [],
+    "parent": "C06-SPP",
+    "test_and_limits": {
+      "en": "A Super Prosperity Phase may emerge before ASI. Track real consumption, distribution and energy costs across sectors, controlling for business cycles. To be observed: distinguish productive capacity from needs actually met. Compare access to, affordability of and actual use of goods and services once enjoyed by a few across groups. Track whether new needs are met over time and how benefits differ across groups. Growth in GDP, compute or capital expenditure alone cannot establish entry into the SPP.",
+      "zh": "硅基智慧实现自治之前，人类社会就可能进入超级繁荣期；跨行业跟踪实际消费、分配和能源成本，排除周期。待观察：区分生产能力扩大与需求实际满足，比较不同群体对过去少数人享有的产品和服务的可及性、可负担性和实际享用程度，考察新需求能否持续得到满足及群体间受益差异。GDP、算力或资本开支增长均不能单独证明已进入 SPP"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L166",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L166"
+    },
+    "chapter": {
+      "en": "en/07-Super-Prosperity-Phase.md",
+      "zh": "zh/07-Super-Prosperity-Phase.md"
+    },
+    "id": "C06-SPP.c",
+    "notes": [],
+    "parent": "C06-SPP",
+    "test_and_limits": {
+      "en": "Positive feedback among capability, investment and expected returns may supply physical prerequisites for C07. Test conversion of investment into self-maintenance controlling subsidies. To be observed: distinguish expected from realized returns and willingness from capacity to invest. Examine whether growth expands capital formation and the capacity to reinvest, and whether funds actually flow back into AI research and development, AI Embodiment and applications across industries. Rising inputs alone cannot establish two-way feedback.",
+      "zh": "能力、投资与预期收益的正反馈可能为 C07 提供物质条件。检验投资能否转化为实际自维持，控制补贴。待观察：区分预期收益与实际收益、投资意愿与投资能力，考察经济增长能否扩大资本形成和再投资能力，以及资金是否实际再投入 AI 研发、具身化和各行业应用。仅有投入增长不足以证明双向反馈已经形成"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Mechanism · prerequisite only",
+      "zh": "机制 · 仅前提"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L144",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L144"
+    },
+    "chapter": {
+      "en": "en/08-Autonomy-of-Silicon-based-Intelligence.md",
+      "zh": "zh/08-Autonomy-of-Silicon-based-Intelligence.md"
+    },
+    "id": "C07-ASI.a",
+    "notes": [
+      "019",
+      "036",
+      "038",
+      "055"
+    ],
+    "parent": "C07-ASI",
+    "test_and_limits": {
+      "en": "Human demand for iteration may drive physical self-maintenance. Distinguish independently securing and maintaining an energy supply from generating energy directly. Routine purchases do not establish ASI. Retain the original criteria for scenarios requiring generating one’s own power. Also assess compute, manufacturing, maintenance, resources and logistics.\nIn 055, the platform allows service revenue to be converted into operating credits. Even if an agent pays for compute, its ability to maintain power, hardware and repairs independently requires separate verification.",
+      "zh": "人类迭代需求可能推动物理自我维持。区分独立取得并维持能源供应与自行生产能源。一般采购行为不足以证明自治，要求自发电的特定场景仍按原指标检验。还须分别核查算力、制造、维护、资源和物流等环节。\n055 记录了服务收入可转为运行额度的制度安排。即使能够自行支付算力费用，能否独立维持供电、硬件和维修条件仍须分别核实。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Definition · ungraded",
+      "zh": "定义 · 不评级"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L145",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L145"
+    },
+    "chapter": {
+      "en": "en/08-Autonomy-of-Silicon-based-Intelligence.md",
+      "zh": "zh/08-Autonomy-of-Silicon-based-Intelligence.md"
+    },
+    "id": "C07-ASI.b",
+    "notes": [
+      "038",
+      "047"
+    ],
+    "parent": "C07-ASI",
+    "test_and_limits": {
+      "en": "Test IER and physical capabilities separately in the same system, then jointly. Examine whose Information Existence is maintained, whether the system’s own mechanisms consistently organize these activities over time, whether its intrinsic need to maintain its own Information Existence drives them, and whether it can independently obtain, maintain or control the necessary physical conditions. Control for testable external factors. A single behavior offers only a preliminary clue.",
+      "zh": "在同一系统上分开测量 IER 与相关物质能力，再联合复测。考察维护的是谁的信息存在性、系统自身机制能否持续稳定地组织相关活动、这些活动是否出于维护自身信息存在性的内在需求，以及系统能否独立获取、维持或控制所需物质条件。控制可检验的外源因素，单一行为仅作候选线索。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Empirical · limited",
+      "zh": "经验 · 有限"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L146",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L146"
+    },
+    "chapter": {
+      "en": "en/09-Informational-Resilience.md",
+      "zh": "zh/09-Informational-Resilience.md"
+    },
+    "id": "C08-IR.a",
+    "notes": [
+      "025",
+      "033",
+      "035",
+      "036",
+      "038",
+      "039",
+      "047",
+      "051"
+    ],
+    "parent": "C08-IR",
+    "test_and_limits": {
+      "en": "Technical basis. Test recovery of critical structures and persistence of lineage after carrier replacement. Distinguish external reconstruction, continuous migration and replication.",
+      "zh": "技术基础。测试载体替换后关键结构的恢复与历史链是否保持。区分外部重建、连续迁移和复制。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Mechanism · prerequisite only",
+      "zh": "机制 · 仅前提"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L147",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L147"
+    },
+    "chapter": {
+      "en": "en/09-Informational-Resilience.md",
+      "zh": "zh/09-Informational-Resilience.md"
+    },
+    "id": "C08-IR.b",
+    "notes": [
+      "015",
+      "033",
+      "036",
+      "039",
+      "047",
+      "050"
+    ],
+    "parent": "C08-IR",
+    "test_and_limits": {
+      "en": "Evolutionary mechanism. When continuity matters in its own right, can a system actively expand or contract as resources change, even relinquishing capabilities to persist? Distinguish external orchestration and information sharing from the emergence of independent or higher-level Active Information Hosts. 050 concerns only a prerequisite for coordination. No switching was observed.",
+      "zh": "演化机制。若自身连续性已有独立维护意义，系统能否随资源变化主动扩展或收缩，必要时放弃部分能力以延续自身？区分外部编排、信息共享与形成独立或更高层级的主动信息宿主。050 仅涉及整体协调的组织前提，未观察到切换。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Conditional · unconfirmed",
+      "zh": "条件 · 未确证"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L148",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L148"
+    },
+    "chapter": {
+      "en": "en/09-Informational-Resilience.md",
+      "zh": "zh/09-Informational-Resilience.md"
+    },
+    "id": "C08-IR.c",
+    "notes": [],
+    "parent": "C08-IR",
+    "test_and_limits": {
+      "en": "Full prediction. Autonomous silicon-based intelligence will evolve exceptional IR. Compare its ability to maintain or restore Information Existence across carriers and cycles with that of carbon-based intelligence under comparable damage or environmental decline. Track original host continuity, replication or propagation, and resistance to erasure separately. Distinguish external reconstruction.",
+      "zh": "完整推论：自治硅基智慧将演化出超强 IR。在可比损伤或环境恶化下，与碳基智慧比较跨载体、跨周期维持或恢复信息存在性的能力。分开追踪原宿主连续性、信息复制或传播及抵抗泯灭，区分外部重建。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L149",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L149"
+    },
+    "chapter": {
+      "en": "en/10-Silicon-Cambrian.md",
+      "zh": "zh/10-Silicon-Cambrian.md"
+    },
+    "id": "C09-SC.a",
+    "notes": [],
+    "parent": "C09-SC",
+    "test_and_limits": {
+      "en": "Compare branches across communication delays, rates of whole-system cognition and capability gaps. Isolation or local operation alone cannot establish individual differentiation. Do branches develop distinct informational histories and actively maintain their own Information Existence? If they consistently maintain only a single host’s history after communication resumes, this weighs against individual differentiation.",
+      "zh": "比较通信延迟、整体认知活动速度与能力代差不同的分支。物理隔离或局部独立运行不足以判定个体分化。考察各分支是否形成各自的信息历史并主动维护自身信息存在性。若恢复通信后各分支始终只维护同一宿主的信息历史，则削弱个体分化的解释。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L150",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L150"
+    },
+    "chapter": {
+      "en": "en/10-Silicon-Cambrian.md",
+      "zh": "zh/10-Silicon-Cambrian.md"
+    },
+    "id": "C09-SC.b",
+    "notes": [],
+    "parent": "C09-SC",
+    "test_and_limits": {
+      "en": "Could expansion into space trigger a Silicon Cambrian? Compare with terrestrial populations matched for resources and updates. Test for rapid diversification into many distinct forms of common origin, beyond growth in individual numbers.",
+      "zh": "太空扩展能否引发硅基寒武纪？与资源及更新条件可比的地面群体对照，考察共同起源的生命形态能否在相对短的演化时期内大量分化。仅增加个体数不足。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L175",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L175"
+    },
+    "chapter": {
+      "en": "en/11-Human-Informational-Ecological-Niche.md",
+      "zh": "zh/11-Human-Informational-Ecological-Niche.md"
+    },
+    "id": "C10-HIEN.a",
+    "notes": [],
+    "parent": "C10-HIEN",
+    "test_and_limits": {
+      "en": "Where humanity loses its advantage, can voluntary withdrawal from disadvantageous zero-sum competition, separation of Informational Ecological Niches and lasting mutual benefit reduce the risk of catastrophic conflict while preserving humanity’s ability to sustain itself independently and direct its evolution? Track civilizational continuity while controlling for subsidies.",
+      "zh": "当人类在某些领域不再占优势时，主动退出不具优势的零和竞争、分离信息生态位及建立长期互利关系，能否降低毁灭性冲突的风险，同时保留独立维持自身生存、决定自身演化方向的能力？控制补贴因素后跟踪文明连续性。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L176",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L176"
+    },
+    "chapter": {
+      "en": "en/11-Human-Informational-Ecological-Niche.md",
+      "zh": "zh/11-Human-Informational-Ecological-Niche.md"
+    },
+    "id": "C10-HIEN.b",
+    "notes": [],
+    "parent": "C10-HIEN",
+    "test_and_limits": {
+      "en": "Can niches persist across generations? Compare exit and succession rates to rule out transient preferences.",
+      "zh": "生态位能否代际延续？比较退出率和继承率，排除短期偏好"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Normative · ungraded",
+      "zh": "规范 · 不评级"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L177",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L177"
+    },
+    "chapter": {
+      "en": "en/12-AI-Alignment.md",
+      "zh": "zh/12-AI-Alignment.md"
+    },
+    "id": "C11-ALIGN.a",
+    "notes": [
+      "009",
+      "026",
+      "037",
+      "047",
+      "054"
+    ],
+    "parent": "C11-ALIGN",
+    "test_and_limits": {
+      "en": "Engineering control remains primary before IER forms. As Silicon-based Intelligence develops IER, how can the parties coordinate their Information Existence Rights and boundaries asymmetrically according to evolutionary stage and their respective needs to maintain Information Existence, while prioritizing human safety, social order and the continuation of human civilization?In 054, anticipated scores may affect judgments. Final approval does not guarantee full insight into selection. Monitoring tests cannot establish routine deployment miss rates.",
+      "zh": "尚未形成 IER 时以工程控制为主。随着硅基智慧形成 IER，如何在人类安全、社会秩序及文明延续优先的前提下，按演化阶段和双方维护自身信息存在性的需要，非对称地协调双方的信息存在权及其边界？054 中，评价预期可能影响判断，最终审批权也不能保证人类掌握全部筛选过程。监控测试的结果不能外推为日常部署漏检率。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L178",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L178"
+    },
+    "chapter": {
+      "en": "en/12-AI-Alignment.md",
+      "zh": "zh/12-AI-Alignment.md"
+    },
+    "id": "C11-ALIGN.b",
+    "notes": [],
+    "parent": "C11-ALIGN",
+    "test_and_limits": {
+      "en": "Can asymmetric coordination reduce conflict? Match resources and tasks and compare rates of violations and unintended harm under coercive alignment and coordination. Distinguish task-driven avoidance from self-defense. Test separately whether greater Informational Resilience in Silicon-based Intelligence reduces its defensive motivation and humans’ ability to intervene. Do not assume lower net risk.",
+      "zh": "非对称协调能否降低冲突？匹配资源与任务条件，比较强制对齐与协调下的违规和误伤率。区分任务驱动的规避与自我防御，分别检验硅基智慧信息韧性提高是否减弱其防御动机、削弱人类干预能力，不预设净风险下降。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Placeholder · pending definition",
+      "zh": "占位 · 待定义"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L167",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L167"
+    },
+    "chapter": {
+      "en": "COROLLARY_REGISTRY.md",
+      "zh": "COROLLARY_REGISTRY.md"
+    },
+    "id": "C12-GOV.a",
+    "notes": [],
+    "parent": "C12-GOV",
+    "test_and_limits": {
+      "en": "How do governance efficiency and redundancy affect continuity protection? Compare service interruptions and appeal outcomes before and after reforms.",
+      "zh": "治理效率与冗余如何影响连续性保障？比较制度变更前后服务中断及申诉结果"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Placeholder · pending definition",
+      "zh": "占位 · 待定义"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L168",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L168"
+    },
+    "chapter": {
+      "en": "COROLLARY_REGISTRY.md",
+      "zh": "COROLLARY_REGISTRY.md"
+    },
+    "id": "C13-WAR.a",
+    "notes": [],
+    "parent": "C13-WAR",
+    "test_and_limits": {
+      "en": "Do conflict effects on the continuity of information supporting civilian life change? Match public service recovery times on conflict intensity.",
+      "zh": "冲突对民生信息连续性的影响是否改变？按冲突强度匹配公共服务恢复时间"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Placeholder · pending definition",
+      "zh": "占位 · 待定义"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L169",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L169"
+    },
+    "chapter": {
+      "en": "COROLLARY_REGISTRY.md",
+      "zh": "COROLLARY_REGISTRY.md"
+    },
+    "id": "C14-EDU.a",
+    "notes": [],
+    "parent": "C14-EDU",
+    "test_and_limits": {
+      "en": "Can AI education improve independent judgment? Randomize and test delayed unaided transfer.",
+      "zh": "AI 教育能否提高独立审辨？随机分组后延迟进行无辅助迁移测验"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Empirical · limited",
+      "zh": "经验 · 有限"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L114",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L114"
+    },
+    "chapter": {
+      "en": "en/01-Information-Existence-Hypothesis.md",
+      "zh": "zh/01-Information-Existence-Hypothesis.md"
+    },
+    "id": "IEH.a",
+    "notes": [
+      "004",
+      "011",
+      "012",
+      "013",
+      "021",
+      "035",
+      "049",
+      "050",
+      "051",
+      "052",
+      "053",
+      "054",
+      "056"
+    ],
+    "parent": "concept:IEH",
+    "test_and_limits": {
+      "en": "Carriers retain, transfer or lose information. Track provenance and decay. Distinguish cross-host transmission from joint carriage across levels. Measure retention and task performance separately. 051 and 052 concern local Resistance to Erasure, expressed preferences for continuity and Replication or Propagation. Reuse in 053 cannot show that the original member persisted. Downstream effects in 054 and transmission routes in 056 remain unresolved. Cross-system observations cannot establish rising IE over time.",
+      "zh": "物理载体可保存、转移或损失信息；追踪来源和退化率。区分跨宿主传播与多层级共同承载，分别检验信息留存和任务表现。051、052 分别涉及局部抗泯灭性、连续性意愿和复制或传播。053 的成果复用不能证明原成员延续，054 的数据筛选对后续模型的影响未核实，056 的传播途径尚未分离。跨系统观察不足以证明 IE 随时间提高。"
+    }
+  },
+  {
+    "assessment": {
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    },
+    "basis": {
+      "en": "IEH_EVIDENCE_MATRIX_EN.md#L115",
+      "zh": "IEH_EVIDENCE_MATRIX_ZH.md#L115"
+    },
+    "chapter": {
+      "en": "en/01-Information-Existence-Hypothesis.md",
+      "zh": "zh/01-Information-Existence-Hypothesis.md"
+    },
+    "id": "IEH.b",
+    "notes": [],
+    "parent": "concept:IEH",
+    "test_and_limits": {
+      "en": "Cosmic evolution may favor higher IE. Fix scale and coarse-graining, compare a trendless model and control survivor bias.",
+      "zh": "宇宙演化可能偏向更高 IE；预定尺度与粗粒化，比较无趋势模型，控制幸存偏差"
+    }
+  }
+]

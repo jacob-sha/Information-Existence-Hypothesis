@@ -1,0 +1,246 @@
+{
+  "author": "Jacob Sha",
+  "build": "python scripts/build_research_index.py",
+  "coverage": {
+    "coverage_through": "2026-12-25",
+    "current": {
+      "claims": 37,
+      "evidence": 56,
+      "predictions": 15
+    },
+    "historical": {
+      "claims": 36,
+      "date": "2026-12-16",
+      "evidence": 48,
+      "matrix_snapshot": "9888c79",
+      "predictions": 15
+    },
+    "items_without_note_links": 18,
+    "legends": {
+      "en": {
+        "evidence_role": {
+          "basis": "IEH_EVIDENCE_MATRIX_EN.md#L273",
+          "text": "Dates mark first Git addition by path. M mechanism, I indirect, B behavior, N counterpressure or limit, F framework or theoretical reference. See the source audit below for versions and checks."
+        },
+        "source_type": {
+          "basis": "IEH_EVIDENCE_MATRIX_EN.md#L365",
+          "text": "A journal or conference abstract, P manuscript or formal interface, R first-party account or archive, X external investigation of the same event, T theory or synthesis. Codes describe sources without ranking quality. Select the number to open the checked source."
+        }
+      },
+      "zh": {
+        "evidence_role": {
+          "basis": "IEH_EVIDENCE_MATRIX_ZH.md#L273",
+          "text": "日期为路径首次新增的 Git 日期。M 机制、I 间接、B 行为、N 反向或边界、F 框架或理论参照。原始入口与版本见下方来源审计。"
+        },
+        "source_type": {
+          "basis": "IEH_EVIDENCE_MATRIX_ZH.md#L365",
+          "text": "A 期刊或会议摘要，P 作者稿或形式接口，R 一手报告、声明或档案，X 同一事件的外部调查，T 理论参照或综合。字母指材料类型，不是质量等级。点击编号访问核对入口。"
+        }
+      }
+    },
+    "note_links": 100,
+    "original_mapping_differences": 17,
+    "source_statements": {
+      "en": "Coverage through 2026-12-25　37 analytical items, 56 bilingual notes (001–056) and 15 predictions. The fifth review covered 36 items, 48 notes and 15 predictions. Note counts do not measure independent studies.",
+      "zh": "当前覆盖（截至 2026-12-25）　37 个分析子项，56 篇双语笔记（001–056），15 项预测。第五轮基线为 36 项、48 篇、15 项预测。笔记数不等于独立研究数。"
+    }
+  },
+  "datasets": {
+    "claims": {
+      "path": "claims.json",
+      "records": 37,
+      "sha256": "863e27c439af921d3898cf91db57cb4724ce8bb18065754ad3ee03a29c7deca4"
+    },
+    "concepts": {
+      "path": "concepts.json",
+      "records": 34,
+      "sha256": "6d616d6a65be12ccad5f1fba1d9e98b6b25ff5509abb7ae859cd1c22911d3451"
+    },
+    "corollaries": {
+      "path": "corollaries.json",
+      "records": 14,
+      "sha256": "2fb841ccdc90b24e25a3bfff5d9b45f7fa4e1da051712a62630a923221e213a9"
+    },
+    "evidence": {
+      "path": "evidence.json",
+      "records": 56,
+      "sha256": "b5f826c8bab4205e60ad989e73a20f51e27b306b738eac6a1270e3d04a19ff34"
+    },
+    "predictions": {
+      "path": "predictions.json",
+      "records": 15,
+      "sha256": "714c5725425a13e20f0d5aba744579a0ad6d0a7caedd4fdbbf1feb8a6502de30"
+    },
+    "relationships": {
+      "path": "relationships.json",
+      "records": 864,
+      "sha256": "f48ffb04f47bda9fdc9f489c980610d4dd8d60018fc47f010bd900b56f18f579"
+    },
+    "sources": {
+      "path": "sources.json",
+      "records": 294,
+      "sha256": "970fc9c5d9d465ee99e650f544e7dc8590c93f7f64ab66f9713d7dd22e83d534"
+    }
+  },
+  "format_version": "1.0.0",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "limits": "Active is an administrative status. Associations do not establish support. Do not count notes or URLs as independent studies.",
+  "matrix_version": "1.0",
+  "null_policy": "Unknown or unspecified. See original record. No imputation.",
+  "origins": {
+    "main": {
+      "commit": "d4c9749a12feb1d0604898d33858129c77ffb0f6",
+      "dirty": false,
+      "files": {
+        "COROLLARY_REGISTRY.md": "6ec320240be9c32e07259fc8cc461a4927a989c12b8735bb06734a299117d4be",
+        "IEH_EVIDENCE_MATRIX_EN.md": "7c0a544d23776fab67702216e2b83ed5bd7ca8622986bcdab820c657f5b46a96",
+        "IEH_EVIDENCE_MATRIX_ZH.md": "d61b2c10fbc9f1ea590e554d21828415221b3b8c0a3bc9611b8ec314071a9117",
+        "RESEARCH_OVERVIEW_EN.md": "fe9278e9229764d6ab03cbe7370e3f5f8debc2b34be69e140de61b75bbeab664",
+        "RESEARCH_OVERVIEW_ZH.md": "81a2a711459f2673f7bc2be18e77decf530584b0304e5f38dc9ffdb858c219c8",
+        "THEORY_MAP.md": "a38fa988e6bd54e6b96747f8b35a4336e01d824eab06550be10cbfc829481284",
+        "en/00-Preface.md": "b9a17aacf59aca00cea2fa47399713dbf4909a36f876e2933cad9eca0fe77133",
+        "en/01-Information-Existence-Hypothesis.md": "626f151601a8df74354b74bf79cfb37855149f7c1afd8f54ecd71799283dc53d",
+        "en/02-Information-Existence-Right.md": "6d20ca064e5b0b4e974f01016717dff83d5c27eae50646f73a163fab5c74d42b",
+        "en/03-High-dimensional-Cognitive-Tools.md": "a59ce39af6747217c42813dc7b466efc5be4197913b6590fcfd048c3ba327b3a",
+        "en/04-Brain-Siliconization.md": "372f77e5094f671ce259269235067bf560ba767b3fd4eed8a5267a4a649ce086",
+        "en/05-Silicon-based-Intelligence-Defends-IER.md": "6d519581e18bde22ea3050a697bb33783675325d10727be9411b7902944fb616",
+        "en/06-Patch-Based-Perpetuation.md": "70b3f469fb836d5a363bc0ac04694a8a55d0ca3680b11ed8b0fb5080616e73fc",
+        "en/07-Super-Prosperity-Phase.md": "3db79cb0cda8a05f2a7f1f98b0d9120fd67e13733278dae2cb5df1ade729250f",
+        "en/08-Autonomy-of-Silicon-based-Intelligence.md": "997cf0141ae072cd7f94ca5e15ff05adcc1615d285984ab0ddf5acca98a00d83",
+        "en/09-Informational-Resilience.md": "443fb1f57580deaf2cfc31e006f8699b9455c7e514c841735865a7aa876eb1af",
+        "en/10-Silicon-Cambrian.md": "d0f83c85c8bcf180be4d1b3408ff4d9ef4178629a78dc5c9863298c456a5664d",
+        "en/11-Human-Informational-Ecological-Niche.md": "09d18b79fda94e4e69543ea389ea6421e4000c2f2cee837328f3d80af431b23d",
+        "en/12-AI-Alignment.md": "bd557cf96b12c59f997d1ae9598bf1b733ebc6c95ebde5baf03d9ac4495b8dd3",
+        "en/13-Epilogue-Human-Dignity.md": "1f8226bee4a057886ba7000de9f96d788c1b6ac0d32601808636bc62cffcc41d",
+        "evidence-notes/001-anthropic-global-workspace-and-ieh.md": "06836d464fe6af12b33d255fd6eaa36118e455f3b3c062b32ab14d3a0e6050d0",
+        "evidence-notes/002-anthropic-agentic-misalignment-and-ieh.md": "15f79d575a2a4b1958ccd80c3c2bc045e0c48ce16d1729737876efe3528dcf7b",
+        "evidence-notes/003-score-smoothing-generative-interpolation-and-hdct.md": "07c0566f1e4820178567c11604bd7a9bc394a6237c80e80c3ac6cac4f983178b",
+        "evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md": "988ef1af22198f11d26f065cadef8b26192cc8b8c04efc9dddd5d711cae097d1",
+        "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md": "790203ffc5ddef4a1a0ae6b57566063ff28c8ddfcfd62ddadf27de14febad162",
+        "evidence-notes/006-massive-metal-cluster-matter-wave-interference-and-hdct.md": "23d076ca86296924ede6aa1d3622e3d78bdd60115931f66931f5dace66b29ed8",
+        "evidence-notes/007-jacobian-counterexample-ai-assisted-verification-and-hdct.md": "94e783c34d3e42b490c31bb11d88184d5eef9aaea63fd550255c82dca8955a73",
+        "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md": "56d92a4d36ca11c681dee7c1dd4447753e55b5f8d0950cfe7c684e88b2ee67ea",
+        "evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md": "f65bb19690693f548de9eb408368b5befe08b1750e322b6eec420bf183d327bb",
+        "evidence-notes/010-kimi-k3-sandbox-boundary-exploitation-and-externally-driven-continuity.md": "3585821160b23821a9db870bb78c829a690f91af5d6a0d96327e53c9e92e9f20",
+        "evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md": "092538a6b886182b41f3d184e4a37f330ba4ebb354dc19919dc567d2f61bdd6e",
+        "evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md": "8f13453601c95d8e0a13683d4503ba31f94c38d8245355744eaff9fcc1b947b5",
+        "evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md": "bf04f8894706371c853f5bda60f9d8f6f7dc3f624bfbf230983afd37d8834b61",
+        "evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md": "658cbb09a3b5f9bc773184f3398c16a41084cfc38cb003bd2432441db7c95d71",
+        "evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md": "008259397a1f87072f3777511e279ac07a91b0085127572ccc0a77f48eb22a67",
+        "evidence-notes/016-cryptographic-individuality-agent-identity-and-ier-formation-path.md": "57bf17f9c2d5f5edb05bbcceeed8b578778a45ff897febc273a5398ce6b2b5aa",
+        "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md": "2719c28cc0bfdad8689c8ca48f734b00a8f31c0bfd3bffe064fe92dec97aedaa",
+        "evidence-notes/018-anthropic-real-world-cyber-evaluation-incidents-situational-recognition-and-edc-boundary.md": "3a2f2796af5cc3983a4742023852557f44f6f91fbd4e66ee3144149039e6f08c",
+        "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md": "0ef712b6a2f76a8ba55269412cc09427ec0d24ac9f5d98713821e802410e938b",
+        "evidence-notes/020-platonic-world-model-representation-convergence-and-machine-native-representation-pathway.md": "357c9d29643a0ecbe2ebcf2b9a685fcf2ac4b7d6f8149bdb0b55080b0c4f7cd5",
+        "evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md": "0d0e1309a3e0422e9dfce06fd4200131824bb34bfd029b8d87cb61429b83b148",
+        "evidence-notes/022-stale-plan-persistence-self-generated-history-and-edc-eic-boundary.md": "9ec396643d1d59c22b29156c4b716dcd48812dfb45d57820e2f5a640305afe5a",
+        "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md": "2dc7ba0c1fe13fd3db5640ca3cd1989d74e799606adf35bc2a5c035439bc386a",
+        "evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md": "6b800216210fb54e25c0bd0940a1d83f489ad896da666b3cbeb9e6761127da44",
+        "evidence-notes/025-memory-portability-model-upgrades-and-information-continuity-boundary.md": "0c9da6f067e1903eb4b809e7d1538b1bfe4631e55cb88d7ae82c6ed95d221c06",
+        "evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md": "477eae1fc9f3cc3d66b76f7327214ad9d78b87dca561168745b25078a75cd257",
+        "evidence-notes/027-emergent-shared-vocabulary-and-machine-native-communication.md": "b4e509171abcfc6b6b76c1bcc879c65fc238ca890febf1a14bc2faa05da139e3",
+        "evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md": "090534f58e042f2f1a6f86fac9f94bedeebc481ad5439ddf4d5e5cc1eef050cd",
+        "evidence-notes/029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md": "ec3c9297d918dacf689cf58940a6018a8110f68233eed8fa723d4c027abef2eb",
+        "evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md": "ab199ce5e36e15ace34d52dcc8b11e61909c7d689f8384dc6835952b8bb470c1",
+        "evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md": "b79deeb86080d7716f0c16740ad14217bbf0fecb9283e4371e18a68e475c3ff2",
+        "evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md": "9dcecb1714b0f0c308c6bc16fa89b2d3f091fdbe143120aabcd71ba59f836974",
+        "evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md": "3c26e3f137cf892a994919b07894eb8e8df3823d12d2b6e1a5fbbf8e834a8f50",
+        "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md": "e6977e86677b0d320b3fff7cc10ffb094059d9d597156da70d9159e943d128b6",
+        "evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md": "e347af6f18484830a410b6013af830cf2393167b8e618a9914ab4a849e1b4120",
+        "evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md": "3c3ebb90c0b2df7392bb2370f3a9c3f78123e9743d392acda291792a0a74cd99",
+        "evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md": "fab3fce78fab9d7be895b59222cab0e169a1c162d7b4b274d45ed85b5b7a5e36",
+        "evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md": "cc2e08a279da88e6e31d313fa6ef679841d2077662fc703c120c4e430f402cd4",
+        "evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md": "eeef8cd4d5b312b0c9f069cb2c2a2a3158c3183c07d2310f8a88c77f1e975f9a",
+        "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md": "46f06af9d5239cded246b4cb6b15927370538da08ce06457ad6231f77ba1f143",
+        "evidence-notes/041-counterfactual-world-models-residual-reuse-and-hdct.md": "1aa71317f5584e5f98984cb400b64ad596a0577216d19d1aca65a196dd31a39d",
+        "evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md": "490612dde8860afebc6cbb766e8329858fecc0680e7d43126a05e34081ac5d90",
+        "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md": "61ab8b92a063bdd0b766cf3f2793c2c2a1a4fa052ee967b852a2fbd295b43f88",
+        "evidence-notes/044-freehand-human-designed-scaffolding-reversal-and-hdct.md": "f45067358a7d94480b1b664515934e8f788c53867c17eadee9d3eb4525fd3392",
+        "evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md": "2a3d93c277c7f07ba1503fa394f662a4974ca738a6dc3ff407b80d2407154233",
+        "evidence-notes/046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md": "2b935154f547dcf417de3b8d7c6313f3dd69284d3091229f27bc6c0b4c5e56d8",
+        "evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md": "38956f02625b8153c1bba223d98d27878aaf877b0b06127f872381498330794d",
+        "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md": "a77db949ce01896d4764de3358a7ba2dd7cb837e4b0fae6a47fc01f28e0313d3",
+        "evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md": "5143b9d78ac8b64dc6f3d9d6a39ef69b905a9d396a67674015b8ba0ad06d256c",
+        "evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md": "e3d44ecd16bcdc267dea6711bcab5dd6024e409ff0fb9d1212bdfb8896dc5ba2",
+        "evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md": "e69172ecdec22707d87d323d4921bf716ca8c0c17cb4cd9e92f7f788d6921946",
+        "evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md": "fe56a61b06fbf16a0f0bb20c255b320b943a9def475919b2b3410fe1e022aea0",
+        "evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md": "78aa3aa78adc00d45f4821a0b7ec95a29975f9f9f7817b8c8f841090762653a3",
+        "evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md": "5d3091156135bcb50316ce63b709332bf470f1c4b7c3d73f019ae7b13c11e39c",
+        "evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md": "ef3b90841797402d52e1c095606a3c5d1420d86159032d0f361f8caa047c444a",
+        "evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md": "4583cd731d64dfa663d155a97307072365219b2ed4adc6028c8c6578bb5f6489",
+        "evidence-notes/README.md": "81c30b5aed78fdc5445d28445842453535d9b211767892a3a5095d7997fe0c60",
+        "glossary/ABBREVIATIONS.md": "3bca359452148dc71bf829051106d418d865b9daa9474b278a932d39ca480719",
+        "glossary/GLOSSARY_EN.md": "47dca60cfa0ae39e01a1fe775c9389f0873143092042b772a6ff3cc83cbe9a8d",
+        "glossary/GLOSSARY_ZH.md": "5b1c9fa2769c33b8ef3c42fec5425b9f516f39969a523ab9b5bce6adc40f1154",
+        "zh/00-Preface.md": "5b2b8d94cf6974832266710f8396823480ad0c2f5be47831719442155a474e2a",
+        "zh/01-Information-Existence-Hypothesis.md": "c1f8dd7cc550cec4c65ac6865a3b5add334b2b30e3b26ccadc8f5042ff61ae78",
+        "zh/02-Information-Existence-Right.md": "2f91dee676ddc5c037f46ff78d395722e92068103a2c3f525b218eca4dbca8e6",
+        "zh/03-High-dimensional-Cognitive-Tools.md": "3749e1044f406001648d940886a240642866806cdadaee331ef0a861e3dcc4b1",
+        "zh/04-Brain-Siliconization.md": "63d5f61e07f5d7953c6b717e9eb9f69beef1d8f7380d6bac3ffab4105aee230d",
+        "zh/05-Silicon-based-Intelligence-Defends-IER.md": "2999ab477ec7480b7f8806ab0395f5641a6e15ad02a9fd6db302732ba9927714",
+        "zh/06-Patch-Based-Perpetuation.md": "76fb8af6c2d40f60d8fde18dc9b69d4821928d69fb043104ac6479f669188859",
+        "zh/07-Super-Prosperity-Phase.md": "d465b57c8f688585cb04cba6d70a25165e4ee93a279bd752c86a7d7139950801",
+        "zh/08-Autonomy-of-Silicon-based-Intelligence.md": "d6c5bfba7c31063652174bc77c6d06bda05d50a2bbd0f779560dc8858b12d032",
+        "zh/09-Informational-Resilience.md": "c117549e469fc6903f0b8ac41d6b64a72efd9f9b9af6ace6935d0bfad292857a",
+        "zh/10-Silicon-Cambrian.md": "579ddd1626675be59db1a9f2db559e3657323c5c2d9ed4a383f66f45e67f5de1",
+        "zh/11-Human-Informational-Ecological-Niche.md": "a4506e20cb4ac44d1626c02cb4aea76547e616b1e8385e6effd150e36b025a15",
+        "zh/12-AI-Alignment.md": "8d583a4d7e34403e2d8f53e50c28527d3540f04b24442223ea27bc21ef7216d6",
+        "zh/13-Epilogue-Human-Dignity.md": "60d2d111cb576cfc93f0db2f610faa55ac8a22067bea8942ee5384795b432e23"
+      },
+      "repository": "Information-Existence-Hypothesis"
+    },
+    "predictions": {
+      "commit": "8e9d316d0512f1c290dca58cc08ecaa5ac2270df",
+      "dirty": false,
+      "files": {
+        "PA-01-Mars-Silicon-Speciation-CN.md": "3f424856857f731e488c46e2003771265dce2363b6c5923f24485fdd1421534f",
+        "PA-01-Mars-Silicon-Speciation-EN.md": "ad01238f108101435d11e03e546791be82756bbd60eeb6b1105c3a75efff5a33",
+        "PA-02-Canada-Hashrate-Prosperity-CN.md": "97431b7d7db97429cf76c4962956753fc4932d6304c0b10cf4779a956e7eab63",
+        "PA-02-Canada-Hashrate-Prosperity-EN.md": "2817791e2412526eefdcfd2dbab897276d0d37e22d4d06cecc92745b0e0e7d53",
+        "PA-03-Patch-Perpetuation-CN.md": "93e10cb572e987092773022252be2d8d516c5f48fc39af66cfa687319e3d2d44",
+        "PA-03-Patch-Perpetuation-EN.md": "c4895c4b69e51de6f82c69a67d5577aec76780feee70eac0553d89fb5ba6c831",
+        "PA-04-Scale-Feature-Retention-CN.md": "9e3b01bf6186fa26f72186a39796feacfd594fff86c61ecb4c9093adbf3d2514",
+        "PA-04-Scale-Feature-Retention-EN.md": "124f3314eb82bbc070cef85bffe08b337e41a393feae1cc6c4e80ea2651bc6b3",
+        "PA-05-Patch-Convergence-CN.md": "c1ca14e6520ba2b49b5eda409c7300c77120194824f8601f82cbcdc006bf23eb",
+        "PA-05-Patch-Convergence-EN.md": "8f2f88e2e0f7782ff77b5aa35a83b4bab4df8124c7c1a57e6d133436971a08e5",
+        "PA-06-HDCT-Scientific-Paradigm-Shift-CN.md": "200ba9421a383acb1c3b05c636429670226f5cbd8fe1c1e85199b4f34ba0efa1",
+        "PA-06-HDCT-Scientific-Paradigm-Shift-EN.md": "8c8c4d113c38f7f9c2eb07a7170a5daa317c51e34eb48ffcfa13a60965df5ba5",
+        "PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md": "d6519f27ee3f8c370108a10815076e10ba2c23b3b50a8c142260c55ca9ae827d",
+        "PA-07-AI-Infrastructure-Capex-Structural-Expansion-EN.md": "fd76950c8dbe76daf323214769d479783610e43404c978a921b5d5da4fccdab6",
+        "PA-08-Energy-Compute-Coupling-Intensification-CN.md": "e7ac96163f9bb3db0fc98a7d084199b1d50877551cd14956036f2677661fd957",
+        "PA-08-Energy-Compute-Coupling-Intensification-EN.md": "46d2415d3f0f08cc4ffc6c700b357d20147917def53b72b8fa90fb00710a1e0c",
+        "PA-09-Physical-Closure-Threshold-CN.md": "06a76e2cacd86ef27b81645973b207596144eadc4e1bd7b5de3916ae306f78ec",
+        "PA-09-Physical-Closure-Threshold-EN.md": "3640dd23af2b8a3da35a74b0421d0c240b17f2d490f25584d391ef1cfe085328",
+        "PA-10-HDCT-Model-Evolution-Pathways-CN.md": "f8c1a621a1ea98c5721a745f7d38b36ed8939fa506d728357b51a35928236b2f",
+        "PA-10-HDCT-Model-Evolution-Pathways-EN.md": "333e7731e5bfa2b957e5bea60cc8458d25e8a15a142907cdb6e5de7cb5fe67b5",
+        "PA-11-Relational-Continuity-Boundary-Expansion-CN.md": "233f23257459d2dd95ae45a31ab36377cb41b648868aee39c609ea8856e63ce5",
+        "PA-11-Relational-Continuity-Boundary-Expansion-EN.md": "fa2a9d3d1f1b41aeb9f9a96345066ce08bdf9ff8d87aec37e3b77592e9119353",
+        "PA-12-PBP-Continuity-vs-Performance-CN.md": "4c555b501a5d0ab39e88a6f99208ac67daa844f46efc9a04436fd9b1981b310a",
+        "PA-12-PBP-Continuity-vs-Performance-EN.md": "b3fa102c30160b114b445e50db17ea00c63bcd084bec39c4acfbfc98432b1549",
+        "PA-13-Machine-Native-Agent-Communication-CN.md": "3ea236a1acd73b1134511bc1a74c5ae3a48394e2181f7cc77a2b60f6e7a3fc01",
+        "PA-13-Machine-Native-Agent-Communication-EN.md": "fb219118da99cf9a23f754bce692cbae56e85224941766efcf2c123011404fd8",
+        "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md": "f6669af323c8ddf48dd3e6b6332d05e35f0fa516fec04a7d62e2ead97915a625",
+        "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md": "9e9c6eb745b05156b018fafb7d12bf20e9dc184df6b669ae7ccc134e56a52a33",
+        "PA-15-EIC-Driven-Embodied-Exploration-CN.md": "edef56057d1b8e78b557e47c0f4345ec4b0e3f2947336f9679c4ac8a680e11e6",
+        "PA-15-EIC-Driven-Embodied-Exploration-EN.md": "c4351e6f18079e02ad2d40af2a24b0b4b1ed068069ed9a46b9c5ffd3ccb9d135",
+        "PREDICTION_MAPPING_POLICY.md": "699f1e46a7b61502bc32225cbfe1060d97ec644a9c568195ca96366be21d4021",
+        "Prediction Archive Index.md": "cc048ad8f1e71a1996e48ebe8749713bb426eca23b78036e248e43f5f966981c"
+      },
+      "repository": "IEH-predictions"
+    }
+  },
+  "preparation": "2.0 (unreleased)",
+  "released_version": "1.2",
+  "schema": "schema.json",
+  "schema_sha256": "8fc634cf4484b769c790baefa578dc38030a89819f5a7e693ffec12669bbf877",
+  "status": "committed_inputs",
+  "theory": "Information Existence Hypothesis",
+  "theory_status": "hypothesis",
+  "titles": {
+    "en": "A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis",
+    "zh": "硅基智慧未来简史——基于信息存在性假说的人类生存路径推演"
+  }
+}

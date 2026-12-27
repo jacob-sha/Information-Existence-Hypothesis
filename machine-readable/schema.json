@@ -1,0 +1,664 @@
+{
+  "$defs": {
+    "claims": {
+      "items": {
+        "properties": {
+          "assessment": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "basis": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "chapter": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "notes": {
+            "type": "array"
+          },
+          "parent": {
+            "type": "string"
+          },
+          "test_and_limits": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "assessment",
+          "basis",
+          "chapter",
+          "id",
+          "notes",
+          "parent",
+          "test_and_limits"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "concepts": {
+      "items": {
+        "properties": {
+          "abbreviation": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "basis": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "definition": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "name": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "abbreviation",
+          "basis",
+          "definition",
+          "id",
+          "name"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "corollaries": {
+      "items": {
+        "properties": {
+          "basis": {
+            "type": "string"
+          },
+          "chapter": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "example": {
+            "type": "string"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "layer": {
+            "type": "string"
+          },
+          "navigation": {
+            "type": "object"
+          },
+          "overview": {
+            "type": "object"
+          },
+          "questions": {
+            "type": "object"
+          },
+          "reading_links": {
+            "type": "array"
+          },
+          "registry_status": {
+            "type": "string"
+          },
+          "terms": {
+            "type": "object"
+          },
+          "title": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "basis",
+          "chapter",
+          "id",
+          "layer",
+          "navigation",
+          "overview",
+          "questions",
+          "registry_status",
+          "terms",
+          "title"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "evidence": {
+      "items": {
+        "properties": {
+          "added": {
+            "type": "string"
+          },
+          "assessments": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "audit_urls": {
+            "type": "array"
+          },
+          "basis": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "claims": {
+            "type": "array"
+          },
+          "crosswalk": {
+            "type": "string"
+          },
+          "date_labels": {
+            "type": "array"
+          },
+          "dates": {
+            "type": "object"
+          },
+          "editorial_status": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "evidence_level": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "evidence_role": {
+            "type": "string"
+          },
+          "file": {
+            "type": "string"
+          },
+          "groups": {
+            "type": "array"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "identifiers": {
+            "type": "array"
+          },
+          "original_corollaries": {
+            "type": "array"
+          },
+          "primary_claim": {
+            "type": "string"
+          },
+          "source_ids": {
+            "type": "array"
+          },
+          "source_type": {
+            "type": "string"
+          },
+          "title": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "tracking": {
+            "type": "boolean"
+          },
+          "updated": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "version": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "added",
+          "assessments",
+          "audit_urls",
+          "basis",
+          "claims",
+          "date_labels",
+          "dates",
+          "editorial_status",
+          "evidence_level",
+          "evidence_role",
+          "file",
+          "groups",
+          "id",
+          "identifiers",
+          "original_corollaries",
+          "primary_claim",
+          "source_ids",
+          "source_type",
+          "title",
+          "tracking",
+          "updated",
+          "version"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "manifest": {
+      "properties": {
+        "author": {
+          "type": "string"
+        },
+        "build": {
+          "type": "string"
+        },
+        "coverage": {
+          "type": "object"
+        },
+        "datasets": {
+          "type": "object"
+        },
+        "format_version": {
+          "type": "string"
+        },
+        "languages": {
+          "type": "array"
+        },
+        "limits": {
+          "type": "string"
+        },
+        "matrix_version": {
+          "type": "string"
+        },
+        "null_policy": {
+          "type": "string"
+        },
+        "origins": {
+          "type": "object"
+        },
+        "preparation": {
+          "type": "string"
+        },
+        "released_version": {
+          "type": "string"
+        },
+        "schema": {
+          "type": "string"
+        },
+        "schema_sha256": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "theory": {
+          "type": "string"
+        },
+        "theory_status": {
+          "type": "string"
+        },
+        "titles": {
+          "required": [
+            "zh",
+            "en"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "author",
+        "build",
+        "coverage",
+        "datasets",
+        "format_version",
+        "languages",
+        "limits",
+        "matrix_version",
+        "null_policy",
+        "origins",
+        "preparation",
+        "released_version",
+        "schema",
+        "schema_sha256",
+        "status",
+        "theory",
+        "theory_status",
+        "titles"
+      ],
+      "type": "object"
+    },
+    "predictions": {
+      "items": {
+        "properties": {
+          "administrative_status": {
+            "type": "string"
+          },
+          "archive_state": {
+            "type": "string"
+          },
+          "basis": {
+            "type": "string"
+          },
+          "created": {
+            "type": "string"
+          },
+          "declared_window": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "editorial_status": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "evidence_status": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "falsification": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "files": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "legacy_phase": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "original_labels": {
+            "type": "string"
+          },
+          "phase": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "review": {
+            "type": "array"
+          },
+          "roles": {
+            "type": "object"
+          },
+          "source_status": {
+            "type": "string"
+          },
+          "statement": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "title": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "updated": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "version": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "window": {
+            "type": [
+              "null",
+              "string"
+            ]
+          }
+        },
+        "required": [
+          "administrative_status",
+          "archive_state",
+          "basis",
+          "created",
+          "declared_window",
+          "editorial_status",
+          "evidence_status",
+          "falsification",
+          "files",
+          "id",
+          "legacy_phase",
+          "original_labels",
+          "phase",
+          "review",
+          "roles",
+          "source_status",
+          "statement",
+          "title",
+          "updated",
+          "version",
+          "window"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "relationships": {
+      "items": {
+        "properties": {
+          "basis": {
+            "type": [
+              "object",
+              "string"
+            ]
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "interpretation": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "limit": {
+            "type": "string"
+          },
+          "relation": {
+            "enum": [
+              "analysis_of",
+              "audit_source",
+              "counterevidence_to",
+              "does_not_establish",
+              "listed_for",
+              "mentions_term",
+              "original_corollary",
+              "prerequisite_for",
+              "primary_claim",
+              "primary_mapping",
+              "reference",
+              "related_mapping",
+              "reports_event",
+              "research_context",
+              "shares_scope",
+              "supporting_mapping",
+              "supports",
+              "tests",
+              "theory_link",
+              "weakens"
+            ],
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "target": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "basis",
+          "id",
+          "relation",
+          "scope",
+          "source",
+          "target"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "sources": {
+      "items": {
+        "properties": {
+          "basis": {
+            "type": [
+              "object",
+              "string"
+            ]
+          },
+          "description": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "event_count": {
+            "type": "integer"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "array"
+          },
+          "reports": {
+            "type": "array"
+          },
+          "url": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "basis",
+          "id",
+          "kind",
+          "notes"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/manifest"
+    },
+    {
+      "$ref": "#/$defs/concepts"
+    },
+    {
+      "$ref": "#/$defs/corollaries"
+    },
+    {
+      "$ref": "#/$defs/claims"
+    },
+    {
+      "$ref": "#/$defs/predictions"
+    },
+    {
+      "$ref": "#/$defs/evidence"
+    },
+    {
+      "$ref": "#/$defs/sources"
+    },
+    {
+      "$ref": "#/$defs/relationships"
+    }
+  ],
+  "title": "IEH file contracts 1.0.0"
+}

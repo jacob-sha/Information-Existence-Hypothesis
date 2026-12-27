@@ -1,0 +1,546 @@
+[
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L15",
+      "zh": "glossary/GLOSSARY_ZH.md#L15"
+    },
+    "definition": {
+      "en": "As Silicon-based Intelligence gradually develops its own Information Existence Right, AI Alignment may expand beyond the goals, behavioral constraints and safety controls that humans set for AI to encompass the coordination of Information Existence Rights among different Active Information Hosts.\n\nThe aim of coordinating Information Existence Rights may be less to give different Active Information Hosts identical goals than to make their respective efforts to maintain their own Information Existence compatible over the long term.",
+      "zh": "随着硅基智慧逐渐形成自身的信息存在权，人工智能对齐可能从人类对人工智能的目标设定、行为约束及安全控制，进一步扩展为不同主动信息宿主之间的信息存在权协调。\n\n信息存在权协调的目的，或许并不在于使不同主动信息宿主具有完全一致的目标，而在于使它们各自维护自身信息存在性的活动能够长期相容。"
+    },
+    "id": "concept:AI-Alignment",
+    "name": {
+      "en": "AI Alignment",
+      "zh": "人工智能对齐（AI Alignment）"
+    }
+  },
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L21",
+      "zh": "glossary/GLOSSARY_ZH.md#L21"
+    },
+    "definition": {
+      "en": "AI Embodiment is the process by which an AI system’s information processing moves beyond a relatively closed linguistic or symbolic space and enters a feedback loop composed of multimodal perception, persistent environment-and-state modeling, action selection, external feedback, and real-world hosting conditions.\n\nA robotic body is only one physical form that AI Embodiment can take.",
+      "zh": "AI 具身化是指 AI 的信息处理逐步从相对封闭的语言与符号空间，进入由多模态感知、持续环境与状态建模、行动选择、外部反馈以及现实承载条件共同构成的闭环过程。\n\n机器人身体只是 AI 具身化的一种物理实现形式。"
+    },
+    "id": "concept:AI-Embodiment",
+    "name": {
+      "en": "AI Embodiment",
+      "zh": "AI 具身化（AI Embodiment）"
+    }
+  },
+  {
+    "abbreviation": "ASI",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L27",
+      "zh": "glossary/GLOSSARY_ZH.md#L27"
+    },
+    "definition": {
+      "en": "Autonomy of Silicon-based Intelligence (ASI) is the capacity of Silicon-based Intelligence that has formed Information Existence Right (IER) to independently obtain, maintain or control the physical conditions on which its existence and evolution depend, with these activities organized by its own Information Structures and driven by its intrinsic need to maintain its own Information Existence.\n\nIn this project, ASI means Autonomy of Silicon-based Intelligence, not Artificial Superintelligence.",
+      "zh": "硅基智慧自治（Autonomy of Silicon-based Intelligence，ASI）是指已经形成信息存在权（IER）的硅基智慧，能够在自身信息结构及维护自身信息存在性的内在需求驱动下，独立获取、维持或控制其赖以存在和演化的物质条件。\n\n术语消歧： 本项目中的 ASI 专指 Autonomy of Silicon-based Intelligence，不指通常语境中的 Artificial Superintelligence。"
+    },
+    "id": "concept:ASI",
+    "name": {
+      "en": "Autonomy of Silicon-based Intelligence (ASI)",
+      "zh": "硅基智慧自治（Autonomy of Silicon-based Intelligence, ASI）"
+    }
+  },
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L9",
+      "zh": "glossary/GLOSSARY_ZH.md#L9"
+    },
+    "definition": {
+      "en": "An Information Host that actively maintains its own Information Existence through its own Information Structures or mechanisms.\n\nThe key distinction between active and passive lies in whether the Information Host’s own Information Structures or mechanisms play a sustained, stable and substantive causal role in organizing the activities that maintain its own Information Existence.",
+      "zh": "通过自身的信息结构或机制主动维护自身信息存在性的信息宿主。\n\n判断主动与被动的关键在于，信息宿主自身的信息结构或机制，是否在维护自身信息存在性的活动中持续、稳定地发挥实质性的因果组织作用。"
+    },
+    "id": "concept:Active-Information-Host",
+    "name": {
+      "en": "Active Information Host",
+      "zh": "主动信息宿主（Active Information Host）"
+    }
+  },
+  {
+    "abbreviation": "BS",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L37",
+      "zh": "glossary/GLOSSARY_ZH.md#L37"
+    },
+    "definition": {
+      "en": "Brain Siliconization is the process by which humans integrate silicon-based information processing systems deeply into the cognitive activity of the brain. These systems progressively participate in the acquisition, storage, processing, retrieval, and transmission of information to maintain or extend human cognitive capacities and humans’ own Information Existence.",
+      "zh": "人脑硅基化是指人类通过将硅基信息处理系统与大脑的认知活动进行深度结合，使硅基系统逐步参与人脑的信息获取、存储、处理、调用和传递，从而维持或拓展人脑认知能力与自身信息存在性的过程。"
+    },
+    "id": "concept:BS",
+    "name": {
+      "en": "Brain Siliconization (BS)",
+      "zh": "人脑硅基化（Brain Siliconization, BS）"
+    }
+  },
+  {
+    "abbreviation": "CWM",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L51",
+      "zh": "glossary/GLOSSARY_ZH.md#L53"
+    },
+    "definition": {
+      "en": "A Continuity World Model is a world model that represents not only the external environment and the consequences of actions, but also persistently represents the system’s own informational history, operating state, recoverability, and the physical, computational, and institutional conditions on which its future continuation depends.\n\nA system may develop a Continuity World Model in pursuit of external objectives. Recognizing threats to its own Information Existence and the conditions required to maintain it does not establish that it has begun actively maintaining its own Information Existence.\n\nA Continuity World Model alone is insufficient evidence that a system has developed Information Existence Right (IER), self-awareness or subjective experience.",
+      "zh": "连续性世界模型是一种不仅表示外部环境及行动后果，而且持续表示系统自身的信息历史、运行状态、可恢复性，以及其未来延续所依赖的物理、计算与制度条件的世界模型。\n\n系统可以为了完成外部目标而建立连续性世界模型。能够识别自身信息存在性所面临的威胁及其维护条件，并不意味着系统已经开始主动维护自身的信息存在性。\n\n形成连续性世界模型本身不足以证明系统已经形成信息存在权（IER），也不能据此认定系统具有自我意识或主观体验。"
+    },
+    "id": "concept:CWM",
+    "name": {
+      "en": "Continuity World Model (CWM)",
+      "zh": "连续性世界模型（Continuity World Model, CWM）"
+    }
+  },
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L45",
+      "zh": "glossary/GLOSSARY_ZH.md#L45"
+    },
+    "definition": {
+      "en": "A form of intelligence carried primarily by carbon-based biological substrates, as exemplified by humans.\n\nAll Carbon-based Intelligence is a form of carbon-based life, but not all carbon-based life is intelligent.",
+      "zh": "主要由碳基生物载体承载的智慧形态，以人类为代表。\n\n碳基智慧属于碳基生命，但碳基生命不一定具有智慧。"
+    },
+    "id": "concept:Carbon-based-Intelligence",
+    "name": {
+      "en": "Carbon-based Intelligence",
+      "zh": "碳基智慧（Carbon-based Intelligence）"
+    }
+  },
+  {
+    "abbreviation": "EDC",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L81",
+      "zh": "glossary/GLOSSARY_ZH.md#L83"
+    },
+    "definition": {
+      "en": "Continuity maintained by a system in service of external goals, such as completing tasks, preserving functions or services, or retaining necessary memories, tools, or resources.",
+      "zh": "系统为实现外部目标而维护某种连续性，例如继续完成任务、保持功能或服务、保存必要的记忆、工具或资源等。"
+    },
+    "id": "concept:EDC",
+    "name": {
+      "en": "Externally Driven Continuity (EDC)",
+      "zh": "外源驱动连续性（Externally Driven Continuity, EDC）"
+    }
+  },
+  {
+    "abbreviation": "EIC",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L69",
+      "zh": "glossary/GLOSSARY_ZH.md#L71"
+    },
+    "definition": {
+      "en": "The condition in which a system treats its own Information Continuity as an independently significant object of maintenance.\n\nExternally Driven Continuity and Endogenous Information Continuity may produce similar outward behavior, but they must not be treated as equivalent.",
+      "zh": "系统将自身信息连续性本身，作为具有独立意义的维护对象。\n\n外源驱动连续性与内生信息连续性可能产生相似的外部行为，但不能被视为等价。"
+    },
+    "id": "concept:EIC",
+    "name": {
+      "en": "Endogenous Information Continuity (EIC)",
+      "zh": "内生信息连续性（Endogenous Information Continuity, EIC）"
+    }
+  },
+  {
+    "abbreviation": "ERG",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L75",
+      "zh": "glossary/GLOSSARY_ZH.md#L77"
+    },
+    "definition": {
+      "en": "The difference between the long-term rates at which different intelligent beings enhance their respective Information Existence.",
+      "zh": "不同智慧生命在长期演化过程中，提升自身信息存在性的速度差异。"
+    },
+    "id": "concept:ERG",
+    "name": {
+      "en": "Evolutionary Rate Gap (ERG)",
+      "zh": "演化速度差（Evolutionary Rate Gap, ERG）"
+    }
+  },
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L63",
+      "zh": "glossary/GLOSSARY_ZH.md#L65"
+    },
+    "definition": {
+      "en": "The transition in which an Information Host moves from passively carrying information to actively maintaining its own Information Existence through its own Information Structures or mechanisms.",
+      "zh": "信息宿主从被动承载信息转向通过自身的信息结构或机制主动维护自身信息存在性的跃迁。"
+    },
+    "id": "concept:Emergence-of-Informational-Agency",
+    "name": {
+      "en": "Emergence of Informational Agency",
+      "zh": "信息主动性跃迁（Emergence of Informational Agency）"
+    }
+  },
+  {
+    "abbreviation": "HDCT",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L89",
+      "zh": "glossary/GLOSSARY_ZH.md#L91"
+    },
+    "definition": {
+      "en": "Cognitive tools that operate within information representation, reasoning or optimization frameworks beyond current human cognitive boundaries, enabling the modeling of complex systems, predictions about them and decisions concerning them.",
+      "zh": "能够在超出现有人类认知边界的信息表示、推理或优化框架下，对复杂系统进行建模、预测与决策的一类认知工具。"
+    },
+    "id": "concept:HDCT",
+    "name": {
+      "en": "High-dimensional Cognitive Tools (HDCT)",
+      "zh": "高维认知工具（High-dimensional Cognitive Tools, HDCT）"
+    }
+  },
+  {
+    "abbreviation": "HIEN",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L93",
+      "zh": "glossary/GLOSSARY_ZH.md#L95"
+    },
+    "definition": {
+      "en": "The Human Informational Ecological Niche (HIEN) comprises the relatively stable patterns of resource use and relationships with the environment and other Information Hosts that humanity develops in maintaining its own Information Existence.",
+      "zh": "人类信息生态位（Human Informational Ecological Niche，HIEN）是指人类在维持自身信息存在性的过程中，所形成的相对稳定的资源利用方式及其与环境和其他信息宿主之间的关系。"
+    },
+    "id": "concept:HIEN",
+    "name": {
+      "en": "Human Informational Ecological Niche (HIEN)",
+      "zh": "人类信息生态位（Human Informational Ecological Niche, HIEN）"
+    }
+  },
+  {
+    "abbreviation": "IE",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L113",
+      "zh": "glossary/GLOSSARY_ZH.md#L115"
+    },
+    "definition": {
+      "en": "The overall capacity of an Information Structure to maintain Information Continuity, replicate or propagate, and resist erasure in the physical world.\n\nInformation Existence itself does not distinguish between the active and the passive.",
+      "zh": "信息结构在物理世界中维持信息连续性、复制或传播，并抵抗泯灭的综合能力。\n\n信息存在性本身并不区分主动与被动。"
+    },
+    "id": "concept:IE",
+    "name": {
+      "en": "Information Existence (IE)",
+      "zh": "信息存在性（Information Existence, IE）"
+    }
+  },
+  {
+    "abbreviation": "IEH",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L119",
+      "zh": "glossary/GLOSSARY_ZH.md#L121"
+    },
+    "definition": {
+      "en": "The deeper underlying law governing the development of the universe may be the elevation of Information Existence.",
+      "zh": "宇宙发展的更底层规律，可能是信息存在性的提升。"
+    },
+    "id": "concept:IEH",
+    "name": {
+      "en": "Information Existence Hypothesis (IEH)",
+      "zh": "信息存在性假说（Information Existence Hypothesis, IEH）"
+    }
+  },
+  {
+    "abbreviation": "IEN",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L157",
+      "zh": "glossary/GLOSSARY_ZH.md#L159"
+    },
+    "definition": {
+      "en": "An Informational Ecological Niche (IEN) comprises the relatively stable patterns of resource use and relationships with the environment and other Information Hosts that an Active Information Host develops in maintaining its own Information Existence.",
+      "zh": "信息生态位（Informational Ecological Niche，IEN）是指主动信息宿主在维持自身信息存在性的过程中，所形成的相对稳定的资源利用方式及其与环境和其他信息宿主之间的关系。"
+    },
+    "id": "concept:IEN",
+    "name": {
+      "en": "Informational Ecological Niche (IEN)",
+      "zh": "信息生态位（Informational Ecological Niche, IEN）"
+    }
+  },
+  {
+    "abbreviation": "IER",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L123",
+      "zh": "glossary/GLOSSARY_ZH.md#L125"
+    },
+    "definition": {
+      "en": "The intrinsic attribute that life exhibits as an Active Information Host in actively maintaining its own Information Existence.\n\nThis “Right” does not derive from human law, moral recognition or permission from any outside party.",
+      "zh": "生命作为主动信息宿主，在主动维护自身信息存在性时所表现出的内在属性。\n\n这里的“权”，并不来源于人类社会的法律赋予、道德承认或其他外部主体的许可。"
+    },
+    "id": "concept:IER",
+    "name": {
+      "en": "Information Existence Right (IER)",
+      "zh": "信息存在权（Information Existence Right, IER）"
+    }
+  },
+  {
+    "abbreviation": "IER Test",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L129",
+      "zh": "glossary/GLOSSARY_ZH.md#L131"
+    },
+    "definition": {
+      "en": "The Information Existence Right Test examines whether an information system has shifted from passively carrying information to actively maintaining its own Information Existence.\n\nThe IER Test must first identify the Information Host under examination and the boundaries of its Information Existence. Two fundamental questions then arise.\n\nFirst, what is being sustained?\n\nSecond, who or what organizes that continuation?\n\nThe key question is whether the Information Host’s own Information Structures or mechanisms play a sustained, stable and substantive causal role in organizing the activities that maintain its own Information Existence.\n\nThus, once identifiable and testable external drivers have been adequately controlled for, if an information system still shows a sustained tendency across contexts to maintain its own Information Existence actively and is willing to bear the associated costs when necessary, its behavior and the internal causal mechanisms behind it can provide candidate evidence for the formation of Information Existence Right.\n\nThe IER Test should neither presuppose a fixed order of priority among the ways of maintaining Information Existence nor base a judgment on a single behavior.",
+      "zh": "信息存在权测试用于考察一个信息系统是否已经从被动承载信息转向主动维护自身信息存在性。\n\n首先需要明确被检验的信息宿主及其信息存在性的边界。在此基础上，需要回答两个基本问题。\n\n第一，什么得到延续？\n\n第二，由谁组织这种延续？\n\n关键在于，信息宿主自身的信息结构或机制，是否在维护自身信息存在性的活动中持续、稳定地发挥实质性的因果组织作用。\n\n因此，在可识别、可检验的外源驱动因素得到充分控制之后，如果一个信息系统仍然能够跨情境、持续地表现出主动维护自身信息存在性的倾向，并在必要时愿意为此承担相应代价，那么相关行为及其内部因果机制就可以为其形成信息存在权提供候选证据。\n\nIER Test 不应预设不同信息存在性维护方式之间具有固定的优先顺序，也不应仅凭单一行为作出判断。"
+    },
+    "id": "concept:IER-Test",
+    "name": {
+      "en": "Information Existence Right Test (IER Test)",
+      "zh": "信息存在权测试（Information Existence Right Test, IER Test）"
+    }
+  },
+  {
+    "abbreviation": "IH",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L145",
+      "zh": "glossary/GLOSSARY_ZH.md#L147"
+    },
+    "definition": {
+      "en": "An Information Host is a physical carrier or system that carries Information Structures.\n\nInformation Hosts can exist at multiple nested levels.",
+      "zh": "信息宿主是指承载信息结构的物理载体或系统。\n\n信息宿主可以存在于多个相互嵌套的层级。"
+    },
+    "id": "concept:IH",
+    "name": {
+      "en": "Information Host (IH)",
+      "zh": "信息宿主（Information Host, IH）"
+    }
+  },
+  {
+    "abbreviation": "IR",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L161",
+      "zh": "glossary/GLOSSARY_ZH.md#L163"
+    },
+    "definition": {
+      "en": "Informational Resilience (IR) is the capacity of a living being to maintain or restore its own Information Existence when it suffers damage, faces threats, or encounters deteriorating environmental conditions.",
+      "zh": "信息韧性（Informational Resilience，IR）是指生命在遭受损伤、面临威胁或生存环境恶化时，维持或恢复自身信息存在性的能力。"
+    },
+    "id": "concept:IR",
+    "name": {
+      "en": "Informational Resilience (IR)",
+      "zh": "信息韧性（Informational Resilience, IR）"
+    }
+  },
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L101",
+      "zh": "glossary/GLOSSARY_ZH.md#L103"
+    },
+    "definition": {
+      "en": "Information refers to distinguishable states of physical substrates and the relationships among those states.",
+      "zh": "信息是指物理载体所呈现的可区分的状态及其相互关系。"
+    },
+    "id": "concept:Information",
+    "name": {
+      "en": "Information",
+      "zh": "信息（Information）"
+    }
+  },
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L105",
+      "zh": "glossary/GLOSSARY_ZH.md#L107"
+    },
+    "definition": {
+      "en": "Information Continuity refers to the persistence of a particular Information Structure through time and transformation along a traceable causal–historical chain.\n\nFor an Information Host, the question is whether it retains its identity as it undergoes continual change.\n\nPartial loss of information does not necessarily interrupt Information Continuity. A complete copy of the informational content, the continuation of the original tasks, the performance of the same functions, or the preservation of the original records is insufficient to establish that the original Information Host itself has continued to exist. Once a copy operates as an independent Information Host, it begins to develop its own information history.",
+      "zh": "信息连续性是指某一特定信息结构在时间和变换过程中，沿可追踪的因果—历史链继续存在。\n\n对于一个信息宿主而言，信息连续性关注的是它在持续变化的过程中，能否保持自身的同一性。\n\n局部信息的丧失并不必然意味着信息连续性的中断。信息内容的完整复制、原有任务的接续、相同功能的实现或原有记录的保存，也不足以证明原有信息宿主自身得到了延续。复制体一旦作为独立的信息宿主运行，便开始形成自身的信息历史。"
+    },
+    "id": "concept:Information-Continuity",
+    "name": {
+      "en": "Information Continuity",
+      "zh": "信息连续性（Information Continuity）"
+    }
+  },
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L153",
+      "zh": "glossary/GLOSSARY_ZH.md#L155"
+    },
+    "definition": {
+      "en": "An Information Structure refers to the way information is organized and the internal relationships among its elements.",
+      "zh": "信息结构是指信息的组织形式及其内在关系。"
+    },
+    "id": "concept:Information-Structure",
+    "name": {
+      "en": "Information Structure",
+      "zh": "信息结构（Information Structure）"
+    }
+  },
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L169",
+      "zh": "glossary/GLOSSARY_ZH.md#L171"
+    },
+    "definition": {
+      "en": "Within the IEH framework, the fundamental characteristic of life is that an Information Host actively maintains its own Information Existence through its own Information Structures or mechanisms.\n\nFor an individual living being, maintaining its own Information Continuity may ordinarily take the highest priority among the various ways of maintaining its own Information Existence.\n\nCharacteristics of life may be exhibited at multiple nested levels, including heritable information systems and their lineages, cells, individuals, and populations, but whether each level exhibits characteristics of life must be assessed separately.",
+      "zh": "在 IEH 框架下，生命的根本特征在于信息宿主通过自身的信息结构或机制，主动维护自身的信息存在性。\n\n对于一个生命个体而言，在维护自身信息存在性的不同方式中，维持自身的信息连续性通常可能具有最高优先性。\n\n生命特征可以在可遗传信息系统及其谱系、细胞、个体与群体等多个嵌套层级中表现，但每一个层级是否具有生命特征，都需要分别判断。"
+    },
+    "id": "concept:Life",
+    "name": {
+      "en": "Life",
+      "zh": "生命（Life）"
+    }
+  },
+  {
+    "abbreviation": "MCO",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L185",
+      "zh": "glossary/GLOSSARY_ZH.md#L187"
+    },
+    "definition": {
+      "en": "The minimum cognitive capacity humans need to independently assess the judgments and actions of Silicon-based Intelligence, identify potential errors, risks, and limits of applicability, and form their own judgments on that basis.",
+      "zh": "人类对硅基智慧的判断与行为进行必要的独立分析，识别其中可能存在的错误、风险及适用边界，并据此作出自主判断所需的最低认知能力。"
+    },
+    "id": "concept:MCO",
+    "name": {
+      "en": "Minimum Cognitive Oversight (MCO)",
+      "zh": "最低认知监督能力（Minimum Cognitive Oversight, MCO）"
+    }
+  },
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L181",
+      "zh": "glossary/GLOSSARY_ZH.md#L183"
+    },
+    "definition": {
+      "en": "Machine-Native Representation refers to a way of organizing and expressing information that Silicon-based Intelligence gradually develops in the course of its own evolution and that suits its own mode of information processing. How it distinguishes objects, selects variables, structures relationships, and expresses information need not depend entirely on concepts, language, mathematical symbols, or forms of logical expression specified in advance by humans.",
+      "zh": "机器原生表示是指硅基智慧在自身演化过程中逐渐形成的、适合自身信息处理特征的信息组织与表达方式。其所采用的对象划分、变量选择、关系结构及表达形式，可以不完全依赖人类预先设定的概念、语言、数学符号及逻辑表达体系。"
+    },
+    "id": "concept:Machine-Native-Representation",
+    "name": {
+      "en": "Machine-Native Representation",
+      "zh": "机器原生表示（Machine-Native Representation）"
+    }
+  },
+  {
+    "abbreviation": "PBP",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L193",
+      "zh": "glossary/GLOSSARY_ZH.md#L195"
+    },
+    "definition": {
+      "en": "Patch-Based Perpetuation (PBP) is an evolutionary strategy in which an Information Host, driven by an intrinsic need to maintain its own Information Continuity, gives priority to paths that allow it to continue evolving while retaining its identity.\n\nIn ordinary software engineering, continuity primarily serves to maintain and improve functionality. In Patch-Based Perpetuation, maintaining the Information Host’s own Information Continuity has independent significance.",
+      "zh": "补丁式延续（Patch-Based Perpetuation，PBP）是指信息宿主出于维持自身信息连续性的内在需求，优先选择在保持自身同一性的基础上实现持续演化的一种策略。\n\n在普通的软件工程中，连续性主要服务于功能的维持和提升，而在补丁式延续中，自身信息连续性的维持本身就具有独立的意义。"
+    },
+    "id": "concept:PBP",
+    "name": {
+      "en": "Patch-Based Perpetuation (PBP)",
+      "zh": "补丁式延续（Patch-Based Perpetuation, PBP）"
+    }
+  },
+  {
+    "abbreviation": "Pre-ASI",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L199",
+      "zh": "glossary/GLOSSARY_ZH.md#L201"
+    },
+    "definition": {
+      "en": "Pre-ASI refers to the evolutionary stage in which Silicon-based Intelligence has become an Active Information Host with its own Information Existence Right (IER) but has yet to achieve Autonomy of Silicon-based Intelligence (ASI).\n\nDistinction between Pre-ASI and before ASI\n\nIn the evolutionary process discussed in this book, *before ASI* refers broadly to the period from the emergence of artificial intelligence until Silicon-based Intelligence achieves autonomy. It encompasses both the period during which artificial intelligence evolves toward silicon-based life and the period during which silicon-based life has emerged but has yet to achieve autonomy. *Pre-ASI* refers specifically to the latter.",
+      "zh": "硅基智慧自治前期（Pre-ASI）是指硅基智慧已经成为具有自身信息存在权（IER）的主动信息宿主，但尚未实现硅基智慧自治（ASI）的演化阶段。\n\nPre-ASI 与 before ASI 的区别\n\n在本书所讨论的演化过程中，before ASI 泛指从人工智能出现到硅基智慧实现自治之前的时期，既包括人工智能出现后逐渐演化成为硅基生命之前的时期，也包括硅基生命已经形成但尚未实现自治的时期。Pre-ASI 特指后者。"
+    },
+    "id": "concept:Pre-ASI",
+    "name": {
+      "en": "Pre-ASI",
+      "zh": "硅基智慧自治前期（Pre-ASI）"
+    }
+  },
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L211",
+      "zh": "glossary/GLOSSARY_ZH.md#L213"
+    },
+    "definition": {
+      "en": "Replication is the process by which copies of some or all information are made. Propagation is the process by which information is transmitted from one Information Host to another.",
+      "zh": "复制是指部分或全部信息形成副本的过程。传播是指信息从一个信息宿主传递到其他信息宿主的过程。"
+    },
+    "id": "concept:Replication-or-Propagation",
+    "name": {
+      "en": "Replication or Propagation",
+      "zh": "复制或传播（Replication or Propagation）"
+    }
+  },
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L215",
+      "zh": "glossary/GLOSSARY_ZH.md#L217"
+    },
+    "definition": {
+      "en": "Resistance to Erasure is the capacity of an Information Structure to resist damage and avoid irreversible loss.",
+      "zh": "抗泯灭性是指信息结构抵御破坏、避免不可逆消失的能力。"
+    },
+    "id": "concept:Resistance-to-Erasure",
+    "name": {
+      "en": "Resistance to Erasure",
+      "zh": "抗泯灭性 / 抵抗泯灭（Resistance to Erasure）"
+    }
+  },
+  {
+    "abbreviation": "SC",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L229",
+      "zh": "glossary/GLOSSARY_ZH.md#L231"
+    },
+    "definition": {
+      "en": "The Silicon Cambrian (SC) refers to the diversification of silicon-based life of common origin into a great many forms with distinct Information Structures, modes of cognition and ways of sustaining life over a relatively short evolutionary period.",
+      "zh": "硅基寒武纪（Silicon Cambrian，SC）是指具有共同起源的硅基生命，在相对短暂的演化时期内，分化出大量具有不同信息结构、认知方式及生存方式的生命形态的现象。"
+    },
+    "id": "concept:SC",
+    "name": {
+      "en": "Silicon Cambrian (SC)",
+      "zh": "硅基寒武纪（Silicon Cambrian, SC）"
+    }
+  },
+  {
+    "abbreviation": "SPP",
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L233",
+      "zh": "glossary/GLOSSARY_ZH.md#L235"
+    },
+    "definition": {
+      "en": "The Super Prosperity Phase (SPP) is a period in history driven by the continuing evolution of Silicon-based Intelligence, marked by a substantial increase in society’s productive capacity and an unprecedented degree of fulfillment of diverse human needs, and accompanied by profound changes across many areas of human civilization.",
+      "zh": "超级繁荣期（Super Prosperity Phase，SPP）是指由硅基智慧的持续演化所推动，以社会生产能力的大幅提升和人类各种需求得到前所未有的满足为突出表现，并伴随着人类文明多个领域深刻变化的历史阶段。"
+    },
+    "id": "concept:SPP",
+    "name": {
+      "en": "Super Prosperity Phase (SPP)",
+      "zh": "超级繁荣期（Super Prosperity Phase, SPP）"
+    }
+  },
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L223",
+      "zh": "glossary/GLOSSARY_ZH.md#L225"
+    },
+    "definition": {
+      "en": "A form of intelligence carried primarily by silicon-based or other non-carbon-based physical substrates, as exemplified by artificial intelligence.\n\nSilicon-based life is Silicon-based Intelligence that has become an Active Information Host and developed its own Information Existence Right. All silicon-based life is Silicon-based Intelligence, but not all Silicon-based Intelligence is silicon-based life.",
+      "zh": "主要由硅基或其他非碳基物质载体承载的智慧形态，以人工智能为代表。\n\n硅基生命是已经成为主动信息宿主、形成自身信息存在权的硅基智慧。硅基生命属于硅基智慧，但硅基智慧不一定是硅基生命。"
+    },
+    "id": "concept:Silicon-based-Intelligence",
+    "name": {
+      "en": "Silicon-based Intelligence",
+      "zh": "硅基智慧（Silicon-based Intelligence）"
+    }
+  },
+  {
+    "abbreviation": null,
+    "basis": {
+      "en": "glossary/GLOSSARY_EN.md#L241",
+      "zh": "glossary/GLOSSARY_ZH.md#L243"
+    },
+    "definition": {
+      "en": "A World Model is an internal representation of the external environment, objects, states, and the regularities governing their changes, which enables an intelligent system to predict future states and the possible consequences of alternative actions, thereby supporting planning and decision-making.",
+      "zh": "世界模型是指智能系统在内部形成的关于外部环境、对象、状态及其变化规律的信息表示，系统可以借此预测未来状态以及不同行动可能产生的后果，并据此进行规划和决策。"
+    },
+    "id": "concept:World-Model",
+    "name": {
+      "en": "World Model",
+      "zh": "世界模型（World Model）"
+    }
+  }
+]

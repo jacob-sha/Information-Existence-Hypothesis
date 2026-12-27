@@ -17,7 +17,7 @@
 <a id="project-extensions"></a>
 ## 项目入口
 
-[摘要](#abstract) · [研究概览与问题索引](./RESEARCH_OVERVIEW_ZH.md) · [预测与检验](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md) · [证据边界](./IEH_EVIDENCE_MATRIX_ZH.md#claims) · [如何引用](./RESEARCH_OVERVIEW_ZH.md#cite)
+[摘要](#abstract) · [研究概览与问题索引](./RESEARCH_OVERVIEW_ZH.md) · [预测与检验](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md) · [证据边界](./IEH_EVIDENCE_MATRIX_ZH.md#claims) · [如何引用](./RESEARCH_OVERVIEW_ZH.md#cite) · [机器可读数据](./machine-readable/README.md)
 
 [中文分章节](./zh/) · [English Chapters](./en/) · [推论索引](./COROLLARY_REGISTRY.md) · [理论地图](./THEORY_MAP.md) · [术语表](./glossary/)
 

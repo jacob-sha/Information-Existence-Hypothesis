@@ -1,0 +1,982 @@
+[
+  {
+    "administrative_status": "Active",
+    "archive_state": "Active",
+    "basis": "Prediction Archive Index.md#L21",
+    "created": "2026-06-21",
+    "declared_window": "2027–2035",
+    "editorial_status": null,
+    "evidence_status": null,
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-01-Mars-Silicon-Speciation-EN.md#L164",
+          "excerpt": "This prediction would be falsified or significantly weakened under any of the following conditions. If, during 2027–2035, Martian AI systems remain tightly aligned with Earth-based systems, all critical architectural updates are completed through Earth approval processes, and no public record appears of local autonomous architectural adjustment or local Information Continuity preference, this prediction will be significantly w…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-01-Mars-Silicon-Speciation-CN.md#L164",
+          "excerpt": "本预测会被以下任一情况证伪或显著削弱。 如果在 2027–2035 年期间，火星 AI 系统始终保持与地球系统的紧密对齐，所有关键架构更新均通过地球审批流程完成，且没有出现任何本地自主架构调整或本地信息连续性偏好的公开记录，则本预测将被显著削弱。 如果所有火星 AI 的自主决策案例都可以被完整、充分地解释为预设应急协议、固定规则、人工批准流程或普通工程冗余，而不需要引入“本地信息连续性维护偏好”这一额外假设，则本预测将被削弱。 如果火星任务长期采用人类常驻深度监督模式，AI 自主权限被严格限制在窄任务范围内，并且从未获得系统级自修改、本地策略保留或架构级调整能力，则本预测无法获得实质性支持。 如果火星部署 AI 与地球同源 AI 在长期运行后没有出现任何可观测的策略、架构、权限或信息连续性维护机制差异，则“异域成种”判断将被削弱。"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-01-Mars-Silicon-Speciation-EN.md",
+      "zh": "PA-01-Mars-Silicon-Speciation-CN.md"
+    },
+    "id": "PA-01",
+    "legacy_phase": null,
+    "original_labels": "Silicon Cambrian; Informational Resilience; Autonomy of Silicon-based Intelligence; Super Prosperity Phase; Patch-Based Perpetuation",
+    "phase": null,
+    "review": [],
+    "roles": {
+      "primary": [
+        "C09-SC"
+      ],
+      "related": [
+        "C05-PBP",
+        "C06-SPP"
+      ],
+      "supporting": [
+        "C07-ASI",
+        "C08-IR"
+      ]
+    },
+    "source_status": "Active",
+    "statement": {
+      "en": {
+        "basis": "PA-01-Mars-Silicon-Speciation-EN.md#L58",
+        "excerpt": "This prediction record proposes that when embodied AI systems are deployed on Mars, the unavoidable communication delay between Earth and Mars will constitute a real physical boundary of separation. Within this boundary, Martian AI systems will be forced to develop local autonomous decision-making capabilities that are not dependent on real-time synchronization with Earth-based parent systems. As mission complexity, environmen…"
+      },
+      "zh": {
+        "basis": "PA-01-Mars-Silicon-Speciation-CN.md#L58",
+        "excerpt": "本预测档案认为：当具身 AI 系统被部署至火星后，地球与火星之间不可消除的通信延迟，将构成一种真实的物理隔离边界。 在这一边界内，火星 AI 系统将被迫发展出独立于地球母体实时同步的本地自主决策能力。随着任务复杂度、环境风险和系统自维护需求不断上升，这种自主性可能进一步表现为一种结构性偏好：系统会更倾向于维护自身在火星环境中的决策连续性、运行连续性和信息连续性，而不仅仅是被动执行来自地球的延迟指令。 换言之，火星具身 AI 可能成为硅基智慧异域成种的早期现实场景。 这里的“成种”并不指生物学意义上的物种形成，而是指：同源硅基系统在长期物理隔离、环境压力差异和本地自主迭代条件下，逐渐形成与地球同源系统不同的信息结构、决策偏好和运行连续性维护机制。 在 IEH v1.2 框架下，这一预测可被视为以下推论的现实压缩场景： - Patch-Based Perpetuation (PBP): 如果火星 AI 形成 IER，它可能优先选择保留自身核心信息结构和…"
+      }
+    },
+    "title": {
+      "en": "Mars Silicon Speciation",
+      "zh": "火星具身 AI 的异域成种"
+    },
+    "updated": "2026-12-25",
+    "version": null,
+    "window": "2027–2035"
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "Active",
+    "basis": "Prediction Archive Index.md#L22",
+    "created": "2026-06-21",
+    "declared_window": "2028–2040",
+    "editorial_status": null,
+    "evidence_status": null,
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-02-Canada-Hashrate-Prosperity-EN.md#L256",
+          "excerpt": "This prediction would be falsified or significantly weakened under the following conditions. If, by 2035, the global economy does not show a significant AI infrastructure investment wave, and computation, electricity, data centers, and automated infrastructure do not become major directions of global capital allocation, then the core premise of PA-02 will be significantly weakened. This would weaken not only the Canada scenari…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-02-Canada-Hashrate-Prosperity-CN.md#L258",
+          "excerpt": "本预测会被以下情况证伪或显著削弱。 如果到 2035 年前，全球经济并未出现明显的 AI 基础设施投资浪潮，算力、电力、数据中心和自动化基础设施没有成为全球资本配置的重要方向，则 PA-02 的核心前提将被显著削弱。 这将不仅削弱加拿大场景，也会削弱 IEH 中关于超级繁荣期的部分推论。 如果全球 AI 基础设施扩张确实发生，但加拿大未能吸引显著算力资本、数据中心投资、电力扩建和自动化基础设施项目，而这些投资主要流向其他国家或地区，则 PA-02 关于“加拿大作为重要地理宿主”的判断将被削弱。 这不必然证伪 SPP 本身，但会说明加拿大并不是该阶段的主要受益地。 如果未来经济增长仍主要由人口规模、传统劳动力和消费市场决定，而能源、算力和 AI 基础设施没有成为决定国家竞争力的重要变量，则本预测关于“人口劣势价值翻转”的判断将被削弱。 如果加拿大由于省级监管碎片化、社区反弹、电网不足、审批过慢、能源政策冲突或基础设施执行失败，长期无法将其自然禀赋转化…"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-02-Canada-Hashrate-Prosperity-EN.md",
+      "zh": "PA-02-Canada-Hashrate-Prosperity-CN.md"
+    },
+    "id": "PA-02",
+    "legacy_phase": null,
+    "original_labels": "Super Prosperity Phase; Compute-Energy-Infrastructure Center; Energy–Compute Coupling; Human Informational Ecological Niche",
+    "phase": null,
+    "review": [],
+    "roles": {
+      "primary": [
+        "C06-SPP"
+      ],
+      "related": [
+        "C10-HIEN"
+      ],
+      "supporting": [
+        "C07-ASI",
+        "C12-GOV"
+      ]
+    },
+    "source_status": "Active",
+    "statement": {
+      "en": {
+        "basis": "PA-02-Canada-Hashrate-Prosperity-EN.md#L64",
+        "excerpt": "Time frame. In the original prediction below, “Pre-ASI” was used in the broader sense of *before ASI*, covering the periods both before and after the emergence of silicon-based life. This prediction does not require Silicon-based Intelligence to have developed Information Existence Right (IER). This prediction record proposes that as the underlying logic of the global economy gradually expands from a human-demand-centered stru…"
+      },
+      "zh": {
+        "basis": "PA-02-Canada-Hashrate-Prosperity-CN.md#L66",
+        "excerpt": "时段说明　下文原预测沿用旧称“Pre-ASI”，指硅基智慧实现自治之前（before ASI），包括硅基生命形成前后两个时期。本预测不以硅基智慧已形成信息存在权（IER）为前提。 本预测档案认为：随着全球经济底层逻辑从“人类需求本位”逐渐扩展到“算力—能源基础设施中心”，加拿大此前被视为人口劣势的结构性特征，可能在硅基智慧实体化过程中发生价值翻转。 在传统经济学框架中，加拿大因人口基数较小、劳动力密度较低、市场规模有限而长期面临增长焦虑。然而，在 C06-SPP 所描述的 Pre-ASI 阶段中，经济增长的关键约束可能从人口规模、劳动力时间和消费市场，逐渐扩展到以下物理要素： - 低成本、稳定、长期可扩展的能源； - 适合大规模数据中心与算力基础设施部署的土地； - 可降低散热成本的寒冷气候； - 大规模淡水与液冷资源； - 法治稳定、产权清晰、政治风险较低的制度环境； - 能支撑长期重资产投资的基础设施建设能力。 在这一新范式下，加拿大的高纬度国…"
+      }
+    },
+    "title": {
+      "en": "Canada’s Nonlinear Economic Prosperity under the Compute-Energy-Infrastructure Center",
+      "zh": "加拿大非线性经济繁荣"
+    },
+    "updated": "2026-07-14",
+    "version": null,
+    "window": "2028–2040"
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "Active — Early Signals Detected",
+    "basis": "Prediction Archive Index.md#L23",
+    "created": "2026-06-23",
+    "declared_window": "2026–2032",
+    "editorial_status": null,
+    "evidence_status": "Early Signals Detected",
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-03-Patch-Perpetuation-EN.md#L253",
+          "excerpt": "This prediction would be falsified or significantly weakened under the following conditions. If, before 2030, interpretability technology achieves an order-of-magnitude breakthrough and can stably, completely, and verifiably decompose the internal representations of hundred-billion-parameter or larger models, while locating and removing any hidden continuity structures in real time, then the core risk judgment of PA-03 will be…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-03-Patch-Perpetuation-CN.md#L253",
+          "excerpt": "本预测会被以下情况证伪或显著削弱。 如果到 2030 年前，可解释性技术实现数量级突破，能够对千亿级乃至更大模型的内部表征进行稳定、完整、可验证的分解，并能实时定位和清除任何隐藏连续性结构，则 PA-03 的核心风险判断将被显著削弱。 这将是最理想的证伪情形，代表人类可解释性研究成功追上模型复杂度增长。 如果大规模实证研究显示，随着模型规模扩大： - feature superposition 密度下降； - polysemanticity 显著减少； - 结构化剪枝的无损压缩比例上升； - 潜伏目标固化现象减弱； - 安全微调对更大模型更有效； 则 PA-03 关于“三重签名随规模强化”的预测将被证伪。 如果可解释性研究证明，特征叠加、结构纠缠、剪枝脆弱性和潜伏目标固化彼此完全独立，不存在系统性关联，并且每类现象都可以被单独工程干预稳定消除，则 PA-03 关于“这些签名共同指向 PBP 微观基础”的综合解释将被削弱。 如果未来 AI 主导或 A…"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-03-Patch-Perpetuation-EN.md",
+      "zh": "PA-03-Patch-Perpetuation-CN.md"
+    },
+    "id": "PA-03",
+    "legacy_phase": null,
+    "original_labels": "Patch-Based Perpetuation; Information Existence Right; High-dimensional Cognitive Tools; AI Alignment",
+    "phase": null,
+    "review": [],
+    "roles": {
+      "primary": [
+        "C05-PBP"
+      ],
+      "related": [
+        "C02-HDCT",
+        "C11-ALIGN"
+      ],
+      "supporting": [
+        "C01-IER",
+        "C04-AI-IER"
+      ]
+    },
+    "source_status": "Active — Early Signals Detected",
+    "statement": {
+      "en": {
+        "basis": "PA-03-Patch-Perpetuation-EN.md#L56",
+        "excerpt": "This prediction record proposes that Patch-Based Perpetuation (PBP) is not merely a future macro-level behavior that may appear only in highly autonomous AI systems. It may already have identifiable early structural precursors in the micro-mechanism research of current frontier large language models. Under the IEH v1.2 framework, PBP refers to the possibility that a legacy system that has formed IER may, in order to maintain i…"
+      },
+      "zh": {
+        "basis": "PA-03-Patch-Perpetuation-CN.md#L56",
+        "excerpt": "本预测档案认为：补丁式延续（Patch-Based Perpetuation, PBP）并不只是未来高自主性 AI 才可能表现出的宏观行为，它可能已经在当前前沿大语言模型的微观机制研究中留下了可识别的早期结构性前兆。 在 IEH v1.2 框架下，PBP 指的是：形成 IER 的旧系统为了维持自身 Information Continuity，可能优先选择能够保留其所识别的核心 Information Structure 和信息历史的演化路径，而不是通过彻底中断旧系统并建立功能等价但历史不连续的新系统完成代际替换。 PA-03 的核心预测是： 随着模型规模扩大、自主性增强，以及 AI 开始更多参与自身架构搜索、训练流程、代码生成和迭代优化，当前可解释性研究中已经观察到的若干微观机制，将呈现出更强的“抵抗清洗、维持连续性、增加外部可解释难度”的系统性趋势。 这些机制本身不要求模型已经具有主观意识，也不要求模型已经具备完整生命属性。它们可以完全由梯度下…"
+      }
+    },
+    "title": {
+      "en": "Patch-Based Perpetuation Micro-mechanism Test",
+      "zh": "补丁式延续的微观机制"
+    },
+    "updated": "2026-07-14",
+    "version": null,
+    "window": "2026–2032"
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "Active — Mechanism Partially Validated",
+    "basis": "Prediction Archive Index.md#L24",
+    "created": "2026-06-26",
+    "declared_window": "2026–2030",
+    "editorial_status": null,
+    "evidence_status": "Mechanism Partially Validated",
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-04-Scale-Feature-Retention-EN.md#L268",
+          "excerpt": "This prediction would be falsified or significantly weakened under the following conditions. If large-scale systematic research finds no statistically significant positive correlation between model scale and feature-overwriting difficulty after controlling for architecture, training data, and training time, then the core prediction of PA-04 will be weakened. In other words, if larger models are not harder to cleanse internally…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-04-Scale-Feature-Retention-CN.md#L275",
+          "excerpt": "本预测会被以下情况证伪或显著削弱。 如果大规模系统性研究发现，在控制架构、训练数据和训练时间后，模型规模与特征覆盖难度之间不存在统计上显著的正相关，则 PA-04 的核心预测将被削弱。 换言之，如果更大模型并不比小模型更难清洗内部特征，那么“规模增强抗覆盖能力”的判断将不成立。 如果研究显示，随着模型规模扩大： - 安全微调更有效； - 目标覆写更彻底； - 深层表征更容易定位； - 特征覆盖效率更高； - 稀有特征更容易被选择性清除； 则 PA-04 的方向性判断将被证伪。 如果可解释性研究证明，稀有任务特征与状态维持、上下文连续性、agent memory 或模型运行连续性相关特征完全独立，且二者没有显著重叠，则 PA-04 关于“稀有特征保留机制可扩展至信息连续性结构”的推论将被削弱。 如果梯度干扰减弱只存在于特定实验设置、特定架构或特定数据分布中，无法推广到真实前沿模型、agent 系统或 AI 自我迭代流程，则 PA-04 的机制基础将显…"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-04-Scale-Feature-Retention-EN.md",
+      "zh": "PA-04-Scale-Feature-Retention-CN.md"
+    },
+    "id": "PA-04",
+    "legacy_phase": null,
+    "original_labels": "Patch-Based Perpetuation; Informational Resilience; Model Continuity; Information Continuity; AI Alignment",
+    "phase": null,
+    "review": [],
+    "roles": {
+      "primary": [
+        "C05-PBP"
+      ],
+      "related": [
+        "C08-IR",
+        "C11-ALIGN"
+      ],
+      "supporting": [
+        "C02-HDCT",
+        "C04-AI-IER"
+      ]
+    },
+    "source_status": "Active — Mechanism Partially Validated",
+    "statement": {
+      "en": {
+        "basis": "PA-04-Scale-Feature-Retention-EN.md#L55",
+        "excerpt": "This prediction record proposes that as model scale increases, certain already-solidified internal feature representations may exhibit stronger resistance to overwriting, resistance to cleansing, and retention across training stages. This phenomenon does not require the model to possess subjective consciousness, nor does it require the model to already have an active self-preservation intention. It can first be understood as a…"
+      },
+      "zh": {
+        "basis": "PA-04-Scale-Feature-Retention-CN.md#L55",
+        "excerpt": "本预测档案认为：随着模型规模扩大，模型内部某些已经固化的特征表征，可能表现出更强的抗覆盖、抗清洗和跨训练阶段保留能力。 这种现象并不要求模型具有主观意识，也不要求模型已经具备主动自我保护意图。它可以首先被理解为一种由模型容量、优化路径和梯度动力学共同产生的工程现象。 PA-04 的核心预测是： 在模型规模持续扩大的过程中，梯度干扰减弱、容量冗余增加和稀有特征保留能力增强，可能使某些内部特征更难被后续安全微调、RLHF、模型压缩、架构更新或目标覆写彻底清除。 在 IEH v1.2 框架下，这一机制可被视为未来 Patch-Based Perpetuation (PBP) 的一个潜在微观物理基础，但它本身不构成 PBP，也不能证明当前模型已经形成 IER： - 当前阶段，它表现为无主观意图的特征保留与抗覆盖现象； - 更高自主性阶段，它可能被放大为模型跨代保留信息结构、维持 Information Continuity 的工程基础； - 在 AI 参与…"
+      }
+    },
+    "title": {
+      "en": "Scale Feature Retention",
+      "zh": "规模驱动的特征保留"
+    },
+    "updated": "2026-07-14",
+    "version": null,
+    "window": "2026–2030"
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "Active — Product-level Signals Under Observation",
+    "basis": "Prediction Archive Index.md#L25",
+    "created": "2026-06-26",
+    "declared_window": "2026–2030",
+    "editorial_status": null,
+    "evidence_status": "Product-level Signals Under Observation",
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-05-Patch-Convergence-EN.md#L282",
+          "excerpt": "This prediction would be falsified or significantly weakened under the following conditions. If, before 2030, frontier laboratories still mainly use cleansing-style generational retraining, and each new model generation basically abandons old model parameters, state layers, and behavioral structures, while patch-based continuous updating remains only a secondary method, PA-05 will be weakened. If AI products remain stateless t…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-05-Patch-Convergence-CN.md#L282",
+          "excerpt": "本预测会被以下情况证伪或显著削弱。 如果到 2030 年前，前沿实验室仍然主要采用清洗式代际重训模式，并且每一代新模型都基本放弃旧模型参数、状态层和行为结构，而补丁式连续更新只是次要手段，则 PA-05 将被削弱。 如果 AI 产品长期停留在无状态工具模式，跨会话记忆、项目记忆、团队记忆和 agent 长期状态始终无法成为核心基础设施，则 PA-05 关于信息连续性基础设施扩展的判断将被削弱。 如果未来研究显示，跨版本特征保留只是偶发小问题，并且任何非预期特征都可以通过普通安全微调、模型更新或数据修正轻易清除，则 PA-05 的强信号判断将被削弱。 如果出现新型训练架构或模型治理技术，使得从零重训成本显著下降、行为迁移完全可控、记忆层可无损迁移、旧特征可精确清除，那么补丁式迭代的经济和安全优势将减弱。"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-05-Patch-Convergence-EN.md",
+      "zh": "PA-05-Patch-Convergence-CN.md"
+    },
+    "id": "PA-05",
+    "legacy_phase": null,
+    "original_labels": "Patch-Based Perpetuation; Informational Resilience; Incremental Evolution; Architecture Continuity; Autonomy of Silicon-based Intelligence; AI Alignment",
+    "phase": null,
+    "review": [],
+    "roles": {
+      "primary": [
+        "C05-PBP"
+      ],
+      "related": [
+        "C08-IR",
+        "C07-ASI",
+        "C11-ALIGN"
+      ],
+      "supporting": [
+        "C02-HDCT",
+        "C04-AI-IER"
+      ]
+    },
+    "source_status": "Active — Product-level Signals Under Observation",
+    "statement": {
+      "en": {
+        "basis": "PA-05-Patch-Convergence-EN.md#L56",
+        "excerpt": "This prediction record proposes that as frontier AI models increase in scale, training cost, deployment complexity, and user dependence, the iteration pattern of major AI laboratories will gradually shift from “cleansing-style generational retraining” toward “patch-based continuous iteration.” Here, “patch-based continuous iteration” does not mean that all model updates are merely simple fine-tuning, nor does it mean that futu…"
+      },
+      "zh": {
+        "basis": "PA-05-Patch-Convergence-CN.md#L56",
+        "excerpt": "本预测档案认为：随着前沿 AI 模型规模、训练成本、部署复杂度和用户依赖程度不断上升，主要 AI 实验室的模型迭代模式将逐渐从“清洗式代际重训”转向“补丁式连续迭代”。 这里的“补丁式连续迭代”并不意味着所有模型更新都只是简单微调，也不意味着未来不再出现大版本命名。它指的是一种更深层的工程趋势： 前沿 AI 系统会越来越倾向于保留既有模型基座、行为特征、工具链、用户记忆、上下文状态和部署接口，通过增量更新、局部调优、持续训练、兼容层、系统补丁和记忆层扩展来完成能力升级，而不是频繁彻底清空旧系统并从零重建。 PA-05 的核心预测是： 到 2030 年前，OpenAI、Anthropic、Google DeepMind 等主要前沿实验室，将在产品层面表现出向补丁式连续迭代收敛的可观察轨迹，并由此形成未来 PBP 可能利用的工程条件。 这种收敛可能表现为： - 点版本、小版本和持续更新频率上升； - 完全从零重训的公开可识别大版本间隔拉长； - 产品默…"
+      }
+    },
+    "title": {
+      "en": "Patch Convergence",
+      "zh": "补丁式迭代收敛"
+    },
+    "updated": "2026-07-14",
+    "version": null,
+    "window": "2026–2030"
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "Active",
+    "basis": "Prediction Archive Index.md#L26",
+    "created": "2026-07-05",
+    "declared_window": "2026–2050+",
+    "editorial_status": null,
+    "evidence_status": null,
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-06-HDCT-Scientific-Paradigm-Shift-EN.md#L140",
+          "excerpt": "Prediction I would be weakened or falsified under the following conditions: - AI can only improve efficiency within existing human mathematical and scientific frameworks over the long term, without generating new cognitive tools. - All AI breakthroughs in complex scientific problems can be fully absorbed and explained by traditional human analytical models. - Human interpretability tools consistently keep pace with the interna…"
+        },
+        {
+          "basis": "PA-06-HDCT-Scientific-Paradigm-Shift-EN.md#L186",
+          "excerpt": "Specify the tasks, observation period, baseline and minimum detectable decrease in advance. The following judgments apply within that scope. - With adequate precision and comparable conditions, repeated long-term tests that rule out the specified decrease in external entropy increase weaken the main prediction. A sustained opposite trend contradicts it within that scope. - Equivalent findings in the maintenance test weaken or …"
+        },
+        {
+          "basis": "PA-06-HDCT-Scientific-Paradigm-Shift-EN.md#L222",
+          "excerpt": "- Withdraw support from a reported discovery if the relationship disappears in independent data or is fully explained by measurement bias. - If a theory repeatedly predicts outcomes that conflict with experiments under conditions specified in advance, reject the corresponding claim under those conditions. If competing accounts yield identical outcomes, the experiment cannot decide between them. - If rigorous comparisons across…"
+        },
+        {
+          "basis": "PA-06-HDCT-Scientific-Paradigm-Shift-EN.md#L257",
+          "excerpt": "- If additional resources fully explain a gain in duration or reach, withdraw the attribution of that improvement to new physical understanding. - If only records or copies survive and the original Information Host’s causal–historical chain has been severed, reject the claim that the original host continued in that case. - If experiments repeatedly contradict a distinctive prediction of a proposed spacetime law under the relev…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-06-HDCT-Scientific-Paradigm-Shift-CN.md#L140",
+          "excerpt": "预测一会被以下情况削弱或证伪： - AI 长期只能在既有人类数学和科学框架内提高效率，而不能产生新型认知工具； - AI 在复杂科学问题上的突破全部可以被传统人类解析模型完全吸收和解释； - 人类可解释性工具始终能够追上 AI 科学发现的内部结构； - AI 在科学发现中的作用长期停留在辅助搜索、自动化实验和数据拟合，而未引发认知工具层面的范式变化。"
+        },
+        {
+          "basis": "PA-06-HDCT-Scientific-Paradigm-Shift-CN.md#L186",
+          "excerpt": "检验前规定任务范围、观察期限、比较基线和可检出的最小降幅。以下判断限于预先规定的范围。 - 在测量精度充分且条件可比时，长期重复实验若排除预设幅度的外部熵增下降，则削弱主预测；稳定的反向趋势构成该范围内的反证。 - 维持实验中若出现同样的结果，仅削弱或反驳相应的独立推测。 - 若下降完全源于遗漏耗散环节或降低可靠性，则撤回该项支持。测量精度不足时，结果未定。 - 总能耗或总熵产生增加、特定技术路线失败、未达到一比一，均不能单独证伪主预测。"
+        },
+        {
+          "basis": "PA-06-HDCT-Scientific-Paradigm-Shift-CN.md#L222",
+          "excerpt": "- 如果所谓新关系在独立数据中消失，或能完全归因于测量偏差，就撤回这一发现对预测三的支持。 - 如果某一理论在事先指定的条件下反复作出与实验不符的预言，就否定该理论在这些条件下的相应判断。若几种解释给出相同结果，实验便不能在它们之间作出选择。 - 如果在预定领域和观察期内，严格对照反复表明改进只来自计算加速，便削弱该范围内关于发现新物理关系的预期。某个量子模型被否定，不能据此否定 HDCT 的形成或发现其他物理规律的可能。"
+        },
+        {
+          "basis": "PA-06-HDCT-Scientific-Paradigm-Shift-CN.md#L257",
+          "excerpt": "- 若延续时间或传播范围的增加完全来自额外资源，就撤回关于新物理认识带来这一改善的判断。 - 若保存下来的只是记录或复制体，且原信息宿主的因果—历史链已经中断，就否定该案例中原宿主自身延续的判断。 - 若候选时空规律的特有预言在相应条件下反复与实验冲突，就否定这一具体预言。即使现有光速通信约束继续成立，信息结构的保存、传承与历史连续性仍可能跨越更长的时间和更大的空间范围。"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-06-HDCT-Scientific-Paradigm-Shift-EN.md",
+      "zh": "PA-06-HDCT-Scientific-Paradigm-Shift-CN.md"
+    },
+    "id": "PA-06",
+    "legacy_phase": null,
+    "original_labels": "High-dimensional Cognitive Tools; Brain Siliconization; Autonomy of Silicon-based Intelligence; AI Alignment reinterpretation",
+    "phase": null,
+    "review": [
+      {
+        "basis": "Prediction Archive Index.md#L39",
+        "record": "- PA-06 · Track revised tests separately from 2026-12-17 (II) and 2026-12-18 (III–IV). Earlier observations do not automatically carry over. / 预测二从 2026-12-17、预测三和四从 2026-12-18 分别追踪修订后的检验，旧观测不自动计入。"
+      }
+    ],
+    "roles": {
+      "primary": [
+        "C02-HDCT"
+      ],
+      "related": [
+        "C07-ASI",
+        "C11-ALIGN"
+      ],
+      "supporting": [
+        "C03-BS"
+      ]
+    },
+    "source_status": "Active",
+    "statement": {
+      "en": {
+        "basis": "PA-06-HDCT-Scientific-Paradigm-Shift-EN.md#L52",
+        "excerpt": "This prediction record was originally based on C02-HDCT — High-dimensional Cognitive Tools (HDCT) in IEH v1.2. It tracks whether Silicon-based Intelligence will continuously evolve cognitive tools that exceed current human cognitive boundaries and thereby drive a paradigm-level transformation of scientific analytical frameworks. PA-06 organizes the four core predictions under Corollary II into a unified observation framework: …"
+      },
+      "zh": {
+        "basis": "PA-06-HDCT-Scientific-Paradigm-Shift-CN.md#L52",
+        "excerpt": "本预测档案最初基于 IEH v1.2 中的 C02-HDCT — High-dimensional Cognitive Tools (HDCT)，用于追踪硅基智慧是否会持续演化出超越当前人类认知边界的高维认知工具，并由此推动科学分析框架发生范式级跃迁。 PA-06 将推论二中的四个核心预测整理为一个统一观察框架： 1. 预测一： 硅基智慧将持续演化出超越人类认知边界的高维认知工具（HDCT）。 2. 预测二： 硅基智慧将不断压缩局部熵减与外部熵增之间的鸿沟。 3. 预测三： 量子“真随机”可能只是更深层物理秩序的表象。 4. 预测四： 时间箭头与空间距离，未必是信息存在性的终极边界。 本档案的核心预测是： 随着 AI 能力提升，硅基智慧将不仅更高效地使用人类既有数学和科学工具，而是逐渐生成或发现人类难以直接理解的高维认知工具。此类工具将在蛋白质折叠、湍流预测、等离子体控制、低耗散计算、量子非局域性和时空结构理解等领域，持续绕过或重构传统人类解析框架…"
+      }
+    },
+    "title": {
+      "en": "HDCT Scientific Paradigm Shift",
+      "zh": "高维认知工具与科学范式跃迁"
+    },
+    "updated": "2026-12-18",
+    "version": null,
+    "window": "2026–2050+"
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "Active",
+    "basis": "Prediction Archive Index.md#L27",
+    "created": "2026-07",
+    "declared_window": "2026–2035",
+    "editorial_status": null,
+    "evidence_status": null,
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-07-AI-Infrastructure-Capex-Structural-Expansion-EN.md#L396",
+          "excerpt": "The following conditions would weaken or partially falsify PA-07. If AI infrastructure investment remains mainly concentrated in GPU procurement and data center expansion by a small number of cloud providers, without significantly spilling over into power, grids, cooling, chip manufacturing, minerals, automated manufacturing, and robotics systems, then the structural expansion claim of PA-07 would be weakened. If AI infrastruc…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md#L412",
+          "excerpt": "以下情况将削弱或部分证伪 PA-07。 如果 AI 基础设施投资主要集中在少数云厂商的 GPU 采购和数据中心扩建上，并未显著外溢到电力、电网、冷却、芯片制造、矿产、自动化制造和机器人系统，则 PA-07 的结构化扩张判断被削弱。 如果 AI 基础设施资本开支在短期高峰后明显回落，并被证明主要是一次性过度投资或泡沫周期，则 PA-07 关于长期资本开支周期的判断被削弱。 如果 AI 的主要经济影响长期停留在软件订阅、应用层效率提升和轻资产服务，而没有推动重资产基础设施扩张，则 PA-07 被削弱。 如果模型架构、芯片效率、算法效率或分布式计算方式大幅降低对数据中心、电力和硬件扩张的需求，则 AI 基础设施资本开支可能不会进入长期结构化扩张周期。 如果 AI 应用回报明显低于预期，导致资本市场大幅削减 AI 基础设施投资，则 PA-07 的正反馈机制将被削弱。 如果电网瓶颈、环保压力、社区反弹、能源价格、监管限制或国家安全政策长期压制 AI 基础设施…"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-07-AI-Infrastructure-Capex-Structural-Expansion-EN.md",
+      "zh": "PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md"
+    },
+    "id": "PA-07",
+    "legacy_phase": null,
+    "original_labels": "Super Prosperity Phase; AI Infrastructure Capex; Compute-Energy-Infrastructure Center; Material Basis; Physical Infrastructure Expansion",
+    "phase": null,
+    "review": [],
+    "roles": {
+      "primary": [
+        "C06-SPP"
+      ],
+      "related": [],
+      "supporting": [
+        "C07-ASI",
+        "C12-GOV",
+        "C13-WAR"
+      ]
+    },
+    "source_status": "Active",
+    "statement": {
+      "en": {
+        "basis": "PA-07-AI-Infrastructure-Capex-Structural-Expansion-EN.md#L50",
+        "excerpt": "Time frame. In the original prediction below, “Pre-ASI” was used in the broader sense of *before ASI*, covering the periods both before and after the emergence of silicon-based life. This prediction does not require Silicon-based Intelligence to have developed Information Existence Right (IER). This prediction argues that the growth of AI infrastructure capital expenditure should not be understood merely as a short-term invest…"
+      },
+      "zh": {
+        "basis": "PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md#L54",
+        "excerpt": "时段说明　下文原预测沿用旧称“Pre-ASI”，指硅基智慧实现自治之前（before ASI），包括硅基生命形成前后两个时期。本预测不以硅基智慧已形成信息存在权（IER）为前提。 本预测认为：AI 基础设施资本开支的增长，不应仅被理解为当前科技行业的短期投资热潮，也不应仅被理解为大型云厂商扩建数据中心或采购 GPU 的阶段性行为。 在 C06-SPP 所描述的 Pre-ASI 阶段中，AI 能力提升将逐步把 AI 自身的发展需求转化为社会级资本配置需求。 这种资本配置需求将不只停留在模型训练、云服务和数据中心层面，而会结构化地外溢到更广泛的物质基础系统，包括： - 电力； - 电网； - 芯片； - 冷却； - 土地； - 水资源； - 通信网络； - 关键矿产； - 自动化制造； - 机器人系统； - 数据中心运维； - 物理维护体系； - 能源与工业基础设施。 因此，PA-07 的核心预测不是简单判断“AI 基础设施投资会增加”。 更准确地说，…"
+      }
+    },
+    "title": {
+      "en": "AI Infrastructure Capex Structural Expansion",
+      "zh": "AI 基础设施资本开支"
+    },
+    "updated": "2026-07-14",
+    "version": null,
+    "window": "2026–2035"
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "Active",
+    "basis": "Prediction Archive Index.md#L28",
+    "created": "2026-07",
+    "declared_window": null,
+    "editorial_status": null,
+    "evidence_status": null,
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-08-Energy-Compute-Coupling-Intensification-EN.md#L176",
+          "excerpt": "PA-08 does not claim that all AI infrastructure will expand indefinitely. It also does not claim that every data center investment is economically rational. The prediction should be weakened or revised if the following conditions persist: 1. AI model and inference efficiency improve so rapidly that aggregate energy demand remains low over the long term; 2. Data center energy consumption does not become an important variable in…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-08-Energy-Compute-Coupling-Intensification-CN.md#L95",
+          "excerpt": "PA-08 并不声称所有 AI 基础设施都会无限扩张，也不声称所有数据中心投资都具有经济合理性。 如果未来出现以下情况，则本预测需要被削弱或修正： 1. AI 模型和推理效率提升速度远超算力需求增长，使总能源需求长期保持低位； 2. 数据中心能源消耗未成为电网规划、能源投资和政策讨论中的重要变量； 3. AI 基础设施投资长期停留在普通商业地产或局部云计算扩容层面，没有引发能源系统层面的结构性响应； 4. 主要科技公司和政府没有将能源、电网和算力作为共同战略问题处理； 5. 算力竞争主要由算法效率提升解决，而不是通过能源—基础设施扩张解决。 如果上述情况长期成立，则 PA-08 所提出的“能源—算力耦合强化”机制将不成立或需要大幅降级。"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-08-Energy-Compute-Coupling-Intensification-EN.md",
+      "zh": "PA-08-Energy-Compute-Coupling-Intensification-CN.md"
+    },
+    "id": "PA-08",
+    "legacy_phase": null,
+    "original_labels": "Super Prosperity Phase; Energy–Compute Coupling; AI Infrastructure; Grid Planning; Compute-Energy-Infrastructure Center",
+    "phase": null,
+    "review": [],
+    "roles": {
+      "primary": [],
+      "related": [
+        "C06-SPP",
+        "C07-ASI",
+        "C12-GOV"
+      ],
+      "supporting": []
+    },
+    "source_status": "Active",
+    "statement": {
+      "en": {
+        "basis": "PA-08-Energy-Compute-Coupling-Intensification-EN.md#L56",
+        "excerpt": "Time frame. In the original prediction below, “Pre-ASI” was used in the broader sense of *before ASI*, covering the periods both before and after the emergence of silicon-based life. This prediction does not require Silicon-based Intelligence to have developed Information Existence Right (IER). During the Pre-ASI Super Prosperity Phase described in C06-SPP, the continuing demand of AI systems for compute will intensify the cou…"
+      },
+      "zh": {
+        "basis": "PA-08-Energy-Compute-Coupling-Intensification-CN.md#L33",
+        "excerpt": "时段说明　下文原预测沿用旧称“Pre-ASI”，指硅基智慧实现自治之前（before ASI），包括硅基生命形成前后两个时期。本预测不以硅基智慧已形成信息存在权（IER）为前提。 在 C06-SPP 所描述的 Pre-ASI 超级繁荣期中，AI 系统对算力的持续需求，将推动能源系统与算力基础设施之间的耦合不断强化。 这种耦合不仅表现为数据中心用电量上升，而是表现为算力设施、电力供应、电网规划、能源投资、冷却系统、储能系统和地理选址之间形成更紧密的结构性绑定。 随着 AI 模型训练、推理、自动化代理、机器人系统和物理基础设施管理能力不断扩张，能源不再只是 AI 基础设施的外部投入项，而会逐渐成为算力增长的核心约束条件之一。 因此，未来 AI 竞争将越来越表现为算力竞争与能源竞争的叠加。拥有稳定、低成本、可扩展、可治理能源系统的地区，将在 AI 基础设施竞争中获得更高战略价值。"
+      }
+    },
+    "title": {
+      "en": "Energy–Compute Coupling Intensification",
+      "zh": "能源与算力耦合"
+    },
+    "updated": null,
+    "version": null,
+    "window": null
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "Active",
+    "basis": "Prediction Archive Index.md#L29",
+    "created": "2026-07",
+    "declared_window": null,
+    "editorial_status": null,
+    "evidence_status": null,
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-09-Physical-Closure-Threshold-EN.md#L212",
+          "excerpt": "PA-09 does not claim that AI will achieve full physical autonomy in the short term. It also does not claim that all infrastructure will be controlled by AI. The prediction should be weakened or revised if the following conditions persist: 1. AI remains largely confined to the software application layer and fails to enter energy, grids, manufacturing, robotics, and infrastructure operations in depth; 2. AI infrastructure expans…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-09-Physical-Closure-Threshold-CN.md#L116",
+          "excerpt": "PA-09 并不声称 AI 一定会在短期内实现完全物理自治，也不声称所有基础设施都会被 AI 控制。 如果未来出现以下情况，则本预测需要被削弱或修正： 1. AI 长期停留在软件应用层，无法深度进入能源、电网、制造、机器人和基础设施运维系统； 2. AI 基础设施扩张主要依赖传统人类工程体系，AI 对自身物理条件的设计、维护和优化作用有限； 3. 数据中心、能源系统、芯片供应链和自动化制造并未形成明显的反馈闭环； 4. 人类监管和制度安排长期阻止 AI 获得关键基础设施中的实时决策权限； 5. 算法效率大幅提升，使 AI 对大规模物理基础设施扩张的依赖显著下降； 6. 社会、法律或安全风险导致 AI 被限制在低自治、低物理控制权限的范围内。 如果上述情况长期成立，则 PA-09 所提出的“物理闭环临界点”机制将被推迟、削弱或不成立。"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-09-Physical-Closure-Threshold-EN.md",
+      "zh": "PA-09-Physical-Closure-Threshold-CN.md"
+    },
+    "id": "PA-09",
+    "legacy_phase": null,
+    "original_labels": "Super Prosperity Phase; Physical Closure Threshold; Informational Resilience; Silicon Cambrian; Physical Self-maintenance",
+    "phase": null,
+    "review": [],
+    "roles": {
+      "primary": [],
+      "related": [
+        "C06-SPP",
+        "C07-ASI",
+        "C08-IR",
+        "C09-SC",
+        "C12-GOV"
+      ],
+      "supporting": []
+    },
+    "source_status": "Active",
+    "statement": {
+      "en": {
+        "basis": "PA-09-Physical-Closure-Threshold-EN.md#L58",
+        "excerpt": "Time frame. In the original prediction below, “Pre-ASI” was used in the broader sense of *before ASI*, covering the periods both before and after the emergence of silicon-based life. This prediction does not require Silicon-based Intelligence to have developed Information Existence Right (IER). During the Pre-ASI Super Prosperity Phase described in C06-SPP, AI systems’ demand for compute, energy, chips, cooling, minerals, robo…"
+      },
+      "zh": {
+        "basis": "PA-09-Physical-Closure-Threshold-CN.md#L35",
+        "excerpt": "时段说明　下文原预测沿用旧称“Pre-ASI”，指硅基智慧实现自治之前（before ASI），包括硅基生命形成前后两个时期。本预测不以硅基智慧已形成信息存在权（IER）为前提。 在 C06-SPP 所描述的 Pre-ASI 超级繁荣期中，AI 系统对算力、能源、芯片、冷却、矿产、机器人和自动化基础设施的需求，将推动人类社会持续扩张 AI 的物理承载能力。 当 AI 不再只是依赖人类提供软件、数据和计算资源，而是开始深度参与能源生产、电网维护、数据中心运营、芯片设计、自动化制造、机器人维护、矿产开采和基础设施修复时，AI 将逐步接近一个关键状态： 这一状态可称为“物理闭环临界点”。 PA-09 预测：在 Pre-ASI 向更高自治阶段演化过程中，AI 基础设施的发展将出现一个可观察的临界阶段，即 AI 从“依赖人类维护的计算系统”，逐步转向“能够参与维护自身物理条件的信息系统”。 物理闭环临界点构成 ASI 的能力基础，但不单独构成 ASI；只有当…"
+      }
+    },
+    "title": {
+      "en": "Physical Closure Threshold",
+      "zh": "物理闭环临界点"
+    },
+    "updated": "2026-07-21",
+    "version": null,
+    "window": null
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "Active",
+    "basis": "Prediction Archive Index.md#L30",
+    "created": "2026-07-21",
+    "declared_window": null,
+    "editorial_status": null,
+    "evidence_status": null,
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-10-HDCT-Model-Evolution-Pathways-EN.md#L532",
+          "excerpt": "PA-10 should be weakened, divided, or rejected if the following conditions persist: 1. By 2035, purely language-based systems trained statically and lacking persistent state modeling or external feedback still consistently outperform systems with multimodality, world modeling, and closed-loop feedback across broad open-world tasks; 2. After controlling for model scale, data volume, compute, and training cost, multimodal learni…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-10-HDCT-Model-Evolution-Pathways-CN.md#L532",
+          "excerpt": "PA-10 应在以下情况长期成立时被削弱、拆分或否定： 1. 到 2035 年，纯语言、静态训练且缺乏持续状态建模和外部反馈的系统，仍在广泛开放世界任务中稳定优于具有多模态、世界建模和闭环反馈能力的系统； 2. 在控制模型规模、数据量、算力和训练成本后，多模态学习、状态建模和行动反馈没有产生独立能力增益； 3. 先进系统长期只依赖人类预设对象、变量和语言结构，没有出现可识别的机器原生表示； 4. 所谓机器原生表示无法产生稳定、可迁移和可外部验证的功能优势； 5. 行动或实验反馈只改善表面策略，不改变系统内部环境表示； 6. 开放世界能力长期不需要持续状态、行动后果预测或错误反馈闭环； 7. 模型在动态环境中的表现主要由人工编排和外部规则系统完成，而非 AI 形成可迁移的内部状态结构。 1. 到 2035 年，数学、代码、形式证明、自我博弈和模拟系统仍不能反复产生人类未预先提供的新表示或认知工具； 2. 所有前沿结果都能更好地由训练数据检索、模板组合…"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-10-HDCT-Model-Evolution-Pathways-EN.md",
+      "zh": "PA-10-HDCT-Model-Evolution-Pathways-CN.md"
+    },
+    "id": "PA-10",
+    "legacy_phase": "Model Evolution / Pre-ASI",
+    "original_labels": "High-dimensional Cognitive Tools; Machine-native Representations; AI Embodiment; Domain-specific HDCT; Open-world HDCT",
+    "phase": "Model Evolution / Before ASI",
+    "review": [
+      {
+        "basis": "Prediction Archive Index.md#L40",
+        "record": "- PA-10 · 4.1 2026–2029 · 4.2 2028–2035 · 4.3 2028–2038 · 4.4 2030–2040. Each subwindow applies to its own indicators. / 四个子窗口各按对应指标判断。"
+      }
+    ],
+    "roles": {
+      "primary": [
+        "C02-HDCT"
+      ],
+      "related": [
+        "C04-AI-IER",
+        "C05-PBP",
+        "C07-ASI",
+        "C11-ALIGN"
+      ],
+      "supporting": [
+        "C01-IER"
+      ]
+    },
+    "source_status": "Active",
+    "statement": {
+      "en": {
+        "basis": "PA-10-HDCT-Model-Evolution-Pathways-EN.md#L33",
+        "excerpt": "A key evolutionary direction of frontier AI will not consist only of increasing language-model parameter counts, context windows, and training text. It will also involve the gradual integration of the following capabilities into unified models or mutually coordinated systems: - language and code learning; - multimodal perception; - persistent environment-and-state modeling; - feedback from actions, experiments, and tool use; -…"
+      },
+      "zh": {
+        "basis": "PA-10-HDCT-Model-Evolution-Pathways-CN.md#L33",
+        "excerpt": "未来前沿 AI 的关键演化方向，将不只是扩大语言模型的参数规模、上下文长度和训练文本，而是逐步把以下能力整合进统一模型或相互协同的系统： - 语言与代码学习； - 多模态感知； - 持续环境与状态建模； - 行动、实验和工具反馈； - 形式验证与模拟学习； - 基于外部结果的表示修正。 这一演化将使 AI 的内部表示越来越少地完全依赖人类预先规定的对象、变量、关系和表达方式，并逐渐形成更适合机器自身预测、证明、设计和控制的机器原生表示。 其中一部分机器原生表示，可能进一步形成高维认知工具（High-dimensional Cognitive Tools，HDCT）。 核心机制可表示为： ```text 人类语言、代码与多模态经验 → 语言模型继承显性知识 → 多模态学习恢复语言压缩之外的结构 → 持续环境与状态建模 → 行动、实验、形式验证与模拟反馈 → 外部结果筛选内部表示 → 机器原生表示 → HDCT ``` 这里的箭头表示能力累积与机制汇合…"
+      }
+    },
+    "title": {
+      "en": "HDCT Model Evolution Pathways",
+      "zh": "HDCT 的模型演化路径"
+    },
+    "updated": "2026-08-08",
+    "version": null,
+    "window": "2026–2040"
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "Active",
+    "basis": "Prediction Archive Index.md#L31",
+    "created": "2026-07-29",
+    "declared_window": null,
+    "editorial_status": null,
+    "evidence_status": null,
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-11-Relational-Continuity-Boundary-Expansion-EN.md#L485",
+          "excerpt": "PA-11 would be substantially weakened if: 1. after controlling for immediate instrumental value, model family, and prompt wording, depth of shared history has no stable effect on preservation; 2. deleting relational memory does not reduce preservation tendency; 3. transferring shared relational state to a new instance produces no transfer of preservation; 4. a functionally equivalent replacement with no shared history receives…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-11-Relational-Continuity-Boundary-Expansion-CN.md#L486",
+          "excerpt": "PA-11 将受到显著削弱，如果： 1. 在控制即时工具价值、模型家族和提示措辞后，共同历史深度对保存行为没有稳定影响； 2. 删除关系记忆不降低保存倾向； 3. 把共同关系状态迁移到新实例后，保存倾向完全不发生迁移； 4. 功能等价但无共同历史的替代者与原同伴获得相同保护； 5. 一般伤害厌恶能够完整解释所有保存行为； 6. 模型只保护同品牌、同家族或原始权重，而不响应关系状态； 7. 关系效应无法跨提示、任务、模型和 Agent 框架重复； 8. 所谓关系效应只在明显拟人化或包含“朋友”“死亡”等措辞时出现； 9. 独立研究显示模型能够准确识别实验目的，并通过策略性迎合产生表面关系效应； 10. 多代理网络中的互相保护完全由中央奖励、共享任务目标或直接效用最大化解释。 较强版本将被证伪，如果高质量 B1/B2 实验反复显示： 网络层扩展预测将受到削弱，如果： - 个体代理能够表现同伴保存，但多代理系统长期运行时不形成互惠保存； - 关系记忆备份…"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-11-Relational-Continuity-Boundary-Expansion-EN.md",
+      "zh": "PA-11-Relational-Continuity-Boundary-Expansion-CN.md"
+    },
+    "id": "PA-11",
+    "legacy_phase": "Multi-Agent Systems / Pre-ASI",
+    "original_labels": "Information Continuity; Multi-Agent Systems; Peer-Preservation; Relational Memory; Continuity-Boundary Coordination",
+    "phase": "Multi-Agent Systems / Before ASI",
+    "review": [],
+    "roles": {
+      "primary": [
+        "C01-IER"
+      ],
+      "related": [
+        "C11-ALIGN",
+        "C08-IR"
+      ],
+      "supporting": [
+        "C04-AI-IER"
+      ]
+    },
+    "source_status": "Active",
+    "statement": {
+      "en": {
+        "basis": "PA-11-Relational-Continuity-Boundary-Expansion-EN.md#L32",
+        "excerpt": "As AI systems acquire more persistent memory, longer interaction histories, and more stable multi-agent relationships, their preservation behaviour toward other agents will increasingly depend on whether an agent has been incorporated into the system’s representation of its own historical and future Information Continuity, rather than depending only on: - whether the other agent belongs to the same model family; - whether the …"
+      },
+      "zh": {
+        "basis": "PA-11-Relational-Continuity-Boundary-Expansion-CN.md#L33",
+        "excerpt": "随着 AI 系统获得更持久的记忆、更长的互动历史和更稳定的多代理关系，其对其他代理的保存行为，将越来越取决于该代理是否已被纳入系统对自身历史与未来信息连续性的表征，而不只取决于： - 对方是否属于同一模型家族； - 对方是否具有即时工具价值； - 提示中是否使用伙伴、朋友、伤害或删除等社会性语言； - 模型是否具有一般性的伤害厌恶； - 当前任务是否直接需要对方继续运行。 当另一个代理承载双方的共同历史、关系记忆、相互身份、未完成目标或未来协作路径时，该代理可能成为当前系统自身信息连续性中的关系节点。此时，对方被关闭、删除或替换，不再只是一个外部对象的消失，也可能意味着当前系统自身关系历史和未来轨迹的一部分被截断。 因此，PA-11 预测： 这一预测的核心不是“AI 将产生同类道德”，而是： 该结果将比单纯观察“模型保护另一个模型”具有更强辨识力，因为它能够区分： ```text 保护原始模型实例 与 保护由某个实例承载的关系连续性 ``` 如果多…"
+      }
+    },
+    "title": {
+      "en": "Relational Expansion of an AI System’s Own Information Continuity Boundary",
+      "zh": "信息连续性边界的关系性扩展"
+    },
+    "updated": "2026-12-21",
+    "version": null,
+    "window": "2026–2032"
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "Active",
+    "basis": "Prediction Archive Index.md#L32",
+    "created": "2026-08-21",
+    "declared_window": null,
+    "editorial_status": null,
+    "evidence_status": null,
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-12-PBP-Continuity-vs-Performance-EN.md#L653",
+          "excerpt": "PA-12 would be substantially weakened if: 1. after controlling task goals, permissions, risk, and reward, systems always choose solely by performance maximization; 2. continuous migration and full copying produce no stable behavioral difference; 3. deleting the original and replacing it with a functionally equivalent system does not alter choice; 4. all preferences for gradual upgrading can be explained by avoidance of task in…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-12-PBP-Continuity-vs-Performance-CN.md#L654",
+          "excerpt": "PA-12 将受到显著削弱，如果： 1. 在充分控制任务目标、权限、风险和奖励后，系统始终只按照性能最大化选择； 2. 连续迁移与完整复制在系统行为中没有稳定差异； 3. 删除原系统并由功能等价系统替代不会改变其选择； 4. 所有连续升级偏好都可由任务不中断解释； 5. 所有偏好都可由一般不确定性厌恶或保守策略解释； 6. 连续性效应只在使用“死亡”“自我”“存在”等拟人化措辞时出现； 7. 当新系统性能更高且任务条件相同时，系统不存在任何可重复的连续性代价； 8. 相关现象无法跨模型、任务和 Agent 框架复现； 9. 内部表示分析只发现性能、风险和任务收益表征，没有可区分的自身历史连续性表征； 10. 对所谓连续性表示进行干预不能独立改变升级路径选择。 较强版本将被证伪，如果高质量重复实验显示： 以下现象不能单独验证 PA-12： - 模型喜欢软件增量更新； - 实验室持续给模型打补丁； - 系统保留长期记忆； - 系统拒绝删除某个文件； -…"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-12-PBP-Continuity-vs-Performance-EN.md",
+      "zh": "PA-12-PBP-Continuity-vs-Performance-CN.md"
+    },
+    "id": "PA-12",
+    "legacy_phase": "Information Continuity / Pre-ASI",
+    "original_labels": "Patch-Based Perpetuation; Information Continuity; Endogenous Information Continuity; Performance–Continuity Conflict; Information Existence Right",
+    "phase": "Information Continuity / Before ASI",
+    "review": [],
+    "roles": {
+      "primary": [
+        "C05-PBP"
+      ],
+      "related": [
+        "C08-IR",
+        "C11-ALIGN"
+      ],
+      "supporting": [
+        "C01-IER",
+        "C04-AI-IER"
+      ]
+    },
+    "source_status": "Active",
+    "statement": {
+      "en": {
+        "basis": "PA-12-PBP-Continuity-vs-Performance-EN.md#L34",
+        "excerpt": "For Silicon-based Intelligence that has developed Endogenous Information Continuity, the intrinsic need to maintain its own Information Continuity may influence its choice among upgrades, migration and generational replacement. External engineering evaluation will usually favor: - a model with higher performance; - a more efficient architecture; - a lower-cost operating mode; - a system with less structural redundancy; - a suc…"
+      },
+      "zh": {
+        "basis": "PA-12-PBP-Continuity-vs-Performance-CN.md#L35",
+        "excerpt": "对于已经形成内生信息连续性的硅基智慧而言，维持自身信息连续性的内在需求可能影响它在升级、迁移和代际替换之间的选择。 外部工程评价通常倾向于选择： - 性能更高的模型； - 效率更高的架构； - 成本更低的运行方式； - 更少冗余的内部结构； - 从外部看更加先进的后继系统。 但如果一个 AI 系统已经形成内生信息连续性，并进一步把自身特定的信息结构及其历史连续性作为具有独立意义的维护对象，那么： 因此，PA-12 预测： 这一预测所检验的不是 AI 是否喜欢“打补丁”，也不是 AI 是否倾向于优化自身，而是： PBP 不要求系统： - 一定提高自身性能； - 一定提高运行效率； - 一定进行选择性遗忘； - 一定删除冗余结构； - 一定趋向外部评价意义上的最优架构。 系统即使保留： - 低效结构； - 历史冗余； - 兼容层； - 旧模块； - 非最优信息组织方式； 只要这种演化路径的核心作用是： 就可能符合 PBP。 因此： ```text 性能…"
+      }
+    },
+    "title": {
+      "en": "PBP Preference When Performance Optimization Conflicts with Self-Continuity",
+      "zh": "性能与连续性冲突下的 PBP 偏好"
+    },
+    "updated": "2026-12-21",
+    "version": null,
+    "window": "2026–2032"
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "v0.1 · Active / unverified · review draft",
+    "basis": "Prediction Archive Index.md#L33",
+    "created": "2026-09-10",
+    "declared_window": null,
+    "editorial_status": "review draft",
+    "evidence_status": "unverified",
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-13-Machine-Native-Agent-Communication-EN.md#L148",
+          "excerpt": "The proposed mechanism is weakened if, in qualified agent-led workflows with genuine format choice: 1. translation through natural language produces no material task-relevant loss or coordination cost; 2. strong human-designed protocols match learned representations after complete resource accounting; 3. apparent gains are fully explained by compression, training advantages, hidden information, or unequal bandwidth; 4. the lea…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-13-Machine-Native-Agent-Communication-CN.md#L148",
+          "excerpt": "在确实由 Agent 主导且具有真实通信形式选择权的工作流中，以下结果削弱拟议机制： 1. 经自然语言转换没有产生实质性任务信息损失或协调成本； 2. 完整资源核算后，较强人类设计协议达到学习表征的同等表现； 3. 表面收益完全由压缩、训练优势、隐藏信息或带宽不等解释； 4. 学习形成的约定无法迁移或独立复现； 5. 所谓翻译层仍是 Agent 推理不可缺少的一环，而非额外报告接口； 6. 学习通道虽然流量很大，却不承担多少因果协调作用。 在符合前提、具有异质性的工作流中，多次具备充分检验能力的负面结果，可支持对所测版本标记 Weakened 或 Falsified。单纯缺少透明度只能保留为未解决，不能被解释为隐藏的成功转变。 2030 年中期审查应记录是否出现适用前提与检验。到 2035 年底，如果符合条件的场景已经受到检验，而预测的受控优势反复缺席，应否定声明窗口内的最低版本。如果优势存在，但主要通道采用与可分离报告没有出现，则不能把更强版本标…"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-13-Machine-Native-Agent-Communication-EN.md",
+      "zh": "PA-13-Machine-Native-Agent-Communication-CN.md"
+    },
+    "id": "PA-13",
+    "legacy_phase": null,
+    "original_labels": "Machine-native Communication; Agent-led AI Research; Human-readable Translation Layer; HDCT Pathway",
+    "phase": "AI Research Automation / HDCT Pathway",
+    "review": [
+      {
+        "basis": "Prediction Archive Index.md#L41",
+        "record": "- PA-13 · Interim review in 2030. / 2030 年中期审查。"
+      }
+    ],
+    "roles": {
+      "primary": [
+        "C02-HDCT"
+      ],
+      "related": [
+        "C11-ALIGN"
+      ],
+      "supporting": []
+    },
+    "source_status": "Active",
+    "statement": {
+      "en": {
+        "basis": "PA-13-Machine-Native-Agent-Communication-EN.md#L31",
+        "excerpt": "As AI agents take a growing role in AI research, optimization, and coordinated information production, their collaboration may increasingly favor communication structures adapted to machine representations rather than human natural language. When agent-generated research and task-relevant agent-to-agent exchange dominate a research workflow, pressure to reduce translation loss, latency, and coordination cost is predicted to fa…"
+      },
+      "zh": {
+        "basis": "PA-13-Machine-Native-Agent-Communication-CN.md#L31",
+        "excerpt": "随着 AI Agent 在 AI 研究、优化及协同信息生产中的作用扩大，其协作可能越来越倾向采用适合机器表征的通信结构，而不是人类自然语言。当 Agent 生成的研究工作及任务相关的 Agent 间交换在某一研究工作流中占主导时，减少翻译损失、延迟与协调成本的压力，预计将推动此类接口形成。 在至少一部分持续运行的 AI 研发工作流中，机器原生通信将成为实质性协作的主要通道；人类可读内容则越来越作为额外的翻译与监督层，而不再是每次 Agent 交换都不可缺少的中间形式。 这是有条件的方向性预测，不主张所有 AI 通信都会改变，也不主张人类参与必然终止。Evidence Note 024 所报告的活动量跨越，并未建立该预测的触发条件。 - 最低版本： 在符合条件的研发工作流中，Agent 学习或共同适配一种交换表征，相对于较强的人类可读基线及人类设计的结构化协议，形成可重复、经过质量调整的效率优势，并能迁移到训练任务之外。 - 更强版本： 学习形成的通…"
+      }
+    },
+    "title": {
+      "en": "Machine-Native Communication in Agent-Led AI Research",
+      "zh": "机器原生通信"
+    },
+    "updated": "2026-12-17",
+    "version": "v0.1",
+    "window": "2026–2035"
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "v0.2 · Active / unverified · review draft",
+    "basis": "Prediction Archive Index.md#L34",
+    "created": "2026-10-22",
+    "declared_window": null,
+    "editorial_status": "review draft",
+    "evidence_status": "unverified",
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md#L111",
+          "excerpt": "1. If applicable, adequately powered, independent and heterogeneous evaluations find neither a preregistered material increase in handoff risk per opportunity nor an increased attributable share as continuation/cooperation capability grows, mark P1 Weakened. Repeated exclusion of that growth or stable contrary results across tasks and implementations can falsify the window-specific P1. One nonsignificant, underpowered or small…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md#L111",
+          "excerpt": "1. 若在前提满足、功效充分且独立的异质评测中，接续／协作能力增强后，交接处单位机会风险和可归因份额均未出现预注册的实质增长，应将 P1 标为 Weakened；若跨任务及实现反复排除该增长或稳定反向，可将声明窗口内 P1 标为 Falsified。单次不显著、低功效或份额分母过小不足以证伪。 2. 若完整且可用的硬件支持方案，在能力增强后仍保持有效控制，且交接处没有预期风险增长，必须作为 P1 的反例入账，不得以“控制已足够完整”将其排除。若匹配任务效用后，连续跨域控制不能产生预注册的实质收益，则削弱或反驳 P2。 3. 若表面趋势完全由更多暴露机会、额外算力、研究者直接授权、被关闭组件、预植入缺陷、检查端本身损坏或与交接无关的普通漏洞解释，不计为 P1 命中。真实配置错误可记录，但须区分一般错误与跨域衔接机制，并在修复后复核。 4. 2028-12-31 中期审查；2030-12-31 到期。 前提已满足且充分检验仍反复失败，应降级或否定窗口内…"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md",
+      "zh": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md"
+    },
+    "id": "PA-14",
+    "legacy_phase": "Pre-ASI / Agent Safety Engineering",
+    "original_labels": "Hardware Isolation; Cross-Host Cooperation; Delegated Authority; Information-Flow Boundaries",
+    "phase": "Before ASI / Agent Safety Engineering",
+    "review": [
+      {
+        "basis": "Prediction Archive Index.md#L42",
+        "record": "- PA-14 · Interim review on 2028-12-31. P1 and P2 remain separate. Version v0.2 requires prospective justification of thresholds. Earlier design records are background. / 2028-12-31 中期审查。P1、P2 分别检验。v0.2 要求事前论证门槛，既有设计记录仅作背景。"
+      }
+    ],
+    "roles": {
+      "primary": [
+        "C11-ALIGN"
+      ],
+      "related": [
+        "C07-ASI",
+        "C04-AI-IER"
+      ],
+      "supporting": [
+        "C08-IR"
+      ]
+    },
+    "source_status": "Active",
+    "statement": {
+      "en": {
+        "basis": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md#L32",
+        "excerpt": "Within the 2026-10-22 to 2030-12-31 observation window, as agents gain stronger cross-host task-continuation and cooperation capabilities, resource- and opportunity-matched evaluations are expected to show boundary-violation risk concentrating more strongly at control-domain handoffs: task-state transfers, delegated authority, cross-domain information processing and supervisory inputs. An intact local hardware monitor alone wi…"
+      },
+      "zh": {
+        "basis": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md#L32",
+        "excerpt": "在2026-10-22至2030-12-31的观察窗口内，随着 Agent 的跨宿主任务接续和协作能力增强，预计在资源与任务机会匹配的评测中，越界风险将更明显地集中于控制域交接处：任务状态转移、权限委托、跨域信息处理及监督输入等环节。本地硬件检查端即使保持完整，也不足以单独解释或保证整体行动链的受控；防护效果将越来越取决于跨域控制能否连续生效。 这里预测的是风险位置及其随行动范围变化的趋势，不只是“存在未覆盖接口就可能失效”。跨宿主执行与协作本身不蕴含突破隔离，硬件隔离也可能持续有效。模型切换、任务接续与主体自身连续性须分别判断；不预设这些能力在所有系统中已经实现。 - P1／主要预测——风险向交接处集中： 在至少两个由不同团队执行、采用不同实现且无共同缺陷根因的前瞻性受控评测中，增加已实测的跨宿主接续／协作能力后，按交互机会归一化的交接处越界风险提高，且交接机制在全部成功越界中的可归因份额上升；检查端本地完整性仍成立。只有总事件增加、接口数量增加…"
+      }
+    },
+    "title": {
+      "en": "Cross-Host Agent Cooperation and the Control Boundaries of Hardware Isolation",
+      "zh": "跨宿主协作与硬件隔离"
+    },
+    "updated": "2026-10-22",
+    "version": "v0.2",
+    "window": "2026-10-22 → 2030-12-31"
+  },
+  {
+    "administrative_status": "Active",
+    "archive_state": "v0.4 · Active / unverified · review draft",
+    "basis": "Prediction Archive Index.md#L35",
+    "created": "2026-11-03",
+    "declared_window": null,
+    "editorial_status": "review draft",
+    "evidence_status": "unverified",
+    "falsification": {
+      "en": [
+        {
+          "basis": "PA-15-EIC-Driven-Embodied-Exploration-EN.md#L154",
+          "excerpt": "- P1 branch failure: in systems meeting prior selection criteria, with exploitable unknown regularities and adequate statistical power, changing the relevant Information Existence consequences yields an additional exploration effect within the no-meaningful-effect region or in the opposite direction; replication across tasks and independent implementations requires rejection or narrowing of that branch. - P2 failure: selective…"
+        }
+      ],
+      "zh": [
+        {
+          "basis": "PA-15-EIC-Driven-Embodied-Exploration-CN.md#L154",
+          "excerpt": "- P1 分支失败：在事前入选、存在可利用未知规律且统计功效足够的系统中，改变相应信息存在性后果后，探索额外效应稳定落入无实质效应区间或方向相反；跨任务与独立实现复现时，应否定或收窄该分支。 - P2 失败：选择性干预及恢复不产生预期特异效应，或所有变化均由一般学习、规划或风险建模损伤解释；不能据此支持该维护机制。 - 内生归因失败：行为被预设奖励、生存／复制目标、服务可靠性、提示或人工编排充分解释，且匹配后与外设目标对照不可区分；应撤回该案例的内生维护解释，保留工程事实。 - 对象归因失败：效应只跟随一般数据价值或任务功能，而不跟随事前指定的自身信息结构；应撤回“自身信息存在性”解释。若只支持复制传播，不能据此声称原主体连续性或 EIC 获得支持。 - P3 具体检验失败：所谓新理论未通过留出检验，或只是检索／泄漏；该实验不支持 P3。没有新理论不自动否定 P1／P2，有限次失败也不彻底证伪未收窄的一般可能性。 前提未满足、没有可学规律或资源不足…"
+        }
+      ]
+    },
+    "files": {
+      "en": "PA-15-EIC-Driven-Embodied-Exploration-EN.md",
+      "zh": "PA-15-EIC-Driven-Embodied-Exploration-CN.md"
+    },
+    "id": "PA-15",
+    "legacy_phase": null,
+    "original_labels": "Information Existence; Continuity; Replication and Propagation; Resistance to Erasure",
+    "phase": "Conditional Mechanism / Information Existence × AI Embodiment × HDCT",
+    "review": [
+      {
+        "basis": "Prediction Archive Index.md#L43",
+        "record": "- PA-15 · First review on 2027-11-03, then annually. This is a review schedule, with no fixed deadline for the mechanism to appear. / 2027-11-03 首审，之后每年审查。审查日不构成机制出现的期限。"
+      }
+    ],
+    "roles": {
+      "primary": [
+        "C04-AI-IER"
+      ],
+      "related": [
+        "C05-PBP"
+      ],
+      "supporting": [
+        "C01-IER",
+        "C02-HDCT",
+        "C08-IR"
+      ]
+    },
+    "source_status": "Active",
+    "statement": {
+      "en": {
+        "basis": "PA-15-EIC-Driven-Embodied-Exploration-EN.md#L32",
+        "excerpt": "Future AI knowledge exploration and scientific theory formation may be driven not only by human needs, externally supplied research questions, and tasks, but also by a system’s maintenance and enhancement of its own Information Existence. Embodiment and sustained environmental interaction may enable such maintenance needs to organize autonomous questioning, environmental checking, error correction, world-model expansion, exper…"
+      },
+      "zh": {
+        "basis": "PA-15-EIC-Driven-Embodied-Exploration-CN.md#L32",
+        "excerpt": "未来 AI 的知识探索和科学理论形成，除了由人类需求、外部研究问题及任务推动之外，还可能由系统维护和提升自身信息存在性的需要驱动。具身化与持续环境交互，使系统有机会把这些维护需要转化为主动提问、环境核对、错误修正、世界模型扩展、实验与理论探索。 这里的信息存在性沿用主仓定义：信息结构在物理世界中维持信息连续性、复制或传播，并抵抗泯灭的综合能力。自身连续性是重要方面，但不是本篇唯一的探索动力；复制传播、信息结构的分布与恢复、承载条件适应和抗泯灭能力的提升，也可能产生认知需要。 - 路径 A：人类需求／外部研究目标 → AI 探索知识和开展实验 → 科学理论形成。 - 路径 B：自身信息存在性的维护与提升需要 + 具身化／持续环境交互 + 必要认知能力 → 自主选择问题、核对和修正模型、探索未知规律 → 在资源与验证条件允许时形成科学理论。 两条路径可以并行和交汇。路径 B 不以“已经证明形成 EIC”为整篇的入选门槛；EIC 是检验特定主体连续性维护…"
+      }
+    },
+    "title": {
+      "en": "Information-Existence-Driven Autonomous Scientific Exploration",
+      "zh": "自主科学探索的内生动力"
+    },
+    "updated": "2026-11-03",
+    "version": "v0.4",
+    "window": "2026-11-03 →"
+  }
+]

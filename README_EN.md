@@ -17,7 +17,7 @@
 <a id="project-extensions"></a>
 ## Project Links
 
-[Abstract](#abstract) · [Research questions](./RESEARCH_OVERVIEW_EN.md) · [Predictions and tests](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md) · [Evidence limits](./IEH_EVIDENCE_MATRIX_EN.md#claims) · [Cite](./RESEARCH_OVERVIEW_EN.md#cite)
+[Abstract](#abstract) · [Research questions](./RESEARCH_OVERVIEW_EN.md) · [Predictions and tests](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md) · [Evidence limits](./IEH_EVIDENCE_MATRIX_EN.md#claims) · [Cite](./RESEARCH_OVERVIEW_EN.md#cite) · [Machine-readable data](./machine-readable/README.md)
 
 [English Chapters](./en/) · [中文分章节](./zh/) · [Corollary Registry](./COROLLARY_REGISTRY.md) · [Theory Map](./THEORY_MAP.md) · [Glossary](./glossary/)
 

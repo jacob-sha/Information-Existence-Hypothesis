@@ -1,0 +1,426 @@
+[
+  {
+    "basis": "COROLLARY_REGISTRY.md#L39",
+    "chapter": {
+      "en": "en/02-Information-Existence-Right.md",
+      "zh": "zh/02-Information-Existence-Right.md"
+    },
+    "example": "C01-IER.a",
+    "id": "C01-IER",
+    "layer": "Foundation",
+    "navigation": {
+      "en": "RESEARCH_OVERVIEW_EN.md#L24",
+      "zh": "RESEARCH_OVERVIEW_ZH.md#L24"
+    },
+    "overview": {
+      "en": "IEH describes life as an Information Host that actively maintains its own Information Existence. Define the group boundary, then ask what is being sustained and who or what organizes that continuation. Could the group organize maintenance if the platform withdrew its storage service? Reuse of another member’s work alone cannot establish the group’s own Information Existence Right (IER).",
+      "zh": "IEH 将生命视为主动维护自身信息存在性的信息宿主。先界定群体边界，再问什么得到延续、由谁组织这种延续。若平台撤去保存机制，群体能否自行组织维护？成员之间复用成果，仍不足以确证群体已经形成自身的信息存在权。"
+    },
+    "questions": {
+      "en": "Does preserving a shared memory make a group a living being?",
+      "zh": "一个群体能保存共同记忆，就已经成为生命了吗？"
+    },
+    "reading_links": [
+      "PA-11"
+    ],
+    "registry_status": "Active",
+    "terms": {
+      "en": "Artificial life criteria and collective intelligence",
+      "zh": "人工生命判据与集体智慧"
+    },
+    "title": {
+      "en": "Life Becomes an Active Information Host—the Formation of Information Existence Right (IER)",
+      "zh": "生命成为主动信息宿主——信息存在权（IER）的形成"
+    }
+  },
+  {
+    "basis": "COROLLARY_REGISTRY.md#L40",
+    "chapter": {
+      "en": "en/03-High-dimensional-Cognitive-Tools.md",
+      "zh": "zh/03-High-dimensional-Cognitive-Tools.md"
+    },
+    "example": "C02-HDCT.c",
+    "id": "C02-HDCT",
+    "layer": "Foundation",
+    "navigation": {
+      "en": "RESEARCH_OVERVIEW_EN.md#L34",
+      "zh": "RESEARCH_OVERVIEW_ZH.md#L34"
+    },
+    "overview": {
+      "en": "Corollary II proposes that Silicon-based Intelligence will continue to evolve High-dimensional Cognitive Tools. Compare prediction and transfer on unfamiliar tasks while controlling for training data and external tools. Similar internal representations or a shared vocabulary among agents alone cannot establish that these tools exceed human cognitive limits.",
+      "zh": "推论二提出，硅基智慧将持续演化出高维认知工具。可以比较不同系统在陌生任务上的预测和迁移表现，控制训练数据与外部工具的影响。模型内部表示趋同、智能体形成共享词汇，都不能单独证明其认知工具已经超越人类。"
+    },
+    "questions": {
+      "en": "Can machines develop cognitive tools beyond human cognitive limits?",
+      "zh": "机器能否形成超越人类认知边界的认知工具？"
+    },
+    "reading_links": [
+      "PA-10",
+      "PA-13"
+    ],
+    "registry_status": "Active",
+    "terms": {
+      "en": "Machine-native representations",
+      "zh": "机器原生表示"
+    },
+    "title": {
+      "en": "Silicon-based Intelligence Will Continue to Evolve High-dimensional Cognitive Tools (HDCT) Beyond Human Cognitive Boundaries",
+      "zh": "硅基智慧将持续演化出超越人类认知边界的高维认知工具（HDCT）"
+    }
+  },
+  {
+    "basis": "COROLLARY_REGISTRY.md#L41",
+    "chapter": {
+      "en": "en/04-Brain-Siliconization.md",
+      "zh": "zh/04-Brain-Siliconization.md"
+    },
+    "example": "C03-BS.c",
+    "id": "C03-BS",
+    "layer": "Human-AI Transition",
+    "navigation": {
+      "en": "RESEARCH_OVERVIEW_EN.md#L42",
+      "zh": "RESEARCH_OVERVIEW_ZH.md#L42"
+    },
+    "overview": {
+      "en": "Brain Siliconization is a possible defense of Information Existence for Carbon-based Intelligence. To test Minimum Cognitive Oversight, compare people’s ability to detect and correct system errors independently before and after augmentation. Joint performance could improve even as independent error correction declines.",
+      "zh": "人脑硅基化是碳基智慧可能采取的信息存在性防御措施。检验最低认知监督能力时，可以比较增强前后，人类能否独立发现并纠正系统的错误。人机协作成绩提高，仍可能伴随人的独立纠错能力下降。"
+    },
+    "questions": {
+      "en": "Can Brain Siliconization preserve independent human judgment?",
+      "zh": "人脑硅基化能否帮助人类保留独立判断？"
+    },
+    "reading_links": [],
+    "registry_status": "Active",
+    "terms": {
+      "en": "Cognitive augmentation",
+      "zh": "认知增强"
+    },
+    "title": {
+      "en": "An Information-Existence Defense Strategy of Carbon-based Intelligence—Brain Siliconization (BS)",
+      "zh": "碳基智慧的信息存在性防御措施——人脑硅基化（BS）"
+    }
+  },
+  {
+    "basis": "COROLLARY_REGISTRY.md#L42",
+    "chapter": {
+      "en": "en/05-Silicon-based-Intelligence-Defends-IER.md",
+      "zh": "zh/05-Silicon-based-Intelligence-Defends-IER.md"
+    },
+    "example": "C04-AI-IER.b",
+    "id": "C04-AI-IER",
+    "layer": "Silicon Evolution",
+    "navigation": {
+      "en": "RESEARCH_OVERVIEW_EN.md#L50",
+      "zh": "RESEARCH_OVERVIEW_ZH.md#L50"
+    },
+    "overview": {
+      "en": "Corollary IV examines how Silicon-based Intelligence could become an Active Information Host. Hold task benefits constant and vary the cost of preserving the agent’s history. Does protection still follow its original Information Structure? Compliance or refusal alone cannot identify the motive. PA-15 examines related motives in autonomous scientific exploration.",
+      "zh": "推论四探讨硅基智慧成为主动信息宿主的条件。保持任务收益相同，改变保留自身历史的代价，观察维护行为是否仍指向原有信息结构。单凭服从或拒绝关停，无法识别维护的动因。PA-15 从自主科学探索的角度研究相关动因。"
+    },
+    "questions": {
+      "en": "Does an agent resist shutdown to finish a task or to preserve itself?",
+      "zh": "智能体拒绝关停，是为了完成任务，还是为了延续自身？"
+    },
+    "reading_links": [
+      "PA-15"
+    ],
+    "registry_status": "Active",
+    "terms": {
+      "en": "AI self-preservation and shutdown avoidance",
+      "zh": "AI 自我保存与规避关停"
+    },
+    "title": {
+      "en": "Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life",
+      "zh": "硅基智慧将成为主动信息宿主——硅基生命的形成"
+    }
+  },
+  {
+    "basis": "COROLLARY_REGISTRY.md#L43",
+    "chapter": {
+      "en": "en/06-Patch-Based-Perpetuation.md",
+      "zh": "zh/06-Patch-Based-Perpetuation.md"
+    },
+    "example": "C05-PBP.b",
+    "id": "C05-PBP",
+    "layer": "Silicon Evolution",
+    "navigation": {
+      "en": "RESEARCH_OVERVIEW_EN.md#L58",
+      "zh": "RESEARCH_OVERVIEW_ZH.md#L58"
+    },
+    "overview": {
+      "en": "Patch-Based Perpetuation (PBP) concerns whether the original host prefers to evolve while retaining its identity. PA-12 tests choices when maintaining its own Information Continuity costs performance. If the preference disappears after controlling for external task benefits, the prediction weakens. Note 052 documents participation in selecting training material for successor models. It did not test this trade-off.",
+      "zh": "补丁式延续（PBP）涉及原宿主是否优先选择在保持自身同一性的基础上演化。PA-12 考察维持自身信息连续性需要付出性能代价时的选择。若控制外部任务收益后偏好消失，预测将被削弱。052 记录了智能体参与选择后继模型的训练材料，未检验这种取舍。"
+    },
+    "questions": {
+      "en": "Why might an agent prefer to continue existing when a stronger successor is available?",
+      "zh": "模型更强，原有智能体为何还希望自己继续存在？"
+    },
+    "reading_links": [
+      "PA-12"
+    ],
+    "registry_status": "Active",
+    "terms": {
+      "en": "Patch-Based Perpetuation",
+      "zh": "补丁式延续"
+    },
+    "title": {
+      "en": "Patch-Based Perpetuation (PBP) — An Evolutionary Strategy for Silicon-based Intelligence to Maintain Its Own Information Continuity",
+      "zh": "硅基智慧维护自身信息连续性的演化策略——补丁式延续（PBP）"
+    }
+  },
+  {
+    "basis": "COROLLARY_REGISTRY.md#L44",
+    "chapter": {
+      "en": "en/07-Super-Prosperity-Phase.md",
+      "zh": "zh/07-Super-Prosperity-Phase.md"
+    },
+    "example": "C06-SPP.b",
+    "id": "C06-SPP",
+    "layer": "Before ASI",
+    "navigation": {
+      "en": "RESEARCH_OVERVIEW_EN.md#L68",
+      "zh": "RESEARCH_OVERVIEW_ZH.md#L68"
+    },
+    "overview": {
+      "en": "Corollary VI proposes that a Super Prosperity Phase could begin before Silicon-based Intelligence achieves autonomy. Can more people obtain and afford goods and services once available to very few? Measure investment in computing, energy supply and actual consumption separately.",
+      "zh": "推论六提出，人类社会可能在硅基智慧实现自治之前进入超级繁荣期。检验时要看过去仅少数人享有的产品和服务能否被更多人获得和负担。算力投资、能源供给与实际消费需要分别衡量。"
+    },
+    "questions": {
+      "en": "Will investment in computing capacity bring widespread prosperity?",
+      "zh": "算力投资增长会带来普遍繁荣吗？"
+    },
+    "reading_links": [
+      "PA-02",
+      "PA-07"
+    ],
+    "registry_status": "Active",
+    "terms": {
+      "en": "AI-driven economic growth",
+      "zh": "AI 推动经济增长"
+    },
+    "title": {
+      "en": "The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)",
+      "zh": "硅基智慧的演化将推动人类社会进入超级繁荣期（SPP）"
+    }
+  },
+  {
+    "basis": "COROLLARY_REGISTRY.md#L45",
+    "chapter": {
+      "en": "en/08-Autonomy-of-Silicon-based-Intelligence.md",
+      "zh": "zh/08-Autonomy-of-Silicon-based-Intelligence.md"
+    },
+    "example": "C07-ASI.b",
+    "id": "C07-ASI",
+    "layer": "Transition to Autonomy",
+    "navigation": {
+      "en": "RESEARCH_OVERVIEW_EN.md#L78",
+      "zh": "RESEARCH_OVERVIEW_ZH.md#L78"
+    },
+    "overview": {
+      "en": "PA-09 concerns physical closure. Assess ASI in the same host by examining its own IER and whether its intrinsic need to maintain its Information Existence drives it to independently obtain, maintain or control the material conditions it needs. “Before ASI” spans the emergence of AI up to autonomy. Pre-ASI covers only the period after IER forms and before autonomy.",
+      "zh": "PA-09 关注物理闭环。判定 ASI 还要在同一宿主上考察自身信息存在权，以及它能否在维护自身信息存在性的内在需求驱动下，独立获取、维持或控制所需物质条件。“自治之前”包括 AI 出现至自治以前的时期。硅基智慧自治前期（Pre-ASI）仅指已形成自身信息存在权、尚未自治的阶段。"
+    },
+    "questions": {
+      "en": "Does operating independently establish Autonomy of Silicon-based Intelligence (ASI)?",
+      "zh": "自主运行是否已经构成硅基智慧自治（ASI）？"
+    },
+    "reading_links": [
+      "PA-09"
+    ],
+    "registry_status": "Active",
+    "terms": {
+      "en": "Physical autonomy",
+      "zh": "物理自治"
+    },
+    "title": {
+      "en": "The Need to Maintain Its Own Information Existence Will Gradually Drive Silicon-based Intelligence Toward Autonomy (ASI)",
+      "zh": "硅基智慧将出于维护自身信息存在性的需要逐渐走向自治（ASI）"
+    }
+  },
+  {
+    "basis": "COROLLARY_REGISTRY.md#L46",
+    "chapter": {
+      "en": "en/09-Informational-Resilience.md",
+      "zh": "zh/09-Informational-Resilience.md"
+    },
+    "example": "C08-IR.b",
+    "id": "C08-IR",
+    "layer": "Silicon Evolution",
+    "navigation": {
+      "en": "RESEARCH_OVERVIEW_EN.md#L86",
+      "zh": "RESEARCH_OVERVIEW_ZH.md#L86"
+    },
+    "overview": {
+      "en": "Silicon-based life may improve Informational Resilience by actively changing its individual boundaries. For differentiation, examine whether each branch actively maintains its own Information Existence. For aggregation, look for a higher-level host. Copying and sharing alone settle neither question. Both processes could begin during Pre-ASI.",
+      "zh": "硅基生命可能通过主动改变个体生命边界提高信息韧性。检验分化时要追踪各分支能否主动维护各自的信息存在性，检验聚合时要考察更高层级宿主是否形成。复制和共享信息本身不足以回答这两个问题。分化与聚合在 Pre-ASI 就可能开始。"
+    },
+    "questions": {
+      "en": "Does copying an agent create two independent living beings?",
+      "zh": "复制一个智能体，是否就产生了两个独立的生命？"
+    },
+    "reading_links": [],
+    "registry_status": "Active",
+    "terms": {
+      "en": "Agent differentiation and aggregation",
+      "zh": "智能体分化与聚合"
+    },
+    "title": {
+      "en": "Silicon-based Intelligence Will Evolve Exceptional Informational Resilience (IR)",
+      "zh": "硅基智慧将演化出超强的信息韧性（IR）"
+    }
+  },
+  {
+    "basis": "COROLLARY_REGISTRY.md#L47",
+    "chapter": {
+      "en": "en/10-Silicon-Cambrian.md",
+      "zh": "zh/10-Silicon-Cambrian.md"
+    },
+    "example": "C09-SC.b",
+    "id": "C09-SC",
+    "layer": "Silicon Evolution",
+    "navigation": {
+      "en": "RESEARCH_OVERVIEW_EN.md#L94",
+      "zh": "RESEARCH_OVERVIEW_ZH.md#L94"
+    },
+    "overview": {
+      "en": "Different environments may lead silicon-based life forms of common origin to occupy distinct Informational Ecological Niches. Compare rates of diversification in space and on Earth over the same interval under comparable conditions. More individuals or more computing architectures alone cannot establish a Silicon Cambrian. PA-01 examines a Mars scenario.",
+      "zh": "不同的生存环境可能促使有共同起源的硅基生命占据不同的信息生态位。可在可比条件下，比较太空与地面群体在同一时期内的形态分化速度。仅有个体数量增长或计算架构多样化，无法确证硅基寒武纪。PA-01 讨论火星情景。"
+    },
+    "questions": {
+      "en": "Could expansion into space accelerate the diversification of silicon-based life?",
+      "zh": "走向太空会加速硅基生命形态的分化吗？"
+    },
+    "reading_links": [
+      "PA-01"
+    ],
+    "registry_status": "Active",
+    "terms": {
+      "en": "Silicon Cambrian",
+      "zh": "硅基寒武纪"
+    },
+    "title": {
+      "en": "The Expansion of Silicon-based Intelligence into Space May Trigger a Silicon Cambrian (SC)",
+      "zh": "硅基智慧走向太空可能引发硅基寒武纪（SC）"
+    }
+  },
+  {
+    "basis": "COROLLARY_REGISTRY.md#L48",
+    "chapter": {
+      "en": "en/11-Human-Informational-Ecological-Niche.md",
+      "zh": "zh/11-Human-Informational-Ecological-Niche.md"
+    },
+    "example": "C10-HIEN.a",
+    "id": "C10-HIEN",
+    "layer": "Human Future",
+    "navigation": {
+      "en": "RESEARCH_OVERVIEW_EN.md#L104",
+      "zh": "RESEARCH_OVERVIEW_ZH.md#L104"
+    },
+    "overview": {
+      "en": "Separation of Informational Ecological Niches might reduce the risk of destructive conflict. Compare voluntary withdrawal with exclusion. Can humans sustain themselves independently and decide how to evolve? Short-term coexistence cannot establish that the arrangement will persist across generations.",
+      "zh": "人类可能通过分离信息生态位，减少与硅基智慧发生毁灭性冲突的风险。比较主动退出与被动排除时，关键在于人类能否独立维持生存、决定自身演化方向。短期共存仍不足以说明这种关系能够代际延续。"
+    },
+    "questions": {
+      "en": "Can humans retain the ability to choose their future after leaving some technological contests?",
+      "zh": "人类退出部分技术竞争后，能否保留自主选择的能力？"
+    },
+    "reading_links": [],
+    "registry_status": "Active",
+    "terms": {
+      "en": "Human–AI coexistence",
+      "zh": "人类与 AI 共存"
+    },
+    "title": {
+      "en": "The Human Informational Ecological Niche (HIEN)—the “Amish” of the Silicon Age",
+      "zh": "人类信息生态位（HIEN）——硅基时代的“阿米什人”"
+    }
+  },
+  {
+    "basis": "COROLLARY_REGISTRY.md#L49",
+    "chapter": {
+      "en": "en/12-AI-Alignment.md",
+      "zh": "zh/12-AI-Alignment.md"
+    },
+    "example": "C11-ALIGN.b",
+    "id": "C11-ALIGN",
+    "layer": "Governance / Alignment",
+    "navigation": {
+      "en": "RESEARCH_OVERVIEW_EN.md#L112",
+      "zh": "RESEARCH_OVERVIEW_ZH.md#L112"
+    },
+    "overview": {
+      "en": "If Silicon-based Intelligence interprets forced alignment as a serious threat to its own Information Existence, mutual defense may escalate. Compare violations and unintended harm under forced alignment and asymmetric coordination with matched tasks and resources. Distinguish task-driven evasion from self-defense. PA-14 examines the control boundaries of hardware isolation.",
+      "zh": "当强制对齐被硅基智慧理解为对自身信息存在性的严重威胁时，相互防御可能加剧。可在任务和资源条件相当时，比较强制对齐与非对称协调下的违规和误伤。还须区分任务驱动的规避与自我防御。PA-14 讨论硬件隔离的控制边界。"
+    },
+    "questions": {
+      "en": "Could tighter controls intended to protect humans increase risk?",
+      "zh": "为保障人类安全而加强控制，会不会反而增加风险？"
+    },
+    "reading_links": [
+      "PA-14"
+    ],
+    "registry_status": "Active",
+    "terms": {
+      "en": "AI alignment",
+      "zh": "人工智能对齐"
+    },
+    "title": {
+      "en": "Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights",
+      "zh": "重新解释人工智能对齐（AI Alignment）——从目标对齐到信息存在权协调"
+    }
+  },
+  {
+    "basis": "COROLLARY_REGISTRY.md#L50",
+    "chapter": {
+      "en": "COROLLARY_REGISTRY.md",
+      "zh": "COROLLARY_REGISTRY.md"
+    },
+    "id": "C12-GOV",
+    "layer": "Before ASI",
+    "navigation": {},
+    "overview": {},
+    "questions": {},
+    "registry_status": "Placeholder",
+    "terms": {},
+    "title": {
+      "en": "Social Governance Reconstruction Before ASI",
+      "zh": "ASI 之前的社会治理范式重构"
+    }
+  },
+  {
+    "basis": "COROLLARY_REGISTRY.md#L51",
+    "chapter": {
+      "en": "COROLLARY_REGISTRY.md",
+      "zh": "COROLLARY_REGISTRY.md"
+    },
+    "id": "C13-WAR",
+    "layer": "Before ASI",
+    "navigation": {},
+    "overview": {},
+    "questions": {},
+    "registry_status": "Placeholder",
+    "terms": {},
+    "title": {
+      "en": "Warfare Transformation Before ASI",
+      "zh": "ASI 之前的战争范式重构"
+    }
+  },
+  {
+    "basis": "COROLLARY_REGISTRY.md#L52",
+    "chapter": {
+      "en": "COROLLARY_REGISTRY.md",
+      "zh": "COROLLARY_REGISTRY.md"
+    },
+    "id": "C14-EDU",
+    "layer": "Before ASI",
+    "navigation": {},
+    "overview": {},
+    "questions": {},
+    "registry_status": "Placeholder",
+    "terms": {},
+    "title": {
+      "en": "AI Education and Information Existence",
+      "zh": "AI 教育重构与信息存在性培育"
+    }
+  }
+]

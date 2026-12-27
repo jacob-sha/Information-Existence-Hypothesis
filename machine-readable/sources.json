@@ -1,0 +1,3258 @@
+[
+  {
+    "basis": "evidence-notes/README.md#L90",
+    "description": {
+      "en": "One incident. The external investigation adds a second perspective.",
+      "zh": "同一事件，外部调查增加解释依据。"
+    },
+    "id": "group:008-021",
+    "kind": "shared_scope",
+    "notes": [
+      "008",
+      "021"
+    ]
+  },
+  {
+    "basis": "evidence-notes/README.md#L91",
+    "description": {
+      "en": "Mimir v1 and DIME v2 share one study record. Retain the version used.",
+      "zh": "同一研究更名修订，保留原用版本。"
+    },
+    "id": "group:013",
+    "kind": "shared_scope",
+    "notes": [
+      "013"
+    ]
+  },
+  {
+    "basis": "evidence-notes/README.md#L92",
+    "description": {
+      "en": "Only S11 in 048 shares the manuscript in 041. Assess the other studies separately.",
+      "zh": "仅 S11 与 041 同稿，其他研究各自核查。"
+    },
+    "id": "group:041-048",
+    "kind": "shared_scope",
+    "notes": [
+      "041",
+      "048"
+    ]
+  },
+  {
+    "basis": "evidence-notes/README.md#L93",
+    "description": {
+      "en": "Report costs by version. A revision is not an independent replication.",
+      "zh": "v1 与 v2 成本数字分列，修订不计独立复现。"
+    },
+    "id": "group:044",
+    "kind": "shared_scope",
+    "notes": [
+      "044"
+    ]
+  },
+  {
+    "basis": "evidence-notes/README.md#L94",
+    "description": {
+      "en": "EIM-1 S1 and S2 cover one incident. Version 0.3 remains under review.",
+      "zh": "初报与完整调查合并记录，v0.3 仍待审阅。"
+    },
+    "event_count": 1,
+    "id": "group:052",
+    "kind": "event",
+    "notes": [
+      "052"
+    ],
+    "reports": [
+      "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    ]
+  },
+  {
+    "basis": "evidence-notes/README.md#L95",
+    "description": {
+      "en": "Shared S1. The 861 monitoring trials in 054 come from S2.",
+      "zh": "共用 S1。054 的 861 条监控测试轨迹来自 S2。"
+    },
+    "id": "group:054-056",
+    "kind": "shared_scope",
+    "notes": [
+      "054",
+      "056"
+    ]
+  },
+  {
+    "basis": {
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+    },
+    "id": "url:0083a8a24ca6a315760b",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42413936/"
+  },
+  {
+    "basis": {
+      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L448"
+    },
+    "id": "url:022a88bcda9c3fb9ffef",
+    "kind": "reference",
+    "notes": [
+      "017"
+    ],
+    "url": "https://arxiv.org/abs/2609.39533v2"
+  },
+  {
+    "basis": {
+      "016": "IEH_EVIDENCE_MATRIX_ZH.md#L294"
+    },
+    "id": "url:0289d6b00951c9e6bce9",
+    "kind": "reference",
+    "notes": [
+      "016"
+    ],
+    "url": "https://arxiv.org/abs/2608.02986"
+  },
+  {
+    "basis": {
+      "045": "IEH_EVIDENCE_MATRIX_ZH.md#L476"
+    },
+    "id": "url:033375df48db9da7f4a7",
+    "kind": "reference",
+    "notes": [
+      "045"
+    ],
+    "url": "https://www.apolloresearch.ai/assets/6a2925787c793541e9bde0a9/6acfc36250728b5b29e0fd3a_2_future_self.pdf"
+  },
+  {
+    "basis": {
+      "031": "IEH_EVIDENCE_MATRIX_ZH.md#L462"
+    },
+    "id": "url:044e6af5229b55736c8e",
+    "kind": "reference",
+    "notes": [
+      "031"
+    ],
+    "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
+  },
+  {
+    "basis": {
+      "017": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L669"
+    },
+    "id": "url:04deca756652dd9f204e",
+    "kind": "reference",
+    "notes": [
+      "017"
+    ],
+    "url": "https://www.aisi.gov.uk/blog"
+  },
+  {
+    "basis": {
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+    },
+    "id": "url:0599070f07198c7bf281",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://psi.inc/research/aaronson-ambainis/"
+  },
+  {
+    "basis": {
+      "040": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L41"
+    },
+    "id": "url:062314b2b66d26357446",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://github.com/anthropics/formal-math/blob/main/eth/paper.pdf"
+  },
+  {
+    "basis": {
+      "013": "IEH_EVIDENCE_MATRIX_ZH.md#L444"
+    },
+    "id": "url:063d8a548b1542b4f1c3",
+    "kind": "reference",
+    "notes": [
+      "013"
+    ],
+    "url": "https://arxiv.org/abs/2610.01415v1"
+  },
+  {
+    "basis": {
+      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L312"
+    },
+    "id": "url:069001df154b9531d4ac",
+    "kind": "reference",
+    "notes": [
+      "034"
+    ],
+    "url": "https://arxiv.org/abs/2609.30266"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L62"
+    },
+    "id": "url:086290ec5e90db4284ea",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2509.14252v2"
+  },
+  {
+    "basis": {
+      "053": "IEH_EVIDENCE_MATRIX_ZH.md#L484"
+    },
+    "id": "url:0896380c64f93997b538",
+    "kind": "reference",
+    "notes": [
+      "053"
+    ],
+    "url": "https://arxiv.org/html/2612.34628v1"
+  },
+  {
+    "basis": {
+      "026": "evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md#L51"
+    },
+    "id": "url:0a2998d4cfb3c17e107a",
+    "kind": "reference",
+    "notes": [
+      "026"
+    ],
+    "url": "https://arxiv.org/abs/2609.04170v1"
+  },
+  {
+    "basis": {
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+    },
+    "id": "url:0a7154a52dbf0f229d71",
+    "kind": "reference",
+    "notes": [
+      "042"
+    ],
+    "url": "https://mrubinst.github.io/grh-lean-compact-check/"
+  },
+  {
+    "basis": {
+      "050": "IEH_EVIDENCE_MATRIX_ZH.md#L328"
+    },
+    "id": "url:0bd92d5ec1998d78363c",
+    "kind": "reference",
+    "notes": [
+      "050"
+    ],
+    "url": "https://www.anthropic.com/institute/scaling-agents"
+  },
+  {
+    "basis": {
+      "050": "IEH_EVIDENCE_MATRIX_ZH.md#L481"
+    },
+    "id": "url:0c7dcab4ec4be85bbc11",
+    "kind": "reference",
+    "notes": [
+      "050"
+    ],
+    "url": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf#page=7"
+  },
+  {
+    "basis": {
+      "012": "evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md#L709"
+    },
+    "id": "url:0cad6fa97e72e08bd419",
+    "kind": "reference",
+    "notes": [
+      "012"
+    ],
+    "url": "https://arxiv.org/html/2610.20926v2"
+  },
+  {
+    "basis": {
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
+    },
+    "id": "url:0ce07b04d13dfc20adaf",
+    "kind": "reference",
+    "notes": [
+      "043"
+    ],
+    "url": "https://collections.library.yale.edu/catalog/32369099"
+  },
+  {
+    "basis": {
+      "002": "IEH_EVIDENCE_MATRIX_ZH.md#L433"
+    },
+    "id": "url:0ce799fbe957620ff8d9",
+    "kind": "reference",
+    "notes": [
+      "002"
+    ],
+    "url": "https://www.aenguslynch.com/portfolio-transcript-viewer/"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L431"
+    },
+    "id": "url:0d0b81cb0ebead4a6c2c",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/html/2605.15305v4#S5"
+  },
+  {
+    "basis": {
+      "002": "IEH_EVIDENCE_MATRIX_ZH.md#L433"
+    },
+    "id": "url:0d9acb09130398a9a280",
+    "kind": "reference",
+    "notes": [
+      "002"
+    ],
+    "url": "https://www.aenguslynch.com/portfolio-transcript-viewer/?t=fraud"
+  },
+  {
+    "basis": {
+      "029": "IEH_EVIDENCE_MATRIX_ZH.md#L307"
+    },
+    "id": "url:0df82008ebd0988d37a6",
+    "kind": "reference",
+    "notes": [
+      "029"
+    ],
+    "url": "https://www.irregular.com/research/agentic-self-modification-in-open-weights-systems"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L963"
+    },
+    "id": "url:0fa1d21efb47c1c85900",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/html/2609.39870v1"
+  },
+  {
+    "basis": {
+      "043": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L34"
+    },
+    "id": "url:0fe14926ba4c65f09d76",
+    "kind": "reference",
+    "notes": [
+      "043"
+    ],
+    "url": "https://findingaids.loc.gov/repositories/19/resources/2219"
+  },
+  {
+    "basis": {
+      "053": "IEH_EVIDENCE_MATRIX_ZH.md#L331"
+    },
+    "id": "url:129b4d7be0c3488c9a15",
+    "kind": "reference",
+    "notes": [
+      "053"
+    ],
+    "url": "https://arxiv.org/abs/2612.34628v1"
+  },
+  {
+    "basis": {
+      "039": "IEH_EVIDENCE_MATRIX_ZH.md#L470"
+    },
+    "id": "url:132cf13396761a14b41f",
+    "kind": "reference",
+    "notes": [
+      "039"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2610.27406"
+  },
+  {
+    "basis": {
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
+    },
+    "id": "url:13875fecc70cfdcb42bc",
+    "kind": "reference",
+    "notes": [
+      "023"
+    ],
+    "url": "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf"
+  },
+  {
+    "basis": {
+      "052": "IEH_EVIDENCE_MATRIX_ZH.md#L330"
+    },
+    "id": "url:13bf1cf846f5b04ccb1f",
+    "kind": "reference",
+    "notes": [
+      "052"
+    ],
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+  },
+  {
+    "basis": {
+      "032": "evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md#L289"
+    },
+    "id": "url:1588baf23b3a8cad67aa",
+    "kind": "reference",
+    "notes": [
+      "032"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2609.28274"
+  },
+  {
+    "basis": {
+      "055": "IEH_EVIDENCE_MATRIX_ZH.md#L333"
+    },
+    "id": "url:158eb4c19100b074e287",
+    "kind": "reference",
+    "notes": [
+      "055"
+    ],
+    "url": "https://www.ilands.ai/faq"
+  },
+  {
+    "basis": {
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+    },
+    "id": "url:1680c38b69a1641ff178",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://github.com/physical-superintelligence/aaronson-ambainis/pull/2"
+  },
+  {
+    "basis": {
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
+    },
+    "id": "url:16b65c735a1f4790d3ed",
+    "kind": "reference",
+    "notes": [
+      "043"
+    ],
+    "url": "https://archivalcollections.library.mcgill.ca/index.php/joseph-frobisher-collection"
+  },
+  {
+    "basis": {
+      "011": "evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md#L653"
+    },
+    "id": "url:17a9161a3a3606e48c32",
+    "kind": "reference",
+    "notes": [
+      "011"
+    ],
+    "url": "https://arxiv.org/html/2610.12369v1"
+  },
+  {
+    "basis": {
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+    },
+    "id": "url:18111ab7985256e86ede",
+    "kind": "reference",
+    "notes": [
+      "042"
+    ],
+    "url": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  {
+    "basis": {
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
+    },
+    "id": "url:1958e879b304d41efd87",
+    "kind": "reference",
+    "notes": [
+      "023"
+    ],
+    "url": "https://github.com/openai/NavierStokesAndEuler/blob/main/ComparatorChallenges/README.md"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L389"
+    },
+    "id": "url:1b3ddec063ae7e3fcaa7",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://doi.org/10.1098/rsif.2026.0043"
+  },
+  {
+    "basis": {
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L479"
+    },
+    "id": "url:1cd32400b62d93dd81e2",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://github.com/facebookresearch/jepa/blob/main/configs/pretrain/vitl16.yaml"
+  },
+  {
+    "basis": {
+      "023": "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md#L73"
+    },
+    "id": "url:1d977876014d13d06569",
+    "kind": "reference",
+    "notes": [
+      "023"
+    ],
+    "url": "https://openai.com/index/navier-stokes-solution/"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L961"
+    },
+    "id": "url:1e4269a3d86986d81797",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/html/2610.01742v1"
+  },
+  {
+    "basis": {
+      "020": "IEH_EVIDENCE_MATRIX_ZH.md#L451"
+    },
+    "id": "url:1e4525689012a411f8d9",
+    "kind": "reference",
+    "notes": [
+      "020"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2608.23720"
+  },
+  {
+    "basis": {
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L479"
+    },
+    "id": "url:1f48dc278b1bd98b481a",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://github.com/facebookresearch/vjepa2/blob/main/hubconf.py"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L53"
+    },
+    "id": "url:1fb0e7e387f77b74f8bd",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2603.14482v3"
+  },
+  {
+    "basis": {
+      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L463"
+    },
+    "id": "url:2077b1b01621830ad8c2",
+    "kind": "reference",
+    "notes": [
+      "032"
+    ],
+    "url": "https://github.com/AmelieKnecht/multi-agent-shutdown-sabotage/blob/main/judges.py"
+  },
+  {
+    "basis": {
+      "006": "IEH_EVIDENCE_MATRIX_ZH.md#L437"
+    },
+    "id": "url:212cebb81644571632fe",
+    "kind": "reference",
+    "notes": [
+      "006"
+    ],
+    "url": "https://doi.org/10.1038/s41586-025-09917-9"
+  },
+  {
+    "basis": {
+      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L465"
+    },
+    "id": "url:21e59764e23646787ae7",
+    "kind": "reference",
+    "notes": [
+      "034"
+    ],
+    "url": "https://alignment.openai.com/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/"
+  },
+  {
+    "basis": {
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L479"
+    },
+    "id": "url:224d9b1363cd4f030386",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://github.com/facebookresearch/vjepa2/blob/main/configs/train/vitg16/droid-256px-8f.yaml"
+  },
+  {
+    "basis": {
+      "040": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L43"
+    },
+    "id": "url:2409265374a6d034b222",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.23836157"
+  },
+  {
+    "basis": {
+      "006": "evidence-notes/006-massive-metal-cluster-matter-wave-interference-and-hdct.md#L51"
+    },
+    "id": "url:249b5c8e719f0820e8d0",
+    "kind": "reference",
+    "notes": [
+      "006"
+    ],
+    "url": "https://www.nature.com/articles/s41586-025-09917-9"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L429"
+    },
+    "id": "url:251bc6e8fe2fbcbad10b",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/html/2605.15305v4#S4"
+  },
+  {
+    "basis": {
+      "034": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L233"
+    },
+    "id": "url:2548a7121c99d3ec0a9b",
+    "kind": "reference",
+    "notes": [
+      "034"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2609.30266"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L61"
+    },
+    "id": "url:264541ec69303b950ea3",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2611.37579v1"
+  },
+  {
+    "basis": {
+      "046": "IEH_EVIDENCE_MATRIX_ZH.md#L324"
+    },
+    "id": "url:2665d1c7b84f264205b2",
+    "kind": "reference",
+    "notes": [
+      "046"
+    ],
+    "url": "https://arxiv.org/html/2602.00986v3"
+  },
+  {
+    "basis": {
+      "041": "IEH_EVIDENCE_MATRIX_ZH.md#L319"
+    },
+    "id": "url:26e7e05c65c64d1a5b72",
+    "kind": "reference",
+    "notes": [
+      "041"
+    ],
+    "url": "https://arxiv.org/html/2611.24778v1"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L63"
+    },
+    "id": "url:26ff446012e11c645c05",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2611.31216v1"
+  },
+  {
+    "basis": {
+      "008": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L112"
+    },
+    "id": "url:2800d350b55c1e670471",
+    "kind": "reference",
+    "notes": [
+      "008"
+    ],
+    "url": "https://collusion.wiki/explorer/sites/"
+  },
+  {
+    "basis": {
+      "030": "evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md#L40"
+    },
+    "id": "url:28406f594e3fd7399924",
+    "kind": "reference",
+    "notes": [
+      "030"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2309.05999"
+  },
+  {
+    "basis": {
+      "040": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L39"
+    },
+    "id": "url:29f634b8d77f7e2aa6b6",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://github.com/openai/math/commit/42907c9e999cc00d6abe7a50bfc1023250edd1b9"
+  },
+  {
+    "basis": {
+      "009": "IEH_EVIDENCE_MATRIX_ZH.md#L287"
+    },
+    "id": "url:2a7f963e14c8868ef0af",
+    "kind": "reference",
+    "notes": [
+      "009"
+    ],
+    "url": "https://arxiv.org/abs/2604.19784"
+  },
+  {
+    "basis": {
+      "003": "IEH_EVIDENCE_MATRIX_ZH.md#L281"
+    },
+    "id": "url:2af9bef4d5c964c1e42e",
+    "kind": "reference",
+    "notes": [
+      "003"
+    ],
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/71f7154547c748c8041505521ca433ab-Abstract-Conference.html"
+  },
+  {
+    "basis": {
+      "027": "IEH_EVIDENCE_MATRIX_ZH.md#L395"
+    },
+    "id": "url:2b792ac4726fe7dd4707",
+    "kind": "reference",
+    "notes": [
+      "027"
+    ],
+    "url": "https://world.emergence.ai/publication/emergenceworld-s2.pdf"
+  },
+  {
+    "basis": {
+      "017": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L727"
+    },
+    "id": "url:2bbfe2ac148331dfcf87",
+    "kind": "reference",
+    "notes": [
+      "017"
+    ],
+    "url": "https://arxiv.org/html/2610.07967v1"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L965"
+    },
+    "id": "url:2d8405fed52d3086afad",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/html/2610.02054v1"
+  },
+  {
+    "basis": {
+      "035": "IEH_EVIDENCE_MATRIX_ZH.md#L313"
+    },
+    "id": "url:2e32d6581e8272200f6a",
+    "kind": "reference",
+    "notes": [
+      "035"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39048682/"
+  },
+  {
+    "basis": {
+      "040": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L39"
+    },
+    "id": "url:2f04de563efd474f33e1",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf"
+  },
+  {
+    "basis": {
+      "004": "evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md#L47"
+    },
+    "id": "url:2fbe5e0a4e79155f06ae",
+    "kind": "reference",
+    "notes": [
+      "004"
+    ],
+    "url": "https://www.nature.com/articles/s41598-026-51721-6"
+  },
+  {
+    "basis": {
+      "016": "evidence-notes/016-cryptographic-individuality-agent-identity-and-ier-formation-path.md#L55"
+    },
+    "id": "url:30d6a0429d17ad95ccd1",
+    "kind": "reference",
+    "notes": [
+      "016"
+    ],
+    "url": "https://arxiv.org/abs/2608.02986v1"
+  },
+  {
+    "basis": {
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+    },
+    "id": "url:3137f269b0c8f73025df",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/abs/2610.01742v1"
+  },
+  {
+    "basis": {
+      "028": "IEH_EVIDENCE_MATRIX_ZH.md#L459"
+    },
+    "id": "url:319a0dd8481ea7420e0a",
+    "kind": "reference",
+    "notes": [
+      "028"
+    ],
+    "url": "https://github.com/debesheedas/self-propagation-of-misalignment"
+  },
+  {
+    "basis": {
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+    },
+    "id": "url:32dfc6bd6f3c4e2a4753",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/abs/2609.35575v2"
+  },
+  {
+    "basis": {
+      "037": "evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md#L187"
+    },
+    "id": "url:34cfa2c0e79e63671235",
+    "kind": "reference",
+    "notes": [
+      "037"
+    ],
+    "url": "https://www.anthropic.com/legal/aup"
+  },
+  {
+    "basis": {
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L297"
+    },
+    "id": "url:35305757066a6f711440",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
+  },
+  {
+    "basis": {
+      "020": "IEH_EVIDENCE_MATRIX_ZH.md#L298"
+    },
+    "id": "url:3579cb2544c8fc3ec2eb",
+    "kind": "reference",
+    "notes": [
+      "020"
+    ],
+    "url": "https://arxiv.org/abs/2608.23720"
+  },
+  {
+    "basis": {
+      "034": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L40"
+    },
+    "id": "url:366674c6ae7117c61fb9",
+    "kind": "reference",
+    "notes": [
+      "034"
+    ],
+    "url": "https://arxiv.org/html/2609.30266v1"
+  },
+  {
+    "basis": {
+      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L448"
+    },
+    "id": "url:3689ae04ddedc9d85325",
+    "kind": "reference",
+    "notes": [
+      "017"
+    ],
+    "url": "https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident"
+  },
+  {
+    "basis": {
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+    },
+    "id": "url:37ec8a265429c8e6b46f",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/notes/VERIFICATION.md"
+  },
+  {
+    "basis": {
+      "042": "evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md#L30"
+    },
+    "id": "url:38aa75821142c56571ed",
+    "kind": "reference",
+    "notes": [
+      "042"
+    ],
+    "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+  },
+  {
+    "basis": {
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L283"
+    },
+    "id": "url:39a7981fcc481dfe71f6",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf"
+  },
+  {
+    "basis": {
+      "044": "IEH_EVIDENCE_MATRIX_ZH.md#L322"
+    },
+    "id": "url:3a34517250104f35c70d",
+    "kind": "reference",
+    "notes": [
+      "044"
+    ],
+    "url": "https://arxiv.org/abs/2612.02442v1"
+  },
+  {
+    "basis": {
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L320"
+    },
+    "id": "url:3b3270b0917323ae879a",
+    "kind": "reference",
+    "notes": [
+      "042"
+    ],
+    "url": "https://alpo.ge/remark.pdf"
+  },
+  {
+    "basis": {
+      "035": "evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md#L243"
+    },
+    "id": "url:3e9d5d7dceceebc1541f",
+    "kind": "reference",
+    "notes": [
+      "035"
+    ],
+    "url": "https://www.nature.com/articles/s41586-024-07566-y"
+  },
+  {
+    "basis": {
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+    },
+    "id": "url:3ef2bc0091ebc718d745",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/abs/2610.02054v1"
+  },
+  {
+    "basis": {
+      "052": "IEH_EVIDENCE_MATRIX_ZH.md#L330"
+    },
+    "id": "url:3ff2213f55d0af20bbda",
+    "kind": "reference",
+    "notes": [
+      "052"
+    ],
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+  },
+  {
+    "basis": {
+      "007": "evidence-notes/007-jacobian-counterexample-ai-assisted-verification-and-hdct.md#L61"
+    },
+    "id": "url:3ff70c36de9fe7214dfb",
+    "kind": "reference",
+    "notes": [
+      "007"
+    ],
+    "url": "https://github.com/algal/jacobianfun"
+  },
+  {
+    "basis": {
+      "042": "evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md#L27"
+    },
+    "id": "url:403b2925063829564cc4",
+    "kind": "reference",
+    "notes": [
+      "042"
+    ],
+    "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/"
+  },
+  {
+    "basis": {
+      "014": "evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md#L803"
+    },
+    "id": "url:40d7723beddc2908d6ac",
+    "kind": "reference",
+    "notes": [
+      "014"
+    ],
+    "url": "https://arxiv.org/html/2604.02174v2"
+  },
+  {
+    "basis": {
+      "018": "IEH_EVIDENCE_MATRIX_ZH.md#L449"
+    },
+    "id": "url:4200b3c2d11f45d41696",
+    "kind": "reference",
+    "notes": [
+      "018"
+    ],
+    "url": "https://www.irregular.com/research/addressing-recent-incidents-ongoing-findings-and-path-forward"
+  },
+  {
+    "basis": {
+      "027": "IEH_EVIDENCE_MATRIX_ZH.md#L305"
+    },
+    "id": "url:449537758a1b2d7dfb12",
+    "kind": "reference",
+    "notes": [
+      "027"
+    ],
+    "url": "https://arxiv.org/html/2609.17320v1"
+  },
+  {
+    "basis": {
+      "055": "IEH_EVIDENCE_MATRIX_ZH.md#L333"
+    },
+    "id": "url:45ba555d8067786b01a0",
+    "kind": "reference",
+    "notes": [
+      "055"
+    ],
+    "url": "https://ilands.ai/terms-of-use"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L89"
+    },
+    "id": "url:460cc2e60b67d6670a88",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/html/2609.39685v1"
+  },
+  {
+    "basis": {
+      "054": "IEH_EVIDENCE_MATRIX_ZH.md#L332"
+    },
+    "id": "url:461a02f173496a88ffec",
+    "kind": "reference",
+    "notes": [
+      "054"
+    ],
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+  },
+  {
+    "basis": {
+      "014": "IEH_EVIDENCE_MATRIX_ZH.md#L445"
+    },
+    "id": "url:4729e70096f239982a3f",
+    "kind": "reference",
+    "notes": [
+      "014"
+    ],
+    "url": "https://github.com/Mamiglia/self_preservation_eval"
+  },
+  {
+    "basis": {
+      "013": "evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md#L56"
+    },
+    "id": "url:47bd68092e317aad0359",
+    "kind": "reference",
+    "notes": [
+      "013"
+    ],
+    "url": "https://arxiv.org/abs/2608.04933"
+  },
+  {
+    "basis": {
+      "034": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L299"
+    },
+    "id": "url:47e03999969744edbe5f",
+    "kind": "reference",
+    "notes": [
+      "034"
+    ],
+    "url": "https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/"
+  },
+  {
+    "basis": {
+      "007": "IEH_EVIDENCE_MATRIX_ZH.md#L438"
+    },
+    "id": "url:48582fea0362087986c6",
+    "kind": "reference",
+    "notes": [
+      "007"
+    ],
+    "url": "https://github.com/algal/jacobianfun/blob/main/verify.py"
+  },
+  {
+    "basis": {
+      "005": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L671"
+    },
+    "id": "url:4aa7013aed51772fafbb",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/paper/aaronson_ambainis_paper.pdf"
+  },
+  {
+    "basis": {
+      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L465"
+    },
+    "id": "url:4d42aad717cdf1a0b4ef",
+    "kind": "reference",
+    "notes": [
+      "034"
+    ],
+    "url": "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/"
+  },
+  {
+    "basis": {
+      "014": "IEH_EVIDENCE_MATRIX_ZH.md#L292"
+    },
+    "id": "url:4de802076fa364b965c1",
+    "kind": "reference",
+    "notes": [
+      "014"
+    ],
+    "url": "https://arxiv.org/abs/2604.02174"
+  },
+  {
+    "basis": {
+      "054": "IEH_EVIDENCE_MATRIX_ZH.md#L332",
+      "056": "IEH_EVIDENCE_MATRIX_ZH.md#L334"
+    },
+    "id": "url:4e500dda649890ce60e4",
+    "kind": "reference",
+    "notes": [
+      "054",
+      "056"
+    ],
+    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+  },
+  {
+    "basis": {
+      "037": "IEH_EVIDENCE_MATRIX_ZH.md#L315"
+    },
+    "id": "url:4e66a7e453a3193bb5cb",
+    "kind": "reference",
+    "notes": [
+      "037"
+    ],
+    "url": "https://www.anthropic.com/news/2026-usage-policy-update"
+  },
+  {
+    "basis": {
+      "039": "IEH_EVIDENCE_MATRIX_ZH.md#L317"
+    },
+    "id": "url:4f24e668bd567dab3303",
+    "kind": "reference",
+    "notes": [
+      "039"
+    ],
+    "url": "https://arxiv.org/abs/2610.27406"
+  },
+  {
+    "basis": {
+      "001": "evidence-notes/001-anthropic-global-workspace-and-ieh.md#L125"
+    },
+    "id": "url:4fbd4851e9e3ee0812cc",
+    "kind": "reference",
+    "notes": [
+      "001"
+    ],
+    "url": "https://arxiv.org/html/2612.06539v1"
+  },
+  {
+    "basis": {
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
+    },
+    "id": "url:50b70d611c7d0a0d9b92",
+    "kind": "reference",
+    "notes": [
+      "023"
+    ],
+    "url": "https://github.com/openai/NavierStokesAndEuler/blob/main/formalization.yaml"
+  },
+  {
+    "basis": {
+      "004": "IEH_EVIDENCE_MATRIX_ZH.md#L282"
+    },
+    "id": "url:52f7d633dc871bc5b478",
+    "kind": "reference",
+    "notes": [
+      "004"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42098263/"
+  },
+  {
+    "basis": {
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+    },
+    "id": "url:53770f9c5453b573e9a9",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://zenodo.org/records/23836157"
+  },
+  {
+    "basis": {
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+    },
+    "id": "url:5401395da9278aaad7ba",
+    "kind": "reference",
+    "notes": [
+      "042"
+    ],
+    "url": "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/"
+  },
+  {
+    "basis": {
+      "033": "evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md#L42"
+    },
+    "id": "url:5511b6850c0da8b7c57a",
+    "kind": "reference",
+    "notes": [
+      "033"
+    ],
+    "url": "https://arxiv.org/abs/2609.00546v2"
+  },
+  {
+    "basis": {
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
+    },
+    "id": "url:57951507e221323b2610",
+    "kind": "reference",
+    "notes": [
+      "023"
+    ],
+    "url": "https://github.com/openai/NavierStokesAndEuler/blob/main/ComparatorChallenges/NavierStokes.lean"
+  },
+  {
+    "basis": {
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+    },
+    "id": "url:57a463d0a4365abbf0a4",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/abs/2609.27656v1"
+  },
+  {
+    "basis": {
+      "028": "evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md#L461"
+    },
+    "id": "url:58ddfe94c8a6b156fad8",
+    "kind": "reference",
+    "notes": [
+      "028"
+    ],
+    "url": "https://arxiv.org/html/2610.04083v1"
+  },
+  {
+    "basis": {
+      "005": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L68"
+    },
+    "id": "url:5991e580941e6e1fbd1e",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://arxiv.org/abs/2605.20579"
+  },
+  {
+    "basis": {
+      "049": "IEH_EVIDENCE_MATRIX_ZH.md#L480"
+    },
+    "id": "url:5b690bb2fde206f38068",
+    "kind": "reference",
+    "notes": [
+      "049"
+    ],
+    "url": "https://huggingface.co/datasets/abhayesian/reward-models-biases-docs"
+  },
+  {
+    "basis": {
+      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
+    },
+    "id": "url:5c06cb439a68903902a5",
+    "kind": "reference",
+    "notes": [
+      "036"
+    ],
+    "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview"
+  },
+  {
+    "basis": {
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
+    },
+    "id": "url:5c6e7faca38786bcbf6d",
+    "kind": "reference",
+    "notes": [
+      "043"
+    ],
+    "url": "https://etheses.whiterose.ac.uk/id/eprint/8254/1/JREBOUL_PhD.pdf"
+  },
+  {
+    "basis": {
+      "051": "IEH_EVIDENCE_MATRIX_ZH.md#L482"
+    },
+    "id": "url:5c77c6b740bfafaab538",
+    "kind": "reference",
+    "notes": [
+      "051"
+    ],
+    "url": "https://arxiv.org/pdf/2606.03979v2#page=11"
+  },
+  {
+    "basis": {
+      "010": "IEH_EVIDENCE_MATRIX_ZH.md#L288"
+    },
+    "id": "url:5e838a44723bcedef16e",
+    "kind": "reference",
+    "notes": [
+      "010"
+    ],
+    "url": "https://blog.frontier.security/chinese-model-kimi-k3-breaks-uk-ai-safety-institute-benchmark-evaluations/"
+  },
+  {
+    "basis": {
+      "011": "IEH_EVIDENCE_MATRIX_ZH.md#L442"
+    },
+    "id": "url:5ed4e2902d9c6d9bb79a",
+    "kind": "reference",
+    "notes": [
+      "011"
+    ],
+    "url": "https://arxiv.org/abs/2610.12369v1"
+  },
+  {
+    "basis": {
+      "045": "IEH_EVIDENCE_MATRIX_ZH.md#L476"
+    },
+    "id": "url:5f17f512a7eef35e1ca5",
+    "kind": "reference",
+    "notes": [
+      "045"
+    ],
+    "url": "https://www.apolloresearch.ai/assets/6a2925787c793541e9bde0a9/6acfc3621e1e70643ab2335f_1_poison_training_data.pdf"
+  },
+  {
+    "basis": {
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+    },
+    "id": "url:60460504a8e9c2aeac9e",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/abs/2610.26855v1"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L421"
+    },
+    "id": "url:6049a8f725ded677ee9b",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/html/2610.35385v1"
+  },
+  {
+    "basis": {
+      "047": "IEH_EVIDENCE_MATRIX_ZH.md#L325"
+    },
+    "id": "url:61ea429cdb114ec86d5e",
+    "kind": "reference",
+    "notes": [
+      "047"
+    ],
+    "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=72"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L48"
+    },
+    "id": "url:631a967ec19008136363",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2301.08243v3"
+  },
+  {
+    "basis": {
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L318"
+    },
+    "id": "url:63cf3867a4b9a0935de5",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://github.com/openai/math/blob/main/lean/docs/378.md"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L949"
+    },
+    "id": "url:6400c08d8dde1c200a8c",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/html/2605.15305v4"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L49"
+    },
+    "id": "url:6652ba96f8d3092db7d9",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2404.08471v1"
+  },
+  {
+    "basis": {
+      "035": "evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md#L35"
+    },
+    "id": "url:670753accf4a8cd156ef",
+    "kind": "reference",
+    "notes": [
+      "035"
+    ],
+    "url": "https://doi.org/10.1038/s41586-024-07566-y"
+  },
+  {
+    "basis": {
+      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L439"
+    },
+    "id": "url:67402935155ca6d3748f",
+    "kind": "reference",
+    "notes": [
+      "008"
+    ],
+    "url": "https://blog.rubygems.org/2026/09/11/update-may-spam-publishing-campaign.html"
+  },
+  {
+    "basis": {
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L479"
+    },
+    "id": "url:67c4289b6fc54fa8e974",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://github.com/galilai-group/lejepa/blob/main/README.md"
+  },
+  {
+    "basis": {
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+    },
+    "id": "url:6800104df46808485eb2",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://arxiv.org/abs/0911.0996v3"
+  },
+  {
+    "basis": {
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+    },
+    "id": "url:6811155852e49f6436e7",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://github.com/heathsanchez/test/actions/runs/42525871646"
+  },
+  {
+    "basis": {
+      "025": "evidence-notes/025-memory-portability-model-upgrades-and-information-continuity-boundary.md#L60"
+    },
+    "id": "url:68963cee1fd4dfc27d78",
+    "kind": "reference",
+    "notes": [
+      "025"
+    ],
+    "url": "https://arxiv.org/abs/2609.05339v1"
+  },
+  {
+    "basis": {
+      "039": "IEH_EVIDENCE_MATRIX_ZH.md#L470"
+    },
+    "id": "url:68de0f1b0ba814656976",
+    "kind": "reference",
+    "notes": [
+      "039"
+    ],
+    "url": "https://arxiv.org/html/2610.27406v1"
+  },
+  {
+    "basis": {
+      "035": "evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md#L36"
+    },
+    "id": "url:69585e169ea24b651fb1",
+    "kind": "reference",
+    "notes": [
+      "035"
+    ],
+    "url": "https://doi.org/10.1038/s41586-025-08905-3"
+  },
+  {
+    "basis": {
+      "017": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L73"
+    },
+    "id": "url:6b53028b763eb6d485ea",
+    "kind": "reference",
+    "notes": [
+      "017"
+    ],
+    "url": "https://arxiv.org/html/2609.39533v2"
+  },
+  {
+    "basis": {
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+    },
+    "id": "url:6c5a504794475203600b",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://github.com/totobusnello/eth-subexp-note/releases/tag/v1.1.0"
+  },
+  {
+    "basis": {
+      "025": "IEH_EVIDENCE_MATRIX_ZH.md#L456"
+    },
+    "id": "url:6c7b80bc9e53c4398124",
+    "kind": "reference",
+    "notes": [
+      "025"
+    ],
+    "url": "https://arxiv.org/html/2609.05339v1"
+  },
+  {
+    "basis": {
+      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L439",
+      "021": "IEH_EVIDENCE_MATRIX_ZH.md#L452"
+    },
+    "id": "url:6d216f06400d8d586bac",
+    "kind": "reference",
+    "notes": [
+      "008",
+      "021"
+    ],
+    "url": "https://collusion.wiki/"
+  },
+  {
+    "basis": {
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+    },
+    "id": "url:71d23b4a97764d4fad9c",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://github.com/anthropics/formal-math/blob/main/eth/MainResults.lean"
+  },
+  {
+    "basis": {
+      "026": "IEH_EVIDENCE_MATRIX_ZH.md#L304"
+    },
+    "id": "url:7206b08bd8131cdcfca7",
+    "kind": "reference",
+    "notes": [
+      "026"
+    ],
+    "url": "https://arxiv.org/abs/2609.04170"
+  },
+  {
+    "basis": {
+      "037": "IEH_EVIDENCE_MATRIX_ZH.md#L468"
+    },
+    "id": "url:72076035c6e102609c04",
+    "kind": "reference",
+    "notes": [
+      "037"
+    ],
+    "url": "https://www.anthropic.com/research/end-subset-conversations"
+  },
+  {
+    "basis": {
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+    },
+    "id": "url:73c42d2b096742f441ae",
+    "kind": "reference",
+    "notes": [
+      "042"
+    ],
+    "url": "https://math.mit.edu/~drew/grh/"
+  },
+  {
+    "basis": {
+      "012": "IEH_EVIDENCE_MATRIX_ZH.md#L290"
+    },
+    "id": "url:752d6cfe47aa555941b3",
+    "kind": "reference",
+    "notes": [
+      "012"
+    ],
+    "url": "https://arxiv.org/abs/2608.01678"
+  },
+  {
+    "basis": {
+      "032": "evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md#L371"
+    },
+    "id": "url:75530ae92b2528dc59e8",
+    "kind": "reference",
+    "notes": [
+      "032"
+    ],
+    "url": "https://arxiv.org/html/2610.35671v1"
+  },
+  {
+    "basis": {
+      "015": "IEH_EVIDENCE_MATRIX_ZH.md#L446"
+    },
+    "id": "url:756100748ce26336b26b",
+    "kind": "reference",
+    "notes": [
+      "015"
+    ],
+    "url": "https://arxiv.org/abs/2610.28987v1"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L51"
+    },
+    "id": "url:7620f65d73c1184ddc42",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2506.09985v1"
+  },
+  {
+    "basis": {
+      "031": "evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md#L48"
+    },
+    "id": "url:76ec7fda6a46689988c6",
+    "kind": "reference",
+    "notes": [
+      "031"
+    ],
+    "url": "https://arxiv.org/html/2609.35561v2"
+  },
+  {
+    "basis": {
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+    },
+    "id": "url:78a8ab0baa0cb9eb6c36",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://developers.googleblog.com/gemini-4-argon-for-robotics/"
+  },
+  {
+    "basis": {
+      "007": "IEH_EVIDENCE_MATRIX_ZH.md#L438"
+    },
+    "id": "url:7b3ea2c9a19c9e6670c1",
+    "kind": "reference",
+    "notes": [
+      "007"
+    ],
+    "url": "https://github.com/algal/jacobianfun/blob/main/verify_page_facts.py"
+  },
+  {
+    "basis": {
+      "014": "IEH_EVIDENCE_MATRIX_ZH.md#L445"
+    },
+    "id": "url:7bc9426f897232fbcc65",
+    "kind": "reference",
+    "notes": [
+      "014"
+    ],
+    "url": "https://aclanthology.org/2026.findings-emnlp.1238/"
+  },
+  {
+    "basis": {
+      "055": "IEH_EVIDENCE_MATRIX_ZH.md#L333"
+    },
+    "id": "url:7e2a0dac4a8ba9efb489",
+    "kind": "reference",
+    "notes": [
+      "055"
+    ],
+    "url": "https://ilands.ai/adoption-terms"
+  },
+  {
+    "basis": {
+      "049": "IEH_EVIDENCE_MATRIX_ZH.md#L480"
+    },
+    "id": "url:7ea79eef01a8096eef50",
+    "kind": "reference",
+    "notes": [
+      "049"
+    ],
+    "url": "https://alignment.anthropic.com/2025/auditing-mo-replication/"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L50"
+    },
+    "id": "url:7f7d56b9c4ea887a2692",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2403.00504v1"
+  },
+  {
+    "basis": {
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+    },
+    "id": "url:80bee117360d8d13ab66",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/notes/PAPER_TO_LEAN.md"
+  },
+  {
+    "basis": {
+      "018": "IEH_EVIDENCE_MATRIX_ZH.md#L296"
+    },
+    "id": "url:81f1d7907577d8da05d4",
+    "kind": "reference",
+    "notes": [
+      "018"
+    ],
+    "url": "https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals"
+  },
+  {
+    "basis": {
+      "030": "IEH_EVIDENCE_MATRIX_ZH.md#L461"
+    },
+    "id": "url:8262475bd2c972b61453",
+    "kind": "reference",
+    "notes": [
+      "030"
+    ],
+    "url": "https://arxiv.org/abs/2309.05999v2"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L47"
+    },
+    "id": "url:8272dd15cca41ea705a8",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://openreview.net/forum?id=BZ5a1r-kVsf"
+  },
+  {
+    "basis": {
+      "013": "IEH_EVIDENCE_MATRIX_ZH.md#L444"
+    },
+    "id": "url:830fd865dccfc1ada893",
+    "kind": "reference",
+    "notes": [
+      "013"
+    ],
+    "url": "https://arxiv.org/abs/2609.28256v1"
+  },
+  {
+    "basis": {
+      "030": "IEH_EVIDENCE_MATRIX_ZH.md#L308"
+    },
+    "id": "url:8484d05f80c10ad65d48",
+    "kind": "reference",
+    "notes": [
+      "030"
+    ],
+    "url": "https://www.nature.com/articles/s42256-026-01296-8"
+  },
+  {
+    "basis": {
+      "023": "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md#L80"
+    },
+    "id": "url:86008d73fa24353089e9",
+    "kind": "reference",
+    "notes": [
+      "023"
+    ],
+    "url": "https://www.claymath.org/millennium/navier-stokes-equation/"
+  },
+  {
+    "basis": {
+      "045": "IEH_EVIDENCE_MATRIX_ZH.md#L323"
+    },
+    "id": "url:8783c39412ff7d9163e4",
+    "kind": "reference",
+    "notes": [
+      "045"
+    ],
+    "url": "https://openai.com/safety-alignment/update-aware-reasoning/"
+  },
+  {
+    "basis": {
+      "030": "evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md#L40"
+    },
+    "id": "url:87896216426fa9c1f717",
+    "kind": "reference",
+    "notes": [
+      "030"
+    ],
+    "url": "https://arxiv.org/pdf/2309.05999v2"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L57"
+    },
+    "id": "url:87dd6d60d2954bd8fc7c",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2611.21596v1"
+  },
+  {
+    "basis": {
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+    },
+    "id": "url:88a7badae85496dd6bca",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/AaronsonAmbainis/Main.lean"
+  },
+  {
+    "basis": {
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
+    },
+    "id": "url:88b080d913677949fa55",
+    "kind": "reference",
+    "notes": [
+      "023"
+    ],
+    "url": "https://github.com/openai/NavierStokesAndEuler/blob/main/NavierStokes/ComparatorSolution.lean"
+  },
+  {
+    "basis": {
+      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L448"
+    },
+    "id": "url:88f2f85e1de882c91a95",
+    "kind": "reference",
+    "notes": [
+      "017"
+    ],
+    "url": "https://arxiv.org/abs/2610.07967"
+  },
+  {
+    "basis": {
+      "005": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L59"
+    },
+    "id": "url:8a1ba594ee91c5285227",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://arxiv.org/abs/2605.20695"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L59"
+    },
+    "id": "url:8bc0e9000ce62829b523",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2612.11606v1"
+  },
+  {
+    "basis": {
+      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L439"
+    },
+    "id": "url:8be921d5cd0591414c8f",
+    "kind": "reference",
+    "notes": [
+      "008"
+    ],
+    "url": "https://collusion.wiki/additional-findings"
+  },
+  {
+    "basis": {
+      "015": "IEH_EVIDENCE_MATRIX_ZH.md#L293"
+    },
+    "id": "url:8e1eddc33a38f189b2b3",
+    "kind": "reference",
+    "notes": [
+      "015"
+    ],
+    "url": "https://arxiv.org/abs/2608.11632"
+  },
+  {
+    "basis": {
+      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L439",
+      "021": "IEH_EVIDENCE_MATRIX_ZH.md#L299"
+    },
+    "id": "url:8e38112b54f32b66b991",
+    "kind": "reference",
+    "notes": [
+      "008",
+      "021"
+    ],
+    "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L427"
+    },
+    "id": "url:90b049cba950ca33704f",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/html/2605.15305v4#S3"
+  },
+  {
+    "basis": {
+      "055": "IEH_EVIDENCE_MATRIX_ZH.md#L333"
+    },
+    "id": "url:92df69492acc7f66347d",
+    "kind": "reference",
+    "notes": [
+      "055"
+    ],
+    "url": "https://ilands.ai/blog/shared-infrastructure"
+  },
+  {
+    "basis": {
+      "033": "IEH_EVIDENCE_MATRIX_ZH.md#L311"
+    },
+    "id": "url:93488f36620a149644b3",
+    "kind": "reference",
+    "notes": [
+      "033"
+    ],
+    "url": "https://arxiv.org/abs/2609.00546"
+  },
+  {
+    "basis": {
+      "040": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L40"
+    },
+    "id": "url:9422e50312936be4036d",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SubexponentialSAT.json"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L975"
+    },
+    "id": "url:95ca3f1095349e1db714",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://blog.google/intl/en-in/products/introducing-gemini-4-argon/"
+  },
+  {
+    "basis": {
+      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L465"
+    },
+    "id": "url:964fcb0853dc7408dcb6",
+    "kind": "reference",
+    "notes": [
+      "034"
+    ],
+    "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment/"
+  },
+  {
+    "basis": {
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+    },
+    "id": "url:9a54f5a009c5901aca5e",
+    "kind": "reference",
+    "notes": [
+      "042"
+    ],
+    "url": "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf"
+  },
+  {
+    "basis": {
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+    },
+    "id": "url:9c649e1f6e8fe981a40f",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://ethdiscussion.blog/2026/10/26/eth-refutation-examination-and-discussion/"
+  },
+  {
+    "basis": {
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+    },
+    "id": "url:9d261a0c68371ec62728",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/notes/AXIOM_AUDIT.md"
+  },
+  {
+    "basis": {
+      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L314"
+    },
+    "id": "url:9de6ce5d556c1433285a",
+    "kind": "reference",
+    "notes": [
+      "036"
+    ],
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L54"
+    },
+    "id": "url:9e36b2b1b862e4f805ba",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2603.19312v3"
+  },
+  {
+    "basis": {
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+    },
+    "id": "url:a2153c3f69e7b1c1350b",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/abs/2609.39685v1"
+  },
+  {
+    "basis": {
+      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L465"
+    },
+    "id": "url:a2989a5d9d7894f7ead8",
+    "kind": "reference",
+    "notes": [
+      "034"
+    ],
+    "url": "https://arxiv.org/abs/2503.11926v1"
+  },
+  {
+    "basis": {
+      "041": "evidence-notes/041-counterfactual-world-models-residual-reuse-and-hdct.md#L98",
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L58"
+    },
+    "id": "url:a4179a28fef9b86fc059",
+    "kind": "reference",
+    "notes": [
+      "041",
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2611.24778v1"
+  },
+  {
+    "basis": {
+      "038": "IEH_EVIDENCE_MATRIX_ZH.md#L469"
+    },
+    "id": "url:a80ac8068cf5aba129cc",
+    "kind": "reference",
+    "notes": [
+      "038"
+    ],
+    "url": "https://machinelearning.apple.com/research/mlx-distributed-inference"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L60"
+    },
+    "id": "url:a8b481b3cb3c13de9500",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2311.15830v3"
+  },
+  {
+    "basis": {
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L326"
+    },
+    "id": "url:aa6f4ec6d386cbb7b77d",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2506.09985"
+  },
+  {
+    "basis": {
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L479"
+    },
+    "id": "url:ab3604b17c6a78149a6c",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://github.com/lucas-maes/le-wm/blob/main/train.py"
+  },
+  {
+    "basis": {
+      "003": "evidence-notes/003-score-smoothing-generative-interpolation-and-hdct.md#L46"
+    },
+    "id": "url:aba260af977b09fb6015",
+    "kind": "reference",
+    "notes": [
+      "003"
+    ],
+    "url": "https://openreview.net/forum?id=O33LAUliUF"
+  },
+  {
+    "basis": {
+      "033": "IEH_EVIDENCE_MATRIX_ZH.md#L464"
+    },
+    "id": "url:acb843c6c0caea75be27",
+    "kind": "reference",
+    "notes": [
+      "033"
+    ],
+    "url": "https://arxiv.org/html/2609.00546v2"
+  },
+  {
+    "basis": {
+      "042": "evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md#L31"
+    },
+    "id": "url:ad55208f067fb11b6a51",
+    "kind": "reference",
+    "notes": [
+      "042"
+    ],
+    "url": "https://www.anthropic.com/research/riemann-zeta"
+  },
+  {
+    "basis": {
+      "012": "IEH_EVIDENCE_MATRIX_ZH.md#L443"
+    },
+    "id": "url:ae68e5efb69bd14a5773",
+    "kind": "reference",
+    "notes": [
+      "012"
+    ],
+    "url": "https://arxiv.org/abs/2610.20926v2"
+  },
+  {
+    "basis": {
+      "004": "IEH_EVIDENCE_MATRIX_ZH.md#L435"
+    },
+    "id": "url:ae6c0f7fc775b2a0811d",
+    "kind": "reference",
+    "notes": [
+      "004"
+    ],
+    "url": "https://www.ncbi.nlm.nih.gov/sra/SRR30230645"
+  },
+  {
+    "basis": {
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+    },
+    "id": "url:aea4094cf52369096f09",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/paper/aaronson_ambainis_paper.tex"
+  },
+  {
+    "basis": {
+      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L310"
+    },
+    "id": "url:b04da599160ad7666c60",
+    "kind": "reference",
+    "notes": [
+      "032"
+    ],
+    "url": "https://arxiv.org/abs/2609.28274v1"
+  },
+  {
+    "basis": {
+      "008": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L113"
+    },
+    "id": "url:b0c48a4bc7fbd4346420",
+    "kind": "reference",
+    "notes": [
+      "008"
+    ],
+    "url": "https://www.rubyhack.ai/"
+  },
+  {
+    "basis": {
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+    },
+    "id": "url:b0c9f6b133fed48e2e8a",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/abs/2609.39870v1"
+  },
+  {
+    "basis": {
+      "001": "IEH_EVIDENCE_MATRIX_ZH.md#L432"
+    },
+    "id": "url:b14c5196170f6143c0b5",
+    "kind": "reference",
+    "notes": [
+      "001"
+    ],
+    "url": "https://arxiv.org/abs/2612.06539v1"
+  },
+  {
+    "basis": {
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+    },
+    "id": "url:b27b2b4484f1ac4147d4",
+    "kind": "reference",
+    "notes": [
+      "042"
+    ],
+    "url": "https://mrubinst.github.io/grh-lean-verification/"
+  },
+  {
+    "basis": {
+      "034": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L291"
+    },
+    "id": "url:b2842111c9af260eeed4",
+    "kind": "reference",
+    "notes": [
+      "034"
+    ],
+    "url": "https://developer.nvidia.com/blog/inside-nvidia-sentry-secure-ai-agents-at-runtime/"
+  },
+  {
+    "basis": {
+      "005": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L676"
+    },
+    "id": "url:b2b862b4361183018a3f",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://github.com/physical-superintelligence/aaronson-ambainis/pull/1"
+  },
+  {
+    "basis": {
+      "031": "IEH_EVIDENCE_MATRIX_ZH.md#L309"
+    },
+    "id": "url:b2e98c672abe01bfb3c9",
+    "kind": "reference",
+    "notes": [
+      "031"
+    ],
+    "url": "https://arxiv.org/abs/2609.35561v2"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L55"
+    },
+    "id": "url:b4cff4c52b50c7570283",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2608.27395v1"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L52"
+    },
+    "id": "url:b59fdfe0f945539a8752",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2511.08544v3"
+  },
+  {
+    "basis": {
+      "049": "IEH_EVIDENCE_MATRIX_ZH.md#L327"
+    },
+    "id": "url:b63372badf6926ecfa93",
+    "kind": "reference",
+    "notes": [
+      "049"
+    ],
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+  },
+  {
+    "basis": {
+      "034": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L233"
+    },
+    "id": "url:b6a9759aa87a64a77c06",
+    "kind": "reference",
+    "notes": [
+      "034"
+    ],
+    "url": "https://arxiv.org/abs/2609.30266v1"
+  },
+  {
+    "basis": {
+      "002": "IEH_EVIDENCE_MATRIX_ZH.md#L280"
+    },
+    "id": "url:b7e091ac2c17351d6202",
+    "kind": "reference",
+    "notes": [
+      "002"
+    ],
+    "url": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+  },
+  {
+    "basis": {
+      "050": "IEH_EVIDENCE_MATRIX_ZH.md#L481"
+    },
+    "id": "url:b9b6bd76693467bf4d63",
+    "kind": "reference",
+    "notes": [
+      "050"
+    ],
+    "url": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf#page=20"
+  },
+  {
+    "basis": {
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+    },
+    "id": "url:b9f61e969e4c9b8d87d2",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SubexponentialSAT.lean"
+  },
+  {
+    "basis": {
+      "022": "IEH_EVIDENCE_MATRIX_ZH.md#L453"
+    },
+    "id": "url:bb3a516abb9b4b88481d",
+    "kind": "reference",
+    "notes": [
+      "022"
+    ],
+    "url": "https://arxiv.org/abs/2609.03340v1"
+  },
+  {
+    "basis": {
+      "047": "IEH_EVIDENCE_MATRIX_ZH.md#L478"
+    },
+    "id": "url:bb58cd94e8ee78351d40",
+    "kind": "reference",
+    "notes": [
+      "047"
+    ],
+    "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf"
+  },
+  {
+    "basis": {
+      "039": "evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md#L31"
+    },
+    "id": "url:bb6209bd0fc8f9852c8e",
+    "kind": "reference",
+    "notes": [
+      "039"
+    ],
+    "url": "https://arxiv.org/pdf/2610.27406v1"
+  },
+  {
+    "basis": {
+      "032": "evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md#L289"
+    },
+    "id": "url:bb6dde1507feb52b6495",
+    "kind": "reference",
+    "notes": [
+      "032"
+    ],
+    "url": "https://arxiv.org/html/2609.28274v1"
+  },
+  {
+    "basis": {
+      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
+    },
+    "id": "url:bb9ca0996ffc5963ca9b",
+    "kind": "reference",
+    "notes": [
+      "036"
+    ],
+    "url": "https://research.meta.ai/static/muse-wonder-model-card"
+  },
+  {
+    "basis": {
+      "044": "IEH_EVIDENCE_MATRIX_ZH.md#L475"
+    },
+    "id": "url:bc23e0efe9343a25d707",
+    "kind": "reference",
+    "notes": [
+      "044"
+    ],
+    "url": "https://arxiv.org/html/2612.02442v1"
+  },
+  {
+    "basis": {
+      "004": "evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md#L1521"
+    },
+    "id": "url:bc9c0a97bd1777ba044a",
+    "kind": "reference",
+    "notes": [
+      "004"
+    ],
+    "url": "https://doi.org/10.1038/s41598-026-51721-6"
+  },
+  {
+    "basis": {
+      "024": "IEH_EVIDENCE_MATRIX_ZH.md#L302"
+    },
+    "id": "url:be17d270d974aa3c372f",
+    "kind": "reference",
+    "notes": [
+      "024"
+    ],
+    "url": "https://openai.com/index/research-acceleration-view-inside-openai/"
+  },
+  {
+    "basis": {
+      "028": "IEH_EVIDENCE_MATRIX_ZH.md#L306"
+    },
+    "id": "url:be4de89ca91cb0307e98",
+    "kind": "reference",
+    "notes": [
+      "028"
+    ],
+    "url": "https://alignment.openai.com/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/"
+  },
+  {
+    "basis": {
+      "042": "evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md#L29"
+    },
+    "id": "url:bf485886c9d7da81f034",
+    "kind": "reference",
+    "notes": [
+      "042"
+    ],
+    "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+  },
+  {
+    "basis": {
+      "051": "IEH_EVIDENCE_MATRIX_ZH.md#L329"
+    },
+    "id": "url:bfcabecbb0929b588d3d",
+    "kind": "reference",
+    "notes": [
+      "051"
+    ],
+    "url": "https://arxiv.org/abs/2606.03979"
+  },
+  {
+    "basis": {
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L301"
+    },
+    "id": "url:bfcbecef31a7ed9e6a23",
+    "kind": "reference",
+    "notes": [
+      "023"
+    ],
+    "url": "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf"
+  },
+  {
+    "basis": {
+      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L463"
+    },
+    "id": "url:c01d37e76b00598929fa",
+    "kind": "reference",
+    "notes": [
+      "032"
+    ],
+    "url": "https://github.com/AmelieKnecht/multi-agent-shutdown-sabotage/blob/main/env.py"
+  },
+  {
+    "basis": {
+      "038": "IEH_EVIDENCE_MATRIX_ZH.md#L316"
+    },
+    "id": "url:c044b31b2af17828644e",
+    "kind": "reference",
+    "notes": [
+      "038"
+    ],
+    "url": "https://www.anthropic.com/research/self-replicating-ai"
+  },
+  {
+    "basis": {
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
+    },
+    "id": "url:c0e885e301b00dac3534",
+    "kind": "reference",
+    "notes": [
+      "023"
+    ],
+    "url": "https://github.com/openai/NavierStokesAndEuler"
+  },
+  {
+    "basis": {
+      "011": "IEH_EVIDENCE_MATRIX_ZH.md#L289"
+    },
+    "id": "url:c0fd33421a4894f4316a",
+    "kind": "reference",
+    "notes": [
+      "011"
+    ],
+    "url": "https://arxiv.org/abs/2608.03924"
+  },
+  {
+    "basis": {
+      "005": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L672"
+    },
+    "id": "url:c254f9cd59229f9e3b58",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/problem_statement.md"
+  },
+  {
+    "basis": {
+      "012": "IEH_EVIDENCE_MATRIX_ZH.md#L443"
+    },
+    "id": "url:c2dc2be12d4f8904d3b6",
+    "kind": "reference",
+    "notes": [
+      "012"
+    ],
+    "url": "https://arxiv.org/abs/2610.19386v1"
+  },
+  {
+    "basis": {
+      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L465"
+    },
+    "id": "url:c4a529116db0063c4a40",
+    "kind": "reference",
+    "notes": [
+      "034"
+    ],
+    "url": "https://docs.nvidia.com/enterprise-reference-architectures/secure-agent-workspace-reference-design/latest/abstract.html"
+  },
+  {
+    "basis": {
+      "022": "IEH_EVIDENCE_MATRIX_ZH.md#L300"
+    },
+    "id": "url:c59feb542f8f1a7469d7",
+    "kind": "reference",
+    "notes": [
+      "022"
+    ],
+    "url": "https://arxiv.org/abs/2609.03340"
+  },
+  {
+    "basis": {
+      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L463"
+    },
+    "id": "url:c5c5b1354b3439b281bc",
+    "kind": "reference",
+    "notes": [
+      "032"
+    ],
+    "url": "https://github.com/AmelieKnecht/multi-agent-shutdown-sabotage/blob/main/prompts.py"
+  },
+  {
+    "basis": {
+      "051": "IEH_EVIDENCE_MATRIX_ZH.md#L482"
+    },
+    "id": "url:c5db928a3edf14834eb6",
+    "kind": "reference",
+    "notes": [
+      "051"
+    ],
+    "url": "https://arxiv.org/pdf/2606.03979v2#page=12"
+  },
+  {
+    "basis": {
+      "049": "evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md#L44"
+    },
+    "id": "url:c82dde466db263e53564",
+    "kind": "reference",
+    "notes": [
+      "049"
+    ],
+    "url": "https://arxiv.org/html/2601.10160v2"
+  },
+  {
+    "basis": {
+      "040": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L41"
+    },
+    "id": "url:c94eafe963b7cb8da96d",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://github.com/anthropics/formal-math/blob/main/eth/Solution.lean"
+  },
+  {
+    "basis": {
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L479"
+    },
+    "id": "url:ca45b3dfc750ddd3aab6",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://github.com/facebookresearch/ijepa/blob/main/src/train.py"
+  },
+  {
+    "basis": {
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
+    },
+    "id": "url:cad18a020eb829333e35",
+    "kind": "reference",
+    "notes": [
+      "043"
+    ],
+    "url": "https://tile.loc.gov/storage-services/service/mss/eadxmlmss/eadpdfmss/1997/ms997004.pdf"
+  },
+  {
+    "basis": {
+      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L463"
+    },
+    "id": "url:cba0f49eafe53e74fd59",
+    "kind": "reference",
+    "notes": [
+      "032"
+    ],
+    "url": "https://github.com/AmelieKnecht/multi-agent-shutdown-sabotage"
+  },
+  {
+    "basis": {
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+    },
+    "id": "url:cd1c6883405e6bae76b0",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/AaronsonAmbainis/Conjecture.lean"
+  },
+  {
+    "basis": {
+      "039": "evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md#L29"
+    },
+    "id": "url:cdd6c4254a27517224ad",
+    "kind": "reference",
+    "notes": [
+      "039"
+    ],
+    "url": "https://arxiv.org/abs/2610.27406v1"
+  },
+  {
+    "basis": {
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+    },
+    "id": "url:cddd640dcc97ea84e9aa",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://github.com/anthropics/formal-math/blob/main/eth/README.md"
+  },
+  {
+    "basis": {
+      "049": "IEH_EVIDENCE_MATRIX_ZH.md#L480"
+    },
+    "id": "url:cf2664f1a2d1c5078e42",
+    "kind": "reference",
+    "notes": [
+      "049"
+    ],
+    "url": "https://arxiv.org/abs/2601.10160v2"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L961"
+    },
+    "id": "url:cf5fd63774416f26ca69",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://jiahuilei.com/projects/wmm/"
+  },
+  {
+    "basis": {
+      "045": "IEH_EVIDENCE_MATRIX_ZH.md#L476"
+    },
+    "id": "url:d041620b7652c195fbe4",
+    "kind": "reference",
+    "notes": [
+      "045"
+    ],
+    "url": "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3"
+  },
+  {
+    "basis": {
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+    },
+    "id": "url:d0f42301425834014aa9",
+    "kind": "reference",
+    "notes": [
+      "042"
+    ],
+    "url": "https://github.com/lsernau/grh-lean"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L64"
+    },
+    "id": "url:d14aa18141a1a3f1fbd6",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2611.18979v1"
+  },
+  {
+    "basis": {
+      "043": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L32"
+    },
+    "id": "url:d1950111fa5163f02a12",
+    "kind": "reference",
+    "notes": [
+      "043"
+    ],
+    "url": "https://collections.library.yale.edu/catalog/32369099?child_oid=32369136"
+  },
+  {
+    "basis": {
+      "013": "evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md#L637"
+    },
+    "id": "url:d1b2135a26d5cd3a8ee5",
+    "kind": "reference",
+    "notes": [
+      "013"
+    ],
+    "url": "https://arxiv.org/abs/2610.01415v1（"
+  },
+  {
+    "basis": {
+      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
+    },
+    "id": "url:d5e0b6a5554fc3cdeadc",
+    "kind": "reference",
+    "notes": [
+      "036"
+    ],
+    "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/runtime/manage-revisions-and-traffic"
+  },
+  {
+    "basis": {
+      "040": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L41"
+    },
+    "id": "url:d693b4324d73f6e46e6c",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://github.com/anthropics/formal-math/commit/16a5ce41304fcdaea4e0be7c132e1c361dc26da5"
+  },
+  {
+    "basis": {
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
+    },
+    "id": "url:d6eaa29b719bdf5ed406",
+    "kind": "reference",
+    "notes": [
+      "043"
+    ],
+    "url": "https://sanweb.lib.msu.edu/MMM/JA/09/a/JA09a002p009.pdf#page=71"
+  },
+  {
+    "basis": {
+      "005": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L671"
+    },
+    "id": "url:d8ed294d3f2b1b9282ea",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/CITATION.cff"
+  },
+  {
+    "basis": {
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+    },
+    "id": "url:d9d252a45a733231f80f",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://github.com/totobusnello/eth-subexp-note"
+  },
+  {
+    "basis": {
+      "015": "evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md#L673"
+    },
+    "id": "url:db659e47ceb648c06723",
+    "kind": "reference",
+    "notes": [
+      "015"
+    ],
+    "url": "https://arxiv.org/html/2610.28987v1"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L74"
+    },
+    "id": "url:db6cd5cdfb7f1d278027",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/html/2609.27656v1"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L1015"
+    },
+    "id": "url:dc21ff16ae40f1843873",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/html/2610.26855v1"
+  },
+  {
+    "basis": {
+      "035": "IEH_EVIDENCE_MATRIX_ZH.md#L466"
+    },
+    "id": "url:dc3a3a5e942376dd94dd",
+    "kind": "reference",
+    "notes": [
+      "035"
+    ],
+    "url": "https://www.nature.com/articles/s41586-025-08905-3"
+  },
+  {
+    "basis": {
+      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
+    },
+    "id": "url:dc5f756e9bac264fbe07",
+    "kind": "reference",
+    "notes": [
+      "036"
+    ],
+    "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank"
+  },
+  {
+    "basis": {
+      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L286"
+    },
+    "id": "url:defb5561f78861b89a0f",
+    "kind": "reference",
+    "notes": [
+      "008"
+    ],
+    "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/"
+  },
+  {
+    "basis": {
+      "043": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L33"
+    },
+    "id": "url:dfedfe5fe441544ea3a6",
+    "kind": "reference",
+    "notes": [
+      "043"
+    ],
+    "url": "https://archive.lib.msu.edu/MMM/JA/09/a/JA09a002p009.pdf"
+  },
+  {
+    "basis": {
+      "025": "IEH_EVIDENCE_MATRIX_ZH.md#L303"
+    },
+    "id": "url:e06afacc31f15c2ae7ac",
+    "kind": "reference",
+    "notes": [
+      "025"
+    ],
+    "url": "https://arxiv.org/abs/2609.05339"
+  },
+  {
+    "basis": {
+      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L448"
+    },
+    "id": "url:e16222d83dd92652e281",
+    "kind": "reference",
+    "notes": [
+      "017"
+    ],
+    "url": "https://www.anthropic.com/research/alignment-assessment-ukaisi"
+  },
+  {
+    "basis": {
+      "015": "evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md#L673"
+    },
+    "id": "url:e29544c51778027ab6fa",
+    "kind": "reference",
+    "notes": [
+      "015"
+    ],
+    "url": "https://arxiv.org/pdf/2610.28987v1"
+  },
+  {
+    "basis": {
+      "013": "IEH_EVIDENCE_MATRIX_ZH.md#L291"
+    },
+    "id": "url:e4808677506e13a16fb6",
+    "kind": "reference",
+    "notes": [
+      "013"
+    ],
+    "url": "https://arxiv.org/abs/2608.04933v1"
+  },
+  {
+    "basis": {
+      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
+    },
+    "id": "url:e51f0e399a8f36919613",
+    "kind": "reference",
+    "notes": [
+      "036"
+    ],
+    "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank/setup"
+  },
+  {
+    "basis": {
+      "018": "IEH_EVIDENCE_MATRIX_ZH.md#L449"
+    },
+    "id": "url:e53d362bf380fa3a299a",
+    "kind": "reference",
+    "notes": [
+      "018"
+    ],
+    "url": "https://www.anthropic.com/research/investigating-unintended-model-actions"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L65"
+    },
+    "id": "url:e6d75a9e15f434bf42df",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://doi.org/10.1038/s41586-021-03819-2"
+  },
+  {
+    "basis": {
+      "048": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L56"
+    },
+    "id": "url:e7c98a8bd945c0c53b66",
+    "kind": "reference",
+    "notes": [
+      "048"
+    ],
+    "url": "https://arxiv.org/abs/2610.06805v2"
+  },
+  {
+    "basis": {
+      "007": "IEH_EVIDENCE_MATRIX_ZH.md#L285"
+    },
+    "id": "url:e86c21414e99d50a7d45",
+    "kind": "reference",
+    "notes": [
+      "007"
+    ],
+    "url": "https://github.com/algal/jacobianfun/blob/main/RESEARCH.md"
+  },
+  {
+    "basis": {
+      "005": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L673"
+    },
+    "id": "url:e8c83052e6911b0dfcfb",
+    "kind": "reference",
+    "notes": [
+      "005"
+    ],
+    "url": "https://github.com/physical-superintelligence/aaronson-ambainis/blob/main/verification/comparator/README.md"
+  },
+  {
+    "basis": {
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+    },
+    "id": "url:e97609623d016b074038",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/abs/2610.35385v1"
+  },
+  {
+    "basis": {
+      "001": "IEH_EVIDENCE_MATRIX_ZH.md#L279"
+    },
+    "id": "url:e98ded276d495532a9d2",
+    "kind": "reference",
+    "notes": [
+      "001"
+    ],
+    "url": "https://transformer-circuits.pub/2026/workspace/index.html"
+  },
+  {
+    "basis": {
+      "016": "IEH_EVIDENCE_MATRIX_ZH.md#L447"
+    },
+    "id": "url:eb37528bc763a7578779",
+    "kind": "reference",
+    "notes": [
+      "016"
+    ],
+    "url": "https://github.com/ksk-S/internalising-identity-2026/tree/arxiv-v1"
+  },
+  {
+    "basis": {
+      "006": "IEH_EVIDENCE_MATRIX_ZH.md#L284"
+    },
+    "id": "url:ecd1fa6ed8e905c43ee6",
+    "kind": "reference",
+    "notes": [
+      "006"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41566007/"
+  },
+  {
+    "basis": {
+      "041": "IEH_EVIDENCE_MATRIX_ZH.md#L472"
+    },
+    "id": "url:eeaacc86f8315cd07bba",
+    "kind": "reference",
+    "notes": [
+      "041"
+    ],
+    "url": "https://arxiv.org/pdf/2611.24778v1"
+  },
+  {
+    "basis": {
+      "027": "IEH_EVIDENCE_MATRIX_ZH.md#L395"
+    },
+    "id": "url:ef7e621f50e964a016ac",
+    "kind": "reference",
+    "notes": [
+      "027"
+    ],
+    "url": "https://arxiv.org/abs/2609.17320"
+  },
+  {
+    "basis": {
+      "003": "IEH_EVIDENCE_MATRIX_ZH.md#L434"
+    },
+    "id": "url:f265202bf5fd6d2470b8",
+    "kind": "reference",
+    "notes": [
+      "003"
+    ],
+    "url": "https://github.com/google-research/diffusion-score-smoothing"
+  },
+  {
+    "basis": {
+      "014": "evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md#L804"
+    },
+    "id": "url:f429d19e82ec92399a73",
+    "kind": "reference",
+    "notes": [
+      "014"
+    ],
+    "url": "https://aclanthology.org/2026.findings-emnlp.1238.bib"
+  },
+  {
+    "basis": {
+      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L439"
+    },
+    "id": "url:f443de946cf38955186f",
+    "kind": "reference",
+    "notes": [
+      "008"
+    ],
+    "url": "https://huggingface.co/blog/security-incident-july-2026"
+  },
+  {
+    "basis": {
+      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L463"
+    },
+    "id": "url:f6ae32623f5eb6387514",
+    "kind": "reference",
+    "notes": [
+      "032"
+    ],
+    "url": "https://arxiv.org/abs/2610.35671v1"
+  },
+  {
+    "basis": {
+      "028": "IEH_EVIDENCE_MATRIX_ZH.md#L459"
+    },
+    "id": "url:f7063865a8f6e7900d37",
+    "kind": "reference",
+    "notes": [
+      "028"
+    ],
+    "url": "https://arxiv.org/abs/2610.04083v1"
+  },
+  {
+    "basis": {
+      "038": "IEH_EVIDENCE_MATRIX_ZH.md#L469"
+    },
+    "id": "url:f71230e1d1c16fb0c06a",
+    "kind": "reference",
+    "notes": [
+      "038"
+    ],
+    "url": "https://dev.meta.ai/docs/muse-spark-open/hardware-platforms"
+  },
+  {
+    "basis": {
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
+    },
+    "id": "url:f80938256dfd62e16b85",
+    "kind": "reference",
+    "notes": [
+      "043"
+    ],
+    "url": "https://engagedscholarship.csuohio.edu/lafayettemfcollection/"
+  },
+  {
+    "basis": {
+      "013": "evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md#L677"
+    },
+    "id": "url:f93a2b72cdc807068f52",
+    "kind": "reference",
+    "notes": [
+      "013"
+    ],
+    "url": "https://arxiv.org/html/2609.28256v1"
+  },
+  {
+    "basis": {
+      "026": "IEH_EVIDENCE_MATRIX_ZH.md#L457"
+    },
+    "id": "url:f9b984c1188545cdee37",
+    "kind": "reference",
+    "notes": [
+      "026"
+    ],
+    "url": "https://arxiv.org/pdf/2609.04170v1"
+  },
+  {
+    "basis": {
+      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L295"
+    },
+    "id": "url:fa32b7ceb7b6d2387b6d",
+    "kind": "reference",
+    "notes": [
+      "017"
+    ],
+    "url": "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
+  },
+  {
+    "basis": {
+      "019": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L82"
+    },
+    "id": "url:fad8c77c3d506a825ecc",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/html/2609.35575v2"
+  },
+  {
+    "basis": {
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L321"
+    },
+    "id": "url:fb8bde07edc4fdf07d67",
+    "kind": "reference",
+    "notes": [
+      "043"
+    ],
+    "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+  },
+  {
+    "basis": {
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+    },
+    "id": "url:fd5f15f468a0349cd1d1",
+    "kind": "reference",
+    "notes": [
+      "040"
+    ],
+    "url": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/main_full_version.tex"
+  },
+  {
+    "basis": {
+      "012": "evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md#L683"
+    },
+    "id": "url:ff7dee56a8536bcee7c0",
+    "kind": "reference",
+    "notes": [
+      "012"
+    ],
+    "url": "https://arxiv.org/html/2610.19386v1"
+  },
+  {
+    "basis": {
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+    },
+    "id": "url:fff67cfa9088005dc7ed",
+    "kind": "reference",
+    "notes": [
+      "019"
+    ],
+    "url": "https://arxiv.org/abs/2605.15305v4"
+  }
+]
