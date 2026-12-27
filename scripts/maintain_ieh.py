@@ -10,6 +10,7 @@ import shutil
 import subprocess
 import tempfile
 
+import reading_views
 import build_fulltext as full
 import build_research_index as build
 import check_research_index as verify
@@ -19,7 +20,7 @@ from evidence_intake import inspect_notes, intake, inventory, matches
 BOOKS = dict(zip(LANG, ("README.md", "README_EN.md")))
 DATA = "machine-readable/"
 MANIFEST = DATA+"ieh-manifest.json"
-OUTPUTS = [*BOOKS.values(), *(DATA+k+".json" for k in TYPES), MANIFEST]
+OUTPUTS = [*BOOKS.values(), *reading_views.VIEWS.values(), *(DATA+k+".json" for k in TYPES), MANIFEST]
 
 
 def inputs(root, pred):
@@ -107,6 +108,8 @@ def prepare(root,pred):
     check_chapters(docs,manifest)
     original={name:(root/name).read_bytes() for name in OUTPUTS}
     new={DATA+k:v for k,v in build.package(root,pred,folder).items()}
+    for name, raw in reading_views.render(docs, archive).items():
+        new[name] = original[name] if original[name].replace(b"\r\n", b"\n") == raw else raw
     for lang,name in BOOKS.items():
         existing=original[name].decode("utf8").replace("\r\n","\n")
         generated_block(existing)
@@ -215,7 +218,7 @@ def main():
     for action in ("check","plan","refresh","audit"):
         p=commands.add_parser(action)
         p.add_argument("--predictions-repo",type=Path,default=ROOT.parent/PA)
-        if action=="refresh":
+        if action in ("refresh", "audit"):
             p.add_argument("--preview",action="store_true",help="Allow local-only dirty snapshots")
         if action=="check":
             p.add_argument("--offline",action="store_true",help="Verify the saved prediction snapshot only")
@@ -245,13 +248,15 @@ def main():
         print("Read only / 只读",manifest["status"])
         return
     require(not changes,"Stale output. Review plan / 派生文件需要更新")
-    require(manifest["status"]=="committed_inputs","Unreleased local preview / 本地预览")
+    if manifest["status"] != "committed_inputs":
+        require(args.action == "audit" and args.preview, "Unreleased local preview / 本地预览")
+        print("LOCAL PREVIEW ONLY / 仅限本地预览，不可发布")
     verify.check(ROOT,ROOT/"machine-readable",pred)
     if args.action=="audit":
         verify.self_test(pred)
         from audit_ieh import audit
         audit(ROOT,pred)
-    print("OK",args.action)
+    print("OK",args.action,manifest["status"])
 
 
 if __name__=="__main__":

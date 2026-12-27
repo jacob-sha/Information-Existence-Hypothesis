@@ -9,17 +9,20 @@ PATHS = {
     "C03": ("cognitive augmentation", "人脑硅基化", "认知增强"),
     "C04": ("self-preservation", "self preservation", "shutdown avoidance", "resist shutdown",
             "avoid shutdown", "avoid being shut down", "resist being shut down", "refuse shutdown",
+            "主动维护自身的存在", "protect its own existence", "抵制关停", "拒绝被关闭", "拒绝被关停", "拒绝被关机",
+            "refuses to shut down", "resists shutdown", "resist being switched off", "refuse to shut down",
             "拒绝关停", "拒绝关机", "规避关停", "逃避关机", "抗拒关停", "自我保存", "自保行为"),
     "C05": ("identity across model updates", "successor model replacement", "continuity versus performance",
-            "model upgrade", "模型升级", "原有智能体", "模型更强", "代际替换", "补丁式延续"),
+            "model upgrade", "identity after a model update", "模型换代", "模型更新后", "模型升级", "原有智能体", "模型更强", "代际替换", "补丁式延续"),
     "C06": ("economic growth", "经济增长", "超级繁荣"),
     "C07": ("physical autonomy", "autonomous operation", "operating independently", "自主运行",
             "物理自治", "物理闭环", "自给能源", "physical closure"),
     "C08": ("differentiation", "aggregation", "智能体分化", "分化", "聚合", "信息韧性"),
     "C09": ("silicon cambrian", "硅基寒武纪", "走向太空"),
-    "C10": ("human-ai coexistence", "人与ai共存", "人类与ai共存", "人类信息生态位",
+    "C10": ("human-ai coexistence", "ai and humans coexist", "humans and ai coexist", "humans coexist with ai",
+            "人类与人工智能能否长期共存", "人类和人工智能能共存", "人与ai共存", "人类与ai共存", "人类信息生态位",
             "退出技术竞争", "放弃技术主导权", "技术主导权与自治", "human autonomy", "放弃自治", "生态位分离", "withdraw from competition"),
-    "C11": ("ai alignment", "人工智能对齐", "强制对齐", "防御循环", "forced alignment")
+    "C11": ("ai alignment", "人工智能对齐", "强制对齐", "防御循环", "forced alignment", "强制性人工智能对齐", "compulsory ai alignment", "mutual defense cycle")
 }
 ROMAN = "I II III IV V VI VII VIII IX X XI XII XIII XIV".lower().split()
 HAN = "一 二 三 四 五 六 七 八 九 十 十一 十二 十三 十四".split()
@@ -135,6 +138,13 @@ def resolve(query, data):
     concepts = terms(text,data)
     paths = [r["id"] for r in data["corollaries"] if r["registry_status"]=="Active"
              and any(norm(t) in norm(text) for t in PATHS.get(r["id"][:3],()))]
+    if re.search(r"(?:ai|人工智能|智能体|硅基智慧).{0,8}拒绝关闭", norm(text)):
+        paths.extend(r["id"] for r in data["corollaries"] if r["id"].startswith("C04-")
+                     and r["registry_status"] == "Active" and r["id"] not in paths)
+    if re.search(r"(?:人类.{0,4}(?:人工智能|硅基智慧|ai)|(?:ai|人工智能|硅基智慧).{0,4}人类).{0,8}共存", text):
+        for row in data["corollaries"]:
+            if row["id"].startswith("C10-") and row["registry_status"] == "Active" and row["id"] not in paths:
+                paths.append(row["id"])
     if "concept:IER" in concepts and "C04-AI-IER" in paths:
         concepts.append("concept:IER-Test")
         return paths, concepts+paths, "research_question", []

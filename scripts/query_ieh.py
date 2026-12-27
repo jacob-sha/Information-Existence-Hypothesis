@@ -153,7 +153,14 @@ def lookup(query,manifest,data,lang="zh",limit=1):
         results.append(dict(further_reading=list(dict.fromkeys(suggestions)),match=key,record=row,
                             related=related,links=links,citations=refs,citation_details=detail,
                             boundaries=[e for e in links if e["relation"]=="does_not_establish"]))
-    return dict(query=query,lang=lang,author=manifest["author"],work=manifest["titles"][lang],
+    warnings = []
+    if manifest["status"] == "local_preview":
+        warnings.append("本地路径仅供核对，请勿将未提交内容归于历史提交。" if lang == "zh" else
+                        "Local paths are for review. Do not cite uncommitted text under a previous commit.")
+    if any(hit["match"] == "C04-AI-IER" for hit in results):
+        warnings.append("仅凭规避关停的行为，不能判定主观意识或信息存在权已经形成。" if lang == "zh" else
+                        "Shutdown avoidance alone establishes neither subjective consciousness nor Information Existence Right.")
+    return dict(query=query,lang=lang,warnings=warnings,author=manifest["author"],work=manifest["titles"][lang],
                 status=manifest["status"],limits=manifest["limits"],coverage=manifest["coverage"],
                 match_mode=mode,requested_context=peers,unresolved=unresolved,
                 interpretation={
@@ -175,6 +182,8 @@ def render(result):
     if result["match_mode"]=="possible_note":
         print(t("数字有歧义，以下按可能的笔记编号检索。","Ambiguous number. Showing a possible note ID."))
     if result["unresolved"]:print(t("未找到","Unresolved"),*result["unresolved"])
+    for warning in result["warnings"]:
+        print(warning)
     for hit in result["results"]:
         key=hit["match"]
         row=hit["record"]

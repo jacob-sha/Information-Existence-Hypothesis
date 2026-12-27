@@ -13,6 +13,13 @@ import query_ieh as query
 
 # Check the research targets and limits users need, not just rankings.
 QUESTIONS = (
+    ("人工智能是否可能主动维护自身的存在？", "Can AI protect its own existence?", "C04-AI-IER"),
+    ("人类和硅基智慧能否和平共存？", "Can humans coexist with AI?", "C10-HIEN.a"),
+    ("AI 拒绝关闭就是觉醒了吗？", "If AI refuses to shut down, is it conscious?", "C04-AI-IER"),
+    ("AI 为什么会抵制关停？", "Why would AI resist being switched off?", "C04-AI-IER"),
+    ("模型换代后还是原来的我吗？", "What happens to identity after a model update?", "C05-PBP.b PA-12 052"),
+    ("人类与人工智能能否长期共存？", "Can humans and AI coexist in the long run?", "C10-HIEN.a"),
+    ("强制性人工智能对齐", "Can compulsory AI alignment create risks?", "C11-ALIGN"),
     ("AI 自我保存","AI self-preservation","C04-AI-IER concept:IER-Test"),
     ("规避关停","shutdown avoidance","C04-AI-IER"),
     ("模型升级后还是原来的智能体吗","AI identity across model updates","C05-PBP.b PA-12 052"),
@@ -58,11 +65,22 @@ def search_suite(manifest,data,docs,pa):
                 for role,link in hit["citation_details"][key].items():
                     if role.startswith("external"):
                         continue
+                    if not link.startswith("https://"):
+                        name, _, line = link.partition("#L")
+                        origin = manifest["origins"]["predictions" if name in pa else "main"]
+                        require(origin["dirty"] and name in lines, "Unexpected local citation " + link)
+                        if line:
+                            number = int(line)
+                            require(0 < number <= len(lines[name]) and lines[name][number-1].strip(), link)
+                            if role == "matrix":
+                                require(key in lines[name][number-1], "Wrong local matrix row " + key)
+                        targets.add(link)
+                        continue
                     repo,path=link.split("/blob/",1)
                     sha,rest=path.split("/",1)
                     name,_,line=unquote(rest).partition("#L")
                     origin=manifest["origins"]["predictions" if name in pa else "main"]
-                    require(repo.endswith("/"+origin["repository"]) and sha==origin["commit"]
+                    require(not origin["dirty"] and repo.endswith("/"+origin["repository"]) and sha==origin["commit"]
                             and name in lines,"Revision or path mismatch "+link)
                     if line:
                         n=int(line)
@@ -90,10 +108,12 @@ def search_suite(manifest,data,docs,pa):
             found={hit["match"],*hit["related"],*hit["further_reading"]}
             require(set(expected.split())<=found,"Missing context "+text)
             require(not hit["record"].get("registry_status")=="Placeholder","Placeholder ranked first "+text)
+    require(not query.rank("浏览器拒绝关闭窗口",data), "Non-AI shutdown matched")
+    require(not query.rank("Are AI systems evil?",data), "Unsupported inference")
     require(not query.rank("https://example.invalid/no-record",data),"Unknown source matched")
     require(query.resolve("52",data)[2]=="possible_note","Bare-number ambiguity")
     require("arxiv:2604.02174" in identities("https://arxiv.org/pdf/2604.02174v2.pdf"),"arXiv normalization")
-    print("OK bilingual ID queries",total,"pinned targets",len(targets),
+    print("OK bilingual ID queries",total,"citation targets",len(targets),"pinned",sum(x.startswith("https://") for x in targets),
           "questions",2*len(QUESTIONS),"prediction tests",2*len(data["predictions"]))
 
 
@@ -180,6 +200,26 @@ def drills(docs,pa,data,manifest):
 def audit(root,pred):
     manifest,data=check.load(root/"machine-readable")
     docs,pa=b.files(root),b.files(pred,True)
+    import reading_views as reader
+    reader.check_navigation(root, pred)
+    views = reader.render(docs, pa)
+    for path, raw in views.items():
+        require((root/path).read_text("utf-8") == raw.decode(), "Outdated reader " + path)
+    for label, file, pattern in [
+        ("claim anchor", "IEH_EVIDENCE_MATRIX_EN.md", r'<a id="ieh-a"></a>'),
+        ("wrong claim", "RESEARCH_OVERVIEW_ZH.md", r"reading/IEH_ZH.md#c05-pbp-b"),
+        ("wrong prediction", "RESEARCH_OVERVIEW_EN.md", r"reading/IEH_EN.md#pa-12"),
+        ("empty alt", "zh/00-Preface.md", r"(?<=!\[)[^]]+"),
+    ]:
+        bad = dict(docs)
+        bad[file], count = re.subn(pattern, "", docs[file], count=1)
+        require(count, "Update reader test fixture " + label)
+        try:
+            reader.render(bad, pa)
+        except ValueError:
+            print("Rejected", label)
+        else:
+            raise ValueError("Missed " + label)
     search_suite(manifest,data,docs,pa)
     drills(docs,pa,data,manifest)
     for _ in range(2):

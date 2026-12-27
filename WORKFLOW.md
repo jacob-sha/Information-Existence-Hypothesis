@@ -582,3 +582,15 @@ Distinguishes modeling capacity from active maintenance and retains proto-IER fo
 Do not combine unrelated theory revisions, repository restructuring, evidence-note additions, and release metadata changes in one commit unless they form one deliberate version release.
 
 除非属于同一次正式版本发布，不要把无关的理论修订、仓库重构、证据笔记新增和版本元数据更新混在同一提交中。
+
+## 逐项阅读与预览验收 / Reader and preview checks
+
+[中文逐项查阅](reading/IEH_ZH.md) · [English reader](reading/IEH_EN.md)
+
+单栏页由两版矩阵、章节图注及预测索引生成。修订原档后使用既有的 plan、refresh、audit 流程，不另改阅读页。新增命题时，在矩阵首列末尾空一格加编号锚点（小写，点改为连字符，例如 `<a id="c05-pbp-b"></a>`），两版导览指向同语种单栏页的对应锚点。图件须有替代文字。新增预测沿用原索引的 PA 编号、状态与验证窗口。
+
+The single-column pages use the two matrices, chapter image labels and prediction index. Edit the sources and use the existing plan, refresh and audit workflow. For a new claim, append a space and its lowercase anchor to the first matrix cell, replacing the period with a hyphen. Link the guide to the same ID in its reader. Supply image alt text. Preserve the registered prediction ID, status and window.
+
+本地未提交输入仅可通过 `python scripts/maintain_ieh.py refresh --preview` 和 `python scripts/maintain_ieh.py audit --preview` 预演。勿提交预览清单。来源提交后，重新执行正式 refresh 和 audit，核对固定引用。手机复查 320、390 像素和桌面 1440 像素下两种语言的“问题五 → C05-PBP.b → 052”和“问题五 → PA-12 → 原档”，确认无需横滑即可读到评级、条件和窗口。
+
+For uncommitted sources use refresh and audit with `--preview` only. Do not publish a preview manifest. After committing sources, regenerate and audit without that option to verify pinned citations. At 320, 390 and 1440 px, follow question 5 to C05-PBP.b and note 052, then PA-12 and its source in each language. The reader should show assessments, conditions and windows without horizontal scrolling.
