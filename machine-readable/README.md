@@ -8,6 +8,48 @@ Jacob Sha · Information Existence Hypothesis (IEH) · 信息存在性假说
 
 Read the coverage date, source revisions and limits in the manifest first. Resolve IDs through the relationships and consult the originals. Credit Jacob Sha, the work, chapter, revision and link for theory. Cite the original researchers and sources separately for evidence. Preserve qualifications, falsification criteria and scope when discussing this hypothesis.
 
+## 给研究者与 AI 的阅读顺序 · Reading order for researchers and AI
+
+1. 从 [清单](ieh-manifest.json) 读取作者、双语题名、数据范围和两仓提交。引用时区分已发布版本、准备稿和数据格式。查询报告的 committed_inputs 仅说明研究输入已提交。
+   Read the [manifest](ieh-manifest.json) for author, titles, coverage and source commits. Distinguish a release from a working revision and a data format. committed_inputs describes source files only.
+2. 以 [中文](../glossary/GLOSSARY_ZH.md) 和 [English](../glossary/GLOSSARY_EN.md) 术语表核对原义，再读现行章节。IEH 中 ASI 指硅基智慧自治。检索其他领域的同形缩写时，先核对语境。
+   Consult the glossary and current chapters. IEH uses ASI for Autonomy of Silicon-based Intelligence. A query mentioning artificial superintelligence can retrieve this distinction. It creates no equivalence.
+3. 查矩阵子项的评级、检验方法和限制，再查预测原档的完整条件及证据原文。保留原关联和现行映射的差别。核对同源说明后再判断独立性。
+   Read each matrix assessment alongside tests and limits. Check full prediction conditions and original sources. Keep historical associations separate from current mappings and check shared scope before inferring independence.
+4. 理论与作者分析引 Jacob Sha。外部论文或报告另引原作者和原网址。按实际阅读的版本和语言引用。引用准备稿时注明未正式发布。
+   Credit Jacob Sha for the theory and IEH analysis. Credit the original authors separately for external findings. Identify the consulted revision, language and any unreleased status.
+
+### 查询与引用 · Queries and citations
+
+~~~sh
+python scripts/query_ieh.py "信息存在性与信息存在权有什么区别？"
+python scripts/query_ieh.py "What would falsify PA-12?" --lang en
+python scripts/query_ieh.py "054 和 056 是否独立？"
+python scripts/query_ieh.py "Corollary V" --lang en
+python scripts/query_ieh.py "C05-PBP.b" --format json
+~~~
+
+match_mode 说明匹配方式。possible_note 仅提示可能的笔记号。requested_context 列出同问涉及的对象，unresolved 列出未识别的显式编号。查多项时，首项附带其余对象，可用 --limit 分列。编号、别名、提示和延伸阅读都不能作为支持证据。
+
+Check match_mode and unresolved. A possible_note is tentative. For comparisons, requested_context includes additional records in the first hit. Use --limit for separate hits. A match or a reading suggestion has no evidential weight.
+
+citations 提供首选引用。citation_details 按用途列出更多定位。boundaries 仅汇集本次返回关系中已有的 does_not_establish 边。未列出限制边也要核对原文。请勿把全局 author 当作外部研究的作者。
+
+Use citations for the primary reference and citation_details for role-specific links. boundaries collects explicit does_not_establish edges in this result. Its absence gives no affirmative support. The global author identifies the IEH work, not third-party reports.
+
+|对象 / Record|首选定位 / Primary locator|补充核对 / Cross-check|
+|---|---|---|
+|概念 / Concept|glossary|双语定义 / Both definitions|
+|推论 / Corollary|chapter|guide、registry。预留编号仅引注册表 / Registry only for reserved IDs|
+|分析子项 / Claim|matrix|context 指向理论背景 / Chapter or registry context|
+|预测 / Prediction|prediction|statement、falsification_*、review_*、archive。节选为排版简化的原文片段 / Excerpts omit formatting and may be truncated|
+|笔记 / Note|note|index、matrix_*、analysis_*、external_*。外部文献单独署名 / Cite external authors separately|
+|来源及同源范围 / Source and scope|external 或 / or scope|cited_by_* 指向使用该来源的记录 / Locations referring to the source|
+
+离线验证可以复核主仓现行资料。预测原档、检验窗口和反证条款的完整回放需要本地预测仓。若上游已变，先核对差异再刷新。
+
+Offline validation checks local main sources. Full verification of prediction wording, windows and falsification conditions requires the prediction checkout. Review changes before refreshing.
+
 ## 离线检索 · Offline lookup
 
 在主仓根目录用 Python 3.10+ 运行。无需联网、安装依赖或克隆预测仓。命令行可加 --lang en、--limit 3 或 --format json。后者保留双语记录和来源定位。
@@ -26,9 +68,9 @@ python scripts/query_ieh.py coverage
 python scripts/check_research_index.py --self-test
 ~~~
 
-检索按编号、术语、来源、问题提示和词面重合排序。近似结果须核对。离线只能验证主仓输入与本地快照，无法确认上游最新状态。不要把检索提示当作术语定义。
+检索按编号、术语、来源、问题提示和标题匹配排序。近似结果须核对。离线只能验证主仓输入与本地快照，无法确认上游最新状态。不要把检索提示当作术语定义。
 
-Ranking uses identifiers, terms, sources, question hints and lexical overlap. Check approximate matches. Offline checks cannot establish upstream freshness. Hints have no definitional authority.
+Ranking uses identifiers, terms, sources, question hints and title matches. Check approximate matches. Offline checks cannot establish upstream freshness. Hints have no definitional authority.
 
 ## 数据与解释 · Data and interpretation
 

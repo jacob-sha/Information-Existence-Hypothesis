@@ -1,16 +1,40 @@
 """Verify a complete IEH snapshot without a network. Optional PA checkout for replay."""
 import argparse
+import build_research_index as source
 import json
 import re
 import sys
 from pathlib import Path
 from build_research_index import (ROOT, DATA, PA, MAIN, TYPES, FORMAT, LANG, INDEX, GUIDE,
-    require, files, digest, encode, compile_data, git, CID, SUB, read_public)
+    require, files, digest, encode, git, CID, SUB, read_public)
 
 RELATIONS = set(("analysis_of theory_link mentions_term listed_for primary_claim original_corollary "
                  "primary_mapping supporting_mapping related_mapping research_context reference "
                  "audit_source shares_scope reports_event does_not_establish supports weakens "
                  "counterevidence_to prerequisite_for tests").split())
+
+
+def verify_sources(data, coverage, docs, pa):
+    """Check meaning-bearing fields against the authoritative files, not another summary."""
+    graph = source.Graph()
+    source.concepts(graph, docs)
+    source.theory(graph, docs)
+    archive = source.claim_tables(graph, docs)
+    if pa is not None:
+        source.predictions(graph, pa)
+    else:
+        # Only the archived PA fields are available offline. Check mappings against roles below.
+        for record in data["predictions"]:
+            graph.data["predictions"][record["id"]] = record
+    cross = source.evidence(graph, docs, archive)
+    require(source.datasets(graph, docs, cross)==coverage,"Coverage or codebook drift")
+    for kind in TYPES:
+        actual = {v["id"]:v for v in data[kind]}
+        if kind=="relationships" and pa is None:
+            actual = {k:v for k,v in actual.items() if not v["relation"].endswith("_mapping")}
+        expected = graph.data[kind]
+        for key in actual.keys() | expected.keys():
+            require(actual.get(key)==expected.get(key), "Source mismatch "+kind+" "+key)
 
 
 def validate(data, coverage, docs=None, pa=None):
@@ -49,7 +73,34 @@ def validate(data, coverage, docs=None, pa=None):
         require(all(k in by_id for k in group["notes"]),group["id"])
     require(by_id["group:052"]["kind"]=="event" and
             set(by_id["group:052"]["reports"])==set(by_id["052"]["audit_urls"]),"052 incident drift")
+    for claim in data["claims"]:
+        for lang in LANG:
+            loc=claim["basis"][lang]
+            require(re.fullmatch("IEH_EVIDENCE_MATRIX_"+lang.upper()+r"\.md#L[1-9]\d*",loc),
+                    "Invalid claim citation "+claim["id"])
+    for ref in data["sources"]:
+        if ref["kind"]=="reference":
+            require(ref["id"]=="url:"+digest(ref["url"].encode())[:20], "URL identity drift")
+            require(set(ref["basis"])==set(ref["notes"]), "Source locator drift")
+    edges={(r["source"],r["relation"],r["target"]) for r in data["relationships"]}
+    for n in data["evidence"]:
+        key=n["id"]
+        require(set(n["source_ids"])=={v["id"] for v in data["sources"]
+                if v["kind"]=="reference" and key in v["notes"]}, "Source reverse index "+key)
+        require(set(n["groups"])=={v["id"] for v in data["sources"]
+                if v["kind"]!="reference" and key in v["notes"]}, "Shared scope drift "+key)
+        require(set(n["audit_urls"])<={by_id[k]["url"] for k in n["source_ids"]},"Audit URL "+key)
+        for k in n["source_ids"]:
+            role="audit_source" if by_id[k]["url"] in n["audit_urls"] else "reference"
+            require((key,role,k) in edges,"Source edge "+key)
+    for r in data["predictions"]:
+        for role in source.ROLE:
+            require(set(r["roles"][role])=={dst for src,rel,dst in edges
+                    if src==r["id"] and rel==role+"_mapping"},"Prediction mapping "+r["id"])
+        require(len(r["falsification"]["zh"])==len(r["falsification"]["en"]), "Test count drift")
+        require(r["declared_window"] in (None,r["window"]),"Prediction window drift")
     if docs is not None:
+        verify_sources(data,coverage,docs,pa)
         for q in docs:
             if q==GUIDE or q.startswith(("IEH_EVIDENCE_MATRIX","RESEARCH_OVERVIEW")):
                 ids=re.findall('<a id="([^"]+)"',docs[q])
@@ -125,8 +176,7 @@ def check(root,folder,pred=None):
     validate(data,manifest["coverage"],docs,pa)
     if pa:
         require(git(pred,"rev-parse","HEAD")==manifest["origins"]["predictions"]["commit"],"Prediction SHA changed")
-        actual,coverage=compile_data(docs,pa)
-        require(actual==data and coverage==manifest["coverage"],"Replay mismatch")
+
     for l,name in zip(LANG,("README.md","README_EN.md")):
         text=read_public(root,name)
         for c in data["corollaries"]:
@@ -137,7 +187,7 @@ def check(root,folder,pred=None):
           manifest["origins"]["predictions"]["commit"])
 
 
-def self_test():
+def self_test(pred=None):
     """Inject faults in memory. Leave the public snapshot and both repositories intact."""
     import copy
     import tempfile
@@ -160,6 +210,34 @@ def self_test():
         changed=copy.deepcopy(data)
         mutate(changed)
         reject(case,lambda:validate(changed,manifest["coverage"],docs))
+    def by_id(dataset,key):
+        return next(r for r in changed[dataset] if r["id"]==key)
+    for case,mutate in [
+        ("wrong English definition",lambda:by_id("concepts","concept:IE")["definition"].update(
+            en=by_id("concepts","concept:IER")["definition"]["en"])),
+        ("lost source",lambda:by_id("evidence","052").update(source_ids=[])),
+        ("lost shared scope",lambda:by_id("evidence","054").update(groups=[])),
+        ("changed reference",lambda:next(r for r in changed["sources"] if r["kind"]=="reference").update(
+            url="https://example.org/changed")),
+        ("wrong matrix citation",lambda:by_id("claims","C05-PBP.b")["basis"].update(
+            zh="IEH_EVIDENCE_MATRIX_ZH.md#L1"))]:
+        changed=copy.deepcopy(data)
+        mutate()
+        reject(case,lambda:validate(changed,manifest["coverage"],docs))
+    if pred is not None:
+        pa=files(pred,True)
+        changed=copy.deepcopy(data)
+        by_id("predictions","PA-12")["window"]="invalid"
+        reject("altered window",lambda:validate(changed,manifest["coverage"],docs,pa))
+    from research_search import resolve
+    for concept in data["concepts"]:
+        for lang,prefix in zip(LANG,("什么是","What is ")):
+            name=concept["name"][lang].split("（")[0].split(" (")[0]
+            require(resolve(prefix+name+"?",data)[0][:1]==[concept["id"]],"Term routing "+name)
+    for question,expected in [("信息存在性与信息存在权有什么区别？","concept:IE"),
+                              ("What would falsify PA-12?","PA-12"),("证据笔记052","052"),
+                              ("Corollary V","C05-PBP"),("什么是 ASI？","concept:ASI")]:
+        require(resolve(question,data)[0][:1]==[expected],"Search routing "+question)
     stale=copy.deepcopy(manifest["coverage"])
     stale["current"]=stale["historical"]
     reject("historical baseline as current",lambda:validate(data,stale,docs))
@@ -180,7 +258,7 @@ if __name__=="__main__":
     args=parser.parse_args()
     try:
         check(ROOT,DATA,args.predictions_repo)
-        if args.self_test:self_test()
+        if args.self_test:self_test(args.predictions_repo)
     except Exception as e:
         print("Snapshot check failed:",e,file=sys.stderr)
         sys.exit(1)

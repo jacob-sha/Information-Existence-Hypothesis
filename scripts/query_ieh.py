@@ -1,87 +1,74 @@
 """Offline IEH lookup. Full records, provenance and limits via --format json."""
 import argparse
 import json
-import re
 import sys
 from urllib.parse import quote
-from build_research_index import ROOT, DATA, INDEX, GUIDE, REG, LANG, TYPES
-from check_research_index import load, fresh
+from build_research_index import ROOT, INDEX, LANG, TYPES
+from check_research_index import load, fresh, validate
 
-# Retrieval hints only. These phrases neither define terms nor establish evidence.
-HINTS={
-    "C01":["artificial life","collective intelligence","人工生命","集体智慧","群体智能","生命判据"],
-    "C02":["machine-native representation","机器原生表示","high-dimensional","高维认知"],
-    "C03":["cognitive augmentation","人脑硅基化","认知增强"],
-    "C04":["ai self-preservation","shutdown avoidance","resist shutdown","拒绝关停","规避关停","自我保存"],
-    "C05":["identity across model updates","successor model replacement","continuity versus performance",
-           "model upgrade","模型升级","原有智能体","模型更强","代际替换","补丁式延续"],
-    "C06":["economic growth","经济增长","超级繁荣"],
-    "C07":["physical autonomy","autonomous operation","operating independently","自主运行","物理自治","物理闭环","自给能源"],
-    "C08":["agent differentiation","agent aggregation","智能体分化","聚合","信息韧性"],
-    "C09":["silicon cambrian","硅基寒武纪","走向太空"],
-    "C10":["human–ai coexistence","human-ai coexistence","人与ai共存","人类与ai共存","人类信息生态位"],
-    "C11":["ai alignment","人工智能对齐","强制对齐","防御循环"]
-}
-
-
-def norm(s):
-    return re.sub(r"\s+","",s.casefold()).replace("–","-")
-
-
-def tokens(s):
-    a=norm(s)
-    return set(re.findall("[a-z0-9-]+",s.lower()))|{a[i:i+2] for i in range(len(a)-1)
-                                                     if "\u4e00"<=a[i]<="\u9fff"}
+from research_search import norm, resolve
 
 
 def rank(query,data):
-    q=norm(query)
-    if not q:return []
-    if q in {"beforeasi","asi之前","自治之前"}:return ["concept:Pre-ASI"]
-    if q=="humaninformationecologicalniche":return ["concept:HIEN"]
-    if q in {"active","空项","empty","历史快照","snapshot","coverage","覆盖范围","status"}:return ["coverage"]
-    direct=[]
-    scored=[]
-    for kind in TYPES[:-1]:
-        for row in data[kind]:
-            k=row["id"]
-            exact=[k]
-            if kind=="concepts":exact+=[row["abbreviation"] or "",*[re.split("[（(]",s)[0] for s in row["name"].values()]]
-            if kind=="corollaries":exact.append(k[:3])
-            if q in map(norm,exact):direct.append(k);continue
-            if kind=="sources" and query.strip()==row.get("url"):direct.append(k);continue
-            fields=[v for field in ["questions","terms","name","title"] for v in row.get(field,{}).values()]
-            if kind=="sources":fields.append(row.get("url",""))
-            if kind=="evidence":fields+=row["identifiers"]+row["audit_urls"]
-            if kind=="predictions":fields.append(row.get("original_labels") or "")
-            score=0
-            for phrase in fields:
-                if not phrase:continue
-                key=norm(phrase)
-                if q==key:score=max(score,90)
-                elif len(q)>=2 and q in key:score=max(score,60)
-                elif len(key)>=5 and key in q:score=max(score,50)
-                else:
-                    a,b=tokens(query),tokens(phrase)
-                    if len(a&b)>=2:score=max(score,40*len(a&b)/max(len(a),len(b)))
-            if kind=="corollaries" and any(norm(s) in q for s in HINTS.get(k[:3],[])):score+=100
-            if score>=12:scored.append((-score,k))
-    if direct:return direct
-    if re.fullmatch(r"(?:pa-\d+|c\d+(?:-[\w-]+(?:\.\w+)?)?|\d{3}|concept:\S+)",q):return []
-    return [k for score,k in sorted(scored)]
+    return resolve(query,data)[0]
 
 
 def url(manifest,loc):
     path,_,line=loc.partition("#")
     origin=manifest["origins"]["predictions" if path.startswith("PA-") or path==INDEX else "main"]
+    if path not in origin["files"]:
+        raise ValueError("Unregistered citation "+path)
     if origin["dirty"]:return loc
     return "https://github.com/jacob-sha/{}/blob/{}/{}".format(
         origin["repository"],origin["commit"],quote(path))+("#"+line if line else "")
 
 
+def references(manifest, row, lang):
+    """Prefer the record supporting the assertion over a general chapter link."""
+    paths = {}
+    basis = row["basis"]
+    if "definition" in row:
+        paths["glossary"] = basis[lang]
+    elif "test_and_limits" in row:
+        paths["matrix"] = basis[lang]
+        paths["context"] = row["chapter"][lang]
+    elif "registry_status" in row:
+        if row["registry_status"]=="Active":
+            paths["chapter"] = row["chapter"][lang]
+            paths["guide"] = row["navigation"][lang]
+        paths["registry"] = basis
+    elif "files" in row:
+        paths["prediction"] = row["files"][lang]
+        paths["statement"] = row["statement"][lang]["basis"]
+        for i,test in enumerate(row["falsification"][lang],1):
+            paths["falsification_"+str(i)] = test["basis"]
+        for i,review in enumerate(row["review"],1):
+            paths["review_"+str(i)] = review["basis"]
+        paths["archive"] = basis
+    elif "primary_claim" in row:
+        paths["note"] = row["file"]
+        paths["index"] = basis[lang]
+        for i,location in enumerate(row["assessments"][lang]["basis"],1):
+            paths["matrix_"+str(i)] = location
+    elif "url" in row:
+        paths.update({"cited_by_"+n:loc for n,loc in basis.items()})
+    else:
+        paths["scope"] = basis
+    refs = {role:url(manifest,loc) for role,loc in paths.items()}
+    if "url" in row:
+        return {"external":row["url"], **refs}
+    if "primary_claim" in row:
+        refs.update({"external_"+str(i):link for i,link in enumerate(row["audit_urls"],1)})
+    return refs
+
+
 def lookup(query,manifest,data,lang="zh",limit=1):
     records={r["id"]:r for name in TYPES[:-1] for r in data[name]}
-    chosen=rank(query,data)[:limit]
+    candidates, peers, mode, unresolved = resolve(query,data)
+    chosen=candidates[:limit]
+    if mode in ("identifier","source_identifier"):
+        peers=candidates+peers
+    peers=list(dict.fromkeys(peers))
     edges=data["relationships"]
     results=[]
     for key in chosen:
@@ -99,10 +86,13 @@ def lookup(query,manifest,data,lang="zh",limit=1):
             for n in c["notes"]:add(n)
             for e in edges:
                 if e["source"]==k and e["relation"]=="research_context":add(e["target"])
+        for peer in peers:
+            add(peer)
         if key.startswith("concept:"):
             for e in edges:
-                if e["target"]==key and e["relation"]=="mentions_term":add(e["source"])
-            focus={"concept:Machine-Native-Representation":"C02-HDCT","concept:HIEN":"C10-HIEN","concept:PBP":"C05-PBP","concept:ASI":"C07-ASI","concept:Pre-ASI":"C07-ASI",
+                if (e["target"]==key and e["relation"]=="mentions_term"
+                        and records[e["source"]]["registry_status"]=="Active"):add(e["source"])
+            focus={"concept:HDCT":"C02-HDCT","concept:Machine-Native-Representation":"C02-HDCT","concept:HIEN":"C10-HIEN","concept:PBP":"C05-PBP","concept:ASI":"C07-ASI","concept:Pre-ASI":"C07-ASI",
                    "concept:IER":"C01-IER","concept:IR":"C08-IR","concept:AI-Alignment":"C11-ALIGN"}.get(key)
             if focus:claim(records[focus]["example"])
             for c in data["claims"]:
@@ -127,7 +117,9 @@ def lookup(query,manifest,data,lang="zh",limit=1):
             for k in row["notes"]:
                 add(k)
                 add(records[k]["primary_claim"])
-        if key in {"C07-ASI","concept:ASI","concept:Pre-ASI","PA-09","C07-ASI.b"}:
+        if key=="C04-AI-IER" or "C04-AI-IER" in peers:
+            for k in ("concept:IER","concept:IER-Test"):add(k)
+        if {key,*peers} & {"C07-ASI","concept:ASI","concept:Pre-ASI","PA-09","C07-ASI.b"}:
             for k in ["concept:ASI","concept:Pre-ASI","C07-ASI","C07-ASI.b","PA-09"]:add(k)
         # Navigation only. Keep reading suggestions out of the evidential graph.
         suggestions=[]
@@ -139,6 +131,10 @@ def lookup(query,manifest,data,lang="zh",limit=1):
             (("人工智能对齐","ai alignment"),["C11-ALIGN","054"])]:
             if any(norm(p) in norm(query) for p in phrases):
                 suggestions.extend(k for k in ids if k!=key and k in records)
+        for n in [key,*peers]:
+            if records[n].get("registry_status")=="Active":
+                for pa in records[n]["reading_links"]:add(pa)
+            for c in records[n].get("claims",[]):add(c)
         for n in [key,*related]:
             for group in records[n].get("groups",[]):add(group)
             if "audit_urls" in records[n] and not key.startswith("url:"):
@@ -146,26 +142,39 @@ def lookup(query,manifest,data,lang="zh",limit=1):
                     if records[ref]["url"] in records[n]["audit_urls"]:add(ref)
         keys={key,*related}
         links=[e for e in edges if e["source"] in keys and e["target"] in keys]
-        refs={}
+        detail={k:references(manifest,records[k],lang) for k in [key,*related]}
+        refs={k:next(iter(v.values())) for k,v in detail.items()}
+        # A crosswalk records the author's analytical mapping, never the external authors' conclusions.
         for k in [key,*related]:
             v=records[k]
-            loc=v.get("basis")
-            if isinstance(loc,dict):loc=loc.get(lang)
-            if v.get("chapter"):loc=v["chapter"][lang]
-            if v.get("file"):loc=v["file"]
-            if v.get("files"):loc=v["files"][lang]
-            if loc:refs[k]=url(manifest,loc)
-        results.append(dict(further_reading=suggestions,match=key,record=row,related=related,links=links,citations=refs))
+            if "primary_claim" in v:
+                for claim_id in v["claims"]:
+                    detail[k]["analysis_"+claim_id]=url(manifest,records[claim_id]["basis"][lang])
+        results.append(dict(further_reading=list(dict.fromkeys(suggestions)),match=key,record=row,
+                            related=related,links=links,citations=refs,citation_details=detail,
+                            boundaries=[e for e in links if e["relation"]=="does_not_establish"]))
     return dict(query=query,lang=lang,author=manifest["author"],work=manifest["titles"][lang],
                 status=manifest["status"],limits=manifest["limits"],coverage=manifest["coverage"],
+                match_mode=mode,requested_context=peers,unresolved=unresolved,
+                interpretation={
+                    "scope":"IEH terminology. ASI = Autonomy of Silicon-based Intelligence.",
+                    "association":"A retrieval match, co-mention or mapping alone does not establish support.",
+                    "attribution":"Credit Jacob Sha for IEH and its analysis. Cite external work separately under its original authors.",
+                    "source_count":"Reports and URLs are not independent study counts. Consult shared scope.",
+                    "freshness":"Offline snapshot. Upstream freshness unknown."},
+                theory_status=manifest["theory_status"],preparation=manifest["preparation"],
                 commits={k:v["commit"] for k,v in manifest["origins"].items()},results=results)
 
 
 def render(result):
     l=result["lang"]
     def t(z,e):return z if l=="zh" else e
-    print(result["author"],"·",result["work"],"·",result["status"])
+    print(result["author"],"·",result["work"],"·",result["preparation"],"·",result["status"])
     print(t("离线快照，未联网核实最新状态。关联不代表验证。","Offline snapshot. Upstream freshness unknown. Associations do not establish validation."))
+    print(t("理论与分析归属 Jacob Sha。外部研究请另引原作者。","Credit Jacob Sha for IEH analysis. Cite external researchers separately."))
+    if result["match_mode"]=="possible_note":
+        print(t("数字有歧义，以下按可能的笔记编号检索。","Ambiguous number. Showing a possible note ID."))
+    if result["unresolved"]:print(t("未找到","Unresolved"),*result["unresolved"])
     for hit in result["results"]:
         key=hit["match"]
         row=hit["record"]
@@ -176,19 +185,30 @@ def render(result):
                     "Active denotes registration. No note link does not mean falsified. Items without note links"),row["items_without_note_links"])
             continue
         print("\n"+key,row.get("name",row.get("title",{})).get(l,""))
-        if "definition" in row:print(row["definition"][l])
+        focus=list(dict.fromkeys([key,*result["requested_context"]]))
+        if "concept:ASI" in context:
+            print(t("IEH 中 ASI 专指硅基智慧自治。","In IEH, ASI denotes Autonomy of Silicon-based Intelligence."))
+            focus.extend(["concept:ASI","concept:Pre-ASI","C07-ASI"])
+        if key=="concept:HDCT" and "C02-HDCT" in context:focus.append("C02-HDCT")
+        if key=="C04-AI-IER":focus.extend(["concept:IER","concept:IER-Test"])
+        focus=list(dict.fromkeys(focus))
+        for k in focus:
+            v=context[k]
+            if "definition" in v:print(k,v["definition"][l])
+            if "registry_status" in v and k!=key:print(k,v["overview"].get(l,v["registry_status"]))
+        if row.get("groups"):
+            print(t("同源范围以说明为准，不能按笔记数量计算独立研究。",
+                    "Check shared scope before counting independent studies."))
+        for edge in hit["boundaries"]:
+            print(edge["source"],t("不足以确证","does not establish"),edge["target"])
         if "primary_claim" in row:
             for field in ("evidence_role","source_type"):
-                print(row[field],result["coverage"]["legends"][l][field]["text"])
+                print(field,row[field],result["coverage"]["legends"][l][field]["text"])
         if "url" in row:print(row["url"])
         if "description" in row:print(row["description"][l])
         if row.get("registry_status"):print(row["registry_status"],row["overview"].get(l,""))
         if row.get("registry_status")=="Placeholder":print(t("预留编号","Reserved ID"))
-        if "C07-ASI" in context and "concept:ASI" in context:
-            for k in ("concept:ASI","concept:Pre-ASI"):
-                if k!=key:print(context[k]["definition"][l])
-            print(context["C07-ASI"]["overview"][l])
-        print(t("关联记录","Linked records")," ".join(hit["related"]))
+        print(t("关联记录","Linked records")," ".join(k for k in hit["related"] if not k.startswith("url:")))
         if hit["further_reading"]:
             print(t("延伸阅读（仅导航）","Further reading (navigation only)"),*hit["further_reading"])
         for k,v in context.items():
@@ -198,9 +218,9 @@ def render(result):
                     print(v["test_and_limits"][l])
             if "roles" in v:
                 print(k,v["title"][l],v["archive_state"],v["created"],v["window"] or t("未列窗口","No window listed"))
-                if k==key:
+                if k in focus:
                     print(v["source_status"],v["phase"])
-                    print(v["statement"][l]["excerpt"])
+                    print(t("预测节选，完整条件见原档","Prediction excerpt. Consult the full record for conditions."),v["statement"][l]["excerpt"])
                     for r in v["review"]:print(r["record"])
                     print(v["roles"])
                     for r in v["falsification"][l]:print(t("削弱或证伪条件节选","Falsification excerpt"),r["excerpt"],r["basis"])
@@ -209,14 +229,18 @@ def render(result):
                       t("矩阵主映射","Matrix"),v["primary_claim"],v["editorial_status"][l])
                 info=v["assessments"][l]
                 print(info["observation"],info["limits"])
-                if k==key or key.startswith("url:") or k=="052":
+                if k in focus or key.startswith("url:") or k=="052":
                     print(info["reported_dates"],info["audit"])
                     if v["dates"]:print(v["dates"])
-                    print(*v["audit_urls"],sep="\n")
+                    if k not in focus:print(*v["audit_urls"],sep="\n")
             if "description" in v and k!=key:print(k,v["description"][l])
             if v.get("kind")=="event":print(t("报告数","Reports"),len(v["reports"]),t("事件数","Events"),v["event_count"])
         for k,path in hit["citations"].items():
-            if k==key or k in row.get("claims",[]) or k in row.get("notes",[]) or k.startswith("PA-") or k=="052" or k==row.get("example"):
+            if k in focus:
+                for role,link in hit["citation_details"][k].items():
+                    if not role.startswith("analysis_"):print(k,role,link)
+            elif (k in row.get("claims",[]) or k in row.get("notes",[]) or k.startswith(("PA-","group:"))
+                  or k=="052" or k==row.get("example")):
                 print(k,path)
 
 
@@ -229,7 +253,8 @@ if __name__=="__main__":
     args=parser.parse_args()
     try:
         manifest,data=load()
-        fresh(ROOT,manifest)
+        docs=fresh(ROOT,manifest)
+        validate(data,manifest["coverage"],docs)
         result=lookup(args.query,manifest,data,args.lang,args.limit)
         if args.format=="json":print(json.dumps(result,ensure_ascii=False,indent=2))
         else:render(result)

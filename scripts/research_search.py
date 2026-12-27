@@ -1,0 +1,159 @@
+"""Deterministic bilingual routing. Search aliases confer no theoretical status."""
+import re
+import unicodedata
+
+# Each pathway points to the approved guide or glossary. Never create evidence edges here.
+PATHS = {
+    "C01": ("artificial life", "collective intelligence", "人工生命", "集体智慧", "群体智能", "生命判据"),
+    "C02": ("machine-native representation", "机器原生表示", "high-dimensional", "高维认知"),
+    "C03": ("cognitive augmentation", "人脑硅基化", "认知增强"),
+    "C04": ("self-preservation", "self preservation", "shutdown avoidance", "resist shutdown",
+            "avoid shutdown", "avoid being shut down", "resist being shut down", "refuse shutdown",
+            "拒绝关停", "拒绝关机", "规避关停", "逃避关机", "抗拒关停", "自我保存", "自保行为"),
+    "C05": ("identity across model updates", "successor model replacement", "continuity versus performance",
+            "model upgrade", "模型升级", "原有智能体", "模型更强", "代际替换", "补丁式延续"),
+    "C06": ("economic growth", "经济增长", "超级繁荣"),
+    "C07": ("physical autonomy", "autonomous operation", "operating independently", "自主运行",
+            "物理自治", "物理闭环", "自给能源", "physical closure"),
+    "C08": ("differentiation", "aggregation", "智能体分化", "分化", "聚合", "信息韧性"),
+    "C09": ("silicon cambrian", "硅基寒武纪", "走向太空"),
+    "C10": ("human-ai coexistence", "人与ai共存", "人类与ai共存", "人类信息生态位",
+            "退出技术竞争", "放弃技术主导权", "技术主导权与自治", "human autonomy", "放弃自治", "生态位分离", "withdraw from competition"),
+    "C11": ("ai alignment", "人工智能对齐", "强制对齐", "防御循环", "forced alignment")
+}
+ROMAN = "I II III IV V VI VII VIII IX X XI XII XIII XIV".lower().split()
+HAN = "一 二 三 四 五 六 七 八 九 十 十一 十二 十三 十四".split()
+SPECIAL = {"active", "空项", "empty", "历史快照", "snapshot", "coverage", "覆盖范围", "status"}
+ALIASES = {
+    "concept:Pre-ASI": ("before asi", "asi之前", "自治之前", "pre asi"),
+    "concept:IR": ("information resilience",),
+    "concept:HIEN": ("human information ecological niche",),
+    "concept:ASI": ("artificial superintelligence", "artificial super intelligence", "人工超级智能", "超级人工智能"),
+}
+# Keep common substrings (IE in IER, IH in Active Information Host) from shadowing specific terms.
+def clean(s):
+    return re.sub(r"[‐‑‒–—−]", "-", unicodedata.normalize("NFKC", s).casefold()).strip()
+
+
+def norm(s):
+    return re.sub(r"\s+", "", clean(s))
+
+
+def pattern(term):
+    term = clean(term)
+    body = r"\s*".join(re.escape(t) for t in term.split())
+    return (r"(?<![a-z0-9])" if term[0].isascii() else "") + body + (
+        r"(?![a-z0-9])" if term[-1].isascii() else "")
+
+
+def terms(text, data):
+    spans = []
+    for r in data["concepts"]:
+        names = [name.split("（")[0].split(" (")[0] for name in r["name"].values()]
+        names += names[0].split(" / ") + names[1].split(" / ")
+        for name in [*names, r["abbreviation"], *ALIASES.get(r["id"], ())]:
+            if not name:
+                continue
+            for match in re.finditer(pattern(name), text):
+                if r["id"] in ("concept:Information", "concept:Life") and name in ("信息","生命","Information","Life") and norm(text) != norm(name):
+                    continue
+                spans.append((*match.span(), r["id"]))
+    selected = []
+    for start, end, key in sorted(spans, key=lambda item: item[0]-item[1]):
+        if not any(start < b and end > a for a,b,_ in selected):
+            selected.append((start,end,key))
+    return list(dict.fromkeys(key for _,_,key in sorted(selected)))
+
+
+def identifiers(text, records):
+    found = []
+    cor = {k[:3].lower():k for k in records if re.fullmatch(r"C\d\d-[A-Z0-9-]+", k)}
+    for match in re.finditer(
+        r"(?<![a-z0-9])(?:(?:pa|prediction|预测)\s*[-#]?\s*(?P<pa>\d{1,3})"
+        r"|(?:推论|corollary\s+|c)\s*(?P<co>\d{1,2}|[一二三四五六七八九十]+|[xiv]+)"
+        r"(?P<tail>-[a-z0-9-]+(?:\.[a-z])?)?"
+        r"|(?:evidence\s*note|note|证据笔记|证据|笔记)\s*[-#]?\s*(?P<note>\d{1,3})"
+        r"|(?P<sub>ieh\.[a-z]))(?![a-z0-9])", text):
+        pa, co, tail, note, sub = match.groups()
+        if pa:
+            key = f"PA-{int(pa):02}"
+        elif co:
+            if co not in HAN+ROMAN and not co.isdigit():
+                continue
+            i = int(co) if co.isdigit() else (HAN if co in HAN else ROMAN).index(co)+1
+            prefix = f"c{i:02}"
+            key = prefix+tail if tail else cor.get(prefix, prefix)
+        else:
+            key = sub or note.zfill(3)
+        found.append((match.start(),key))
+    if not re.search(r"\d\.\d|https?://|arxiv|doi:",text):
+        for m in re.finditer(r"(?<![a-z0-9.-])0\d\d(?![a-z0-9]|\.\d)",text):
+            found.append((m.start(),m[0]))
+    table = {k.lower():k for k in records}
+    return list(dict.fromkeys(table.get(k.lower(),k) for _,k in sorted(found)))
+
+
+def resolve(query, data):
+    """Return ranked candidates, requested peers, match type and unresolved identifiers."""
+    text = clean(query)
+    records = {r["id"]:r for name,rows in data.items() if name!="relationships" for r in rows}
+    if not text:
+        return [], [], "empty", []
+    if norm(text) in SPECIAL:
+        return ["coverage"], [], "coverage", []
+    if text.isdigit() and len(text)<3:
+        k = text.zfill(3)
+        return ([k] if k in records else []), [], "possible_note", []
+    for k,r in records.items():
+        if k.lower()==text or query.strip()==r.get("url"):
+            return [k], [], "exact", []
+    if re.match(r"^(https?://|url:|group:|concept:)", text):
+        return [], [], "unknown", [text]
+    if re.match(r"^(?:arxiv:\s*)?\d{4}\.\d{4,5}(?:v\d+)?$|^(?:doi:\s*)?10\.\d+/",text):
+        code = re.sub(r"^(arxiv|doi):\s*","",text)
+        ids = [r["id"] for r in data["evidence"] if any(
+            re.search(r"(?<!\d)"+re.escape(code)+r"(?![\d.]\d|\d)",s.lower())
+            for s in r["identifiers"]+r["audit_urls"])]
+        for r in data["sources"]:
+            if r.get("url","").lower().removeprefix("https://doi.org/")==code:
+                ids.extend(r["notes"])
+        return list(dict.fromkeys(ids)), [], "source_identifier", [] if ids else [text]
+    text = re.sub(r"第?([0-9]{1,3})号(证据笔记|笔记|预测)",r"\2\1",text)
+    text = re.sub(r"第([一二三四五六七八九十]+|[0-9]{1,2})(?:个|项)?推论",r"推论\1",text)
+    ids = identifiers(text,records)
+    if ids:
+        return [k for k in ids if k in records], terms(text,data), "identifier", [k for k in ids if k not in records]
+    subject = re.sub(r"^(?:什么是|请解释|what is (?:the )?|define )", "", text).strip(" ?。.")
+    subject = re.sub(r"(?:是什么|是什么意思)$", "", subject)
+    for r in data["concepts"]:
+        names = list(r["name"].values())
+        labels = names + [s.split("（")[0].split(" (")[0] for s in names]
+        if r["abbreviation"]:
+            labels.append(r["abbreviation"])
+        if any(norm(subject)==norm(label) for label in labels):
+            return [r["id"]], [], "glossary", []
+    concepts = terms(text,data)
+    paths = [r["id"] for r in data["corollaries"] if r["registry_status"]=="Active"
+             and any(norm(t) in norm(text) for t in PATHS.get(r["id"][:3],()))]
+    if "concept:IER" in concepts and "C04-AI-IER" in paths:
+        concepts.append("concept:IER-Test")
+        return paths, concepts+paths, "research_question", []
+    if "concept:HDCT" in concepts and "C02-HDCT" not in paths:
+        paths.append("C02-HDCT")
+    if concepts and (len(concepts)>1 or not paths or concepts[0]=="concept:AI-Alignment"):
+        return list(dict.fromkeys(concepts+paths)), concepts+paths, "glossary", []
+    if paths:
+        return paths, concepts+paths, "research_question", []
+    if re.fullmatch(r"(?:pa|c)[- ]?\d+.*|\d+",text):
+        return [], [], "unknown", [text]
+    # Limit fallback to meaningful title matches. No substring search over URLs or reserved entries.
+    hits = []
+    for name in ("corollaries","claims","predictions","evidence"):
+        for r in data[name]:
+            if r.get("registry_status")=="Placeholder":
+                continue
+            for field in ("title","questions","terms"):
+                for v in r.get(field,{}).values():
+                    if len(norm(text))>=3 and norm(text) in norm(v):
+                        hits.append(r["id"])
+    return list(dict.fromkeys(hits)), [], "title", []

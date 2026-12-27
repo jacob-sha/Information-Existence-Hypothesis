@@ -268,9 +268,17 @@ def prediction_fields(s, q, key):
     require(meta["created"] and meta["source_status"],q+" missing status or creation")
     headings=list(re.finditer(r"(?m)^#{2,3} (.+)$",s))
     def snippet(h):
-        rest=s[h.end():].split("\n## ",1)[0]
-        block=" ".join(plain(v) for v in rest.splitlines() if v.strip() and not v.startswith(("#",">","---","|---")))
-        return {"excerpt":block[:430]+("…" if len(block)>430 else ""),
+        # Preserve block quotes (often the prediction itself) and stop at sibling headings.
+        depth = len(h[0].split()[0])
+        end = next((t.start() for t in headings if t.start()>h.start()
+                    and len(t[0].split()[0])<=depth),len(s))
+        lines = s[h.end():end].splitlines()
+        block = "\n".join(plain(v.lstrip("> ")) for v in lines
+                           if v.strip() and not v.startswith(("#","---","|---","```"))).strip()
+        if len(block)>1600:
+            cut=block.rfind("\n",0,1600)
+            block=block[:cut if cut>0 else 1600]+"…"
+        return {"excerpt":block,
                 "basis":at(q,1+s.count("\n",0,h.start()))}
     start=next(h for h in headings if h[1].startswith("1. "))
     tests=[snippet(h) for h in headings if re.search("falsif|证伪",h[1],re.I) and
