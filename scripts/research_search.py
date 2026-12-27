@@ -31,7 +31,7 @@ ALIASES = {
     "concept:Pre-ASI": ("before asi", "asi之前", "自治之前", "pre asi"),
     "concept:IR": ("information resilience",),
     "concept:HIEN": ("human information ecological niche",),
-    "concept:ASI": ("artificial superintelligence", "artificial super intelligence", "人工超级智能", "超级人工智能"),
+    "concept:Silicon-based-Intelligence": ("silicon based intelligence",),
 }
 # Keep common substrings (IE in IER, IH in Active Information Host) from shadowing specific terms.
 def clean(s):
@@ -96,7 +96,7 @@ def identifiers(text, records):
     return list(dict.fromkeys(table.get(k.lower(),k) for _,k in sorted(found)))
 
 
-def resolve(query, data):
+def resolve(query, data, manifest=None):
     """Return ranked candidates, requested peers, match type and unresolved identifiers."""
     text = clean(query)
     records = {r["id"]:r for name,rows in data.items() if name!="relationships" for r in rows}
@@ -110,6 +110,12 @@ def resolve(query, data):
     for k,r in records.items():
         if k.lower()==text or query.strip()==r.get("url"):
             return [k], [], "exact", []
+    if manifest and re.fullmatch(r"(?:https?://orcid\.org/\S+|\d{4}-\d{4}-\S+)", text):
+        if text in (manifest["identity"]["orcid"], manifest["identity"]["orcid"].split("/")[-1]):
+            return ["author"], [], "author", []
+        return [], [], "unknown_orcid", [text]
+    if manifest:
+        text = text.replace(manifest["identity"]["orcid"], manifest["identity"]["orcid"].split("/")[-1])
     if re.match(r"^(https?://|url:|group:|concept:)", text):
         return [], [], "unknown", [text]
     if re.match(r"^(?:arxiv:\s*)?\d{4}\.\d{4,5}(?:v\d+)?$|^(?:doi:\s*)?10\.\d+/",text):
@@ -126,6 +132,28 @@ def resolve(query, data):
     ids = identifiers(text,records)
     if ids:
         return [k for k in ids if k in records], terms(text,data), "identifier", [k for k in ids if k not in records]
+    if manifest:
+        from research_identity import publication
+        if re.search(r"\d{4}-\d{4}-\d{4}-\d{3}[\dx]", text) and manifest["identity"]["orcid"].split("/")[-1] not in text:
+            return [], [], "unknown_orcid", [text]
+        entry = publication(text, manifest)
+        if entry in ("unknown_version", "unknown_author"):
+            return [], [], entry, [text]
+        if entry:
+            return [entry], [], entry, []
+    for row in data["corollaries"]:
+        if row["registry_status"] == "Active" and any(
+                norm(text).rstrip("?.。") == norm(question).rstrip("?.。")
+                for question in row["questions"].values()):
+            return [row["id"]], terms(text, data), "guide_question", []
+    if re.search(r"artificial super[ -]?intelligence|人工超级智能|超级人工智能", text):
+        return ["concept:ASI"], [], "not_equivalent", []
+    if re.search(r"(?<![a-z])(?:ir\s*(?:spectroscopy|信息检索|information retrieval)|bs degree|sc court)|信息检索\s*ir", text):
+        return [], [], "external_context", [text]
+    if text == "信息存在性假设":
+        return ["concept:IEH"], [], "suggested_spelling", []
+    if re.search(r"(?:ai|人工智能|智能体|硅基智慧).{0,12}(?:升级后.{0,6}保留自我|拒绝升级)", text):
+        return ["C05-PBP"], [], "possible_topic", []
     subject = re.sub(r"^(?:什么是|请解释|what is (?:the )?|define )", "", text).strip(" ?。.")
     subject = re.sub(r"(?:是什么|是什么意思)$", "", subject)
     for r in data["concepts"]:

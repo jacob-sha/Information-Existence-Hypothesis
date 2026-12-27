@@ -24,7 +24,7 @@ TYPES = ("concepts", "corollaries", "claims", "predictions", "evidence", "source
 CID = r"C\d{2}-[A-Z0-9-]+"
 SUB = rf"(?:IEH|{CID})\.[a-z]"
 ROLE = ("primary", "supporting", "related")
-FORMAT = "1.0.0"
+FORMAT = "1.1.0"
 
 
 def require(test, message):
@@ -533,18 +533,15 @@ def package(main, pred, contract):
     from check_research_index import validate
     validate(data,info,docs,pa)
     output={k+".json":encode(v) for k,v in data.items()}
-    titles=read_public(main,"RESEARCH_OVERVIEW_EN.md").splitlines()
-    labels=versions(main,docs)
-    # Front matter and citation metadata live outside the chapter inputs. Editing
-    # a generated book alone must not mark an otherwise stable snapshot dirty.
-    if git(main,"status","--porcelain","--","CITATION.cff","README.md","README_EN.md"):
-        def committed(repo,path):
-            return git(repo,"show","HEAD:"+path)
-        if labels!=versions(main,docs,committed):
-            primary["dirty"]=True
-    manifest=dict(format_version=FORMAT,author="Jacob Sha", theory="Information Existence Hypothesis",
-                  titles=pair(titles[5],titles[4].strip("*").split("*")[0]),
-                  languages=list(LANG),**labels,
+    from research_identity import metadata
+    labels = metadata(main, docs)
+    # Pin the book and citation to the same revision as the theory sources.
+    # The author-supplied iD is local metadata, not a claim about earlier commits.
+    paths = ["CITATION.cff", "README.md", "README_EN.md"]
+    primary["commit"] = git(main, "log", "-1", "--format=%H", "--", *docs, *paths)
+    if git(main, "status", "--porcelain", "--", *paths):
+        primary["dirty"] = True
+    manifest=dict(format_version=FORMAT, languages=list(LANG), **labels,
                   theory_status="hypothesis",
                   status="local_preview" if primary["dirty"] or archive["dirty"] else "committed_inputs",
                   origins={"main":primary,"predictions":archive}, coverage=info,

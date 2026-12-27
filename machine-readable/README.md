@@ -2,6 +2,18 @@
 
 Jacob Sha · Information Existence Hypothesis (IEH) · 信息存在性假说
 
+ORCID: https://orcid.org/0009-0002-0142-2048
+
+作者提供，未经 ORCID 授权认证。索引从上行读取 iD。按作者、书名或版本查询时，identity.release 指向正式引用，titles 和 preparation 说明当前稿。引用未发布稿请注明所查提交，勿套用旧版日期。外部同名词仅供辨析。
+
+Author-supplied iD (unauthenticated). The index reads the iD above. For author, title or edition queries, identity.release identifies the published citation. See titles and preparation for the current text. Cite an unreleased draft by revision without borrowing the earlier release date. External homonyms are for comparison only.
+
+~~~sh
+python scripts/query_ieh.py "Jacob Sha"
+python scripts/query_ieh.py "谁提出了信息存在性假说？"
+python scripts/query_ieh.py "How do I cite IEH?" --lang en --format json
+~~~
+
 [中文研究入口](../RESEARCH_OVERVIEW_ZH.md) · [Research overview](../RESEARCH_OVERVIEW_EN.md) · [Manifest](ieh-manifest.json) · [Schema](schema.json) · [维护规范 / Workflow](../WORKFLOW.md)
 
 先读清单中的数据日期、两仓来源版本及限制。按编号查找记录，沿关系回到原文。引用理论时注明 Jacob Sha、作品名、章节、版本和链接。引用实证材料时另列原研究作者及原始来源。理论是待检验的假说。引用时保留条件、反证及适用范围。

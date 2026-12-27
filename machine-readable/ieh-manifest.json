@@ -82,7 +82,33 @@
       "sha256": "970fc9c5d9d465ee99e650f544e7dc8590c93f7f64ab66f9713d7dd22e83d534"
     }
   },
-  "format_version": "1.0.0",
+  "format_version": "1.1.0",
+  "identity": {
+    "account": "jacob-sha",
+    "family": "Sha",
+    "given": "Jacob",
+    "orcid": "https://orcid.org/0009-0002-0142-2048",
+    "orcid_source": "author_supplied",
+    "release": {
+      "date": "2026-07-13",
+      "title": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
+      "version": "1.2"
+    },
+    "short_titles": {
+      "en": "A Brief Future History of Silicon-based Intelligence",
+      "zh": "硅基智慧未来简史"
+    },
+    "sources": {
+      "CITATION.cff": "7c04b8081406a572673e96fa805270906269bcd17280eac4ff7f11a41762f600",
+      "README.md": "7f6fa0b832f244653dd0f7cd037831d5b268dd4089ab98cbfd37ca68f5908ec1",
+      "README_EN.md": "c0484d073f14611b993bd1cc1f5be7544869964e2db7f354594c42b9fb226d02",
+      "machine-readable/README.md": "9f6b20d86c056d957c62fe897ce1a430788fe9d7d425f55e40a9a4eb08780c25"
+    },
+    "theory_names": {
+      "en": "Information Existence Hypothesis",
+      "zh": "信息存在性假说"
+    }
+  },
   "languages": [
     "zh",
     "en"
@@ -235,7 +261,7 @@
   "preparation": "2.0 (unreleased)",
   "released_version": "1.2",
   "schema": "schema.json",
-  "schema_sha256": "8fc634cf4484b769c790baefa578dc38030a89819f5a7e693ffec12669bbf877",
+  "schema_sha256": "c955b9099dc9c440fbf43ec172fcf4ff547fc897395f98b722c2e770d93d5c9d",
   "status": "committed_inputs",
   "theory": "Information Existence Hypothesis",
   "theory_status": "hypothesis",

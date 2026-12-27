@@ -137,6 +137,11 @@ def contract(folder,manifest,data):
                 if "enum" in f:require(v in f["enum"],"Invalid "+k)
                 if "minLength" in f:require(len(v)>=f["minLength"],"Empty "+k)
     require(manifest["author"]=="Jacob Sha" and manifest["languages"]==list(LANG),"Attribution or language drift")
+    from research_identity import valid_orcid
+    info = manifest["identity"]
+    require(valid_orcid(info["orcid"]), "Invalid ORCID")
+    require(info["given"] + " " + info["family"] == manifest["author"], "Author mismatch")
+    require(info["release"]["version"] == manifest["released_version"], "Release mismatch")
     for key,repo in [("main",MAIN),("predictions",PA)]:
         origin=manifest["origins"][key]
         require(origin["repository"]==repo and re.fullmatch("[a-f0-9]{40}",origin["commit"]),"Invalid origin")
@@ -163,7 +168,10 @@ def load(folder=DATA):
 
 
 def fresh(main, manifest, prediction=False):
+    from research_identity import verify_metadata
     texts=files(main,prediction)
+    if not prediction:
+        verify_metadata(main, manifest, texts)
     expected=manifest["origins"]["predictions" if prediction else "main"]["files"]
     require({q:digest(s.encode()) for q,s in texts.items()}==expected,"Stale inputs "+str(main.name))
     return texts
@@ -238,6 +246,38 @@ def self_test(pred=None):
                               ("What would falsify PA-12?","PA-12"),("证据笔记052","052"),
                               ("Corollary V","C05-PBP"),("什么是 ASI？","concept:ASI")]:
         require(resolve(question,data)[0][:1]==[expected],"Search routing "+question)
+    from query_ieh import lookup
+    for row in data["corollaries"]:
+        if row["registry_status"] == "Active":
+            for lang in LANG:
+                hit = lookup(row["questions"][lang], manifest, data, lang)
+                require(hit["results"][0]["match"] == row["id"], "Guide question drift " + row["id"])
+    info = manifest["identity"]
+    for term, expected in [
+            (manifest["author"], "author"), (info["account"], "author"),
+            (info["orcid"], "author"), (info["orcid"].split("/")[-1], "author"),
+            ("谁提出了信息存在性假说？", "author"), ("Who proposed IEH?", "author"),
+            ("IEH v" + manifest["released_version"], "release"),
+            ("Jacob Sha PA-12", "identifier"), ("IR spectroscopy", "external_context"),
+            ("artificial superintelligence", "not_equivalent"), ("人工超级智能", "not_equivalent")]:
+        require(lookup(term, manifest, data)["match_mode"] == expected, "Identity routing " + term)
+    for lang in LANG:
+        for label in (manifest["titles"][lang], info["short_titles"][lang]):
+            result = lookup(label, manifest, data, lang)
+            require(result["match_mode"] in ("work", "release"), "Book routing " + label)
+    for bad_query in ("IEH v999.999", "IEH by Unknown Author", "0000-0000-0000-0000"):
+        require(not lookup(bad_query, manifest, data)["results"], "False attribution " + bad_query)
+    release = info["release"]
+    cited = lookup("IEH v" + release["version"], manifest, data, "en")
+    require(cited["work"] == release["title"] and cited["selected_edition"] == release, "Release drift")
+    for field in ("titles", "released_version", "preparation", "author", "identity"):
+        altered = copy.deepcopy(manifest)
+        altered[field] = "invalid"
+        reject("changed " + field, lambda: fresh(ROOT, altered))
+    for field in ("orcid", "release", "account", "theory_names"):
+        altered = copy.deepcopy(manifest)
+        altered["identity"][field] = "invalid"
+        reject("changed identity " + field, lambda: fresh(ROOT, altered))
     stale=copy.deepcopy(manifest["coverage"])
     stale["current"]=stale["historical"]
     reject("historical baseline as current",lambda:validate(data,stale,docs))

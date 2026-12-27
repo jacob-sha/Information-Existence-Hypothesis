@@ -9,14 +9,14 @@ from check_research_index import load, fresh, validate
 from research_search import norm, resolve
 
 
-def rank(query,data):
-    return resolve(query,data)[0]
+def rank(query,data,manifest=None):
+    return resolve(query,data,manifest)[0]
 
 
 def url(manifest,loc):
     path,_,line=loc.partition("#")
     origin=manifest["origins"]["predictions" if path.startswith("PA-") or path==INDEX else "main"]
-    if path not in origin["files"]:
+    if path not in origin["files"] and path not in ("README.md", "README_EN.md", "CITATION.cff"):
         raise ValueError("Unregistered citation "+path)
     if origin["dirty"]:return loc
     return "https://github.com/jacob-sha/{}/blob/{}/{}".format(
@@ -64,7 +64,7 @@ def references(manifest, row, lang):
 
 def lookup(query,manifest,data,lang="zh",limit=1):
     records={r["id"]:r for name in TYPES[:-1] for r in data[name]}
-    candidates, peers, mode, unresolved = resolve(query,data)
+    candidates, peers, mode, unresolved = resolve(query,data,manifest)
     chosen=candidates[:limit]
     if mode in ("identifier","source_identifier"):
         peers=candidates+peers
@@ -72,6 +72,12 @@ def lookup(query,manifest,data,lang="zh",limit=1):
     edges=data["relationships"]
     results=[]
     for key in chosen:
+        if key in ("author", "work", "release"):
+            from research_identity import citation
+            path = "CITATION.cff" if key == "release" else ("README.md" if lang == "zh" else "README_EN.md")
+            results.append(dict(match=key, record=manifest["identity"], related={}, links=[],
+                                citation=citation(manifest, key, lang), citations={key:url(manifest, path)}))
+            continue
         if key=="coverage":
             results.append({"match":key,"record":manifest["coverage"],"related":{},"links":[]})
             continue
@@ -154,13 +160,29 @@ def lookup(query,manifest,data,lang="zh",limit=1):
                             related=related,links=links,citations=refs,citation_details=detail,
                             boundaries=[e for e in links if e["relation"]=="does_not_establish"]))
     warnings = []
+    notices = {
+        "not_equivalent": ("仅供辨析。人工超级智能与 IEH 中的硅基智慧自治不等义。",
+                           "Contrast only. Artificial superintelligence is not ASI in IEH."),
+        "external_context": ("外部缩写语境，未匹配 IEH 概念。", "External acronym context. No IEH match."),
+        "suggested_spelling": ("建议核对标准名称“信息存在性假说”。", "Suggested spelling only. Check the IEH entry."),
+        "possible_topic": ("相关候选，不能据此认定已形成信息存在权。", "Related topic only. No inference of Information Existence Right."),
+        "unknown_version": ("版本未登记或题名不符。", "Unknown edition or mismatched title."),
+        "unknown_orcid": ("未识别该 ORCID。", "No matching ORCID."),
+    }
+    if mode in notices:
+        warnings.append(notices[mode][LANG.index(lang)])
     if manifest["status"] == "local_preview":
         warnings.append("本地路径仅供核对，请勿将未提交内容归于历史提交。" if lang == "zh" else
                         "Local paths are for review. Do not cite uncommitted text under a previous commit.")
     if any(hit["match"] == "C04-AI-IER" for hit in results):
         warnings.append("仅凭规避关停的行为，不能判定主观意识或信息存在权已经形成。" if lang == "zh" else
                         "Shutdown avoidance alone establishes neither subjective consciousness nor Information Existence Right.")
-    return dict(query=query,lang=lang,warnings=warnings,author=manifest["author"],work=manifest["titles"][lang],
+    released = manifest["identity"]["release"]
+    title = released["title"] if mode == "release" else manifest["titles"][lang]
+    return dict(query=query,lang=lang,warnings=warnings,author=manifest["author"],work=title,
+                current_titles=manifest["titles"], orcid=manifest["identity"]["orcid"],
+                selected_edition=released if mode == "release" else None,
+                identity=manifest["identity"], released_version=manifest["released_version"],
                 status=manifest["status"],limits=manifest["limits"],coverage=manifest["coverage"],
                 match_mode=mode,requested_context=peers,unresolved=unresolved,
                 interpretation={
@@ -176,9 +198,11 @@ def lookup(query,manifest,data,lang="zh",limit=1):
 def render(result):
     l=result["lang"]
     def t(z,e):return z if l=="zh" else e
-    print(result["author"],"·",result["work"],"·",result["preparation"],"·",result["status"])
+    if result["results"] and result["match_mode"] not in ("release", "author", "work"):
+        print(result["author"],"·",result["work"],"·",result["preparation"],"·",result["status"])
     print(t("离线快照，未联网核实最新状态。关联不代表验证。","Offline snapshot. Upstream freshness unknown. Associations do not establish validation."))
-    print(t("理论与分析归属 Jacob Sha。外部研究请另引原作者。","Credit Jacob Sha for IEH analysis. Cite external researchers separately."))
+    if result["results"]:
+        print(t("理论与分析归属 Jacob Sha。外部研究请另引原作者。","Credit Jacob Sha for IEH analysis. Cite external researchers separately."))
     if result["match_mode"]=="possible_note":
         print(t("数字有歧义，以下按可能的笔记编号检索。","Ambiguous number. Showing a possible note ID."))
     if result["unresolved"]:print(t("未找到","Unresolved"),*result["unresolved"])
@@ -187,6 +211,13 @@ def render(result):
     for hit in result["results"]:
         key=hit["match"]
         row=hit["record"]
+        if key in ("author", "work", "release"):
+            print(hit["citation"], hit["citations"][key])
+            if key == "author":
+                print(t("作者", "Author"), result["author"], "·", row["account"])
+            print("ORCID", row["orcid"], t("（作者提供，未认证）", "(author supplied, unauthenticated)"))
+            print(row["theory_names"][l], "(IEH)")
+            continue
         context={key:row,**hit["related"]}
         if key=="coverage":
             print(row["source_statements"][l])
