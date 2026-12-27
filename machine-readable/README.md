@@ -8,7 +8,20 @@ ORCID: https://orcid.org/0009-0002-0142-2048
 
 Author-supplied iD (unauthenticated). The index reads the iD above. For author, title or edition queries, identity.release identifies the published citation. See titles and preparation for the current text. Cite an unreleased draft by revision without borrowing the earlier release date. External homonyms are for comparison only.
 
+## 从问题追到原文 · Trace a question to its sources
+
+通过 `--format trace` 获取分层引用。先读 `matches` 与 `warnings`，沿 `comparisons` 查看推论与子项，并查阅 `boundaries` 明列的限制，再按编号查 `records`。推论的 `guide_interpretation` 来自双语导览。引用 Jacob Sha 的论点请回到 `chapter`。导览的 `example_only` 只选取一个矩阵子项，须连同该项的 `assessment` 和 `test_and_limits` 阅读。理论可区分的判断不构成学术优先权证明。
+
+Use `--format trace` for citations by layer. Start with `matches` and `warnings`, follow `comparisons` and explicit `boundaries`, then look up IDs in `records`. A corollary's `guide_interpretation` comes from the bilingual guide. Cite the `chapter` for Jacob Sha's argument. Read the selected matrix item (`example_only`) with its own `assessment` and `test_and_limits`. A distinctive claim does not establish historical priority.
+
+查询 052 与 PBP 时，核对 052 的观察、限制和同源范围，再查 C05-PBP.b 的检验条件。PA-12 是相关预测，引用时按预测仓原档检查验证窗口和证伪条件。外部来源按 `external_source_ids` 查 `external_sources`，独立引用原作者。同一网址仅列一次，研究是否独立仍须核查。空列表只说明当前映射未列关联。
+
+For 052 and PBP, check the observation, limits and shared scope of 052 before reading C05-PBP.b. PA-12 is a related prediction. Verify its window and falsifiers in the prediction archive. Resolve `external_source_ids` via `external_sources` and credit the original authors separately. Unique URLs do not count independent studies. An empty list only means no link is recorded here.
+
 ~~~sh
+python scripts/query_ieh.py "052 能证明 PBP 吗？" --format trace
+python scripts/query_ieh.py "Does physical closure imply autonomy?" --lang en --format trace
+python scripts/query_ieh.py "PA-12" --lang en --format trace
 python scripts/query_ieh.py "Jacob Sha"
 python scripts/query_ieh.py "谁提出了信息存在性假说？"
 python scripts/query_ieh.py "How do I cite IEH?" --lang en --format json

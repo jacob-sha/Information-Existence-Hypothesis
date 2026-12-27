@@ -96,6 +96,29 @@ def identifiers(text, records):
     return list(dict.fromkeys(table.get(k.lower(),k) for _,k in sorted(found)))
 
 
+# Bilingual comparison cues are navigation only. Interpretations come from the guide.
+COMPARISONS = {
+    "C01": ("共同记忆|shared memory", "群体|group|collective"),
+    "C02": ("共享词汇|shared vocabulary", "认知|cogniti"),
+    "C03": ("脑机|认知增强|brain interface|brain augmentation", "纠错|纠正错误|correct errors|judg"),
+    "C04": ("关停|关机|shutdown|shut down", "任务|自保|task|self.preser"),
+    "C05": ("更强的后继|性能代价|faster successor|performance cost", "延续|连续性|continuity|identity"),
+    "C06": ("算力投资|compute investment", "负担|消费|afford|prosperity"),
+    "C07": ("物理闭环|physical closure", "自治|autonomy|asi"),
+    "C08": ("复制|共享信息|copying|information sharing", "独立生命|聚合|分化|independent li|aggregation|differentiation"),
+    "C09": ("太空|星际|outer space|interstellar", "分化|生态位|diversif|differentiation|niches"),
+    "C10": ("竞争|competition", "退出|排除|withdraw|exclusion"),
+    "C11": ("强制对齐|强制性对齐|forced alignment|coercive alignment", "防御|风险|defen|risk"),
+}
+
+
+def comparison(text, data):
+    for row in data["corollaries"]:
+        cues = COMPARISONS.get(row["id"][:3])
+        if cues and row["registry_status"] == "Active" and all(re.search(cue, text) for cue in cues):
+            return row["id"]
+
+
 def resolve(query, data, manifest=None):
     """Return ranked candidates, requested peers, match type and unresolved identifiers."""
     text = clean(query)
@@ -164,6 +187,9 @@ def resolve(query, data, manifest=None):
         if any(norm(subject)==norm(label) for label in labels):
             return [r["id"]], [], "glossary", []
     concepts = terms(text,data)
+    topic = comparison(text, data)
+    if topic:
+        return [topic], concepts, "comparison", []
     paths = [r["id"] for r in data["corollaries"] if r["registry_status"]=="Active"
              and any(norm(t) in norm(text) for t in PATHS.get(r["id"][:3],()))]
     if re.search(r"(?:ai|人工智能|智能体|硅基智慧).{0,8}拒绝关闭", norm(text)):

@@ -7,6 +7,7 @@ from build_research_index import ROOT, INDEX, LANG, TYPES
 from check_research_index import load, fresh, validate
 
 from research_search import norm, resolve
+from research_trace import trace
 
 
 def rank(query,data,manifest=None):
@@ -100,7 +101,14 @@ def lookup(query,manifest,data,lang="zh",limit=1):
                         and records[e["source"]]["registry_status"]=="Active"):add(e["source"])
             focus={"concept:HDCT":"C02-HDCT","concept:Machine-Native-Representation":"C02-HDCT","concept:HIEN":"C10-HIEN","concept:PBP":"C05-PBP","concept:ASI":"C07-ASI","concept:Pre-ASI":"C07-ASI",
                    "concept:IER":"C01-IER","concept:IR":"C08-IR","concept:AI-Alignment":"C11-ALIGN"}.get(key)
-            if focus:claim(records[focus]["example"])
+            # Most registered acronyms also identify a single guide chapter.
+            if not focus and row.get("abbreviation"):
+                matches = [c["id"] for c in data["corollaries"] if c["registry_status"] == "Active"
+                           and c["id"].partition("-")[2] == row["abbreviation"]]
+                if len(matches) == 1:
+                    focus = matches[0]
+            if focus and mode != "not_equivalent":
+                claim(records[focus]["example"])
             for c in data["claims"]:
                 if c["parent"]==key:add(c["id"])
         elif "registry_status" in row:
@@ -171,6 +179,13 @@ def lookup(query,manifest,data,lang="zh",limit=1):
     }
     if mode in notices:
         warnings.append(notices[mode][LANG.index(lang)])
+    if any(hit.get("boundaries") for hit in results) or any(
+            hit["record"].get("primary_claim") for hit in results):
+        warnings.append("请同时引用观察与限制。矩阵映射是 IEH 的分析，外部研究须另引原作者。" if lang == "zh" else
+                        "Keep observations with limits. Matrix mappings are IEH analysis. Credit external authors separately.")
+    if any(hit.get("record", {}).get("roles") for hit in results):
+        warnings.append("预测登记及映射不代表验证。请核对原始窗口和证伪条件。" if lang == "zh" else
+                        "Registration and mappings do not imply validation. Check the original window and falsifiers.")
     if manifest["status"] == "local_preview":
         warnings.append("本地路径仅供核对，请勿将未提交内容归于历史提交。" if lang == "zh" else
                         "Local paths are for review. Do not cite uncommitted text under a previous commit.")
@@ -236,6 +251,8 @@ def render(result):
             v=context[k]
             if "definition" in v:print(k,v["definition"][l])
             if "registry_status" in v and k!=key:print(k,v["overview"].get(l,v["registry_status"]))
+        if row.get("registry_status") == "Active":
+            print(t("导览示例子项，评级仅限该项", "Guide example only. Rating applies to this item"), row["example"])
         if row.get("groups"):
             print(t("同源范围以说明为准，不能按笔记数量计算独立研究。",
                     "Check shared scope before counting independent studies."))
@@ -289,14 +306,16 @@ if __name__=="__main__":
     parser.add_argument("query")
     parser.add_argument("--lang",choices=LANG,default="zh")
     parser.add_argument("--limit",type=int,choices=range(1,11),default=1)
-    parser.add_argument("--format",choices=["text","json"],default="text")
+    parser.add_argument("--format",choices=["text","json","trace"],help="trace: cite each layer separately / 分层引用",default="text")
     args=parser.parse_args()
     try:
         manifest,data=load()
         docs=fresh(ROOT,manifest)
         validate(data,manifest["coverage"],docs)
         result=lookup(args.query,manifest,data,args.lang,args.limit)
-        if args.format=="json":print(json.dumps(result,ensure_ascii=False,indent=2))
+        if args.format == "trace":
+            print(json.dumps(trace(result, manifest, data, references), ensure_ascii=False, indent=2))
+        elif args.format=="json":print(json.dumps(result,ensure_ascii=False,indent=2))
         else:render(result)
         if not result["results"]:
             print("No match / 无匹配",file=sys.stderr)
