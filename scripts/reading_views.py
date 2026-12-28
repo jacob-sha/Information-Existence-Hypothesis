@@ -113,7 +113,7 @@ def render(docs, archive):
         out.append('<a id="predictions"></a>\n' + t("## 预测与验证窗口", "## Predictions and windows"))
         out.append(f"[{t('状态说明及历史记录','Status definitions and history')}]({ARCHIVE}{quote(INDEX)})")
         if zh:
-            out.append("状态沿用原档英文。Active 表示登记有效。日期为验证窗口。")
+            out.append("状态沿用原档英文。Active 表示登记有效。日期为验证窗口或观察起点。")
         directory(records)
         for key, cells in records.items():
             label = cells[1 if zh else 2]
@@ -121,9 +121,18 @@ def render(docs, archive):
             require(link and link[2] in archive and link[2].startswith(key+"-"), "Archive link " + key)
             title = f"[{link[1]}]({ARCHIVE}{quote(link[2])})"
             target = anchor(key)
+            timing = cells[3]
+            if timing.endswith("→"):
+                # Use the dated review from the archive rather than inventing a deadline.
+                review = next((line for line in archive[INDEX].splitlines()
+                               if line.startswith(f"- [{key}](#{target})")), "")
+                date = re.search(r"\d{4}-\d{2}-\d{2}", review)
+                if date and "First review" in review:
+                    timing += t(f" 首审 {date[0]}，此后每年审查，无固定出现期限。",
+                                f" First review {date[0]}, then annually. No fixed emergence deadline.")
             out.extend([
                 f'<a id="{target}"></a>\n### {key}',
-                f"**{cells[4]}** · {cells[3]}",
+                f"**{cells[4]}** · {timing}",
                 title,
                 f"[{t('双语原档索引','Archive index')}]({ARCHIVE}{quote(INDEX)}#{target}) · "
                 f"{home} · [{t('目录','Index')}](#predictions) · [{t('English','中文')}]({other}#{target})",

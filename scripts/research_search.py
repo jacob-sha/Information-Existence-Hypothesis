@@ -145,6 +145,20 @@ def resolve(query, data, manifest=None):
     for k,r in records.items():
         if k.lower()==text or query.strip()==r.get("url"):
             return [k], [], "exact", []
+    # Match complete archive titles before individual glossary terms in a title.
+    # Only explicit title aliases qualify. Generic historical labels such as EIC do not.
+    title_hits = []
+    needle = norm(text).replace("’", "'")
+    for row in data["predictions"]:
+        names = list(row["title"].values())
+        names.extend(label[7:] for label in (row.get("original_labels") or "").split("; ")
+                     if label.startswith("Title: "))
+        names.extend(re.sub(r"^PA-\d+-|-(?:CN|EN)\.md$", "", path)
+                     for path in row["files"].values())
+        if any(needle == norm(name).replace("’", "'") for name in names):
+            title_hits.append(row["id"])
+    if title_hits:
+        return title_hits, [], "title", []
     if manifest and re.fullmatch(r"(?:https?://orcid\.org/\S+|\d{4}-\d{4}-\S+)", text):
         if text in (manifest["identity"]["orcid"], manifest["identity"]["orcid"].split("/")[-1]):
             return ["author"], [], "author", []

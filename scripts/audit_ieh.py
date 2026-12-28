@@ -89,6 +89,16 @@ def search_suite(manifest,data,docs,pa):
                             require(key in lines[name][n-1],"Wrong matrix row "+key)
                     targets.add(link)
                 if kind=="predictions":
+                    titles = [r["title"][lang]]
+                    titles += [label[7:] for label in (r.get("original_labels") or "").split("; ")
+                               if label.startswith("Title: ")]
+                    for title in titles:
+                        require(key in query.rank(title,data), "Prediction title drift "+title)
+                    if key == "PA-15" and r.get("version") == "v0.5":
+                        for section in (r["statement"][lang], *r["falsification"][lang]):
+                            excerpt = section["excerpt"]
+                            require(not excerpt.endswith("…") and all(
+                                part in excerpt for part in ("P1", "P2", "P3")), "Incomplete "+section["basis"])
                     question=("如何证伪 " if lang=="zh" else "What would falsify ")+key+"?"
                     q=query.lookup(question,manifest,data,lang)["results"][0]
                     require(q["match"]==key and "falsification_1" in q["citation_details"][key],question)

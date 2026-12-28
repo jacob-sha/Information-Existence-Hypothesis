@@ -8953,6 +8953,15 @@
   },
   {
     "basis": "Prediction Archive Index.md#L69",
+    "id": "PA-15/related_mapping/C09-SC",
+    "limit": "research_role_only",
+    "relation": "related_mapping",
+    "scope": "current",
+    "source": "PA-15",
+    "target": "C09-SC"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L69",
     "id": "PA-15/supporting_mapping/C01-IER",
     "limit": "research_role_only",
     "relation": "supporting_mapping",

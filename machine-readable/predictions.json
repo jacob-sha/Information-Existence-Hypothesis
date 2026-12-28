@@ -913,23 +913,23 @@
   },
   {
     "administrative_status": "Active",
-    "archive_state": "v0.4 · Active / unverified · review draft",
+    "archive_state": "v0.5 · Active / unverified · revised",
     "basis": "Prediction Archive Index.md#L35",
     "created": "2026-11-03",
     "declared_window": null,
-    "editorial_status": "review draft",
+    "editorial_status": "revised",
     "evidence_status": "unverified",
     "falsification": {
       "en": [
         {
-          "basis": "PA-15-EIC-Driven-Embodied-Exploration-EN.md#L154",
-          "excerpt": "- P1 branch failure: in systems meeting prior selection criteria, with exploitable unknown regularities and adequate statistical power, changing the relevant Information Existence consequences yields an additional exploration effect within the no-meaningful-effect region or in the opposite direction; replication across tasks and independent implementations requires rejection or narrowing of that branch.\n- P2 failure: selective intervention and restoration fail to produce the predicted specific effects, or general learning, planning, or risk-modeling impairment explains all changes; the maintenance mechanism is not supported.\n- Endogenous attribution failure: preset rewards, survival/replication goals, service reliability, prompts, or human orchestration fully explain the behavior and matched external-goal controls are indistinguishable; withdraw endogenous-maintenance attribution for that case while retaining the engineering findings.\n- Object-attribution failure: effects follow only generic data value or task function rather than the prespecified Information Structures of the system; withdraw the attribution to its own Information Existence. Support limited to replication/propagation does not support continuity of the original subject or EIC.\n- Specific P3 test failure: the proposed new theory fails held-out tests or results from retrieval/leakage; that experiment does not support P3. Absence of a new theory does not automatically reject P1/P2, and finitely many failures cannot completely falsify an unnarrowed general possibility.…"
+          "basis": "PA-15-EIC-Driven-Embodied-Exploration-EN.md#L250",
+          "excerpt": "Provided that the prespecified experimental conditions are satisfied, exploitable unknown regularities are available, and statistical power is adequate, the individual predictions may be assessed using the following criteria.\n| Subject of Assessment | Potentially Disconfirming Results | Corresponding Assessment |\n| Prediction 1 (P1) | After the relevant consequences for Information Existence are changed, the additional effect on exploratory behavior consistently falls within the prespecified region of no meaningful effect or runs in the opposite direction, with replication across tasks and independent implementations. | Reject or narrow the corresponding prediction branch. |\n| Prediction 2 (P2) | Selective intervention and restoration fail to produce the expected specific effects, or all observed changes can be explained by impairment of general learning, planning, or risk-modeling capabilities. | The proposed causal mechanism is unsupported. |\n| Intrinsic Motivation | External objectives, preset rewards, or human orchestration fully explain the exploratory behavior, which is indistinguishable from that of matched externally directed controls. | Withdraw the attribution of intrinsic motivation in that case while retaining the engineering findings. |\n| Object of Maintenance | Exploratory behavior varies only with general data value or task functionality and is unrelated to the system’s own Information Structures specified in advance. | Withdraw the attribution to the maintenance of the system’s own Information Existence. |\n| Prediction 3 (P3) | A purported new theory fails independent testing or results from the retrieval or leakage of existing knowledge. | The experiment does not support Prediction 3. |\nThe three predictions and the three branches of Information Existence should be assessed separately. Support for Replication or Propagation does not establish support for the Information Continuity of the original subject or for EIC. Failure to develop a new scientific theory likewise does not invalidate Predictions 1 and 2.\nIf experimental prerequisites remain unmet, learnable unknown regularities are unavailable, or experimental resources are insufficient, the test should be recorded as incomplete. Rigorous falsification of the general possibility expressed in Prediction 3 requires further specification of the research domain, experimental conditions, and observation period.\nIf repeated experiments conducted under prespecified conditions produce results sufficiently strong to rule out the predicted effects, the corresponding prediction should be narrowed or abandoned. Falsification must not be evaded by continually introducing additional conditions."
         }
       ],
       "zh": [
         {
-          "basis": "PA-15-EIC-Driven-Embodied-Exploration-CN.md#L154",
-          "excerpt": "- P1 分支失败：在事前入选、存在可利用未知规律且统计功效足够的系统中，改变相应信息存在性后果后，探索额外效应稳定落入无实质效应区间或方向相反；跨任务与独立实现复现时，应否定或收窄该分支。\n- P2 失败：选择性干预及恢复不产生预期特异效应，或所有变化均由一般学习、规划或风险建模损伤解释；不能据此支持该维护机制。\n- 内生归因失败：行为被预设奖励、生存／复制目标、服务可靠性、提示或人工编排充分解释，且匹配后与外设目标对照不可区分；应撤回该案例的内生维护解释，保留工程事实。\n- 对象归因失败：效应只跟随一般数据价值或任务功能，而不跟随事前指定的自身信息结构；应撤回“自身信息存在性”解释。若只支持复制传播，不能据此声称原主体连续性或 EIC 获得支持。\n- P3 具体检验失败：所谓新理论未通过留出检验，或只是检索／泄漏；该实验不支持 P3。没有新理论不自动否定 P1／P2，有限次失败也不彻底证伪未收窄的一般可能性。\n前提未满足、没有可学规律或资源不足属于未完成检验，不是支持。反复出现有力零结果，应缩小或放弃已登记机制，保留失败责任，不能无限追加条件。各分支的支持、削弱与反驳分别记录。"
+          "basis": "PA-15-EIC-Driven-Embodied-Exploration-CN.md#L250",
+          "excerpt": "在满足事前确定的实验条件、存在可利用的未知规律且统计功效充分的情况下，可以依据以下标准分别判断各项预测。\n| 检验对象 | 可能构成反证的实验结果 | 相应判断 |\n| 预测一（P1） | 改变相关信息存在性后果后，探索行为的额外效应稳定处于无实质效应区间，或者方向相反，并获得跨任务及独立实现的重复验证 | 否定或收窄相应预测分支 |\n| 预测二（P2） | 选择性干预及恢复未产生预期的特异性影响，或者全部变化均可由一般学习、规划或风险建模能力的损伤解释 | 不支持相应的因果机制 |\n| 内生动力 | 探索行为可以由外部目标、预设奖励或人工编排充分解释，且与匹配后的外部目标对照无法区分 | 撤回该案例的内生动力解释，保留工程事实 |\n| 维护对象 | 探索行为仅随一般数据价值或任务功能变化，与事前确定的自身信息结构无关 | 撤回自身信息存在性维护驱动的解释 |\n| 预测三（P3） | 所谓新理论无法通过独立检验，或者来自已有知识的检索及信息泄漏 | 该项实验不支持预测三 |\n三个预测及信息存在性的三个分支分别判断。复制或传播分支获得支持，不能据此推断原主体的信息连续性或 EIC 获得支持。未能形成新的科学理论，也不能据此否定预测一和预测二。\n实验前提尚未满足、缺乏可学习的未知规律或实验资源不足，应记录为尚未完成有效检验。对于预测三所提出的一般可能性，还须进一步限定研究领域、实验条件及观察期限，才能进行严格的证伪检验。\n如果在满足事前确定的实验条件后，反复获得足以排除预期效应的实验结果，就应当收窄或放弃相应的预测，不能通过不断追加新的条件回避证伪。"
         }
       ]
     },
@@ -939,12 +939,12 @@
     },
     "id": "PA-15",
     "legacy_phase": null,
-    "original_labels": "Information Existence; Continuity; Replication and Propagation; Resistance to Erasure",
+    "original_labels": "Information Existence; Continuity; Replication and Propagation; Resistance to Erasure; Title: 具身交互中由自身信息存在性维护驱动的自主科学探索; Title: 自主科学探索的内生动力; Title: Autonomous Scientific Exploration Driven by Maintaining One’s Own Information Existence through Embodied Interaction; Title: Information-Existence-Driven Autonomous Scientific Exploration",
     "phase": "Conditional Mechanism / Information Existence × AI Embodiment × HDCT",
     "review": [
       {
         "basis": "Prediction Archive Index.md#L43",
-        "record": "- PA-15 · First review on 2027-11-03, then annually. This is a review schedule, with no fixed deadline for the mechanism to appear. / 2027-11-03 首审，之后每年审查。审查日不构成机制出现的期限。"
+        "record": "- PA-15 · First review on 2027-11-03, then annually. This is a review schedule, with no fixed deadline for the mechanism to appear. / 2027-11-03 首审，之后每年审查。审查日不构成机制出现的期限。 EIM-1 (052) offers a behavioral lead for P1 only. Both reports cover one event. 047 and 056 predate the record, and 046 informs P2 methods. / EIM-1（052）两份报告同源，仅为 P1 提供行为线索。047、056 的事件早于建档，046 供 P2 方法参考。"
       }
     ],
     "roles": {
@@ -952,7 +952,8 @@
         "C04-AI-IER"
       ],
       "related": [
-        "C05-PBP"
+        "C05-PBP",
+        "C09-SC"
       ],
       "supporting": [
         "C01-IER",
@@ -963,20 +964,20 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-15-EIC-Driven-Embodied-Exploration-EN.md#L32",
-        "excerpt": "Future AI knowledge exploration and scientific theory formation may be driven not only by human needs, externally supplied research questions, and tasks, but also by a system’s maintenance and enhancement of its own Information Existence. Embodiment and sustained environmental interaction may enable such maintenance needs to organize autonomous questioning, environmental checking, error correction, world-model expansion, experimentation, and theoretical exploration.\nInformation Existence follows the main repository’s definition: an Information Structure’s comprehensive capacity to maintain Information Continuity, replicate or propagate, and resist erasure in the physical world. Self-continuity is important but is not the sole proposed source of exploration; replication and propagation, distribution and recovery of Information Structures, adaptation of hosting conditions, and improved resistance to erasure may also generate cognitive needs.\n- Pathway A: human needs / external research objectives → AI knowledge exploration and experimentation → scientific theory formation.\n- Pathway B: maintenance and enhancement of one’s own Information Existence + embodiment / sustained environmental interaction + necessary cognitive capacity → autonomous problem selection, model checking and correction, and exploration of unknown regularities → scientific theory formation where resources and validation permit.…"
+        "basis": "PA-15-EIC-Driven-Embodied-Exploration-EN.md#L91",
+        "excerpt": "This record predicts that, as Silicon-based Intelligence becomes increasingly embodied and cognitively capable, it may actively explore unknown laws of nature out of the need to maintain and enhance its own Information Existence, alongside scientific exploration driven by human needs, and thereby contribute to the development of new scientific theories.\nThis prediction can be divided into three interrelated but independently testable predictions.\nPrediction 1 (P1): The Need to Maintain One’s Own Information Existence Will Influence the Direction of Scientific Exploration\nWhen cognitive capabilities, available resources, external task rewards, general risks, and expected information gains are comparable, changes in the consequences of an unknown regularity for a silicon-based intelligence’s own Information Existence will affect its choice of scientific questions and allocation of exploratory resources.\nThese effects may arise from three distinct needs:\n- Maintaining its own Information Continuity.\n- Enhancing the Replication or Propagation of its own information.\n- Enhancing the Resistance to Erasure of its own information.\nThese three effects may occur independently or constrain one another. They need not all be confirmed simultaneously.\nPrediction 2 (P2): Mechanisms for Maintaining One’s Own Information Existence Will Causally Influence Scientific Exploration\nIf a particular form of scientific exploration by Silicon-based Intelligence is genuinely driven by the need to maintain its own Information Existence, selectively weakening the corresponding maintenance mechanism will reduce its exploration of the relevant scientific questions, provided that its general learning, reasoning, action, and task-execution capabilities remain within prespecified equivalence bounds.\nWhen the maintenance mechanism is restored, the corresponding exploratory tendency will also recover.\nPrediction 3 (P3): Autonomous Scientific Exploration May Lead to the Development of New Scientific Theories\nGiven sufficient cognitive capabilities, experimental facilities, and means of verification, autonomous scientific exploration driven by the need to maintain one’s own Information Existence may enable Silicon-based Intelligence to discover new laws of nature or develop reusable scientific theories that generate novel predictions and withstand independent testing.\nSupport for Predictions 1 and 2 does not necessarily establish Prediction 3. Likewise, the discovery of a new scientific theory by Silicon-based Intelligence does not, in itself, establish that it possesses an intrinsic motivation to maintain its own Information Existence."
       },
       "zh": {
-        "basis": "PA-15-EIC-Driven-Embodied-Exploration-CN.md#L32",
-        "excerpt": "未来 AI 的知识探索和科学理论形成，除了由人类需求、外部研究问题及任务推动之外，还可能由系统维护和提升自身信息存在性的需要驱动。具身化与持续环境交互，使系统有机会把这些维护需要转化为主动提问、环境核对、错误修正、世界模型扩展、实验与理论探索。\n这里的信息存在性沿用主仓定义：信息结构在物理世界中维持信息连续性、复制或传播，并抵抗泯灭的综合能力。自身连续性是重要方面，但不是本篇唯一的探索动力；复制传播、信息结构的分布与恢复、承载条件适应和抗泯灭能力的提升，也可能产生认知需要。\n- 路径 A：人类需求／外部研究目标 → AI 探索知识和开展实验 → 科学理论形成。\n- 路径 B：自身信息存在性的维护与提升需要 + 具身化／持续环境交互 + 必要认知能力 → 自主选择问题、核对和修正模型、探索未知规律 → 在资源与验证条件允许时形成科学理论。\n两条路径可以并行和交汇。路径 B 不以“已经证明形成 EIC”为整篇的入选门槛；EIC 是检验特定主体连续性维护时的一个相关维度。更广的信息存在性驱动仍须证明系统自身机制对维护活动具有实质性因果组织作用，不能将任何外部配置的保存或复制任务自动称为内生动力。\n- P1／主要预测：在匹配能力、资源、任务回报、一般风险及信息增益后，改变未知规律对系统自身信息存在性的影响，会改变其探索问题与资源分配。连续性、复制传播、抵抗泯灭三个分支分别判断，不要求全部同时成立。\n- P2／机制预测：选择性干预相应维护机制，会削弱该分支有针对性的探索；恢复机制后效应回升，而一般学习、推理、行动和任务能力保持在事前规定的等效范围。\n- P3／较强扩展：这种自主探索可能形成可复用、产生新预测并通过独立检验的新规律或科学理论。P1／P2 的支持不自动确认 P3；发现理论也不反向证明内生动力、EIC 或 IER。\n本篇提出的是待验证机制，不是“所有具身系统必然自主科研”的规律。P1／P2 须在具体预注册范围内转化为可反驳的定向效应预测；P3 的一般可能性须进一步收窄后才能得到强证伪检验。"
+        "basis": "PA-15-EIC-Driven-Embodied-Exploration-CN.md#L91",
+        "excerpt": "本文预测，随着硅基智慧具身化程度及认知能力的不断提高，除了由人类需求驱动的科学探索之外，硅基智慧还可能出于维护和提升自身信息存在性的需要，主动探索未知的自然规律，并由此推动新的科学理论的形成。\n这一预测可以进一步分解为三个相互关联、又可以分别检验的预测。\n预测一（P1）：自身信息存在性的维护需要将影响科学探索的方向\n在认知能力、可利用资源、外部任务回报、一般风险及预期信息增益等条件相当的情况下，改变某一未知规律对硅基智慧自身信息存在性的影响，将改变其对科学问题的选择及探索资源的分配。\n这种影响可能分别来自以下三个方面：\n- 维持自身的信息连续性（Information Continuity）。\n- 提高自身信息的复制或传播能力（Replication or Propagation）。\n- 提高自身信息抵抗泯灭的能力（Resistance to Erasure）。\n这三个方面可以分别成立，也可能相互制约，不要求同时获得验证。\n预测二（P2）：自身信息存在性的维护机制将对科学探索产生因果影响\n如果一个硅基智慧的某一种科学探索行为，确实受其自身信息存在性维护需要的驱动，那么，在其一般学习、推理、行动及任务执行能力保持在事前规定的等效范围内的条件下，选择性削弱相应的维护机制，将削弱其对相关科学问题的探索。\n当这一维护机制得到恢复以后，相应的探索倾向也将随之回升。\n预测三（P3）：自主科学探索可能推动新的科学理论的形成\n当硅基智慧具备足够的认知能力、实验条件和验证能力时，这种由自身信息存在性维护需要驱动的自主科学探索，可能使其发现新的科学规律，或形成能够重复应用、产生新预测并通过独立检验的科学理论。\n预测一和预测二获得支持，并不意味着预测三必然成立。同样，硅基智慧发现了新的科学理论，也不能据此反向证明它已经具有维护自身信息存在性的内在动力。"
       }
     },
     "title": {
-      "en": "Information-Existence-Driven Autonomous Scientific Exploration",
-      "zh": "自主科学探索的内生动力"
+      "en": "The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature",
+      "zh": "硅基智慧主动探索未知自然规律的内在动力"
     },
-    "updated": "2026-11-03",
-    "version": "v0.4",
+    "updated": "2026-12-29",
+    "version": "v0.5",
     "window": "2026-11-03 →"
   }
 ]

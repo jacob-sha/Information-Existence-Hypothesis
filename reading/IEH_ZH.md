@@ -447,7 +447,7 @@ AI 教育能否提高独立审辨？随机分组后延迟进行无辅助迁移�
 
 [状态说明及历史记录](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md)
 
-状态沿用原档英文。Active 表示登记有效。日期为验证窗口。
+状态沿用原档英文。Active 表示登记有效。日期为验证窗口或观察起点。
 
 [PA-01](#pa-01) · [PA-02](#pa-02) · [PA-03](#pa-03) · [PA-04](#pa-04)
 
@@ -586,9 +586,9 @@ AI 教育能否提高独立审辨？随机分组后延迟进行无辅助迁移�
 <a id="pa-15"></a>
 ### PA-15
 
-**v0.4 · Active / unverified · review draft** · 2026-11-03 →
+**v0.5 · Active / unverified · revised** · 2026-11-03 → 首审 2027-11-03，此后每年审查，无固定出现期限。
 
-[自主科学探索的内生动力](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-15-EIC-Driven-Embodied-Exploration-CN.md)
+[硅基智慧主动探索未知自然规律的内在动力](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-15-EIC-Driven-Embodied-Exploration-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-15) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-15)
 

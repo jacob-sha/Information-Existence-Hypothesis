@@ -584,9 +584,9 @@ Related notes · —
 <a id="pa-15"></a>
 ### PA-15
 
-**v0.4 · Active / unverified · review draft** · 2026-11-03 →
+**v0.5 · Active / unverified · revised** · 2026-11-03 → First review 2027-11-03, then annually. No fixed emergence deadline.
 
-[Information-Existence-Driven Autonomous Scientific Exploration](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-15-EIC-Driven-Embodied-Exploration-EN.md)
+[The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-15-EIC-Driven-Embodied-Exploration-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-15) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-15)
 
