@@ -220,6 +220,8 @@ def audit(root,pred):
             print("Rejected", label)
         else:
             raise ValueError("Missed " + label)
+    from audit_editions import audit_editions
+    audit_editions(root, pred, manifest, data)
     from audit_trace import audit_trace
     search_suite(manifest,data,docs,pa)
     audit_trace(manifest, data, docs, pa)

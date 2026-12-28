@@ -125,6 +125,18 @@ def resolve(query, data, manifest=None):
     records = {r["id"]:r for name,rows in data.items() if name!="relationships" for r in rows}
     if not text:
         return [], [], "empty", []
+    if manifest:
+        from research_editions import attribution_error, select
+        error = attribution_error(text, manifest)
+        if error:
+            return [], [], error, [text]
+        edition_mode, _ = select(text, manifest)
+        if edition_mode:
+            if edition_mode == "unknown_version":
+                return [], [], edition_mode, [text]
+            if identifiers(text, records):
+                return [], [], "mixed_edition", [text]
+            return [edition_mode], [], edition_mode, []
     if norm(text) in SPECIAL:
         return ["coverage"], [], "coverage", []
     if text.isdigit() and len(text)<3:

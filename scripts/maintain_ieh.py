@@ -28,7 +28,7 @@ def inputs(root, pred):
     docs = build.files(root)
     archive = build.files(pred, True)
     other = {q:digest((root/q).read_bytes()) for q in
-             [*BOOKS.values(), "CITATION.cff", DATA+"schema.json", DATA+"README.md", "scripts/build_fulltext.py"]}
+             [*BOOKS.values(), "CITATION.cff", DATA+"schema.json", DATA+"editions.json", DATA+"README.md", "scripts/build_fulltext.py"]}
     return docs,archive,other
 
 

@@ -132,6 +132,10 @@ def trace(result, manifest, data, references):
                          "Related predictions provide context only. Check the archive for windows, conditions and falsifiers. Registration is not validation."),
         evidence=local("观察和限制来自 IEH 的资料整理。外部成果另引原作者。未核验外部全文，不按链接或笔记数统计独立研究。",
                        "Observations and limits are IEH assessments. Credit external authors separately. Full external texts are not verified here. Links and notes are not independent study counts."))
+    if result["identity"] is None:
+        return dict(query=result["query"], lang=lang, matches=[], requested=[], records={},
+                    match_mode=result["match_mode"], warnings=result["warnings"],
+                    unresolved=result["unresolved"], ieh=None, comparisons=[], boundaries=[])
     bibliographic = [h for h in result["results"] if h["match"] not in rows]
     return dict(query=result["query"], lang=lang, matches=selected, requested=requested,
                 match_mode=result["match_mode"], unresolved=result["unresolved"], warnings=result["warnings"],

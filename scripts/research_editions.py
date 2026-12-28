@@ -1,0 +1,123 @@
+"""Offline edition lookup. Version aliases are explicit and repository-specific."""
+import datetime
+import re
+
+from build_research_index import MAIN, PA, require
+
+
+def validate_editions(entries):
+    seen = set()
+    for entry in entries:
+        repo, tag = entry["repository"], entry["tag"]
+        require(repo in (MAIN, PA) and re.fullmatch(r"v\d+(?:\.\d+)+", tag), "Invalid edition")
+        require(re.fullmatch(r"[a-f0-9]{40}", entry["commit"]), "Invalid edition commit")
+        require(all(entry["titles"][k].strip() for k in ("zh", "en")), "Missing edition title")
+        version = entry["version"]
+        require(tag == "v" + version or tag == "v" + version + ".0", "Invalid tag alias")
+        for alias in {version, tag[1:]}:
+            require((repo, alias) not in seen, "Ambiguous edition alias")
+            seen.add((repo, alias))
+        if entry["published_at"]:
+            datetime.datetime.strptime(entry["published_at"], "%Y-%m-%dT%H:%M:%SZ")
+        if entry.get("cff"):
+            cff = entry["cff"]
+            require(cff["title"] == entry["titles"]["en"], "Historical CFF title mismatch")
+            datetime.date.fromisoformat(cff["date"])
+            require(cff["version"] == version or entry.get("inherited_cff") is True,
+                    "Unmarked inherited CFF")
+    require({MAIN, PA} == {r for r, _ in seen}, "Missing edition history")
+
+
+def attribution_error(text, manifest):
+    """Do not attach the work to an external name, iD or DOI."""
+    info = manifest["identity"]
+    codes = re.findall(r"\d{4}-\d{4}-\d{4}-\d{3}[\dx]", text)
+    if any(code != info["orcid"].rsplit("/", 1)[1].lower() for code in codes):
+        return "unknown_orcid"
+    if re.search(r"10\.6084/m9\.figshare\.32813057(?:\.v\d+)?(?!\d)", text):
+        return "unverified_doi"
+    if re.search(r"information dimension existence hypothesis|信息维度存在假说|信息维度存在性假说", text):
+        return "different_work"
+    title = r"(?<![a-z])ieh(?![a-z])|信息存在性假说|information existence hypothesis|硅基智慧未来简史|brief future history of silicon"
+    if re.fullmatch(r"(?:yihan zhang|zhang,? yihan)", text):
+        return "unknown_author"
+    if not re.search(title, text) and not re.search(r"(?<![a-z])v\d+\.\d+", text):
+        return None
+    if re.search(r"\b10\.\d{4,9}/\S+", text):
+        return "unverified_doi"
+    if re.search(r"\byihan zhang\b|\bzhang,? yihan\b", text):
+        return "unknown_author"
+    named = re.search(r"(?:\bby |作者[为是:]\s*|author:\s*)([a-z][a-z ,.-]*)", text)
+    if named:
+        valid = (manifest["author"], info["family"] + ", " + info["given"], info["account"])
+        if not any(re.match(re.escape(x.lower()) + r"(?:$|[ .?])", named[1]) for x in valid):
+            return "unknown_author"
+    return None
+
+
+def select(text, manifest):
+    """Return a mode and a frozen record, or defer to ordinary concept/ID search."""
+    from research_search import clean
+    text = clean(text).rstrip(" .?!。！？")
+    info = manifest["identity"]
+    archive = bool(re.search(r"ieh[- ]predictions|predictions? archive|预测仓|预测档案", text))
+    repo = PA if archive else MAIN
+    entries = [r for r in info["editions"] if r["repository"] == repo]
+    current = [*manifest["titles"].values(), *info["short_titles"].values()]
+    named_current = any(clean(n) in text for n in current)
+    # A bare theory name remains a glossary query, even when it was an early cover title.
+    def named(row):
+        return any(clean(t) in text for t in row["titles"].values()
+                   if t not in info["theory_names"].values())
+    matches = [row for row in entries if named(row)]
+    versions = re.findall(r"(?<![a-z0-9])(?:v\s*|版本\s*|version\s+)(\d+(?:\.\d+)+)(?![\d.a-z-])", text)
+    if not versions and re.search(r"(?<![a-z0-9])v\d+\.\d+", text) and re.search(
+            r"(?<![a-z])ieh(?![a-z])|信息存在性假说", text):
+        return "unknown_version", None
+    if not versions:
+        versions = re.findall(r"(?:ieh|信息存在性假说)\s+(\d+(?:\.\d+)+)(?![\d.a-z-])", text)
+    if not (archive or named_current or matches or re.search(
+            r"(?<![a-z])ieh(?![a-z])|information existence hypothesis|信息存在性假说", text)
+            or re.fullmatch(r"v\d+(?:\.\d+)+", text)):
+        return None, None
+    if len(set(versions)) > 1:
+        return "unknown_version", None
+    latest = info["release"]
+    if versions:
+        version = versions[0]
+        found = next((r for r in entries if version in (r["version"], r["tag"][1:])), None)
+        if found:
+            if (matches and found not in matches) or (named_current and found["titles"] != manifest["titles"]):
+                return "unknown_version", None
+            return "release", found
+        if not archive and not matches:
+            if version == latest["version"] and latest["title"] == manifest["titles"]["en"]:
+                return "release", None
+            if version == manifest["preparation"].split()[0]:
+                return "work", None
+        return "unknown_version", None
+    if matches and named_current and manifest["preparation"] != "none":
+        return "work", None
+    if matches and not archive:
+        return "release", max(matches, key=lambda r: tuple(map(int, r["version"].split("."))))
+    if archive:
+        return None, None
+    if re.search(r"正式版|已发布|released version|latest release", text):
+        return "release", next((r for r in entries if r["version"] == latest["version"]), None)
+    return None, None
+
+
+def frozen(entry, lang):
+    title = entry["titles"][lang]
+    version = entry["version"]
+    published = (entry["published_at"] or "")[:10]
+    cff = entry.get("cff")
+    date = cff["date"] if cff and cff["version"] == version else published
+    base = "https://github.com/jacob-sha/" + entry["repository"]
+    pin = base + "/blob/" + entry["commit"] + "/"
+    links = {"release": pin + ("README_EN.md" if lang == "en" and entry["repository"] == MAIN else "README.md")}
+    if published:
+        links["announcement"] = base + "/releases/tag/" + entry["tag"]
+    if cff:
+        links["archived_cff"] = pin + "CITATION.cff"
+    return dict(**entry, title=title, date=date or None), links

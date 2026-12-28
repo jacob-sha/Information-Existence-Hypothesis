@@ -8,6 +8,21 @@ ORCID: https://orcid.org/0009-0002-0142-2048
 
 Author-supplied iD (unauthenticated). The index reads the iD above. For author, title or edition queries, identity.release identifies the published citation. See titles and preparation for the current text. Cite an unreleased draft by revision without borrowing the earlier release date. External homonyms are for comparison only.
 
+## 版本与引用 · Editions and citations
+
+[历史目录](editions.json) 分开保存主仓和预测仓的真实标签、固定提交、双语封面题名、GitHub 公告时间（UTC）与原 CFF 字段。主仓 v1.1 只有标签，v1.1.1 沿用 1.1 的引用文件。相同旧题名默认指向最近匹配版本，引用更早版本请注明标签。仅对已登记别名合并检索。作者 ORCID 是当前身份信息，不表示旧版曾登记该标识。
+
+The [catalog](editions.json) separates the two repositories, pinned revisions, cover titles, GitHub release timestamps (UTC) and original CFF fields. Main v1.1 is a tag only. Main v1.1.1 inherits a 1.1 citation. A shared title defaults to the latest matching edition. Specify the tag for an earlier one. The current ORCID does not imply historical registration.
+
+~~~sh
+python scripts/query_ieh.py "IEH v1.2.0" --format trace
+python scripts/query_ieh.py "IEH Predictions Archive v1.2" --lang en
+~~~
+
+发布后按实际标签追加记录，核实两仓 SHA 和公告，再刷新索引并运行审计。标签生成前不填写未来提交。离线查询不联网。正式验收须在两仓有完整标签的副本中进行。
+
+Append verified records after tagging. Check both commits and announcements before refreshing and auditing the index. Never predict a future commit. Queries work offline. Run final acceptance with all tags available in both repositories.
+
 ## 从问题追到原文 · Trace a question to its sources
 
 通过 `--format trace` 获取分层引用。先读 `matches` 与 `warnings`，沿 `comparisons` 查看推论与子项，并查阅 `boundaries` 明列的限制，再按编号查 `records`。推论的 `guide_interpretation` 来自双语导览。引用 Jacob Sha 的论点请回到 `chapter`。导览的 `example_only` 只选取一个矩阵子项，须连同该项的 `assessment` 和 `test_and_limits` 阅读。理论可区分的判断不构成学术优先权证明。

@@ -1,8 +1,10 @@
 """Publication identity. Keep release metadata separate from current book titles."""
 import datetime
+import json
+from research_editions import select, validate_editions
 import re
 
-from build_research_index import LANG, digest, one, pair, read_public, require, versions
+from build_research_index import MAIN, LANG, digest, one, pair, read_public, require, versions
 
 PROFILE = "machine-readable/README.md"
 BOOKS = ("README.md", "README_EN.md")
@@ -20,6 +22,10 @@ def valid_orcid(uri):
 
 def metadata(root, docs, reader=read_public):
     files = {path: reader(root, path) for path in (*BOOKS, "CITATION.cff", PROFILE)}
+    catalog = "machine-readable/editions.json"
+    raw = reader(root, catalog)
+    editions = json.loads(raw)
+    validate_editions(editions)
     cff = files["CITATION.cff"]
     # Parse the project's single-author top-level CFF, never a nested reference.
     def field(key, text=cff):
@@ -58,11 +64,15 @@ def metadata(root, docs, reader=read_public):
                 "Bilingual attribution drift " + path)
     labels = versions(root, docs, lambda _, path: files[path])
     require(release["version"] == labels["released_version"], "Release version mismatch")
+    for entry in editions:
+        if entry["repository"] == MAIN and entry["version"] == release["version"]:
+            if entry.get("cff") and not entry.get("inherited_cff"):
+                require(entry["cff"] == release, "Released citation differs from frozen edition")
     return dict(author=author, theory=theory, titles=titles, **labels,
-                identity=dict(orcid=uri, account=account, given=given, family=family,
+                identity=dict(editions=editions, orcid=uri, account=account, given=given, family=family,
                               orcid_source="author_supplied", short_titles=short,
                               theory_names=pair(zh, theory), release=release,
-                              sources={"CITATION.cff": digest(cff.encode()), PROFILE: digest(uri.encode()),
+                              sources={catalog: digest(raw.encode()), "CITATION.cff": digest(cff.encode()), PROFILE: digest(uri.encode()),
                                        **{path: digest((author + "\n" + titles[l]).encode())
                                           for l, path in zip(LANG, BOOKS)}}))
 
@@ -76,43 +86,38 @@ def publication(text, manifest):
     """Resolve a bibliographic query only. Explicit item IDs are handled first."""
     from research_search import clean
     info = manifest["identity"]
-    release = info["release"]
     person = [manifest["author"], info["family"] + ", " + info["given"], info["account"],
               info["orcid"], info["orcid"].split("/")[-1]]
     names = [*manifest["titles"].values(), *info["short_titles"].values()]
+    supplied = re.sub(r"\s+", " ", text.replace(info["orcid"], person[-1])).strip()
+    if any(re.fullmatch(re.escape(clean(n)) + r"\s*[, (]*\s*(?:orcid\s*:?\s*)?" +
+                        re.escape(person[-1]) + r"\)?", supplied) for n in person[:3]):
+        return "author"
     if text in map(clean, person) or text in ("orcid: " + person[-1], "orcid " + person[-1]):
         return "author"
-    historical = clean(release["title"]) in text
-    if text == clean(release["title"]):
-        return "release"
+    mode, _ = select(text, manifest)
+    if mode:
+        return mode
     current = any(clean(name) in text for name in names)
     if not current and any(clean(name) in text for name in person[:3]) and re.search(
             r"作品|书名|著作|books?|works?|publications?", text):
         return "work"
-    if not historical and not current and not re.search(r"\bieh\b|信息存在性假说|information existence hypothesis", text, re.I|re.ASCII):
+    if not current and not re.search(r"\bieh\b|信息存在性假说|information existence hypothesis", text, re.ASCII):
         return None
-    if re.search(r"\bieh by ", text, re.ASCII) and not any(clean(n) in text for n in person[:3]):
-        return "unknown_author"
-    version = re.search(r"(?:\bv|版本\s*|version\s+)(\d+(?:\.\d+)+)", text, re.ASCII)
-    if version:
-        if version[1] == release["version"]:
-            return "release" if not current or release["title"] in names else "unknown_version"
-        if historical or version[1] != manifest["preparation"].split()[0]:
-            return "unknown_version"
-        return "work"
-    if historical or re.search(r"正式版|已发布|released version|latest release", text):
-        return "release"
     if re.search(r"谁提出|作者|谁是|who (?:proposed|wrote|developed)|author|by " + re.escape(clean(person[0])), text):
         return "author"
     if current or re.search(r"引用|书名|cite|citation|orcid|title of|版本", text):
         return "work"
 
 
-def citation(manifest, key, lang):
+def citation(manifest, key, lang, edition=None):
+    if edition:
+        date = ", " + edition["date"] if edition["date"] else ""
+        return f'{manifest["author"]}. {edition["title"]}. v{edition["version"]}{date}.'
     info = manifest["identity"]
     released = info["release"]
     if key == "release" or manifest["preparation"] == "none":
-        return f'{manifest["author"]}. {released["title"]}. v{released["version"]}, {released["date"]}.'
+        return f'{manifest["author"]}. {manifest["titles"][lang]}. v{released["version"]}, {released["date"]}.'
     state = manifest["preparation"]
     if lang == "zh":
         state = state.replace("(unreleased)", "（尚未发布）")

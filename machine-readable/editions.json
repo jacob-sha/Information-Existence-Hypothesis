@@ -1,0 +1,79 @@
+[
+  {
+    "commit": "c7d7df59064b21b5c5af6c35bcab8fffd076b2f5",
+    "published_at": "2026-07-05T03:30:45Z",
+    "repository": "Information-Existence-Hypothesis",
+    "tag": "v1.0",
+    "titles": {
+      "en": "The Information Existence Hypothesis: Deductions on Silicon-based Intelligence Evolution and Human Defensive Trajectories",
+      "zh": "信息存在性假说：关于硅基智慧进化及人类防卫路径的推演"
+    },
+    "version": "1.0"
+  },
+  {
+    "commit": "e853c22f8b999506682820719225708adf59538f",
+    "published_at": null,
+    "repository": "Information-Existence-Hypothesis",
+    "tag": "v1.1",
+    "titles": {
+      "en": "Information Existence Hypothesis",
+      "zh": "信息存在性假说"
+    },
+    "version": "1.1"
+  },
+  {
+    "cff": {
+      "date": "2026-07-04",
+      "title": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
+      "version": "1.1"
+    },
+    "commit": "1df303f2abec6037042c0fd880eb83bbd6b1ccfb",
+    "inherited_cff": true,
+    "published_at": "2026-07-05T05:44:12Z",
+    "repository": "Information-Existence-Hypothesis",
+    "tag": "v1.1.1",
+    "titles": {
+      "en": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
+      "zh": "信息存在性假说：关于硅基智慧进化与人类防卫路径的推演"
+    },
+    "version": "1.1.1"
+  },
+  {
+    "cff": {
+      "date": "2026-07-13",
+      "title": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
+      "version": "1.2"
+    },
+    "commit": "d627450bde91c45763c9d2cc94f58944593de5ae",
+    "published_at": "2026-07-13T16:04:20Z",
+    "repository": "Information-Existence-Hypothesis",
+    "tag": "v1.2.0",
+    "titles": {
+      "en": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
+      "zh": "信息存在性假说：关于硅基智慧进化与人类防卫路径的推演"
+    },
+    "version": "1.2"
+  },
+  {
+    "commit": "31fa9c19858a82dc73899b5762274952f42b4f3c",
+    "published_at": "2026-07-05T11:08:59Z",
+    "repository": "IEH-predictions",
+    "tag": "v1.1",
+    "titles": {
+      "en": "IEH Predictions Archive",
+      "zh": "IEH Predictions Archive"
+    },
+    "version": "1.1"
+  },
+  {
+    "commit": "f82ab116b5846d81d313a9ba2fdac62544bd2906",
+    "published_at": "2026-07-13T17:02:33Z",
+    "repository": "IEH-predictions",
+    "tag": "v1.2.0",
+    "titles": {
+      "en": "IEH Predictions Archive",
+      "zh": "IEH Predictions Archive"
+    },
+    "version": "1.2"
+  }
+]

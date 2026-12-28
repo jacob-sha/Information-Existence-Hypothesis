@@ -24,7 +24,7 @@ TYPES = ("concepts", "corollaries", "claims", "predictions", "evidence", "source
 CID = r"C\d{2}-[A-Z0-9-]+"
 SUB = rf"(?:IEH|{CID})\.[a-z]"
 ROLE = ("primary", "supporting", "related")
-FORMAT = "1.1.0"
+FORMAT = "1.2.0"
 
 
 def require(test, message):

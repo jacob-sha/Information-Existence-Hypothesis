@@ -137,7 +137,8 @@ def contract(folder,manifest,data):
                 if "enum" in f:require(v in f["enum"],"Invalid "+k)
                 if "minLength" in f:require(len(v)>=f["minLength"],"Empty "+k)
     require(manifest["author"]=="Jacob Sha" and manifest["languages"]==list(LANG),"Attribution or language drift")
-    from research_identity import valid_orcid
+    from research_identity import valid_orcid, validate_editions
+    validate_editions(manifest["identity"]["editions"])
     info = manifest["identity"]
     require(valid_orcid(info["orcid"]), "Invalid ORCID")
     require(info["given"] + " " + info["family"] == manifest["author"], "Author mismatch")
@@ -269,7 +270,7 @@ def self_test(pred=None):
         require(not lookup(bad_query, manifest, data)["results"], "False attribution " + bad_query)
     release = info["release"]
     cited = lookup("IEH v" + release["version"], manifest, data, "en")
-    require(cited["work"] == release["title"] and cited["selected_edition"] == release, "Release drift")
+    require(cited["work"] == release["title"] and cited["selected_edition"]["version"] == release["version"], "Release drift")
     for field in ("titles", "released_version", "preparation", "author", "identity"):
         altered = copy.deepcopy(manifest)
         altered[field] = "invalid"

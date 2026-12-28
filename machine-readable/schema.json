@@ -322,7 +322,8 @@
             "short_titles",
             "theory_names",
             "release",
-            "sources"
+            "sources",
+            "editions"
           ],
           "type": "object"
         },
@@ -675,5 +676,5 @@
       "$ref": "#/$defs/relationships"
     }
   ],
-  "title": "IEH file contracts 1.1.0"
+  "title": "IEH file contracts 1.2.0"
 }

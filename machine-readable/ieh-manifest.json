@@ -82,9 +82,88 @@
       "sha256": "970fc9c5d9d465ee99e650f544e7dc8590c93f7f64ab66f9713d7dd22e83d534"
     }
   },
-  "format_version": "1.1.0",
+  "format_version": "1.2.0",
   "identity": {
     "account": "jacob-sha",
+    "editions": [
+      {
+        "commit": "c7d7df59064b21b5c5af6c35bcab8fffd076b2f5",
+        "published_at": "2026-07-05T03:30:45Z",
+        "repository": "Information-Existence-Hypothesis",
+        "tag": "v1.0",
+        "titles": {
+          "en": "The Information Existence Hypothesis: Deductions on Silicon-based Intelligence Evolution and Human Defensive Trajectories",
+          "zh": "信息存在性假说：关于硅基智慧进化及人类防卫路径的推演"
+        },
+        "version": "1.0"
+      },
+      {
+        "commit": "e853c22f8b999506682820719225708adf59538f",
+        "published_at": null,
+        "repository": "Information-Existence-Hypothesis",
+        "tag": "v1.1",
+        "titles": {
+          "en": "Information Existence Hypothesis",
+          "zh": "信息存在性假说"
+        },
+        "version": "1.1"
+      },
+      {
+        "cff": {
+          "date": "2026-07-04",
+          "title": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
+          "version": "1.1"
+        },
+        "commit": "1df303f2abec6037042c0fd880eb83bbd6b1ccfb",
+        "inherited_cff": true,
+        "published_at": "2026-07-05T05:44:12Z",
+        "repository": "Information-Existence-Hypothesis",
+        "tag": "v1.1.1",
+        "titles": {
+          "en": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
+          "zh": "信息存在性假说：关于硅基智慧进化与人类防卫路径的推演"
+        },
+        "version": "1.1.1"
+      },
+      {
+        "cff": {
+          "date": "2026-07-13",
+          "title": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
+          "version": "1.2"
+        },
+        "commit": "d627450bde91c45763c9d2cc94f58944593de5ae",
+        "published_at": "2026-07-13T16:04:20Z",
+        "repository": "Information-Existence-Hypothesis",
+        "tag": "v1.2.0",
+        "titles": {
+          "en": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
+          "zh": "信息存在性假说：关于硅基智慧进化与人类防卫路径的推演"
+        },
+        "version": "1.2"
+      },
+      {
+        "commit": "31fa9c19858a82dc73899b5762274952f42b4f3c",
+        "published_at": "2026-07-05T11:08:59Z",
+        "repository": "IEH-predictions",
+        "tag": "v1.1",
+        "titles": {
+          "en": "IEH Predictions Archive",
+          "zh": "IEH Predictions Archive"
+        },
+        "version": "1.1"
+      },
+      {
+        "commit": "f82ab116b5846d81d313a9ba2fdac62544bd2906",
+        "published_at": "2026-07-13T17:02:33Z",
+        "repository": "IEH-predictions",
+        "tag": "v1.2.0",
+        "titles": {
+          "en": "IEH Predictions Archive",
+          "zh": "IEH Predictions Archive"
+        },
+        "version": "1.2"
+      }
+    ],
     "family": "Sha",
     "given": "Jacob",
     "orcid": "https://orcid.org/0009-0002-0142-2048",
@@ -102,7 +181,8 @@
       "CITATION.cff": "7c04b8081406a572673e96fa805270906269bcd17280eac4ff7f11a41762f600",
       "README.md": "7f6fa0b832f244653dd0f7cd037831d5b268dd4089ab98cbfd37ca68f5908ec1",
       "README_EN.md": "c0484d073f14611b993bd1cc1f5be7544869964e2db7f354594c42b9fb226d02",
-      "machine-readable/README.md": "9f6b20d86c056d957c62fe897ce1a430788fe9d7d425f55e40a9a4eb08780c25"
+      "machine-readable/README.md": "9f6b20d86c056d957c62fe897ce1a430788fe9d7d425f55e40a9a4eb08780c25",
+      "machine-readable/editions.json": "8b3fcc8202a64393a63576ec4f35233aba76e5e6752fdcb4e1db6b70b9664e3e"
     },
     "theory_names": {
       "en": "Information Existence Hypothesis",
@@ -261,7 +341,7 @@
   "preparation": "2.0 (unreleased)",
   "released_version": "1.2",
   "schema": "schema.json",
-  "schema_sha256": "c955b9099dc9c440fbf43ec172fcf4ff547fc897395f98b722c2e770d93d5c9d",
+  "schema_sha256": "57702def9b78867fdc125b8eabd93455ccb556f3e49088b8ed3c171e92b203eb",
   "status": "committed_inputs",
   "theory": "Information Existence Hypothesis",
   "theory_status": "hypothesis",
