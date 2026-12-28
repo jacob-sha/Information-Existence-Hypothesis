@@ -111,9 +111,11 @@ Project navigation, abstract, repository links, citation information, and other 
    Add reverse references only when they materially improve interpretation or prevent conceptual confusion.  
    只有在确实改善理解或避免概念混淆时，才增加反向链接。
 
-5. **Separate theory, prediction, evidence, and publication. / 区分理论、预测、证据与投稿。**  
-   Main theory files define concepts and mechanisms; prediction records archive testable claims; evidence notes evaluate external facts; publication drafts remain outside the public repository.  
-   主理论文件定义概念与机制；预测档案记录可检验主张；证据笔记评价外部事实；投稿成稿不进入公开仓库。
+5. **Distinguish theory, predictions and evidence. / 区分理论、预测与证据。**
+
+   The theory defines concepts and mechanisms. Prediction records develop testable claims. Evidence notes assess external observations.
+
+   理论正文界定概念与机制，预测档案推演可检验的命题，证据笔记评价外部观察。
 
 ---
 
@@ -313,7 +315,7 @@ When adding or updating a prediction record:
    - `supporting_corollaries`
    - `related_corollaries`
    - `legacy_corollary_refs`
-5. Keep the document archival rather than essay-like.
+5. Follow the [PA-15 workflow](https://github.com/jacob-sha/IEH-predictions/blob/main/PREDICTION_MAPPING_POLICY.md#workflow). A story, observation or question can introduce the original insight. Develop the argument into a testable prediction and adapt the sections to the subject.
 6. Include:
    - prediction;
    - theoretical basis;
@@ -323,13 +325,13 @@ When adding or updating a prediction record:
    - falsifiability conditions;
    - current status;
    - relation to existing records;
-   - publication boundary;
+   - criteria for subsequent review;
    - update history.
 7. Distinguish evidence known before registration from evidence appearing afterward.
 8. Do not describe a pre-registration event as a prediction hit.
 9. Preserve uncertainty and record weakening evidence as well as supporting evidence.
 
-预测档案的目的，是记录理论优先权、机制、可观察指标、证伪条件和后续证据，而不是形成投稿文章。
+参照 PA-15，从故事、现象或问题切入，尽早点明原创见解，顺着理论推演提出可检验的预测。分节随题材调整，逐项保留观察指标、判据、正反证据及修订记录。按[预测仓协作流程](https://github.com/jacob-sha/IEH-predictions/blob/main/PREDICTION_MAPPING_POLICY.md#workflow)核对双语定稿、证据增量和检索结果。
 
 ---
 
@@ -387,9 +389,9 @@ Each evidence note should include:
 - 档案判断；
 - 修订记录。
 
-Evidence notes must remain research records, not publication drafts.
+Explain what the source establishes, how it bears on the claim and which uncertainties remain. Keep the source, assessment and review date traceable.
 
-证据笔记必须保持研究档案性质，不得写成投稿文章。
+说明来源能够支持什么、与命题有何关联、哪些问题仍待检验。保留可追溯的来源、评价与审查日期。
 
 Update `evidence-notes/README.md` whenever a new evidence note is added.
 
@@ -405,41 +407,19 @@ For each canonical figure:
 2. Record the title, related corollary, language, and intended use in `figures/README.md`.
 3. Keep terminology rules in the glossary rather than duplicating them in the figure index.
 4. Confirm that all local image links resolve.
-5. Do not place publication-exclusive artwork or unpublished submission assets in the public repository without a deliberate publication decision.
+5. Credit external figures and document their licenses.
 
-每张规范图表应使用稳定文件名，并在 `figures/README.md` 中记录标题、相关推论、语言和用途。术语规则由 glossary 单一维护，不应在图表索引中重复。
+每张规范图表应使用稳定文件名，并在 `figures/README.md` 中记录标题、相关推论、语言和用途。术语规则由 glossary 单一维护，不应在图表索引中重复。 引用外部图件时注明来源与许可。
 
 ---
 
-## 9. Publication Boundary / 投稿与公开边界
+<a id="9-publication-boundary--投稿与公开边界"></a>
 
-Public repository files may preserve:
+## 9. Authorship and sources / 署名与来源
 
-- theoretical priority;
-- formal definitions;
-- conceptual structure;
-- mechanisms;
-- observable indicators;
-- prediction records;
-- evidence logs;
-- revision history.
+When expanding an IEH argument into a research article, cite the original author, the relevant version and the precise chapter, prediction or evidence note. Identify subsequent interpretations and link to the canonical record. For material from other sources, retain attribution and check the applicable license.
 
-Public repository files should not contain:
-
-- complete magazine essays;
-- final op-ed drafts;
-- full pitch letters;
-- publication-ready narrative openings;
-- complete unpublished submission manuscripts;
-- exclusive arguments or narrative structures reserved for active submissions.
-
-公开仓库可以保留理论优先权、正式定义、机制、预测和证据档案，但不应公开完整投稿文章、最终 pitch、可直接投稿的叙事开头或正在投稿中的独家结构。
-
-When a public article is derived from IEH:
-
-1. Record only the public link and a short description in the repository.
-2. Do not duplicate the full article unless publication rights permit it.
-3. Preserve the distinction between the canonical theory and an interpretive media article.
+围绕 IEH 命题展开研究文章时，注明原作者、所引版本及具体章节、预测或证据笔记。标明后续解读，链接规范原文。引用外部材料时保留署名，核对相应许可。
 
 ---
 
@@ -518,7 +498,7 @@ Verify:
 - [ ] Local links and figure references resolve.
 - [ ] Version numbers and dates are consistent.
 - [ ] No generated file was edited independently after the build.
-- [ ] No publication-exclusive draft was accidentally committed.
+- [ ] Sources, attribution and permissions for reused material are verified.
 
 每次实质性提交前，应确认：
 
@@ -533,7 +513,7 @@ Verify:
 - [ ] 本地链接和图片引用有效；
 - [ ] 版本号和日期一致；
 - [ ] 生成后未单独修改 README 自动生成区；
-- [ ] 未误提交投稿专属内容。
+- [ ] 引用材料的来源、署名及许可已核对。
 
 ---
 
