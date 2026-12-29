@@ -577,9 +577,9 @@ AI 教育能否提高独立审辨？随机分组后延迟进行无辅助迁移�
 <a id="pa-14"></a>
 ### PA-14
 
-**v0.2 · Active / unverified · review draft** · 2026-10-22 → 2030-12-31
+**v0.3 · Active / unverified · revised** · 2026-10-22 → 2030-12-31
 
-[跨宿主协作与硬件隔离](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md)
+[硅基智慧的活动范围与人类的控制边界](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-14) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-14)
 

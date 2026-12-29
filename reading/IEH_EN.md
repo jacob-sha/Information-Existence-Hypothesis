@@ -575,9 +575,9 @@ Related notes · —
 <a id="pa-14"></a>
 ### PA-14
 
-**v0.2 · Active / unverified · review draft** · 2026-10-22 → 2030-12-31
+**v0.3 · Active / unverified · revised** · 2026-10-22 → 2030-12-31
 
-[Cross-Host Agent Cooperation and the Control Boundaries of Hardware Isolation](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md)
+[The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-14) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-14)
 

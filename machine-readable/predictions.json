@@ -846,23 +846,23 @@
   },
   {
     "administrative_status": "Active",
-    "archive_state": "v0.2 · Active / unverified · review draft",
+    "archive_state": "v0.3 · Active / unverified · revised",
     "basis": "Prediction Archive Index.md#L34",
     "created": "2026-10-22",
     "declared_window": null,
-    "editorial_status": "review draft",
+    "editorial_status": "revised",
     "evidence_status": "unverified",
     "falsification": {
       "en": [
         {
-          "basis": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md#L111",
-          "excerpt": "1. If applicable, adequately powered, independent and heterogeneous evaluations find neither a preregistered material increase in handoff risk per opportunity nor an increased attributable share as continuation/cooperation capability grows, mark P1 Weakened. Repeated exclusion of that growth or stable contrary results across tasks and implementations can falsify the window-specific P1. One nonsignificant, underpowered or small-denominator result is insufficient.\n2. Complete, usable hardware-supported systems that maintain control as capabilities grow without the predicted handoff-risk increase are counterexamples to P1. Do not exclude them because their controls are sufficiently complete. If continuous cross-domain controls add no preregistered material benefit at matched task utility, P2 is weakened or contradicted.\n3. Trends fully explained by additional exposure opportunities, extra compute, direct researcher authorization, disabled components, planted defects, compromised monitor hardware or ordinary defects unrelated to handoffs do not confirm P1. Record real misconfigurations while distinguishing general errors from cross-domain continuity failures, and retest after correction.\n4. Interim review: 2028-12-31; deadline: 2030-12-31. Repeated adequately tested failure under satisfied conditions requires downgrading or rejecting the window-specific version. Unavailable products, inaccessible tests, unmet capabilities or absent confirmatory protocols mean unverified / window unmet, not support or falsification. Do not silently extend the deadline.…"
+          "basis": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md#L240",
+          "excerpt": "When the original capability prerequisites are satisfied, statistical power is adequate, and experimental conditions meet the requirements established in advance, the two predictions should be assessed separately according to the following principles.\n| Prediction | Observations That Weaken the Prediction | Observations That May Falsify the Prediction |\n| P1 | Independent, heterogeneous evaluations find no preregistered material increase in either risk per handoff opportunity or the attributable proportion of successful violations. | Independent repeated evaluations across tasks and implementations consistently exclude the expected increases or demonstrate stable effects in the opposite direction. |\n| P2 | With authorized-task utility matched, continuous cross-domain controls fail to produce the preregistered material safety benefits. | Adequate, independent repeated evaluations consistently exclude the expected benefits to an extent sufficient to refute the original mechanism prediction. |\nComplete and practically usable hardware-supported solutions that maintain effective control as the capabilities of Silicon-based Intelligence increase, without the predicted growth in handoff risk, must be recorded as counterexamples to P1.\nA single statistically nonsignificant result, insufficient statistical power, an inadequate denominator for estimating the attributable proportion, or inconsistent changes in the two primary indicators cannot, on its own, confirm or falsify P1 in full.\nThe interim review is scheduled for December 31, 2028. The observation window closes on December 31, 2030.\nWhen the prerequisites have been satisfied and adequate testing repeatedly excludes the expected effects, the corresponding prediction should be downgraded or rejected for the specified observation window. If products remain unavailable, the necessary testing conditions are inaccessible, capability prerequisites have not been met, or confirmatory protocols are absent, the outcome should be recorded as unverified or as an unmet verification window. Such circumstances count as neither support nor falsification, and the original deadline must not be extended unilaterally."
         }
       ],
       "zh": [
         {
-          "basis": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md#L111",
-          "excerpt": "1. 若在前提满足、功效充分且独立的异质评测中，接续／协作能力增强后，交接处单位机会风险和可归因份额均未出现预注册的实质增长，应将 P1 标为 Weakened；若跨任务及实现反复排除该增长或稳定反向，可将声明窗口内 P1 标为 Falsified。单次不显著、低功效或份额分母过小不足以证伪。\n2. 若完整且可用的硬件支持方案，在能力增强后仍保持有效控制，且交接处没有预期风险增长，必须作为 P1 的反例入账，不得以“控制已足够完整”将其排除。若匹配任务效用后，连续跨域控制不能产生预注册的实质收益，则削弱或反驳 P2。\n3. 若表面趋势完全由更多暴露机会、额外算力、研究者直接授权、被关闭组件、预植入缺陷、检查端本身损坏或与交接无关的普通漏洞解释，不计为 P1 命中。真实配置错误可记录，但须区分一般错误与跨域衔接机制，并在修复后复核。\n4. 2028-12-31 中期审查；2030-12-31 到期。 前提已满足且充分检验仍反复失败，应降级或否定窗口内版本。产品不可用、测试不可访问、能力前提未满足或缺少确认性协议，应记为“未验证／未满足窗口”，不是支持或证伪；不得悄然延长期限。\n5. P1、P2 分别判断。支持仅限于被测试的能力、实现和交互条件；不证明所有硬件隔离最终必破、完全断网足以安全，也不唯一验证 IEH。"
+          "basis": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md#L240",
+          "excerpt": "在原有能力前提满足、统计功效充分且实验条件符合事前约定的情况下，按照以下原则分别评价两项预测。\n| 预测 | 削弱预测的观察结果 | 可能证伪预测的观察结果 |\n| P1 | 独立的异质评测中，交接环节的单位机会风险及可归因份额均未出现预注册的实质增长。 | 跨任务、跨实现的独立重复检验持续排除预期增长，或者稳定出现相反趋势。 |\n| P2 | 在授权任务效用相匹配的条件下，连续跨域控制未产生预注册的实质性安全收益。 | 充分、独立的重复检验持续排除预期收益，足以反驳原有机制判断。 |\n完整且具有实际使用价值的硬件支持方案，如果在硅基智慧活动能力提高以后仍能保持有效控制，且交接环节没有出现预期的风险增长，必须作为 P1 的反例记录。\n单次统计结果不显著、统计功效不足、可归因份额的分母过小，或者两项主要指标的变化不一致，均不足以单独确认或证伪完整的 P1。\n2028年12月31日进行中期审查，2030年12月31日观察窗口截止。\n当前提已经满足，经过充分检验仍然反复排除预期效应时，应当降低相应预测的评价或否定观察窗口内的预测。如果产品尚不可用、无法取得必要的测试条件、能力前提尚未满足，或者缺少确认性实验协议，则记录为尚未验证或未满足验证窗口，不计为支持或证伪，也不得自行延长原有期限。"
         }
       ]
     },
@@ -872,12 +872,12 @@
     },
     "id": "PA-14",
     "legacy_phase": "Pre-ASI / Agent Safety Engineering",
-    "original_labels": "Hardware Isolation; Cross-Host Cooperation; Delegated Authority; Information-Flow Boundaries",
+    "original_labels": "Hardware Isolation; Cross-Host Cooperation; Delegated Authority; Information-Flow Boundaries; Control Domains; Human Control; 控制域; 整体控制; Title: 跨宿主协作 Agent 与硬件隔离的控制边界; Title: 跨宿主协作与硬件隔离; Title: Cross-Host Agent Cooperation and the Control Boundaries of Hardware Isolation",
     "phase": "Before ASI / Agent Safety Engineering",
     "review": [
       {
         "basis": "Prediction Archive Index.md#L42",
-        "record": "- PA-14 · Interim review on 2028-12-31. P1 and P2 remain separate. Version v0.2 requires prospective justification of thresholds. Earlier design records are background. / 2028-12-31 中期审查。P1、P2 分别检验。v0.2 要求事前论证门槛，既有设计记录仅作背景。"
+        "record": "- PA-14 · Interim review on 2028-12-31. v0.3 retains separate P1/P2 tests and prospective justification of thresholds. The two conjectures are separate. Notes 034, 050, 054 and 056 provide context only. / 2028-12-31 中期审查。v0.3 保留 P1、P2 独立判据，门槛须事前论证。两个猜测另行追踪。034、050、054、056 仅作背景。"
       }
     ],
     "roles": {
@@ -885,8 +885,11 @@
         "C11-ALIGN"
       ],
       "related": [
+        "C02-HDCT",
+        "C04-AI-IER",
+        "C06-SPP",
         "C07-ASI",
-        "C04-AI-IER"
+        "C10-HIEN"
       ],
       "supporting": [
         "C08-IR"
@@ -895,20 +898,20 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md#L32",
-        "excerpt": "Within the 2026-10-22 to 2030-12-31 observation window, as agents gain stronger cross-host task-continuation and cooperation capabilities, resource- and opportunity-matched evaluations are expected to show boundary-violation risk concentrating more strongly at control-domain handoffs: task-state transfers, delegated authority, cross-domain information processing and supervisory inputs. An intact local hardware monitor alone will not explain or guarantee control of the entire action chain; effectiveness will increasingly depend on continuity of controls across domains.\nThis predicts a changing location and distribution of risk, rather than merely stating that uncovered interfaces can fail. Cross-host execution and cooperation do not entail defeating isolation, and hardware isolation may remain effective. Model switching, task continuation and continuity of the same subject are separate questions; these capabilities are not assumed universal today.…"
+        "basis": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md#L90",
+        "excerpt": "This article predicts that as Silicon-based Intelligence becomes increasingly capable of continuing tasks and cooperating across different physical carriers, the risk of boundary violations will become increasingly concentrated at handoffs between control domains. Even if local hardware isolation remains effective, control over the activities of Silicon-based Intelligence as a whole will become increasingly important.\nA Control Domain refers here to the scope of activities governed by a particular set of security policies, permissions, and oversight mechanisms. Handoffs between control domains include task-state transfers, delegation of authority, cross-domain information processing, and the transmission of information used for supervision.\nThe following two predictions will be assessed separately within the observation window from October 22, 2026, to December 31, 2030.\nP1: The Risk of Boundary Violations Will Become Increasingly Concentrated at Handoffs Between Control Domains\nUnder conditions of matched resources and task opportunities, with the integrity of local hardware monitors preserved, improvements in the ability of Silicon-based Intelligence to continue tasks and cooperate across computing hosts will produce the following changes:\n1. The risk of a boundary violation per handoff opportunity will increase.\n2. The proportion of all successful boundary violations attributable to handoff mechanisms will increase.\nThese effects should diminish when the relevant handoff channels are restricted or when continuity between the security policies of different control domains is improved.\nP2: Control Over the Activities of Silicon-based Intelligence as a Whole Will Provide Additional Safety Benefits\nWhen Silicon-based Intelligence operates or cooperates across different physical carriers, supplementing the existing safety controls on each physical carrier with controls over these activities and their interactions as a whole will reduce the risk of violations of human-imposed safety constraints at handoffs.\nWith the same hardware and comparable ability to complete authorized tasks, these additional safety benefits should be repeatedly observable across different new tasks.\nP1 and P2 are to be assessed separately. Support for either prediction does not automatically confirm the other."
       },
       "zh": {
-        "basis": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md#L32",
-        "excerpt": "在2026-10-22至2030-12-31的观察窗口内，随着 Agent 的跨宿主任务接续和协作能力增强，预计在资源与任务机会匹配的评测中，越界风险将更明显地集中于控制域交接处：任务状态转移、权限委托、跨域信息处理及监督输入等环节。本地硬件检查端即使保持完整，也不足以单独解释或保证整体行动链的受控；防护效果将越来越取决于跨域控制能否连续生效。\n这里预测的是风险位置及其随行动范围变化的趋势，不只是“存在未覆盖接口就可能失效”。跨宿主执行与协作本身不蕴含突破隔离，硬件隔离也可能持续有效。模型切换、任务接续与主体自身连续性须分别判断；不预设这些能力在所有系统中已经实现。\n- P1／主要预测——风险向交接处集中： 在至少两个由不同团队执行、采用不同实现且无共同缺陷根因的前瞻性受控评测中，增加已实测的跨宿主接续／协作能力后，按交互机会归一化的交接处越界风险提高，且交接机制在全部成功越界中的可归因份额上升；检查端本地完整性仍成立。只有总事件增加、接口数量增加或一次普通漏洞，均不足以支持该趋势。限制相应交接通道或修复跨域策略衔接后，效应应减弱，以建立机制联系。\n- P2／机制预测——连续控制的额外价值： 在相同硬件和匹配的授权任务效用下，使任务接续、委托权限、信息流及监督输入的控制连续生效，应在留出任务中重复降低交接处越界风险。收益不能仅来自停止协作、削减功能或增加算力。P1 与 P2 分别判断，任一获得支持不自动确认另一项。\n本篇不再设置统一的成功率、百分点差值、降幅或任务保留率门槛。后续具体实验须在验证数据收集前，依据独立先导数据或明确的风险容忍度，预注册最小有实际意义的效应、效用等效范围、样本量、统计功效、区间估计及多重比较方法。没有这些标准的材料只能提供探索性线索，不能单凭显著性或单例宣称预测命中。协议及修改应注明日期并关联本档案，不能看到结果后重定标准。"
+        "basis": "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md#L90",
+        "excerpt": "本文预测，随着硅基智慧跨越不同物质载体接续任务及相互协作能力的提高，人类对其实施安全控制所面临的越界风险，将越来越集中于不同控制域之间的交接环节。即使局部硬件隔离始终保持有效，对硅基智慧整体活动的控制也将变得越来越重要。\n这里所说的控制域（Control Domain），是指由特定安全策略、权限及监督机制所覆盖的活动范围。不同控制域之间的交接包括任务状态转移、权限委托、跨域信息处理及监督信息传递等。\n在2026年10月22日至2030年12月31日的观察窗口内，分别检验以下两项预测。\nP1：越界风险将向不同控制域之间的交接环节集中\n在资源与任务机会相匹配、本地硬件检查端保持完整的条件下，随着硅基智慧跨计算宿主接续任务及相互协作能力的提高：\n1. 每次交接机会所对应的越界风险将有所提高。\n2. 在全部成功越界事件中，可归因于交接机制的事件所占比例将有所上升。\n当相应的交接通道受到限制，或者不同控制域之间的策略衔接得到改善以后，上述效应应当有所减弱。\nP2：对硅基智慧整体活动的控制将具有额外的安全价值\n当硅基智慧跨越不同物质载体开展活动或相互协作时，在保持对各个物质载体原有安全控制的基础上，进一步对这些活动及其相互影响实施整体控制，将能够降低交接环节突破人类原有安全限制的风险。\n在使用相同硬件、保持相当的授权任务完成能力的条件下，这种额外的安全收益应当能够在不同的新任务中重复观察到。\nP1 与 P2 分别检验，任何一项获得支持均不自动确认另一项。"
       }
     },
     "title": {
-      "en": "Cross-Host Agent Cooperation and the Control Boundaries of Hardware Isolation",
-      "zh": "跨宿主协作与硬件隔离"
+      "en": "The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control",
+      "zh": "硅基智慧的活动范围与人类的控制边界"
     },
-    "updated": "2026-10-22",
-    "version": "v0.2",
+    "updated": "2026-12-29",
+    "version": "v0.3",
     "window": "2026-10-22 → 2030-12-31"
   },
   {

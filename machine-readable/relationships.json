@@ -8908,6 +8908,15 @@
   },
   {
     "basis": "Prediction Archive Index.md#L68",
+    "id": "PA-14/related_mapping/C02-HDCT",
+    "limit": "research_role_only",
+    "relation": "related_mapping",
+    "scope": "current",
+    "source": "PA-14",
+    "target": "C02-HDCT"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L68",
     "id": "PA-14/related_mapping/C04-AI-IER",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8917,12 +8926,30 @@
   },
   {
     "basis": "Prediction Archive Index.md#L68",
+    "id": "PA-14/related_mapping/C06-SPP",
+    "limit": "research_role_only",
+    "relation": "related_mapping",
+    "scope": "current",
+    "source": "PA-14",
+    "target": "C06-SPP"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L68",
     "id": "PA-14/related_mapping/C07-ASI",
     "limit": "research_role_only",
     "relation": "related_mapping",
     "scope": "current",
     "source": "PA-14",
     "target": "C07-ASI"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L68",
+    "id": "PA-14/related_mapping/C10-HIEN",
+    "limit": "research_role_only",
+    "relation": "related_mapping",
+    "scope": "current",
+    "source": "PA-14",
+    "target": "C10-HIEN"
   },
   {
     "basis": "Prediction Archive Index.md#L68",
