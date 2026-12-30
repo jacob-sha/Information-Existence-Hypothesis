@@ -495,6 +495,13 @@
         "matrix_version": {
           "type": "string"
         },
+        "metrics": {
+          "required": [
+            "path",
+            "sha256"
+          ],
+          "type": "object"
+        },
         "null_policy": {
           "type": "string"
         },
@@ -549,7 +556,8 @@
         "theory",
         "theory_status",
         "titles",
-        "identity"
+        "identity",
+        "metrics"
       ],
       "type": "object"
     },

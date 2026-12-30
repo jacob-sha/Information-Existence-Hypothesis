@@ -101,8 +101,29 @@ def paper(root, data, manifest, temp):
 
 
 def exercise(docs,pa,data,manifest,added,revision):
-    rows,_=b.compile_data(added,pa)
+    rows,coverage=b.compile_data(added,pa)
     rows.update({k:data[k] for k in formal.KINDS})
+    import research_metrics as metrics
+    import copy
+    direct=metrics.pairs(data,pa)
+    before=metrics.compute(data,manifest,direct)
+    after=metrics.compute(rows,dict(manifest,coverage=coverage),metrics.pairs(rows,pa))
+    require(after["counts"]["evidence"]==before["counts"]["evidence"]+1 and
+            after["prediction_note_pairs"]==direct,"Note intake changed direct citations")
+    print("OK metrics intake",after["counts"]["evidence"])
+    rejected("duplicate prediction-note pair",lambda:metrics.compute(data,manifest,direct+direct[:1]))
+    for case,collection,field,value in [
+            ("mismatched assessment","claims","assessment",dict(zh="经验 · 有限",en="ungraded")),
+            ("unknown note role","evidence","evidence_role","?"),
+            ("lost source scope","evidence","groups",["group:unknown"])]:
+        altered=copy.deepcopy(data)
+        altered[collection][0][field]=value
+        rejected(case,lambda:metrics.compute(altered,manifest,direct))
+    missing=dict(pa)
+    path=data["predictions"][0]["files"]["en"]
+    missing[path]=missing[path]+"\nevidence-notes/"+rows["evidence"][-1]["id"]+"-test.md"
+    if direct:
+        rejected("one-language note citation",lambda:metrics.pairs(data,missing))
     delta=review.row_changes(review.tables(data),review.tables(rows))
     note=rows["evidence"][-1]["id"]
     require(delta.get(note)==["added"] and "IEH.a" in review.impact(rows,pa,[note])["matrix"],

@@ -655,6 +655,9 @@ def package(main, pred, contract):
                   datasets={k:dict(path=k+".json",sha256=digest(output[k+".json"]),records=len(data[k])) for k in data},
                   null_policy="Unknown or unspecified. See original record. No imputation.",
                   limits="Active is an administrative status. Associations do not establish support. Do not count notes or URLs as independent studies.")
+    import research_metrics as metrics
+    output["metrics.json"]=encode(metrics.compute(data,manifest,metrics.pairs(data,pa)))
+    manifest["metrics"]=dict(path="metrics.json",sha256=digest(output["metrics.json"]))
     from check_research_index import contract as validate_contract
     validate_contract(contract,manifest,data)
     output["ieh-manifest.json"]=encode(manifest)

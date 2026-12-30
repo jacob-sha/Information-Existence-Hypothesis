@@ -184,3 +184,11 @@ python scripts/check_research_index.py --predictions-repo ../IEH-predictions
 缺源或校验失败时停止刷新，检查原档和路径。首次缺源无法建立快照。输入有改动时仅可用 --preview 生成本地预览，会替换本地快照，不用于发布。主仓记录最近涉及输入的提交，预测仓和数学仓锁定各自 HEAD。正文换行统一为 LF 后计算来源摘要。数据格式版本与理论版本独立。
 
 Missing sources or failed checks stop a refresh. Without an existing snapshot, restore all three checkouts first. For dirty inputs, --preview replaces the local snapshot with a nonpublishable preview. The main revision tracks the last commit touching inputs. The prediction and formalization archives each pin HEAD. Input hashes use UTF-8 with LF. Format versions are independent of theory releases.
+
+## 研究统计 · Research metrics
+
+[中文](../RESEARCH_METRICS_ZH.md) · [English](../RESEARCH_METRICS_EN.md) · [metrics.json](metrics.json)
+
+使用 `python -B scripts/query_ieh.py 研究统计` 或 `python -B scripts/query_ieh.py metrics --lang en --format json`。清单 metrics 字段校验汇总文件。counts 记录总量，prediction_note_pairs 按档案和笔记编号去重。shared_scopes 保留局部重叠和版本说明，boundary_notes 仅列主角色 N。附加预测与猜测按含该分类的档案计数，允许重叠。统计不评价单项预测是否成立。
+
+Run the commands above from the theory root. The manifest metrics field pins the summary checksum. counts gives totals. prediction_note_pairs deduplicates by archive and note ID. shared_scopes preserves partial overlap and revisions. boundary_notes lists primary role N only. Addition and conjecture counts cover archives and can overlap. Use the underlying records for evidence and verdicts. Refresh with maintain_ieh.py as documented in [WORKFLOW](../WORKFLOW.md).

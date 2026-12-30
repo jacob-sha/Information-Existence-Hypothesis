@@ -1,0 +1,910 @@
+{
+  "archive_evidence_status": {
+    "Early Signals Detected": 1,
+    "Mechanism Partially Validated": 1,
+    "unspecified": 1,
+    "unverified": 12
+  },
+  "archives_with_additions": [
+    "PA-04",
+    "PA-06",
+    "PA-10",
+    "PA-11"
+  ],
+  "archives_with_conjectures": [
+    "PA-01",
+    "PA-02",
+    "PA-03",
+    "PA-04",
+    "PA-05",
+    "PA-07",
+    "PA-08",
+    "PA-09",
+    "PA-11",
+    "PA-12",
+    "PA-13",
+    "PA-14"
+  ],
+  "assessments": [
+    {
+      "count": 3,
+      "en": "Placeholder · pending definition",
+      "zh": "占位 · 待定义"
+    },
+    {
+      "count": 2,
+      "en": "Definition · ungraded",
+      "zh": "定义 · 不评级"
+    },
+    {
+      "count": 5,
+      "en": "Mechanism · prerequisite only",
+      "zh": "机制 · 仅前提"
+    },
+    {
+      "count": 1,
+      "en": "Mechanism · insufficient",
+      "zh": "机制 · 证据不足"
+    },
+    {
+      "count": 4,
+      "en": "Conditional · unconfirmed",
+      "zh": "条件 · 未确证"
+    },
+    {
+      "count": 4,
+      "en": "Empirical · limited",
+      "zh": "经验 · 有限"
+    },
+    {
+      "count": 1,
+      "en": "Normative · ungraded",
+      "zh": "规范 · 不评级"
+    },
+    {
+      "count": 17,
+      "en": "Prediction · insufficient",
+      "zh": "预测 · 不足"
+    }
+  ],
+  "author": "Jacob Sha",
+  "boundary_notes": [
+    "022",
+    "028",
+    "034",
+    "035",
+    "039",
+    "055"
+  ],
+  "counts": {
+    "active_corollaries": 11,
+    "claim_note_pairs": 100,
+    "claims": 37,
+    "claims_with_notes": 19,
+    "evidence": 56,
+    "formal_entries": 36,
+    "notes_cited_by_predictions": 49,
+    "papers": 2,
+    "placeholder_corollaries": 3,
+    "prediction_note_pairs": 156,
+    "predictions": 15,
+    "references": 288,
+    "scope_records": 6,
+    "testable": 31,
+    "testable_with_notes": 16
+  },
+  "coverage_by_parent": {
+    "C01-IER": {
+      "total": 2,
+      "with_notes": 2
+    },
+    "C02-HDCT": {
+      "total": 6,
+      "with_notes": 4
+    },
+    "C03-BS": {
+      "total": 4,
+      "with_notes": 0
+    },
+    "C04-AI-IER": {
+      "total": 4,
+      "with_notes": 4
+    },
+    "C05-PBP": {
+      "total": 2,
+      "with_notes": 2
+    },
+    "C06-SPP": {
+      "total": 3,
+      "with_notes": 1
+    },
+    "C07-ASI": {
+      "total": 2,
+      "with_notes": 2
+    },
+    "C08-IR": {
+      "total": 3,
+      "with_notes": 2
+    },
+    "C09-SC": {
+      "total": 2,
+      "with_notes": 0
+    },
+    "C10-HIEN": {
+      "total": 2,
+      "with_notes": 0
+    },
+    "C11-ALIGN": {
+      "total": 2,
+      "with_notes": 1
+    },
+    "C12-GOV": {
+      "total": 1,
+      "with_notes": 0
+    },
+    "C13-WAR": {
+      "total": 1,
+      "with_notes": 0
+    },
+    "C14-EDU": {
+      "total": 1,
+      "with_notes": 0
+    },
+    "concept:IEH": {
+      "total": 2,
+      "with_notes": 1
+    }
+  },
+  "evidence_roles": {
+    "B": 17,
+    "F": 6,
+    "I": 11,
+    "M": 16,
+    "N": 6
+  },
+  "evidence_through": "2026-12-25",
+  "historical": {
+    "claims": 36,
+    "date": "2026-12-16",
+    "evidence": 48,
+    "matrix_snapshot": "9888c79",
+    "predictions": 15
+  },
+  "latest_prediction_revision": "2026-12-30",
+  "limits": {
+    "en": "Counts cover archives and distinct ID pairs. Citations do not establish validation. Do not subtract scope records. Direct external observations, independent study totals and hit rates are not counted.",
+    "zh": "按档案及唯一编号对计数。引用不等于验证，同源记录不可直接相减。未统计外部直接观察、独立研究总数或预测命中率。"
+  },
+  "orcid": "https://orcid.org/0009-0002-0142-2048",
+  "origins": {
+    "formalization": {
+      "commit": "a9f7a280734dbee239a39f0b50a95e93c1389114",
+      "dirty": false
+    },
+    "main": {
+      "commit": "bbfb89a0820585ebcacd092c37fa0668372ade05",
+      "dirty": false
+    },
+    "predictions": {
+      "commit": "ee5022143528060809ec00fea042ec64a99c9fe4",
+      "dirty": false
+    }
+  },
+  "prediction_note_pairs": [
+    [
+      "PA-01",
+      "015"
+    ],
+    [
+      "PA-01",
+      "021"
+    ],
+    [
+      "PA-01",
+      "025"
+    ],
+    [
+      "PA-01",
+      "034"
+    ],
+    [
+      "PA-01",
+      "036"
+    ],
+    [
+      "PA-01",
+      "045"
+    ],
+    [
+      "PA-01",
+      "047"
+    ],
+    [
+      "PA-01",
+      "050"
+    ],
+    [
+      "PA-01",
+      "052"
+    ],
+    [
+      "PA-01",
+      "053"
+    ],
+    [
+      "PA-02",
+      "019"
+    ],
+    [
+      "PA-02",
+      "024"
+    ],
+    [
+      "PA-02",
+      "031"
+    ],
+    [
+      "PA-02",
+      "038"
+    ],
+    [
+      "PA-03",
+      "001"
+    ],
+    [
+      "PA-03",
+      "020"
+    ],
+    [
+      "PA-03",
+      "022"
+    ],
+    [
+      "PA-03",
+      "024"
+    ],
+    [
+      "PA-03",
+      "025"
+    ],
+    [
+      "PA-03",
+      "028"
+    ],
+    [
+      "PA-03",
+      "029"
+    ],
+    [
+      "PA-03",
+      "030"
+    ],
+    [
+      "PA-03",
+      "031"
+    ],
+    [
+      "PA-03",
+      "033"
+    ],
+    [
+      "PA-03",
+      "034"
+    ],
+    [
+      "PA-03",
+      "035"
+    ],
+    [
+      "PA-03",
+      "036"
+    ],
+    [
+      "PA-03",
+      "039"
+    ],
+    [
+      "PA-03",
+      "045"
+    ],
+    [
+      "PA-03",
+      "046"
+    ],
+    [
+      "PA-03",
+      "047"
+    ],
+    [
+      "PA-03",
+      "049"
+    ],
+    [
+      "PA-03",
+      "051"
+    ],
+    [
+      "PA-03",
+      "052"
+    ],
+    [
+      "PA-03",
+      "054"
+    ],
+    [
+      "PA-04",
+      "025"
+    ],
+    [
+      "PA-04",
+      "030"
+    ],
+    [
+      "PA-04",
+      "033"
+    ],
+    [
+      "PA-04",
+      "036"
+    ],
+    [
+      "PA-04",
+      "045"
+    ],
+    [
+      "PA-04",
+      "046"
+    ],
+    [
+      "PA-04",
+      "047"
+    ],
+    [
+      "PA-04",
+      "049"
+    ],
+    [
+      "PA-04",
+      "051"
+    ],
+    [
+      "PA-04",
+      "052"
+    ],
+    [
+      "PA-05",
+      "025"
+    ],
+    [
+      "PA-05",
+      "033"
+    ],
+    [
+      "PA-05",
+      "036"
+    ],
+    [
+      "PA-05",
+      "045"
+    ],
+    [
+      "PA-05",
+      "047"
+    ],
+    [
+      "PA-05",
+      "052"
+    ],
+    [
+      "PA-06",
+      "015"
+    ],
+    [
+      "PA-06",
+      "023"
+    ],
+    [
+      "PA-06",
+      "025"
+    ],
+    [
+      "PA-06",
+      "033"
+    ],
+    [
+      "PA-06",
+      "036"
+    ],
+    [
+      "PA-06",
+      "038"
+    ],
+    [
+      "PA-06",
+      "041"
+    ],
+    [
+      "PA-06",
+      "044"
+    ],
+    [
+      "PA-06",
+      "048"
+    ],
+    [
+      "PA-06",
+      "049"
+    ],
+    [
+      "PA-06",
+      "051"
+    ],
+    [
+      "PA-06",
+      "052"
+    ],
+    [
+      "PA-06",
+      "053"
+    ],
+    [
+      "PA-06",
+      "055"
+    ],
+    [
+      "PA-07",
+      "024"
+    ],
+    [
+      "PA-07",
+      "031"
+    ],
+    [
+      "PA-09",
+      "011"
+    ],
+    [
+      "PA-09",
+      "013"
+    ],
+    [
+      "PA-09",
+      "019"
+    ],
+    [
+      "PA-09",
+      "031"
+    ],
+    [
+      "PA-09",
+      "036"
+    ],
+    [
+      "PA-09",
+      "038"
+    ],
+    [
+      "PA-09",
+      "052"
+    ],
+    [
+      "PA-09",
+      "055"
+    ],
+    [
+      "PA-10",
+      "003"
+    ],
+    [
+      "PA-10",
+      "005"
+    ],
+    [
+      "PA-10",
+      "007"
+    ],
+    [
+      "PA-10",
+      "011"
+    ],
+    [
+      "PA-10",
+      "012"
+    ],
+    [
+      "PA-10",
+      "013"
+    ],
+    [
+      "PA-10",
+      "019"
+    ],
+    [
+      "PA-10",
+      "020"
+    ],
+    [
+      "PA-10",
+      "022"
+    ],
+    [
+      "PA-10",
+      "023"
+    ],
+    [
+      "PA-10",
+      "024"
+    ],
+    [
+      "PA-10",
+      "027"
+    ],
+    [
+      "PA-10",
+      "031"
+    ],
+    [
+      "PA-10",
+      "035"
+    ],
+    [
+      "PA-10",
+      "039"
+    ],
+    [
+      "PA-10",
+      "040"
+    ],
+    [
+      "PA-10",
+      "041"
+    ],
+    [
+      "PA-10",
+      "042"
+    ],
+    [
+      "PA-10",
+      "043"
+    ],
+    [
+      "PA-10",
+      "044"
+    ],
+    [
+      "PA-10",
+      "048"
+    ],
+    [
+      "PA-10",
+      "051"
+    ],
+    [
+      "PA-10",
+      "053"
+    ],
+    [
+      "PA-10",
+      "054"
+    ],
+    [
+      "PA-11",
+      "008"
+    ],
+    [
+      "PA-11",
+      "009"
+    ],
+    [
+      "PA-11",
+      "014"
+    ],
+    [
+      "PA-11",
+      "021"
+    ],
+    [
+      "PA-11",
+      "022"
+    ],
+    [
+      "PA-11",
+      "025"
+    ],
+    [
+      "PA-11",
+      "026"
+    ],
+    [
+      "PA-11",
+      "028"
+    ],
+    [
+      "PA-11",
+      "032"
+    ],
+    [
+      "PA-11",
+      "033"
+    ],
+    [
+      "PA-11",
+      "034"
+    ],
+    [
+      "PA-11",
+      "035"
+    ],
+    [
+      "PA-11",
+      "036"
+    ],
+    [
+      "PA-11",
+      "039"
+    ],
+    [
+      "PA-11",
+      "045"
+    ],
+    [
+      "PA-11",
+      "047"
+    ],
+    [
+      "PA-11",
+      "049"
+    ],
+    [
+      "PA-11",
+      "050"
+    ],
+    [
+      "PA-11",
+      "051"
+    ],
+    [
+      "PA-11",
+      "052"
+    ],
+    [
+      "PA-11",
+      "053"
+    ],
+    [
+      "PA-11",
+      "054"
+    ],
+    [
+      "PA-11",
+      "056"
+    ],
+    [
+      "PA-12",
+      "014"
+    ],
+    [
+      "PA-12",
+      "015"
+    ],
+    [
+      "PA-12",
+      "016"
+    ],
+    [
+      "PA-12",
+      "022"
+    ],
+    [
+      "PA-12",
+      "025"
+    ],
+    [
+      "PA-12",
+      "028"
+    ],
+    [
+      "PA-12",
+      "029"
+    ],
+    [
+      "PA-12",
+      "031"
+    ],
+    [
+      "PA-12",
+      "032"
+    ],
+    [
+      "PA-12",
+      "033"
+    ],
+    [
+      "PA-12",
+      "034"
+    ],
+    [
+      "PA-12",
+      "036"
+    ],
+    [
+      "PA-12",
+      "039"
+    ],
+    [
+      "PA-12",
+      "045"
+    ],
+    [
+      "PA-12",
+      "046"
+    ],
+    [
+      "PA-12",
+      "047"
+    ],
+    [
+      "PA-12",
+      "051"
+    ],
+    [
+      "PA-12",
+      "052"
+    ],
+    [
+      "PA-12",
+      "055"
+    ],
+    [
+      "PA-13",
+      "024"
+    ],
+    [
+      "PA-13",
+      "027"
+    ],
+    [
+      "PA-13",
+      "031"
+    ],
+    [
+      "PA-13",
+      "050"
+    ],
+    [
+      "PA-13",
+      "052"
+    ],
+    [
+      "PA-13",
+      "053"
+    ],
+    [
+      "PA-13",
+      "056"
+    ],
+    [
+      "PA-14",
+      "034"
+    ],
+    [
+      "PA-14",
+      "050"
+    ],
+    [
+      "PA-14",
+      "054"
+    ],
+    [
+      "PA-14",
+      "056"
+    ],
+    [
+      "PA-15",
+      "046"
+    ],
+    [
+      "PA-15",
+      "047"
+    ],
+    [
+      "PA-15",
+      "052"
+    ],
+    [
+      "PA-15",
+      "056"
+    ]
+  ],
+  "shared_scopes": [
+    {
+      "basis": "evidence-notes/README.md#L90",
+      "description": {
+        "en": "One incident. The external investigation adds a second perspective.",
+        "zh": "同一事件，外部调查增加解释依据。"
+      },
+      "id": "group:008-021",
+      "kind": "shared_scope",
+      "notes": [
+        "008",
+        "021"
+      ]
+    },
+    {
+      "basis": "evidence-notes/README.md#L91",
+      "description": {
+        "en": "Mimir v1 and DIME v2 share one study record. Retain the version used.",
+        "zh": "同一研究更名修订，保留原用版本。"
+      },
+      "id": "group:013",
+      "kind": "shared_scope",
+      "notes": [
+        "013"
+      ]
+    },
+    {
+      "basis": "evidence-notes/README.md#L92",
+      "description": {
+        "en": "Only S11 in 048 shares the manuscript in 041. Assess the other studies separately.",
+        "zh": "仅 S11 与 041 同稿，其他研究各自核查。"
+      },
+      "id": "group:041-048",
+      "kind": "shared_scope",
+      "notes": [
+        "041",
+        "048"
+      ]
+    },
+    {
+      "basis": "evidence-notes/README.md#L93",
+      "description": {
+        "en": "Report costs by version. A revision is not an independent replication.",
+        "zh": "v1 与 v2 成本数字分列，修订不计独立复现。"
+      },
+      "id": "group:044",
+      "kind": "shared_scope",
+      "notes": [
+        "044"
+      ]
+    },
+    {
+      "basis": "evidence-notes/README.md#L94",
+      "description": {
+        "en": "EIM-1 S1 and S2 cover one incident. Version 0.3 remains under review.",
+        "zh": "初报与完整调查合并记录，v0.3 仍待审阅。"
+      },
+      "event_count": 1,
+      "id": "group:052",
+      "kind": "event",
+      "notes": [
+        "052"
+      ],
+      "reports": [
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+      ]
+    },
+    {
+      "basis": "evidence-notes/README.md#L95",
+      "description": {
+        "en": "Shared S1. The 861 monitoring trials in 054 come from S2.",
+        "zh": "共用 S1。054 的 861 条监控测试轨迹来自 S2。"
+      },
+      "id": "group:054-056",
+      "kind": "shared_scope",
+      "notes": [
+        "054",
+        "056"
+      ]
+    }
+  ],
+  "source_types": {
+    "A": 4,
+    "P": 23,
+    "P + A": 1,
+    "R": 25,
+    "T": 2,
+    "X": 1
+  },
+  "status": "committed_inputs"
+}

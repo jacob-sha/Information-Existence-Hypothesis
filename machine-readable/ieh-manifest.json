@@ -205,6 +205,10 @@
   ],
   "limits": "Active is an administrative status. Associations do not establish support. Do not count notes or URLs as independent studies.",
   "matrix_version": "1.0",
+  "metrics": {
+    "path": "metrics.json",
+    "sha256": "c5f70107cc1390968df53b9bf4aa3c4890b6e8713d4fad83699d3ab26baccae0"
+  },
   "null_policy": "Unknown or unspecified. See original record. No imputation.",
   "origins": {
     "formalization": {
@@ -224,12 +228,12 @@
       "repository": "Information-Existence-Hypothesis-Formalization"
     },
     "main": {
-      "commit": "6f8daac411daae263b26eda0b90cc13c5a026bb2",
+      "commit": "bbfb89a0820585ebcacd092c37fa0668372ade05",
       "dirty": false,
       "files": {
         "COROLLARY_REGISTRY.md": "6ec320240be9c32e07259fc8cc461a4927a989c12b8735bb06734a299117d4be",
-        "IEH_EVIDENCE_MATRIX_EN.md": "7f2cbca9ef6ecf89d69cd35e2f7c6fbb608ccf41534cfffaeb63a5dcef8dd69d",
-        "IEH_EVIDENCE_MATRIX_ZH.md": "a5d31fd906a5cb41764f315807eb722ea450781ce293e23f2d3a59152cfd21e5",
+        "IEH_EVIDENCE_MATRIX_EN.md": "88d430f1cd86d9f94bb11a148c3c0204fd6dc036321198d3d1022a4438e08571",
+        "IEH_EVIDENCE_MATRIX_ZH.md": "100681b0459d7a8d56c403287084fbfeeeedb52e295edd3cec1c0a3ecb604a26",
         "RESEARCH_OVERVIEW_EN.md": "93c7e0169aaf9306db391760adea43d2165a8498c621341a6cadf02201e9bc59",
         "RESEARCH_OVERVIEW_ZH.md": "2b6c910d1eb8210fae5bce822f7d297f0d0ec2e17c82c929441361f2f435fd03",
         "THEORY_MAP.md": "a38fa988e6bd54e6b96747f8b35a4336e01d824eab06550be10cbfc829481284",
@@ -383,7 +387,7 @@
   "preparation": "2.0 (unreleased)",
   "released_version": "1.2",
   "schema": "schema.json",
-  "schema_sha256": "898e1630f623d14ed8991cc4821a3a8ca4ead1e7f268179997af11075303d930",
+  "schema_sha256": "2de872b8c307ffdf6dbfcfaabe1a0f715d68430170d6cb2ab250c07381cda627",
   "status": "committed_inputs",
   "theory": "Information Existence Hypothesis",
   "theory_status": "hypothesis",

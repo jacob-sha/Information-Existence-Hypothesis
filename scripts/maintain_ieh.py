@@ -21,7 +21,8 @@ from evidence_intake import inspect_notes, intake, inventory, matches
 BOOKS = dict(zip(LANG, ("README.md", "README_EN.md")))
 DATA = "machine-readable/"
 MANIFEST = DATA+"ieh-manifest.json"
-OUTPUTS = [*BOOKS.values(), *reading_views.VIEWS.values(), *(DATA+k+".json" for k in TYPES + formal.KINDS), MANIFEST]
+import research_metrics as metrics
+OUTPUTS = [*metrics.VIEWS.values(), DATA+"metrics.json", *BOOKS.values(), *reading_views.VIEWS.values(), *(DATA+k+".json" for k in TYPES + formal.KINDS), MANIFEST]
 
 
 def inputs(root, pred):
@@ -115,6 +116,10 @@ def prepare(root,pred):
     check_chapters(docs,manifest)
     original={name:(root/name).read_bytes() for name in OUTPUTS}
     new={DATA+k:v for k,v in build.package(root,pred,folder).items()}
+    metric_data = json.loads(new[DATA+"metrics.json"])
+    for lang,name in metrics.VIEWS.items():
+        raw = metrics.render(metric_data,{"evidence":json.loads(new[DATA+"evidence.json"])},lang)
+        new[name] = original[name] if original[name].replace(b"\r\n", b"\n") == raw else raw
     for name, raw in reading_views.render(docs, archive).items():
         new[name] = original[name] if original[name].replace(b"\r\n", b"\n") == raw else raw
     for lang,name in BOOKS.items():

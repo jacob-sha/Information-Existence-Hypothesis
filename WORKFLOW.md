@@ -610,3 +610,11 @@ The single-column pages use the two matrices, chapter image labels and predictio
 本地未提交输入仅可通过 `python scripts/maintain_ieh.py refresh --preview` 和 `python scripts/maintain_ieh.py audit --preview` 预演。勿提交预览清单。来源提交后，重新执行正式 refresh 和 audit，核对固定引用。手机复查 320、390 像素和桌面 1440 像素下两种语言的“问题五 → C05-PBP.b → 052”和“问题五 → PA-12 → 原档”，确认无需横滑即可读到评级、条件和窗口。
 
 For uncommitted sources use refresh and audit with `--preview` only. Do not publish a preview manifest. After committing sources, regenerate and audit without that option to verify pinned citations. At 320, 390 and 1440 px, follow question 5 to C05-PBP.b and note 052, then PA-12 and its source in each language. The reader should show assessments, conditions and windows without horizontal scrolling.
+
+### 研究统计与维护 · Research metrics
+
+[中文统计](RESEARCH_METRICS_ZH.md) · [English metrics](RESEARCH_METRICS_EN.md) · [JSON](machine-readable/metrics.json)
+
+先更新原档和双语矩阵。证据截止日与预测复核日分开记录。仅在实质复核后更新矩阵中的同步日期。按已有流程运行 review、plan、refresh、audit，工作副本用 refresh --preview 和 audit --preview。不要手改统计页。新增评价或来源代码须先确认双语含义，再更新 scripts/research_metrics.py。新增笔记后核对同源范围、反向材料、双语引用和计数差异。审查结果不自动改变评级。
+
+Update source records and both matrices first. Advance the prediction review date only after substantive review, independently of the evidence cutoff. Run review, plan, refresh and audit as above. For uncommitted sources use refresh --preview and audit --preview. Do not edit generated pages. Review new bilingual labels and codes before extending scripts/research_metrics.py. Check shared sources, adverse findings, paired links and count changes. No rating is inferred.

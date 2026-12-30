@@ -382,6 +382,15 @@ if __name__=="__main__":
         manifest,data=load()
         docs=fresh(ROOT,manifest)
         validate(data,manifest["coverage"],docs)
+        if args.query.strip().casefold() in {"metrics","research metrics","ieh metrics","研究统计","研究指标","统计","同源关系","反向证据","shared sources","counterevidence"}:
+            import research_metrics as metrics
+            saved=metrics.verify(ROOT/"machine-readable",manifest,data)
+            if args.format=="text":
+                print(manifest["status"])
+                print(metrics.render(saved,data,args.lang).decode())
+            else:
+                print(json.dumps(saved,ensure_ascii=False,indent=2))
+            sys.exit(0)
         result=lookup(args.query,manifest,data,args.lang,args.limit)
         if args.format == "trace":
             print(json.dumps(trace(result, manifest, data, references), ensure_ascii=False, indent=2))

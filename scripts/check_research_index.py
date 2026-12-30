@@ -172,6 +172,8 @@ def load(folder=DATA):
         require(spec["sha256"]==sha and spec["records"]==len(data[k]),"Checksum or count mismatch "+k)
     contract(folder,manifest,data)
     validate(data,manifest["coverage"])
+    import research_metrics
+    research_metrics.verify(folder,manifest,data)
     return manifest,data
 
 
@@ -190,6 +192,10 @@ def check(root,folder,pred=None):
     docs=fresh(root,manifest)
     pa=fresh(pred,manifest,True) if pred else None
     validate(data,manifest["coverage"],docs,pa)
+    import research_metrics as metrics
+    saved=metrics.verify(folder,manifest,data,pa)
+    for lang,name in metrics.VIEWS.items():
+        require((root/name).read_bytes().replace(b"\r\n",b"\n")==metrics.render(saved,data,lang),"Metrics view drift "+name)
     if pa:
         formal.replay(root.parent/formal.REPO, manifest, data)
         require(git(pred,"rev-parse","HEAD")==manifest["origins"]["predictions"]["commit"],"Prediction SHA changed")
