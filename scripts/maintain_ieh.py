@@ -80,7 +80,7 @@ def run_repository(root):
 def subset_diff(old,new):
     """Summarize high-impact changes, omitting locator-only churn."""
     for kind,fields in (
-        ("predictions",("source_status","window","created","phase","roles","statement","falsification")),
+        ("predictions",("source_status","window","original_window","stage","window_type","subwindows","review_scope","created","phase","roles","statement","falsification")),
         ("evidence",("version","claims","evidence_role","evidence_level","primary_claim","groups","audit_urls")),
         ("claims",("assessment","notes")),("concepts",("name","definition")),
         ("corollaries",("title","registry_status","chapter"))):

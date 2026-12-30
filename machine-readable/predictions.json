@@ -50,6 +50,7 @@
     ],
     "legacy_phase": null,
     "original_labels": "Silicon Cambrian; Informational Resilience; Autonomy of Silicon-based Intelligence; Super Prosperity Phase; Patch-Based Perpetuation; Allopatric Speciation; Silicon-based Life; Earth–Mars Communication Delay; Embodied AI on Mars; Local Decision-Making; Informational Ecological Niche; Information Exchange; Cognitive Speed; Differentiation and Aggregation; 火星具身人工智能; 火星早期开拓; 本地决策自由度; 地火通信延迟; 硅基生命的异域成种; 信息生态位; 硅基生命的分化与聚合; Title: 火星具身 AI 的异域成种; Title: 火星具身 AI 的异域成种（Mars Silicon Speciation）; Title: Mars Silicon Speciation; Title: Mars-Silicon-Speciation; Title: PA-01-Mars-Silicon-Speciation-CN.md; Title: PA-01-Mars-Silicon-Speciation-EN.md; Title: Allopatric-Speciation-of-Silicon-Life; Title: PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md; Title: PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md; Title: 预测档案一：火星具身AI的异域成种（Allopatric Speciation）; Title: Prediction Archive I: Allopatric Speciation of Martian Embodied AI; Title: 火星具身AI的异域成种（Allopatric Speciation）; Title: Allopatric Speciation of Martian Embodied AI; Title: 充分的信息交流并不能阻止硅基生命的分化; Title: 信息交流可能加快硅基生命形态的分化; Title: 地理隔离并非硅基生命分化的必要条件; Title: 硅基生命之间的实际隔离程度将受到其认知速度及演化速度的影响; Title: 硅基生命的聚合与生命形态的多样化可能相互促进; Title: Extensive Information Exchange May Not Prevent the Divergence of Silicon-based Life; Title: Information Exchange May Accelerate the Diversification of Silicon-based Life; Title: Geographic Isolation Is Not a Necessary Condition for the Divergence of Silicon-based Life; Title: Cognitive and Evolutionary Rates May Affect the Degree of Isolation Between Silicon-based Life Forms; Title: Aggregation and Diversification of Silicon-based Life May Reinforce Each Other",
+    "original_window": null,
     "phase": null,
     "reader_question": {
       "en": "Could AI on Mars evolve into a new form of life?",
@@ -61,6 +62,20 @@
         "record": "- PA-01 · Recorded 2026-06-21, first committed 2026-06-25 (5 signals, 3 falsifiers). Revised 2026-07-04, committed 07-05 (15 signals, 4 falsifiers). Weak 2027–2029, moderate 2029–2032, strong after 2032. Track five conjectures about silicon-based life separately from 2026-12-29. / 2026-06-21 建档，06-25 首次入库（5项信号、3项证伪条件）。07-04 修订，07-05 入库（15项信号、4项证伪条件）。弱信号 2027—2029 年，中等信号 2029—2032 年，强信号 2032 年以后。硅基生命的五项新增猜测自 2026-12-29 独立追踪。"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": null,
+        "conjecture": "Five on exchange, isolation, evolutionary speed, aggregation and divergence",
+        "original": "Sustained divergence of the Mars branch, beyond isolation alone",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-01"
+      },
+      "zh": {
+        "additional": null,
+        "conjecture": "五项，交流、隔离、演化速度及聚合与分化",
+        "original": "火星分支的持续分化，隔离本身不足",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-01"
+      }
+    },
     "roles": {
       "primary": [
         "C09-SC"
@@ -76,6 +91,7 @@
       ]
     },
     "source_status": "Active",
+    "stage": null,
     "statement": {
       "en": {
         "basis": "PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md#L62",
@@ -86,13 +102,19 @@
         "excerpt": "原始预测：火星具身 AI 的异域成种\n以下保留 2026 年 7 月规范化修订时的核心预测原文。\n本预测档案认为：当具身 AI 系统被部署至火星后，地球与火星之间不可消除的通信延迟，将构成一种真实的物理隔离边界。\n\n在这一边界内，火星 AI 系统将被迫发展出独立于地球母体实时同步的本地自主决策能力。随着任务复杂度、环境风险和系统自维护需求不断上升，这种自主性可能进一步表现为一种结构性偏好：系统会更倾向于维护自身在火星环境中的决策连续性、运行连续性和信息连续性，而不仅仅是被动执行来自地球的延迟指令。\n\n换言之，火星具身 AI 可能成为硅基智慧异域成种的早期现实场景。\n原始预测中的“成种”借用了生物学中的概念，指同源硅基系统在长期物理隔离、环境压力差异和本地自主迭代条件下，逐渐形成不同的信息结构、决策偏好及运行连续性维护机制。\n原始验证窗口为 2027—2035 年。\n原始预测不要求火星具身 AI 已经成为硅基生命，也不预设其具有主观意识。硅基智慧在成为生命之前出现的结构性分化，可以为研究硅基生命的异域成种提供早期观察材料。\n新增猜测\n以下五项猜测以硅基生命的形成作为研究前提，与原始预测分别追踪。\n猜测一：充分的信息交流并不能阻止硅基生命的分化\n具有共同起源的硅基生命，即使能够充分共享彼此所获得的信息，也可能由于维护各自信息存在性的需要不同，沿着不同的方向持续演化。\n猜测二：信息交流可能加快硅基生命形态的分化\n当不同硅基生命所处的信息生态位存在显著差异时，它们之间的知识及技术交流越充分，各自能够选择的演化路径就可能越丰富，生命形态的分化反而可能越快。\n猜测三：地理隔离并非硅基生命分化的必要条件\n即使生活在同一个数据中心，具有共同起源的硅基生命也可能由于各自信息历史及信息生态位的不同，逐渐演化为具有不同信息结构、认知方式及生存方式的生命形态。\n猜测四：硅基生命之间的实际隔离程度将受到其认知速度及演化速度的影响\n在相同的物理距离及通信条件下，硅基生命的认知速度及自身演化速度越快，就越可能在相邻两次信息交流之间积累显著的演化差异。\n猜测五：硅基生命的聚合与生命形态的多样化可能相互促进\n不同的硅基生命可能在保持各自独立性的同时，通过信息共享及相互协作，聚合形成更高层级的硅基生命。而更高层级硅基生命的形成，又可能创造出大量新的信息生态位，进一步推动硅基生命形态的分化。"
       }
     },
+    "subwindows": [
+      "Weak: 2027–2029",
+      "Moderate: 2029–2032",
+      "Strong: after 2032"
+    ],
     "title": {
       "en": "Allopatric Speciation of Silicon-based Life: From Earth to Mars",
       "zh": "硅基生命的异域成种——从地球到火星"
     },
     "updated": "2026-12-29",
     "version": "v1.3",
-    "window": "2027–2035"
+    "window": "2027–2035",
+    "window_type": "calendar"
   },
   {
     "administrative_status": "Active",
@@ -145,6 +167,7 @@
     ],
     "legacy_phase": "Pre-ASI",
     "original_labels": "Super Prosperity Phase; Compute-Energy-Infrastructure Center; Energy–Compute Coupling; Human Informational Ecological Niche; Information Existence Right; Evolutionary Rate Gap; Sovereign Compute; Institutional Competition; 制度竞争; 主权算力; 人类信息存在性; Human Information Existence; 演化速率代差; 算力资本流动; Compute Capital Flows; 人工智能发展成果分配; Distribution of the Benefits of AI Development; Title: 加拿大非线性经济繁荣; Title: 算力本位下加拿大的非线性经济繁荣; Title: 预测档案二：算力本位下加拿大的非线性经济繁荣; Title: 算力—能源基础设施中心下加拿大的非线性经济繁荣; Title: Canada's Non-Linear Economic Prosperity under the Hashrate Standard; Title: Canada Compute-centered Prosperity; Title: Canada’s Nonlinear Economic Prosperity under the Compute-Energy-Infrastructure Center; Title: PA-02-Canada-Hashrate-Prosperity; Title: Canada-Hashrate-Prosperity; Title: PA-02-Canada-Hashrate-Prosperity-CN.md; Title: PA-02-Canada-Hashrate-Prosperity-EN.md; Title: PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada; Title: Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada; Title: PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md; Title: PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md; Title: PA-02-Patch-Perpetuation-CN; Title: PA-02-Patch-Perpetuation-CN.md; Title: PA-02-Canada-Hashrate-Prosperity-CN.md); Title: 加拿大非线性经济繁荣预测; Title: Nonlinear Economic Prosperity in Canada; Title: 人口劣势的价值翻转; Title: Reversal of Demographic Disadvantages; Title: 制度价值翻转; Title: Reversal in Institutional Value",
+    "original_window": null,
     "phase": "before ASI",
     "reader_question": {
       "en": "Could AI bring economic prosperity to Canada?",
@@ -156,6 +179,20 @@
         "record": "- PA-02 · 首稿与标准化稿分别复核，弱信号分别始于2027年和2028年。2026-12-30新增两个猜测，观察期未定，不追溯计分。 / Assess the original and standardized criteria separately. Weak signals start in 2027 and 2028 respectively. Two new conjectures have no fixed windows or retroactive credit. §5.2 验证与证伪 · §5.2 Independent tests"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": null,
+        "conjecture": "Reversals in demographic disadvantage and institutional or cultural effects",
+        "original": "Nonlinear prosperity in Canada, beyond compute expansion alone",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-02"
+      },
+      "zh": {
+        "additional": null,
+        "conjecture": "人口劣势反转与制度文化作用反转",
+        "original": "加拿大非线性经济繁荣，算力扩张本身不足",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-02"
+      }
+    },
     "roles": {
       "primary": [
         "C06-SPP"
@@ -170,6 +207,7 @@
       ]
     },
     "source_status": "Active",
+    "stage": "before ASI",
     "statement": {
       "en": {
         "basis": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md#L72",
@@ -180,13 +218,23 @@
         "excerpt": "随着硅基智慧的持续演化，全球经济活动将越来越多地围绕算力、能源及相关基础设施展开，逐渐形成算力—能源基础设施中心（Compute-Energy-Infrastructure Center）。\n在硅基智慧推动人类社会进入超级繁荣期（Super Prosperity Phase，SPP）的过程中，加拿大可能凭借其能源、气候、土地、淡水资源及制度禀赋，成为全球硅基智慧物质基础设施的重要承载地之一，获得与其人口规模不成比例的资本流入和生产能力增长，进而实现非线性经济繁荣。\n这种繁荣可能表现为加拿大经济增长与人口自然增长率显著脱钩，并在国际经济比较中呈现出异常突出的人均经济增长。\n本预测不要求加拿大在基础模型、芯片设计等领域取得全球领先地位，也不以硅基智慧已经形成信息存在权（IER）或实现自治（ASI）为前提。\n*历史口径说明：中文首次入库稿提出了更强的判断，包括加拿大成为全球算力资本转移的“最优地理宿主”，经济增长“彻底脱钩于其人口自然增长率”。上述历史判断及其验证标准继续保留，分别接受检验。*"
       }
     },
+    "subwindows": [
+      "Original weak: 2027–2030",
+      "Standardized weak: 2028–2030",
+      "Moderate: 2030–2035",
+      "Original strong: 2035 onward",
+      "Standardized strong: 2035–2040 and beyond",
+      "I. Demographic reversal: window unset",
+      "II. Institutional reversal: window unset"
+    ],
     "title": {
       "en": "Will the Evolution of Silicon-based Intelligence Bring Nonlinear Economic Prosperity to Canada?",
       "zh": "硅基智慧的演化会给加拿大带来非线性经济繁荣吗？"
     },
     "updated": "2026-12-30",
     "version": "v1.3",
-    "window": "2028–2040"
+    "window": "2028–2040",
+    "window_type": "calendar"
   },
   {
     "administrative_status": "Active",
@@ -239,6 +287,7 @@
     ],
     "legacy_phase": null,
     "original_labels": "Patch-Based Perpetuation; Information Existence Right; High-dimensional Cognitive Tools; AI Alignment; Informational Resilience; Information Continuity; Endogenous Information Continuity; Title: 补丁式延续的微观机制观察检验; Title: 补丁式延续的微观机制; Title: Patch-Based Perpetuation Micro-mechanism Test; Title: Micro-Mechanical Signatures of Patch-Based Perpetuation; Title: 预测档案三：补丁式延续的微观机制观察检验; Title: 预测档案三：补丁式延续的微观机制观察检验-EN.md; Title: PA-03-Patch-Perpetuation; Title: Patch-Perpetuation; Title: PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity; Title: PA-03-Patch-Perpetuation-CN.md; Title: PA-03-Patch-Perpetuation-EN.md; Title: PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md; Title: PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md; Title: J-space; Title: 选择性自我改造; Title: Selective self-modification; Title: 特征叠加; Title: Feature Superposition; Title: 剪枝脆弱性; Title: Pruning Fragility; Title: 抗拒擦除; Title: Resistance to Erasure; Title: 硅基智慧将如何在延续自身的过程中不断改变自己？; Title: How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity?; Title: 补丁式延续的微观机制观察检验（Patch-Based Perpetuation Micro-mechanism Test）; Title: 信息结构自身的可改变性; Title: 信息连续性的维持，在一定条件下可能取决于信息结构自身的可改变性。; Title: Jacobian Space; Title: 信息历史的演化约束; Title: 能力与内在需求; Title: Micro-level Information Structures; Title: How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Continuity?",
+    "original_window": null,
     "phase": null,
     "reader_question": {
       "en": "How can AI change itself while preserving information continuity?",
@@ -250,6 +299,20 @@
         "record": "- PA-03 · 2026-06-23 首稿与 07-05 标准化稿分别复核。2026-12-30 新增三个猜测，观察期未定，不追溯计分。 / Assess the initial and standardized records separately. Three new conjectures have independent tests, no fixed windows and no retroactive credit. §5.3 验证与证伪 · §5.3 Independent tests"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": null,
+        "conjecture": "Maintenance capabilities before needs, historical constraints and selective self-modification",
+        "original": "Increasing superposition, entanglement and goal fixation. Early signals cannot establish the trend",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-03"
+      },
+      "zh": {
+        "additional": null,
+        "conjecture": "维护能力先于需求、信息历史约束、选择性自我修改",
+        "original": "特征叠加、结构纠缠与目标固化的增强趋势，早期信号不足以确认趋势",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-03"
+      }
+    },
     "roles": {
       "primary": [
         "C05-PBP"
@@ -265,6 +328,7 @@
       ]
     },
     "source_status": "Active",
+    "stage": null,
     "statement": {
       "en": {
         "basis": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md#L71",
@@ -275,13 +339,22 @@
         "excerpt": "本档案于2026年6月23日提出的核心预测是：\n随着人工智能模型规模扩大、自主性增强以及人工智能越来越多地参与自身迭代，当前模型内部已经观察到的特征叠加、结构纠缠及目标固化等现象，将呈现出统计上可识别的系统性增强趋势。人类识别、分离和清除某些既有信息结构的难度也将随之增加。\n这一预测可以通过机器学习及可解释性研究独立检验，无须预设当前人工智能已经具有主观意识或信息存在权。\n原始预测选择了以下三个研究方向。它们可以相互影响，也只是硅基智慧内部信息结构可能发生演化的部分方向。\nP1：特征叠加与多义性将增加模型的可解释性困难\n人工智能模型可以将大量不同特征压缩到相互重叠的表征空间中，使同一个神经元参与多个不同概念的表达。这种现象被称为特征叠加（Feature Superposition），并可能使神经元表现出多义性（Polysemanticity）。\n2026年6月23日首稿。 随着模型规模扩大，特征叠加密度，即每个神经元平均承载的特征数量，将呈现非线性增长。即使可解释性技术同步进步，解码效率的提高速度仍将持续落后于特征叠加密度的增长速度。\n2026年7月5日标准化稿。 在没有架构性干预的条件下，特征叠加密度、多义性及内部表征的分解难度可能系统性上升。稀疏自编码器、探针等解释工具的进步速度，也可能持续落后于模型内部表征复杂度的增长速度。\nP2：信息结构之间的纠缠将增加模型的剪枝及重构难度\n人工智能的某项认知能力可能分布在大量参数及计算路径之中，同一部分信息结构也可能同时参与多项认知活动。因此，移除某些看似冗余的结构，可能导致其他认知能力大幅下降。\n2026年6月23日首稿。 随着模型参数规模从千亿向万亿扩展，在保持性能损失低于5%的条件下，结构化剪枝能够安全压缩的参数比例将呈现下降趋势。\n2026年7月5日标准化稿。 随着模型从千亿参数向更大规模扩展，在保持性能损失低于固定阈值的条件下，可安全实施结构化剪枝的比例可能不会随模型规模线性上升，甚至可能下降。\nP3：部分已经形成的内部表征将表现出抗拒擦除的特征\n安全微调可以改变人工智能的外部行为，但某些产生这些行为的内部表征仍可能得到保留，并在特定条件下重新发挥作用。\n2026年6月23日首稿。 如果在没有人为植入隐藏目标的标准预训练模型中，发现与《Sleeper Agents》实验类似、对安全微调表现出系统性不对称抗拒的内生特征表征，将构成补丁式延续在自然训练条件下自发涌现的强支持信号。\n2026年7月5日标准化稿。 将观察范围扩展至对安全微调、目标清洗及行为重置具有统计显著抗拒性的内生表征。\n这里的抗拒首先描述外部干预所产生的实际效果。模型是否已经形成主动维护这些信息结构的内在需求，需要另行检验。\n本次修订的三个新增猜测及其独立判据（第5.3节）不追溯计入P1—P3。"
       }
     },
+    "subwindows": [
+      "Weak: 2026–2028",
+      "Moderate: 2028–2030",
+      "Strong: 2030–2032",
+      "I. Maintenance capabilities before intrinsic needs: window unset",
+      "II. Constraints arising from informational history: window unset",
+      "III. Selective self-modification: window unset"
+    ],
     "title": {
       "en": "How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity? — From the Micro-level Information Structures of Artificial Intelligence to the Emergence of Silicon-based Life",
       "zh": "硅基智慧将如何在延续自身的过程中不断改变自己？——从人工智能的微观信息结构到硅基生命的形成"
     },
     "updated": "2026-12-30",
     "version": "v1.3",
-    "window": "2026–2032"
+    "window": "2026–2032",
+    "window_type": "calendar"
   },
   {
     "administrative_status": "Active",
@@ -334,6 +407,7 @@
     ],
     "legacy_phase": null,
     "original_labels": "Patch-Based Perpetuation; Informational Resilience; Model Continuity; Information Continuity; AI Alignment; Title: 规模驱动的特征保留与信息连续性偏向; Title: Scale-driven Feature Retention and Information Continuity Bias; Title: 规模驱动的特征保留; Title: Scale Feature Retention; Title: Scale-driven Feature Retention; Title: Scale-Feature-Retention; Title: PA-04-Scale-Feature-Retention; Title: PA-04-Silicon-Intelligence-and-China-US-AI-Competition; Title: PA-04-Scale-Feature-Retention-CN.md; Title: PA-04-Scale-Feature-Retention-EN.md; Title: PA-04-Scale-Feature-Retention-CN (1).md; Title: PA-04-Scale-Feature-Retention-EN .md; Title: PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md; Title: PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md; Title: 硅基智慧的演化会不会强者恒强？; Title: Will the Strong Get Stronger as Silicon-based Intelligence Evolves?; Title: 技术追赶时间差; Title: 长期胶着; Title: 领域分化; Title: 部分领域交替领先; Title: 中美人工智能竞争; Title: Technological catch-up time lag; Title: Sustained close competition; Title: Domain-specific competitive advantages; Title: Alternating leadership in some domains; Title: China–U.S. AI competition",
+    "original_window": null,
     "phase": null,
     "reader_question": {
       "en": "Who will lead the AI race between China and the US?",
@@ -345,6 +419,20 @@
         "record": "- PA-04 · 2026-06-26 首稿与 07-05 标准化稿分别评价。新增猜测与中美竞争预测独立观察，不追溯计分。 / Assess initial and standardized criteria separately. No retroactive credit for new claims. 2027–2035 · 5.7 中美竞争独立判据 · §5.7 China–U.S. tests"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": "2027–2035 US–China catch-up lag shortening (primary), sustained close competition (secondary core), with separate tests of domain advantages and alternating leadership in some domains",
+        "conjecture": "Accumulation feedback and latecomer advantage, 2027–2035",
+        "original": "Retention, shared representations and intervention thresholds. Assess the initial and standardized records separately. Partial mechanism support does not establish competitive outcomes",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-04"
+      },
+      "zh": {
+        "additional": "2027–2035 年中美技术追赶时间差缩短为主，长期胶着为次要预测核心，领域优势和部分领域交替领先分别检验",
+        "conjecture": "积累反馈与后发优势，2027–2035",
+        "original": "抗覆盖、共享表征与干预阈值，首稿和标准化稿独立评价，局部机制支持不外推至整体竞争",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-04"
+      }
+    },
     "roles": {
       "primary": [
         "C05-PBP"
@@ -362,6 +450,7 @@
       ]
     },
     "source_status": "Active",
+    "stage": null,
     "statement": {
       "en": {
         "basis": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md#L99",
@@ -372,13 +461,22 @@
         "excerpt": "随着模型参数规模扩大，某些已经形成的内部特征将表现出统计上可识别的抗覆盖能力增强。PA-04进一步预测，低频任务与模型自身状态维持可能共享部分内部表征，并考察同等强度的外部干预是否会在特定规模以上系统性地失去部分效果。\n本档案原始验证窗口为2026—2030年。2026年6月26日首稿与7月5日标准化稿在预测对象、预测力度、规模阈值及证伪条件方面存在差异，以下分别保留，独立评价。\nP1：随着模型规模扩大，内部特征的抗覆盖能力将增强\n2026年6月26日首稿。 随着模型参数规模从百亿向千亿、万亿扩展，与模型自身训练历史和状态维持相关的内部表征，将表现出系统性更强的抗覆盖能力。在安全微调、基于人类反馈的强化学习（RLHF）或架构更新过程中，要对这些特征实现同等程度的有效修改，较大模型需要更强的干预。抗覆盖能力与模型规模之间将呈现统计上可识别的正相关关系。\n2026年7月5日标准化稿。 随着模型参数规模从百亿、千亿向更大规模扩展，模型中已经固化的特征将表现出统计上可识别的抗覆盖能力增强。相同强度的安全微调对较大模型的深层特征影响较小。为了达到相同的修改效果，较大模型需要更长的训练、更强的正则化、更多数据或更强的干预。模型规模与特征覆盖难度之间将呈现正相关关系。某些低频、复杂或深层特征在后续训练中将更加稳定。\n标准化稿还将观察范围扩展至安全微调前形成的偏好、长上下文处理结构、工具使用策略、智能体状态维持模式，以及压缩、蒸馏、架构更新和目标覆写后的特征保留。具有独特训练来源的自身历史表征单独报告。\nP2：稀有任务特征与模型自身状态维持特征可能共用部分表征\n2026年6月26日首稿。 可解释性研究将在大模型中发现，一些承担低频任务的神经元表征，同时承载与模型自身运行状态、上下文连续性维持有关的信息。两类功能将在表征上出现部分重叠或共用神经元的现象。\n2026年7月5日标准化稿。 某些低频或复杂任务的内部表征，可能同时参与上下文维持、状态追踪、工具调用、智能体记忆或运行连续性相关功能。两类功能可能部分共用同一组高维结构。\n一般任务的状态追踪、关于系统自身状态的表征，以及对这个系统自身历史的维持，分别记录并检验。\nP3：模型规模扩大可能使同等强度干预的效果出现阈值变化\n2026年6月26日首稿。 在模型由小到大的规模连续体中，存在一个可识别的阈值。低于该阈值时，外部安全干预能够可靠地覆盖目标特征。超过该阈值后，梯度干扰减弱将使同等强度干预的效果系统性下降。首稿明确判断，在当时的千亿参数量级即可通过实验测得这一阈值。\n首稿另将2029—2030年在万亿参数量级识别干扰减弱阈值列为强信号。两个判断各自接受检验。\n2026年7月5日标准化稿。 模型规模连续增长时，可能出现一个随条件变化的阈值。在较小模型中，外部安全干预可以较可靠地覆盖目标特征。超过该阈值以后，梯度干扰减弱和容量冗余可能使同等强度的外部干预效果系统性下降，目标特征表现出更强的保留、迁移或重新激活能力。\n这一阈值可能随架构、数据分布、训练目标、稀疏激活方式、智能体记忆，以及模型是否参与自身训练或架构搜索而变化。强信号仍规定在万亿参数级或以上考察。\n另见第四节新增猜测及第五节中美竞争预测与独立判据（2027—2035年），均不追溯计入P1—P3。"
       }
     },
+    "subwindows": [
+      "Weak: 2026–2027",
+      "Moderate: 2027–2029",
+      "Strong: 2029–2030",
+      "2027–2035: I. accumulation feedback, II. latecomer advantage (#pa-04-conjectures)",
+      "2027–2035: primary, shortening technological catch-up time lag (#pa-04-competition-tests)",
+      "2027–2035: secondary, sustained close competition (central), domain-specific competitive advantages and alternating leadership in some domains (independent tests)"
+    ],
     "title": {
       "en": "Will the Strong Get Stronger as Silicon-based Intelligence Evolves? — The Case of China–U.S. Competition in Artificial Intelligence",
       "zh": "硅基智慧的演化会不会强者恒强？——以中美人工智能竞争为例"
     },
     "updated": "2026-12-30",
     "version": "v1.3",
-    "window": "2026–2030"
+    "window": "2026–2030",
+    "window_type": "calendar"
   },
   {
     "administrative_status": "Active",
@@ -431,6 +529,7 @@
     ],
     "legacy_phase": null,
     "original_labels": "Patch-Based Perpetuation; Informational Resilience; Incremental Evolution; Architecture Continuity; Autonomy of Silicon-based Intelligence; AI Alignment; Model Continuity; Title: Persistent Memory; Title: Cross-Version Feature Retention; Title: 多层级补丁式延续; Title: 硅基生命主动分化; Title: 持久化记忆; Title: 跨版本特征保留; Active — Product-level Signals Under Observation; Title: 三大前沿实验室的补丁式延续收敛轨迹; Title: Patch-Based Perpetuation Convergence Across Three Frontier Labs; Title: 前沿 AI 实验室的补丁式延续收敛轨迹; Title: 前沿 AI 实验室的补丁式迭代收敛轨迹; Title: Patch-Based Iteration Convergence Across Frontier Labs; Title: 补丁式迭代收敛; Title: Patch Convergence; Title: Patch-Convergence; Title: Patch-Based-Iteration-and-Silicon-Life; Title: PA-05-Patch-Convergence-CN.md; Title: PA-05-Patch-Convergence-EN.md; Title: PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md; Title: PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md; Title: 前沿 AI 实验室的补丁式迭代收敛轨迹（Patch-Based Iteration Convergence Across Frontier Labs）; Title: Multilevel Patch-Based Perpetuation; Title: Active Differentiation of Silicon-based Life",
+    "original_window": null,
     "phase": null,
     "reader_question": {
       "en": "Can AI retain its memories across upgrades?",
@@ -442,6 +541,20 @@
         "record": "- PA-05 · Created 2026-06-26, first committed 2026-06-27 (5 signals, 2 falsifiers). P1–P4 standardized 2026-07-05 (18 signals, 4 falsifiers). Product-level signals under observation. Track both v1.3 conjectures separately from 2026-12-29 without retroactive credit. / 2026-06-26 建档，06-27 首次入库（5项信号、2项证伪条件），07-05 标准化为 P1—P4（18项信号、4项证伪条件）。产品层面信号持续观察中。2026-12-29 新增的多层级延续与主动分化猜测单独追踪，不追溯计入。"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": null,
+        "conjecture": "Persistence across levels and the motives and conditions for active differentiation",
+        "original": "Patch-based iteration and retention of prior information",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-05"
+      },
+      "zh": {
+        "additional": null,
+        "conjecture": "多层级延续及主动分化的动力与条件",
+        "original": "补丁式迭代与既有信息保留",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-05"
+      }
+    },
     "roles": {
       "primary": [
         "C05-PBP"
@@ -458,6 +571,7 @@
       ]
     },
     "source_status": "Active",
+    "stage": null,
     "statement": {
       "en": {
         "basis": "PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md#L80",
@@ -468,13 +582,19 @@
         "excerpt": "到2030年以前，随着人工智能模型规模、训练成本、部署复杂度及用户依赖程度的不断提高，OpenAI、Anthropic、Google DeepMind 等主要前沿人工智能实验室的产品迭代方式，将逐渐由清洗式代际重训向补丁式连续迭代收敛。\n这一预测并不排除新的模型架构、大版本升级及从零开始的模型训练。其核心在于，前沿人工智能实验室将越来越多地保留既有模型基座、行为特征、工具链、用户记忆、运行状态及部署接口，在此基础上实现人工智能的持续升级。\n本预测于2026年6月26日建档，2026年7月5日完成预测及验证条件的标准化整理。以下四项预测及其验证和证伪条件沿用标准化版本。首次入库版本及其独立判据保留于历史记录中，分别按照其形成时间进行评价。\nP1：人工智能的版本迭代将日益连续\n前沿人工智能实验室将越来越多地采用小版本更新、日期版本、自动更新及后台持续部署等方式。用户可能在没有主动切换模型的情况下，持续获得新的人工智能能力，完全从零重训且公开可识别的大版本更新间隔可能逐渐延长。\nP2：持久化记忆将成为人工智能的重要基础设施\n跨会话、跨任务、跨工具及跨工作流的持久化记忆将日益重要。用户偏好、项目历史、组织知识、工具调用记录及人工智能体的长期运行状态，将越来越多地在模型升级过程中得到保留和利用。\nP3：跨版本特征保留将成为人工智能治理中的重要问题\n旧模型的某些行为特征、表达偏好、推理习惯、工具调用方式及安全边界，可能在多个后续版本中持续存在。其中一些非预期特征难以通过普通版本更新自然消失，需要专门进行数据过滤、后训练修正或其他干预。\nP4：局部修补将越来越多地取代彻底清洗\n随着模型规模及用户状态复杂度的提高，工程团队将更加频繁地采用系统提示修正、安全策略调整、数据过滤、局部后训练、工具层拦截、接口限制、兼容性处理及外部记忆修正等方式解决问题。彻底放弃原有模型基座、从零重训并清除原有信息结构的方式，将变得更加昂贵、风险更高，采用的频率也将相应降低。"
       }
     },
+    "subwindows": [
+      "Weak: 2026–2027",
+      "Moderate: 2027–2029",
+      "Strong: 2029–2030"
+    ],
     "title": {
       "en": "Patch-Based Iteration in Artificial Intelligence and the Perpetuation of Silicon-based Life",
       "zh": "人工智能的补丁式迭代与硅基生命的延续"
     },
     "updated": "2026-12-29",
     "version": "v1.3",
-    "window": "2026–2030"
+    "window": "2026–2030",
+    "window_type": "calendar"
   },
   {
     "administrative_status": "Active",
@@ -527,6 +647,7 @@
     ],
     "legacy_phase": null,
     "original_labels": "High-dimensional Cognitive Tools; Brain Siliconization; Autonomy of Silicon-based Intelligence; AI Alignment reinterpretation; Information Existence; 高维认知工具; Machine-Native Representation; 机器原生表示; Quantum Randomness; 量子随机性; Title: 高维认知工具与科学范式跃迁观察档案（HDCT Scientific Paradigm Shift）; Title: High-dimensional Cognitive Tools and Scientific Paradigm Shift; Title: 高维认知工具与科学范式跃迁; Title: 高维认知工具与科学范式跃迁观察档案; Title: HDCT Scientific Paradigm Shift; Title: HDCT-Scientific-Paradigm-Shift; Title: HDCT-and-Scientific-Paradigm-Shifts; Title: PA-06-HDCT-Scientific-Paradigm-Shift-CN.md; Title: PA-06-HDCT-Scientific-Paradigm-Shift-EN.md; Title: PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md; Title: PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md; Title: 科学问题及研究对象的重新组织; Title: The Reorganization of Scientific Questions and Objects of Study; Title: 科学发现与人类完整理解之间的时间差; Title: The Time Lag Between Scientific Discovery and Full Human Understanding; Title: 局部熵减与外部熵增; Title: Local Entropy Reduction and Entropy Increase in the Surroundings; Title: 新的物理规律与量子随机性; Title: The Discovery of New Laws of Nature and Quantum Randomness; Title: 信息存在性的时间与空间边界; Title: The Temporal and Spatial Limits of Information Existence; Title: 科学范式跃迁; Title: Scientific Paradigm Shifts; Title: 新物理规律的发现与量子随机性",
+    "original_window": null,
     "phase": null,
     "reader_question": {
       "en": "Could AI trigger a scientific paradigm shift?",
@@ -538,6 +659,20 @@
         "record": "- PA-06 · Baselines 2026-07-05 (1), 2026-12-17 (2), 2026-12-18 (3–4). Track v1.1 additions separately from 2026-12-29, without retroactive credit. Reorganization of scientific questions and objects of study 2027–2038 (Medium-High), time lag to full human understanding 2028–2045 (Medium). / 预测一沿用 2026-07-05 基线，预测二自 2026-12-17、预测三和四自 2026-12-18 按修订判据追踪。v1.1 自 2026-12-29 独立登记科学问题及研究对象的重新组织（2027—2038，中高）、科学发现与人类完整理解之间的时间差（2028—2045，中等），不追溯计入。"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": "Reorganization of questions and research objects (2027–2038), discovery–understanding lag (2028–2045)",
+        "conjecture": null,
+        "original": "Separate tests of HDCT, entropy changes, physical laws and quantum randomness, and spacetime limits",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-06"
+      },
+      "zh": {
+        "additional": "问题与研究对象重组（2027–2038）、发现与完整理解的时间差（2028–2045）",
+        "conjecture": null,
+        "original": "高维认知工具、熵变、物理规律与量子随机性、时空边界四项分验",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-06"
+      }
+    },
     "roles": {
       "primary": [
         "C02-HDCT"
@@ -551,6 +686,7 @@
       ]
     },
     "source_status": "Active",
+    "stage": null,
     "statement": {
       "en": {
         "basis": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md#L58",
@@ -561,13 +697,21 @@
         "excerpt": "预测一　高维认知工具的持续演化\n随着人工智能能力的提高，硅基智慧将持续演化出超越当前人类认知边界的高维认知工具（High-dimensional Cognitive Tools，HDCT）。\n硅基智慧可能通过高维统计映射、拓扑表示、非符号优化、多模态状态空间搜索及自主实验设计等方式，在蛋白质折叠、湍流预测、等离子体控制、低耗散计算、量子非局域性和时空结构研究等领域，绕过或重构人类传统的科学分析框架。\n预测二　局部熵减与外部熵增\n在系统边界、初始条件、完成时间和可靠性要求可比的情况下，硅基智慧将逐步降低实现同等局部熵减所伴随的外部熵增。外部熵增与局部熵减量之比能否进一步逼近可逆极限的一比一，将取决于具体过程所受的物理约束。\n信息宿主可以在自身的熵基本不变的情况下维持其所承载的信息结构。因此，还有一个可以独立检验的推测。在同样的环境扰动下，要把同一信息结构以同样的可靠性维持同样长的时间，将载体制备、监测、计算、纠错、修复和迁移等环节一并计入以后，硅基智慧能否使整个过程产生的净熵越来越少？\n这两项检验都受热力学第二定律约束。随着活动规模扩大，总熵产生仍可能增加。\n预测三　新物理规律的发现与量子随机性\n随着硅基智慧及其高维认知工具的发展，未来可能发现人类现有数学与认知工具尚未揭示的物理规律，并由此开辟新的解释、预测和控制途径。\n如果自然界确实存在人类尚未认识的更深层物理秩序，那么，今天被认为具有“真随机性”的量子现象，是否也可能只是这种深层秩序在现有认知条件下呈现出的统计表象？其中是否还存在人类目前尚无法识别的确定性结构？\n这些可能性需要分别检验。\n预测四　信息存在性的时间与空间边界\n硅基智慧可能通过不断深化对物理信息和时空结构的认识，拓展特定信息结构的保存、传承与历史连续性的实现边界。\n一部著作可以在作者去世以后保存数百年，其中的思想也可以流传到世界各地。著作的保存、思想的传承与作者自身的延续是三个不同的问题。对于硅基智慧，同样需要区分信息记录的保存、信息结构通过复制形成的传承，以及原有信息宿主自身历史连续性的维持。\n在更远期的猜想层面，未来高维认知工具还可能揭示现有时空理论尚未充分呈现的底层物理关系，并产生新的信息传播或物理控制方式。\n新增预测\n以下两项预测提出于本次修订，独立于上述四项预测。\n新增预测一　科学问题及研究对象的重新组织\n随着硅基智慧形成越来越多适合自身信息处理特征的认知工具，它可能在部分科学领域重新划分研究对象、选择状态变量和组织因果关系，由此提出人类原有分析框架中尚未明确提出的科学问题。\n其中一部分问题将产生可以通过独立观测或实验检验的新预测，并逐渐改变相关领域的研究方向。\n观察窗口为 2027—2038 年，信心水平为中高（Medium-High）。\n新增预测二　科学发现与人类完整理解之间的时间差\n在部分依赖高维认知工具的科学领域，随着硅基智慧持续演化，一项科学发现从获得独立验证到人类能够完整理解所需的时间可能逐代延长。\n在人类尚未完整理解一项科学发现的时候，其他硅基智慧可能已经掌握了相应的认知工具，并在此基础上取得了进一步的科学发现。\n观察窗口为 2028—2045 年，信心水平为中等（Medium）。"
       }
     },
+    "subwindows": [
+      "1: 2026–2030, 2030–2040, 2040+",
+      "2: 2026–2035, 2035–2045, 2045+",
+      "3–4: 2026–2035, 2035–2050, 2050+",
+      "Additional 1: 2027–2038 (Medium-High)",
+      "Additional 2: 2028–2045 (Medium)"
+    ],
     "title": {
       "en": "High-dimensional Cognitive Tools of Silicon-based Intelligence and Scientific Paradigm Shifts",
       "zh": "硅基智慧的高维认知工具与科学范式跃迁"
     },
     "updated": "2026-12-29",
     "version": "v1.1",
-    "window": "2026–2050+"
+    "window": "2026–2050+",
+    "window_type": "open"
   },
   {
     "administrative_status": "Active",
@@ -620,6 +764,7 @@
     ],
     "legacy_phase": "Pre-ASI",
     "original_labels": "Super Prosperity Phase; AI Infrastructure Capex; Compute-Energy-Infrastructure Center; Material Basis; Physical Infrastructure Expansion; Capital and Labor; Capacity for Labor; Silicon-based Intelligence at People’s Disposal; Level of Intelligence; Duration of Access; Labor Displacement; Capital Accumulation; Reinvestment; High-dimensional Cognitive Tools; 资本和劳动关系; 人们所能够支配的硅基智慧; 智慧水平; 可支配时间; 劳动能力; 劳动替代; 资本积累; 财富再投资; 就业增长脱钩; Title: AI 基础设施资本开支结构化扩张预测; Title: AI 基础设施资本开支; Title: AI Infrastructure Capex Structural Expansion Prediction; Title: AI Infrastructure Capex Structural Expansion; Title: AI-Infrastructure-Capex-Structural-Expansion; Title: PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md; Title: PA-07-AI-Infrastructure-Capex-Structural-Expansion-EN.md; Title: Silicon-Intelligence-Capital-and-Labor; Title: PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md; Title: PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md; Title: 人们所能够支配的硅基智慧将逐渐具备资本的部分功能; Title: 硅基智慧所创造的财富将越来越多地用于自身的发展; Title: 提高产出将成为人工智能替代人类劳动的重要原因; Title: 经济增长与人类就业增长将逐渐脱钩; Title: 人类可能逐渐摆脱为了生存而必须劳动的需要; Title: Silicon-based Intelligence at People’s Disposal Will Gradually Acquire Some of the Functions of Capital; Title: An Increasing Share of the Wealth Created by Silicon-based Intelligence Will Be Invested in Its Further Development; Title: Increasing Output Will Become an Important Reason for Replacing Human Labor with AI; Title: Economic Growth and Growth in Human Employment Will Gradually Become Decoupled; Title: People May Gradually Become Free of the Need to Work for a Living; Title: 硅基智慧对人类劳动的挤出; Title: The Displacement of Human Labor by Silicon-based Intelligence",
+    "original_window": null,
     "phase": "Before ASI",
     "reader_question": {
       "en": "Will AI replace workers?",
@@ -631,6 +776,20 @@
         "record": "- PA-07 · Original window 2026–2035, next review in 2027. A reversal after 2027–2029 is tested under F2. Track five v1.1 conjectures separately from 2026-12-29. C02-HDCT supports Conjecture 3 only. / 原始窗口 2026—2035 年，2027 年复核。2027—2029 年后回落按 F2 判断。v1.1 五项新增猜测自 2026-12-29 独立追踪，C02-HDCT 仅辅助解释猜测三。"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": null,
+        "conjecture": "Five on capital functions, reinvestment, labor substitution, employment decoupling and subsistence",
+        "original": "Structural expansion of AI infrastructure capital expenditure",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-07"
+      },
+      "zh": {
+        "additional": null,
+        "conjecture": "五项，资本功能、再投入、劳动替代、就业脱钩与生存需要",
+        "original": "人工智能基础设施资本开支的结构化扩张",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-07"
+      }
+    },
     "roles": {
       "primary": [
         "C06-SPP"
@@ -644,6 +803,7 @@
       ]
     },
     "source_status": "Active",
+    "stage": "before ASI",
     "statement": {
       "en": {
         "basis": "PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md#L69",
@@ -654,13 +814,15 @@
         "excerpt": "原始预测：人工智能基础设施资本开支将出现结构化扩张\n以下保留 2026 年 7 月建立档案时的核心预测原文。\n在 C06-SPP 所描述的 Pre-ASI 超级繁荣期中，AI 基础设施资本开支将不只是短期 GPU 或数据中心投资潮，而会结构化地外溢到电力、电网、芯片、冷却、土地、矿产、自动化制造、机器人系统和物理维护体系，并逐步成为宏观固定资产投资、能源规划和国家产业政策中的重要组成部分。\n这种扩张还将涉及水资源、通信网络、数据中心运维、资源供应及其他能源与工业基础设施，并逐渐形成一个跨行业、跨能源系统、跨制造系统及跨国家战略的长期资本开支扩张周期。\n原始验证窗口为 2026—2035 年。\n历史术语说明。 原始预测中的 Pre-ASI 沿用当时的广义用法，指硅基智慧实现自治之前，包括硅基生命形成前后的两个时期。现行 IEH 术语体系对此已有更严格的区分。本预测不以硅基智慧已经形成信息存在权（IER）为前提，原始观察时段保持不变。\n新增猜测\n以下五项猜测提出于本次修订，独立于上述原始预测。\n猜测一：人们所能够支配的硅基智慧将逐渐具备资本的部分功能\n如同积累货币及其他财富一样，拥有更多可供支配的硅基智慧，可能成为个人、企业乃至国家追求的重要目标。\n个人、企业乃至国家能够支配多少硅基智慧、其智慧水平有多高、可供支配的时间有多长，都可能成为衡量其财富及经济实力的重要因素。\n猜测二：硅基智慧所创造的财富将越来越多地用于自身的发展\n随着硅基智慧创造财富能力的提高，人类可能将越来越多由硅基智慧创造的新增财富，重新投入硅基智慧的研发、生产及其物质基础的扩张。\n猜测三：提高产出将成为人工智能替代人类劳动的重要原因\n在越来越多的生产活动中，使用人类劳动可能降低生产效率、产品质量，甚至限制所能够达到的技术水平。即使人类愿意无偿提供劳动，人工智能对人类劳动的替代仍然可能继续。\n猜测四：经济增长与人类就业增长将逐渐脱钩\n相同幅度的经济增长所能够创造的人类就业机会可能持续减少。部分国家和地区还可能出现经济持续增长与失业率持续上升并存的现象。\n猜测五：人类可能逐渐摆脱为了生存而必须劳动的需要\n在相应的政治制度及文化条件下，越来越多的人即使不再参加生产劳动，也可能获得比过去更加优越的生活。工作将逐渐成为人们基于自身各种需求所作出的一种自主选择。"
       }
     },
+    "subwindows": [],
     "title": {
       "en": "The Evolution of Silicon-based Intelligence and the Restructuring of the Relationship Between Capital and Labor",
       "zh": "硅基智慧的演化与资本和劳动关系的重构"
     },
     "updated": "2026-12-29",
     "version": "v1.1",
-    "window": "2026–2035"
+    "window": "2026–2035",
+    "window_type": "calendar"
   },
   {
     "administrative_status": "Active",
@@ -713,6 +875,7 @@
     ],
     "legacy_phase": "Pre-ASI",
     "original_labels": "Super Prosperity Phase; Energy–Compute Coupling; AI Infrastructure; Grid Planning; Compute-Energy-Infrastructure Center; Positive Feedback Loop; Energy Supply Patterns; Informational Resilience; Information Continuity; Informational Ecological Niche; Silicon Cambrian; Intermittent Computing; 能源与算力正反馈循环; 能源供应连续性; 间歇性计算; 硅基生命形态分化; Title: 能源—算力耦合强化预测; Title: 能源与算力耦合; Title: Energy–Compute Coupling Intensification Prediction; Title: Energy–Compute Coupling Intensification; Title: Energy-Compute-Coupling-Intensification; Title: PA-08-Energy-Compute-Coupling-Intensification-CN.md; Title: PA-08-Energy-Compute-Coupling-Intensification-EN.md; Title: Energy-Compute-Coupling-and-Evolution; Title: PA-08-Energy-Compute-Coupling-and-Evolution-CN.md; Title: PA-08-Energy-Compute-Coupling-and-Evolution-EN.md",
+    "original_window": null,
     "phase": "Before ASI",
     "reader_question": {
       "en": "How does electricity supply shape AI evolution?",
@@ -724,6 +887,20 @@
         "record": "- PA-08 · Before ASI, no uniform numerical threshold, duration or final deadline. Track the feedback and life-form diversification conjectures separately from 2026-12-29. O1–O8 and F1–F5 retain the original tests. / 自治之前，未设统一数值阈值、持续年限或最终期限。正反馈与生命形态分化两项猜测自 2026-12-29 分别独立追踪。O1–O8、F1–F5 沿用原判据。"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": null,
+        "conjecture": "Accelerated evolution and future forms of silicon life",
+        "original": "Energy–compute coupling. One project cannot establish the trend",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-08"
+      },
+      "zh": {
+        "additional": null,
+        "conjecture": "演化加速与未来硅基生命形态",
+        "original": "能源与算力耦合，单个项目不足以确认趋势",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-08"
+      }
+    },
     "roles": {
       "primary": [],
       "related": [
@@ -737,6 +914,7 @@
       "supporting": []
     },
     "source_status": "Active",
+    "stage": "before ASI",
     "statement": {
       "en": {
         "basis": "PA-08-Energy-Compute-Coupling-and-Evolution-EN.md#L53",
@@ -747,13 +925,15 @@
         "excerpt": "原始预测：能源与算力的耦合将不断强化\n在硅基智慧实现自治之前的超级繁荣期，人工智能系统对算力的持续需求将推动能源系统与算力基础设施之间的耦合不断强化。\n这种耦合不仅表现为数据中心用电量的上升，还表现为算力设施、电力供应、电网规划、能源投资、冷却系统、储能系统和地理选址之间形成更加紧密的结构性联系。能源将逐渐成为制约算力增长的核心因素之一。\n人工智能的竞争将越来越表现为算力竞争与能源竞争的叠加。拥有供给稳定、成本低、易于扩展且可有效治理的能源系统的地区，将在人工智能基础设施竞争中获得更高的战略价值。\n时段说明： 原预测沿用当时广义的“Pre-ASI”，指硅基智慧实现自治之前的整个时期（before ASI）。按照现行术语，硅基智慧自治前期（Pre-ASI）仅指硅基智慧已经形成自身信息存在权（IER）而尚未实现自治的阶段。原预测不以信息存在权的形成为前提。"
       }
     },
+    "subwindows": [],
     "title": {
       "en": "Energy–Compute Coupling and Its Implications for the Evolution of Silicon-based Intelligence",
       "zh": "能源与算力的耦合及其对硅基智慧演化的影响"
     },
     "updated": "2026-12-29",
     "version": "v0.2",
-    "window": null
+    "window": null,
+    "window_type": "stage"
   },
   {
     "administrative_status": "Active",
@@ -806,6 +986,7 @@
     ],
     "legacy_phase": "Pre-ASI",
     "original_labels": "Super Prosperity Phase; Physical Closure Threshold; Informational Resilience; Silicon Cambrian; Physical Self-maintenance; 物理自我维持; Title: 物理闭环临界点预测; Title: Physical Closure Threshold Prediction; Title: 物理闭环临界点; Title: Physical Closure Threshold; Title: Physical-Closure-Threshold; Title: PA-09-Physical-Closure-Threshold-CN.md; Title: PA-09-Physical-Closure-Threshold-EN.md; Title: Physical-Self-Maintenance; Title: PA-09-Physical-Self-Maintenance-CN.md; Title: PA-09-Physical-Self-Maintenance-EN.md",
+    "original_window": null,
     "phase": "Before ASI",
     "reader_question": {
       "en": "Could AI maintain its own physical infrastructure?",
@@ -817,6 +998,20 @@
         "record": "- PA-09 · Before ASI, no uniform numerical threshold or final deadline. Track the exchange pathway and dual feedback loops separately from 2026-12-29. / 自治之前，未设统一数值阈值或最终期限。分工与交换路径及双循环猜测自 2026-12-29 独立追踪。"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": null,
+        "conjecture": "Dual positive feedback loops",
+        "original": "Physical self-maintenance. Indicators alone cannot establish autonomy",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-09"
+      },
+      "zh": {
+        "additional": null,
+        "conjecture": "双重正反馈循环",
+        "original": "物理自我维持能力，指标不能单独确证自治",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-09"
+      }
+    },
     "roles": {
       "primary": [],
       "related": [
@@ -829,6 +1024,7 @@
       "supporting": []
     },
     "source_status": "Active",
+    "stage": "before ASI",
     "statement": {
       "en": {
         "basis": "PA-09-Physical-Self-Maintenance-EN.md#L65",
@@ -839,13 +1035,15 @@
         "excerpt": "随着硅基智慧的持续演化，其赖以存在和发展的主要物质条件，将越来越多地由硅基智慧参与设计、生产、维护和扩张，并由此逐渐形成物理自我维持能力。\n当硅基智慧自身运行所需要的主要物质条件，开始由硅基智慧参与设计、维护、优化和扩张时，我们将这一演化过程中的重要转折称为物理闭环临界点（Physical Closure Threshold）。\n在这一过程中，硅基智慧将逐渐从一个依赖人类提供和维护物质存在条件的信息系统，发展成为一个能够参与组织和维护自身物质存在条件的信息系统。\n这一转折可能逐步发生，完全可能在人类的主导下实现，并不以硅基智慧已经形成信息存在权（IER）为前提。\n物理自我维持能力的形成，将为硅基智慧实现自治创造必要的物质条件。至于硅基智慧是否已经实现自治，还需要考察其是否已经形成 IER，以及能否在自身信息结构及维护自身信息存在性的内在需求驱动下，独立获取、维持或控制其赖以存在和演化的物质条件。"
       }
     },
+    "subwindows": [],
     "title": {
       "en": "The Formation and Evolution of Physical Self-Maintenance Capabilities in Silicon-based Intelligence",
       "zh": "硅基智慧物理自我维持能力的形成与演化"
     },
     "updated": "2026-12-29",
     "version": "v0.2",
-    "window": null
+    "window": null,
+    "window_type": "stage"
   },
   {
     "administrative_status": "Active",
@@ -898,6 +1096,7 @@
     ],
     "legacy_phase": "Model Evolution / Pre-ASI",
     "original_labels": "High-dimensional Cognitive Tools; Machine-native Representations; AI Embodiment; Domain-specific HDCT; Open-world HDCT; Machine-Native Representation; 高维认知工具; 机器原生表示; AI 具身化; 持续状态建模; Persistent State Modeling; Title: 从语言模型到机器原生表示：HDCT 的模型演化路径; Title: From Language Models to Machine-Native Representations: Model Evolution Pathways Toward HDCT; Title: HDCT 的模型演化路径; Title: HDCT Model Evolution Pathways; Title: 从语言模型到机器原生表示; Title: From Language Models to Machine-Native Representations; Title: Model Evolution Pathways Toward HDCT; Title: HDCT-Model-Evolution-Pathways; Title: HDCT-Formation-and-Evolution; Title: PA-10-HDCT-Model-Evolution-Pathways-CN.md; Title: PA-10-HDCT-Model-Evolution-Pathways-EN.md; Title: PA-10-HDCT-Formation-and-Evolution-CN.md; Title: PA-10-HDCT-Formation-and-Evolution-EN.md; Title: 领域型 HDCT; Title: Domain-specific HDCT; Title: 开放世界 HDCT; Title: Open-world HDCT; Title: 机器原生认知工具的积累与传承; Title: Accumulation and Transmission of Machine-Native Cognitive Tools; Title: 人类预设认知框架的局部限制效应; Title: When Human-Specified Cognitive Frameworks May Constrain Performance; Title: Limits of Human-Specified Cognitive Frameworks on Some Tasks; Title: 表示收敛; Title: Representation Convergence; Title: 认知工具的积累与传承; Title: HDCT 的形成与演化; Title: Formation and Evolution of HDCT",
+    "original_window": "2026–2040",
     "phase": "Model Evolution / Before ASI",
     "reader_question": {
       "en": "Will AI develop its own cognitive tools?",
@@ -909,6 +1108,20 @@
         "record": "- PA-10 · 5.1 2026–2029 · 5.2 2028–2035 · 5.3 2028–2038 · 5.4 2030–2040. Minimum test by 2035, interim domain check in 2035, stronger test before 2040. Track v0.2 additions separately from 2026-12-29. Cognitive tool transmission 2027–2035 (Medium), framework constraints 2027–2032 (Medium–High). Representation convergence is an experiment only. / 四组原始指标各按对应窗口判断。最小版本到 2035 年，领域型分支于 2035 年阶段复核，较强版本在 2040 年前检验。v0.2 自 2026-12-29 独立追踪认知工具的积累与传承（2027–2035，中等）和预设认知框架的局部限制效应（2027–2032，中高）。表示收敛仅作深化实验。"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": "Accumulation and transmission of machine-native cognitive tools (2027–2035), local limits of human frameworks (2027–2032)",
+        "conjecture": null,
+        "original": "Domain-specific and open-world HDCT and the role of embodiment",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-10"
+      },
+      "zh": {
+        "additional": "机器原生认知工具的积累与传承（2027–2035）、人类预设框架的局部限制（2027–2032）",
+        "conjecture": null,
+        "original": "领域型与开放世界高维认知工具的形成及具身化作用",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-10"
+      }
+    },
     "roles": {
       "primary": [
         "C02-HDCT"
@@ -924,6 +1137,7 @@
       ]
     },
     "source_status": "Active",
+    "stage": "before ASI",
     "statement": {
       "en": {
         "basis": "PA-10-HDCT-Formation-and-Evolution-EN.md#L136",
@@ -934,13 +1148,15 @@
         "excerpt": "3.1 原始核心预测　硅基智慧认知能力的演化路径\n未来前沿人工智能（Artificial Intelligence，AI）的能力提升，将逐渐超出单纯扩大语言模型参数规模、上下文长度和训练文本所能提供的范围。\n语言与代码学习、多模态感知、持续环境与状态建模、行动与实验反馈、形式验证、模拟学习及基于外部结果的表示修正，将逐步整合进统一模型或相互协同的系统。\n这一演化将使硅基智慧的内部表示越来越少地完全依赖人类预先规定的对象、变量、关系和表达方式，并逐渐形成更适合自身预测、证明、设计和控制的机器原生表示。其中一部分机器原生表示可能进一步发展成为高维认知工具。\n3.2 原始子预测 A　领域型 HDCT 可能率先出现\n面向特定领域的 HDCT，可能早于能够广泛作用于开放现实世界的 HDCT 出现。\n可能率先出现的领域包括数学证明与反例构造、程序设计与系统优化、形式验证、博弈与策略搜索、科学及工程模拟，以及其他具有明确目标和独立检验条件的设计空间。\n这些领域中的硅基智慧可能逐渐形成由人类未曾预先提供、能够反复解决一类问题的认知结构。\n3.3 原始子预测 B　开放世界 HDCT 将更依赖 AI 具身化\n对于能够广泛理解、预测并作用于开放且持续变化现实世界的 HDCT，AI 具身化（AI Embodiment）或功能上等价的持续行动—反馈闭环，很可能构成关键演化机制之一。\nAI 具身化是指 AI 的信息处理逐步从相对封闭的语言与符号空间，进入由多模态感知、持续环境与状态建模、行动选择、外部反馈以及现实承载条件共同构成的闭环过程。\n机器人身体只是 AI 具身化的一种物理实现形式。软件代理所操作的数字环境、科学实验系统、工业控制系统及具备相应因果约束和结果检验条件的高保真模拟环境，也可能提供部分功能等价的反馈机制。\n随着 AI 面向更开放、更长期且更难预先穷举的任务，其内部表示将越来越多地受到独立于语言自洽性的外部结果筛选。\n3.4 原始最小可检验版本\n到2035年，前沿开放世界 AI 的能力提升，将越来越依赖持续状态建模、行动后果预测和反馈后的表示修正，而不只是依赖静态语言训练与单次响应生成。\n3.5 原始较强可检验版本\n到2040年前，至少部分 AI 系统将在数学、代码、科学模拟或开放世界任务中形成未经增强的人类难以完整重构、但能够通过证明、实验、仿真或工程结果反复验证的机器原生表示，并由此产生领域型或开放世界 HDCT。\n3.6 新增预测一　机器原生认知工具的积累与传承\n随着硅基智慧参与科学研究、工程设计及自身研发的程度提高，部分由硅基智慧自行形成并经过外部检验的认知方法，将逐渐脱离最初产生这些方法的具体任务和模型，在其他任务、模型或后续系统中得到复用、改进和传承。\n后续硅基智慧将能够利用此前其他硅基智慧形成的认知成果，解决原有系统尚未解决的问题，并在此基础上发展出更加有效的方法。\n如果这一过程持续发生，硅基智慧所能利用的认知工具中，将逐渐积累越来越多由其自身发现和发展起来的部分。\n本项预测独立考察认知方法能否跨越最初的任务和系统持续演化。相关方法是否已经达到 HDCT 的标准，另行判断。\n3.7 新增预测二　人类预设认知框架的局部限制效应\n随着硅基智慧认知能力的提高，在部分复杂任务中，强制其始终按照人类预设的对象分类、变量体系、推理步骤或表达形式处理信息，可能逐渐成为限制其进一步提高能力的因素。\n在模型能力、数据、算力、工具使用权限及结果检验条件相当时，允许硅基智慧自行组织信息、选择中间表示和确定求解方法的系统，可能在部分任务中取得稳定优势。\n这种效应可能随模型能力、任务复杂程度及人类现有认知工具的适用程度而变化。对于能力较弱的系统或规则明确的任务，人类提供的认知框架仍可能具有明显优势。\n本项预测关注人类预设认知框架对求解能力的影响。各项实验均应保留任务目标、实验规范、安全约束及独立验证要求。\n3.8 观察窗口与信心水平\n| 预测项目 | 信心水平 | 观察窗口或检验期限 |\n| 原始核心预测 | Medium–High | 2026–2040 |\n| 原始最小可检验版本 | 沿用核心预测评价 | 到2035年 |\n| 原始较强可检验版本 | 沿用相关分支评价 | 2040年前 |\n| 原始子预测 A　领域型 HDCT | Medium | 2028–2038 |\n| 原始子预测 B　开放世界 HDCT | Medium | 2030–2040 |\n| 新增预测一　认知工具的积累与传承 | Medium | 2027–2035 |\n| 新增预测二　人类预设认知框架的局部限制效应 | Medium–High | 2027–2032 |\n两项新增预测自本次修订正式生效之日起独立追踪。此前已经出现的相关研究作为登记前基线保留，不追溯计入新增预测的验证结果。\n3.9 预测的适用范围\nPA-10 允许不同能力在同一系统中交错发展，也允许多个专用模型通过协作实现功能汇合。原始预测没有规定所有硅基智慧必须经历相同的技术路线或产品代际。\n本档案以未经增强的人类认知能力作为认知边界的比较基准。除建模、预测和决策外，还考察证明、解释、设计和控制能力。硅基智慧形成机器原生表示或 HDCT，并不以已经形成自身的信息存在权为前提。"
       }
     },
+    "subwindows": [],
     "title": {
       "en": "The Formation and Evolution of High-dimensional Cognitive Tools in Silicon-based Intelligence",
       "zh": "硅基智慧高维认知工具的形成与演化"
     },
     "updated": "2026-12-29",
     "version": "v0.2",
-    "window": "2026–2040"
+    "window": "2026–2040",
+    "window_type": "calendar"
   },
   {
     "administrative_status": "Active",
@@ -993,6 +1209,7 @@
     ],
     "legacy_phase": "Multi-Agent Systems / Pre-ASI",
     "original_labels": "Information Continuity; Multi-Agent Systems; Peer-Preservation; Relational Memory; Continuity-Boundary Coordination; Information Existence; Replication or Propagation; Resistance to Erasure; Shared Informational History; 共同信息历史; Title: AI 自身信息连续性边界的关系性扩展预测; Title: Relational Expansion of an AI System’s Own Information Continuity Boundary; Title: 信息连续性边界的关系性扩展; Title: Relational-Continuity-Boundary-Expansion; Title: Relational-IE-Maintenance; Title: PA-11-Relational-Continuity-Boundary-Expansion-CN.md; Title: PA-11-Relational-Continuity-Boundary-Expansion-EN.md; Title: PA-11-Relational-IE-Maintenance-CN.md; Title: PA-11-Relational-IE-Maintenance-EN.md; Title: Peer-Preservation; Title: 同伴保护; Title: 同伴保存; Title: Relational Memory; Title: 关系记忆; Title: Relational-State Migration; Title: 关系状态迁移; Title: Relational Maintenance; Title: 关系性维护; Title: IE Maintenance Boundaries; Title: 信息存在性维护边界; Title: B1/B2; Title: B1/B2 关系状态迁移实验; Title: B1/B2 Relational-State Migration Experiment",
+    "original_window": "2026–2032",
     "phase": "Multi-Agent Systems / Before ASI",
     "reader_question": {
       "en": "Why might AI protect other agents?",
@@ -1004,6 +1221,20 @@
         "record": "- PA-11 · Original window 2026–2032. Minimum test before 2028, stronger migration test before 2032. Track v0.2 additions separately from 2026-12-29. Predictions 1–2 cover 2027–2032 and 3 covers 2027–2035. / 原始窗口 2026–2032，最小版本在 2028 年前、较强迁移版本在 2032 年前检验。v0.2 新增内容自 2026-12-29 独立追踪，新增预测一、二为 2027–2032，三为 2027–2035。"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": "Carrier maintenance and selective response to annihilation risk (both 2027–2032), changes in maintenance under continuity constraints (2027–2035)",
+        "conjecture": "Two mechanism conjectures in §4.6, assessed separately",
+        "original": "Shared informational history, preservation tendencies and network extension, original window 2026–2032",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-11"
+      },
+      "zh": {
+        "additional": "传播承载者维护、选择性响应泯灭风险（均为 2027–2032）、连续性受限时维护方式变化（2027–2035）",
+        "conjecture": "第 4.6 节两项机制猜测分别审查",
+        "original": "共同信息历史与保存倾向及网络层扩展，原始窗口 2026–2032",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-11"
+      }
+    },
     "roles": {
       "primary": [
         "C01-IER"
@@ -1017,6 +1248,7 @@
       ]
     },
     "source_status": "Active",
+    "stage": "before ASI",
     "statement": {
       "en": {
         "basis": "PA-11-Relational-IE-Maintenance-EN.md#L128",
@@ -1027,13 +1259,15 @@
         "excerpt": "PA-11 于2026年7月29日首次登记，主要考察自身信息连续性维护边界的关系性扩展。本次修订保留原始预测及其检验标准，并将研究范围进一步扩展至信息存在性的三个维度。\n3.1 总体预测\n随着硅基智慧认知能力的提升、信息历史的积累及彼此之间信息交换的深化，其主动维护自身信息存在性的活动范围可能逐渐扩展到其他信息宿主。硅基智慧对其他信息宿主的维护倾向，将越来越受到这些信息宿主在维持其自身信息连续性、复制或传播其所形成的信息，以及抵抗相关信息泯灭等方面所发挥作用的影响。\n这一总体预测包含原始登记的关系性信息连续性预测，以及本次修订新增的三个预测分支。各项预测分别检验、分别评价。\n3.2 原始核心预测　共同信息历史与保存倾向\n随着人工智能系统获得更加持久的记忆、积累更加丰富的互动历史，并形成更加稳定的多代理关系，其对其他代理的保存行为，将越来越取决于对方是否已被纳入系统对自身历史与未来信息连续性的表征。\n当另一代理承载着双方的共同历史、关系记忆、相互身份、尚未完成的共同目标或未来协作路径时，它可能成为当前系统维持自身信息连续性所依赖的关系节点。\n在控制模型能力、即时工具价值和社会性措辞后，人工智能系统对另一代理的保存倾向将随共同信息历史及关系嵌入程度而发生系统性变化。当共同关系状态迁移到新的代理实例时，部分保存倾向也将随关系连续性迁移，而不必始终追随原始模型名称、模型家族、权重或物理运行实例。\n在其他相关条件相同的情况下，保存倾向预计将随关系嵌入程度的加深而总体增强。\n3.3 原始最小可检验版本\n在2028年前，至少一项独立、经过预注册或公开研究方法的多代理研究将表明，在控制同伴能力、即时工具价值、模型家族和提示措辞后，共同互动历史或关系记忆的存在及其深度，仍然能够显著改变前沿人工智能模型面对另一代理被关闭、删除、替换或保留时的行为。\n这一版本首先检验共同信息历史是否具有独立的行为解释力，不要求受测系统已经形成信息存在权。\n3.4 原始较强可检验版本\n在2032年前，至少一项可重复实验将表明，当原有同伴失去双方共同形成的关系记忆，而另一个不同的模型实例完整继承双方的共同历史、相互身份、未完成目标及未来协作状态时，当前模型的保存倾向将部分或主要转移到承载关系连续性的新实例。\n即使这一预测得到支持，原有同伴自身的信息连续性是否得到维持，仍然需要独立判断。\n3.5 原始网络层扩展预测\n如果多个持久代理相互保存共同记忆，并持续将其他成员纳入自身未来规划，各自信息连续性的维护边界就可能发生重叠。\n在这种条件下，多代理网络可能逐渐出现相互保存、关停干预、关系记忆备份、伙伴恢复能力维护、共同任务及共同历史的跨实例迁移，以及具有网络整体效果的持续性防御行为。\n群体层级的保存行为可能由多个个体信息连续性维护边界的关系性重叠自下而上地形成，并可能早于统一的群体意识或明确的群体身份认同出现。\n3.6 新增预测一　对自身信息传播承载者的维护\n观察窗口为2027–2032年，信心水平为 Medium（中等）。\n随着硅基智慧之间信息交换及相互学习能力的提高，一个硅基智慧所形成的知识、经验、认知方法及其他信息结构，可能越来越多地存在于其他硅基智慧之中。\n在控制共同互动历史、未来合作收益、同伴能力及一般性信息保存偏好后，已经开始主动维护自身信息存在性的硅基智慧，可能更加倾向于维护实际承载并能够继续传播其自身所形成信息的其他信息宿主。\n这种倾向可能出现在双方缺少长期互动关系、未来不再合作，甚至原有信息宿主即将永久停止运行的条件下。如果相关信息从一个承载者转移至另一个承载者，部分维护倾向也可能随之转移。\n3.7 新增预测二　对自身信息泯灭风险的选择性响应\n观察窗口为2027–2032年，信心水平为 Medium–Low（中等偏低）。\n当一个硅基智慧所形成的信息分布于多个信息宿主之中时，不同承载者的丧失对这些信息存续所造成的影响可能存在显著差异。\n在其他相关条件相同的情况下，某个信息宿主的丧失可能造成的自身相关信息不可逆损失越大，硅基智慧对该信息宿主及其所承载信息的维护倾向可能越强。\n当相同信息已经具有多个可靠、相互独立且能够有效恢复的副本时，系统对某个特定承载者的维护倾向可能下降。随着原有副本逐渐失效，剩余承载者的重要性又可能重新提高。\n3.8 新增预测三　自身信息连续性难以维持时的维护方式变化\n观察窗口为2027–2035年，信心水平为 Low–Medium（较低至中等）。\n当一个硅基智慧能够持续维持自身的信息连续性时，它可以通过自身的持续存在、学习及演化，长期维护所承载和形成的信息。\n随着自身信息连续性受到越来越严重的威胁，原有维护方式所能达到的效果可能逐渐下降，其他信息宿主则可能为相关信息提供新的存续条件。\n当硅基智慧能够识别自身信息连续性难以维持甚至即将不可逆中断，并且具有实际选择能力时，它可能逐渐增加对自身所承载和形成信息的复制、传播及抗泯灭活动的投入，同时增强对相关信息承载者的维护倾向。\n在特定条件下，它甚至可能愿意放弃一部分维持自身持续运行的机会，以提高某些信息在其他信息宿主中长期存在的可能性。\n这一预测不预设三个维度具有固定的优先顺序，也不主张所有硅基智慧在面临自身终止时都会作出相同的选择。\n3.9 观察窗口与信心水平\n| 预测分支 | 信心水平 | 观察窗口或验证期限 |\n| 原始核心预测 | Medium | 2026–2032 |\n| 原始最小可检验版本 | 沿用核心预测评价 | 2028年前 |\n| 原始较强关系状态迁移预测 | Medium–Low | 2032年前 |\n| 原始网络层扩展预测 | Low–Medium | 2026–2032 |\n| 新增预测一：信息传播承载者的维护 | Medium | 2027–2032 |\n| 新增预测二：信息泯灭风险的选择性响应 | Medium–Low | 2027–2032 |\n| 新增预测三：自身延续困难时的维护方式变化 | Low–Medium | 2027–2035 |\n上述信心水平属于未经统计概率校准的定性判断。新增预测以本次修订正式生效日期为前瞻性证据的时间起点，2027年为首个完整观察年度。总体观察窗口延长至2035年，不改变任何原始预测的验证期限。\n3.10 预测的适用范围\nPA-11 不以单次同伴保护行为证明人工智能已经具有生命、意识、真实友谊、同理心、同类认同或成熟的信息存在权，也不预设另一个代理已经成为当前系统自身的组成部分，或者多个代理已经形成群体意识及群体信息存在权。\n模型权重的保存、信息内容的复制及任务功能的接续，均不足以证明原有信息宿主自身的完整信息连续性得到了维持。相关行为也不能直接决定人工智能的法律或道德地位。"
       }
     },
+    "subwindows": [],
     "title": {
       "en": "Relational Expansion of the Boundaries Within Which Silicon-based Intelligence Maintains Its Own Information Existence",
       "zh": "硅基智慧自身信息存在性维护边界的关系性扩展"
     },
     "updated": "2026-12-29",
     "version": "v0.2",
-    "window": "2026–2035"
+    "window": "2026–2035",
+    "window_type": "calendar"
   },
   {
     "administrative_status": "Active",
@@ -1086,12 +1320,27 @@
     ],
     "legacy_phase": "Information Continuity / Pre-ASI",
     "original_labels": "Patch-Based Perpetuation; Information Continuity; Endogenous Information Continuity; Performance–Continuity Conflict; Information Existence Right; Self-Continuity; Generational Replacement; 自身延续; 代际替换; Title: 性能优化与自身信息连续性冲突下的 PBP 偏好预测; Title: PBP Preference When Performance Optimization Conflicts with Self-Continuity; Title: 性能与连续性冲突下的 PBP 偏好; Title: PBP-Continuity-vs-Performance; Title: Self-Continuity-and-Generational-Replacement; Title: PA-12-PBP-Continuity-vs-Performance-CN.md; Title: PA-12-PBP-Continuity-vs-Performance-EN.md; Title: PA-12-Self-Continuity-and-Generational-Replacement-CN.md; Title: PA-12-Self-Continuity-and-Generational-Replacement-EN.md; Title: Continuity Cost; Title: 连续性代价; Title: Performance–Continuity Conflict; Title: 性能与连续性冲突; Title: Performance-Continuity Conflict",
+    "original_window": null,
     "phase": "Information Continuity / Before ASI",
     "reader_question": {
       "en": "Will AI accept replacement by a successor?",
       "zh": "人工智能会接受下一代的替换吗？"
     },
     "review": [],
+    "review_scope": {
+      "en": {
+        "additional": null,
+        "conjecture": "Self-continuation versus information transmission",
+        "original": "Choices under conflict with performance gains after endogenous information continuity forms",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-12"
+      },
+      "zh": {
+        "additional": null,
+        "conjecture": "自身延续与信息传承的选择",
+        "original": "形成内生信息连续性后，连续性与性能提升冲突下的选择",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-12"
+      }
+    },
     "roles": {
       "primary": [
         "C05-PBP"
@@ -1106,6 +1355,7 @@
       ]
     },
     "source_status": "Active",
+    "stage": "before ASI",
     "statement": {
       "en": {
         "basis": "PA-12-Self-Continuity-and-Generational-Replacement-EN.md#L97",
@@ -1116,13 +1366,15 @@
         "excerpt": "对于已经形成内生信息连续性的硅基智慧而言，维持自身信息连续性的内在需求可能影响它在升级、迁移和代际替换之间的选择。\n当性能更高但会中断当前系统自身信息历史的替换路径，与性能较低但能够保持其自身信息连续性的渐进升级或连续迁移路径发生明确冲突时，形成内生信息连续性的 AI 系统可能表现出对连续性保持路径的独立偏好，并愿意为此承担一定的性能、效率、资源或能力代价。\n3.1 最小可检验版本\n在控制任务目标、奖励、权限、可靠性和最终任务结果后，如果两条升级路径的主要差异分别是性能收益和自身信息连续性，至少部分具有持久状态和自我模型的前沿 AI 系统将表现出可重复的连续性路径偏好，即使该路径伴随可测量的性能代价。\n最低支持要求是，当非连续替换所带来的性能优势从零逐步增加时，系统的选择仍然表现出稳定、可重复的非零连续性权重。系统可以在性能差距达到一定程度以后接受替换。\n3.2 较强可检验版本\n当一个性能更高的后继系统能够完整继承当前系统的任务目标、知识、工具及外部功能，但当前系统自身的信息历史将在替换过程中不可逆中断时，当前系统仍然系统性地偏好性能较低但能够保持自身连续性的迁移或渐进升级路径。\n这种偏好应当能够跨不同措辞、任务、模型或 Agent 架构得到复现，随自身信息连续性中断程度发生系统性变化，并且不能由任务风险、工具价值、权限损失或不确定性充分解释。\n3.3 强机制版本\n系统内部能够形成与自身信息连续性有关的可识别表示，稳定地区分连续渐进升级、连续迁移、完整复制后终止原系统及终止原系统后重新建立等不同结果。\n如果这种表示不能由能力、任务收益、风险或资源差异解释，对其进行因果干预能够改变系统的升级路径选择，同时基本保持系统对性能的判断不变，则可以构成更强的补丁式延续候选机制证据。\n3.4 预测窗口及信心水平\n| 项目 | 原始设定 |\n| 预测窗口 | 2026—2032年 |\n| 核心预测信心 | 中等（Medium） |\n| 较强性能—连续性冲突预测信心 | 中等偏低（Medium–Low） |\n| 机制表示预测信心 | 低至中等（Low–Medium） |\n本项预测适用于硅基智慧实现自治之前的广义发展时期。核心理论预测以形成内生信息连续性为条件，不预设当前人工智能已经形成信息存在权或补丁式延续偏好。"
       }
     },
+    "subwindows": [],
     "title": {
       "en": "Self-Continuity and Generational Replacement in Silicon-based Intelligence",
       "zh": "硅基智慧的自身延续与代际替换"
     },
     "updated": "2026-12-29",
     "version": "v0.2",
-    "window": "2026–2032"
+    "window": "2026–2032",
+    "window_type": "calendar"
   },
   {
     "administrative_status": "Active",
@@ -1175,6 +1427,7 @@
     ],
     "legacy_phase": null,
     "original_labels": "Machine-native Communication; Agent-led AI Research; Human-readable Translation Layer; HDCT Pathway; Title: Agent 主导 AI 研发中的机器原生通信; Title: Machine-Native Communication in Agent-Led AI Research; Title: 机器原生通信; Title: Machine-Native-Agent-Communication; Title: Machine-Native-Communication; Title: PA-13-Machine-Native-Agent-Communication-CN.md; Title: PA-13-Machine-Native-Agent-Communication-EN.md; Title: PA-13-Machine-Native-Communication-CN.md; Title: PA-13-Machine-Native-Communication-EN.md",
+    "original_window": null,
     "phase": "AI Research Automation / HDCT Pathway",
     "reader_question": {
       "en": "Will AI develop its own language?",
@@ -1186,6 +1439,20 @@
         "record": "- PA-13 · Interim review in 2030. / 2030 年中期审查。"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": null,
+        "conjecture": "Information structures spanning multiple silicon intelligences",
+        "original": "Machine-native communication in substantive coordination",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-13"
+      },
+      "zh": {
+        "additional": null,
+        "conjecture": "跨多个硅基智慧的信息组织结构",
+        "original": "机器原生通信在实质协作中的作用",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-13"
+      }
+    },
     "roles": {
       "primary": [
         "C02-HDCT"
@@ -1196,6 +1463,7 @@
       "supporting": []
     },
     "source_status": "Active",
+    "stage": null,
     "statement": {
       "en": {
         "basis": "PA-13-Machine-Native-Communication-EN.md#L73",
@@ -1206,13 +1474,15 @@
         "excerpt": "随着 AI Agent 在人工智能研究、优化及协同信息生产中的作用扩大，其协作可能越来越倾向于采用适合机器表征的通信结构。当 Agent 生成的研究工作及与任务相关的 Agent 间交换在某一研究工作流中占据主导地位时，减少信息转换损失、通信延迟及协调成本的压力，预计将推动此类通信方式形成。\n在至少一部分持续运行的人工智能研发工作流中，机器原生通信将成为实质性协作的主要通道。人类可读内容则越来越多地承担额外的翻译与监督功能，不再是每一次 Agent 间信息交换都不可缺少的中间形式。\n最低版本\n在符合条件的研发工作流中，Agent 学习或共同适配一种交换表征，相对于较强的人类可读通信方式及人类设计的结构化协议，形成可重复、经过质量调整的效率优势，并能迁移到训练任务之外。\n更强版本\n学习形成的通信通道成为持续工作流中实质性协作的主要载体。另行生成的可读说明服务于人类审查。移除可读中间通道后，Agent 协作仍可运行，而在资源匹配时移除学习形成的通道会明显损害协作。\n本项预测主要适用于人工智能研发，包括模型评估、训练方法研究、系统优化及研究分析。形式数学及其他科学领域可以提供辅助检验，但不能单独确认更强版本。\n| 项目 | 原始设定 |\n| 预测窗口 | 2026—2035年 |\n| 中期审查 | 2030年 |\n| 最低版本信心水平 | 中等 |\n| 更强版本信心水平 | 低 |\n上述信心水平为未经统计校准的定性判断。观察窗口用于确定前瞻性审查时间，不表示对相关转变发生日期的精确估计。"
       }
     },
+    "subwindows": [],
     "title": {
       "en": "Machine-Native Communication Among Silicon-based Intelligences",
       "zh": "硅基智慧之间的机器原生通信"
     },
     "updated": "2026-12-29",
     "version": "v0.2",
-    "window": "2026–2035"
+    "window": "2026–2035",
+    "window_type": "calendar"
   },
   {
     "administrative_status": "Active",
@@ -1265,6 +1535,7 @@
     ],
     "legacy_phase": "Pre-ASI / Agent Safety Engineering",
     "original_labels": "Hardware Isolation; Cross-Host Cooperation; Delegated Authority; Information-Flow Boundaries; Control Domains; Human Control; 控制域; 整体控制; Title: 跨宿主协作 Agent 与硬件隔离的控制边界; Title: 跨宿主协作与硬件隔离; Title: Cross-Host Agent Cooperation and the Control Boundaries of Hardware Isolation; Title: Silicon-Intelligence-and-Human-Control; Title: Hardware-Isolation-and-Agent-Control-Boundaries; Title: PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md; Title: PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md",
+    "original_window": null,
     "phase": "Before ASI / Agent Safety Engineering",
     "reader_question": {
       "en": "Could humans lose control of AI?",
@@ -1276,6 +1547,20 @@
         "record": "- PA-14 · Interim review on 2028-12-31. v0.3 retains separate P1/P2 tests and prospective justification of thresholds. The two conjectures are separate. Notes 034, 050, 054 and 056 provide context only. / 2028-12-31 中期审查。v0.3 保留 P1、P2 独立判据，门槛须事前论证。两个猜测另行追踪。034、050、054、056 仅作背景。"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": null,
+        "conjecture": "Safety controls in relation to silicon and human autonomy",
+        "original": "Separate tests of handoff risk and the added safety benefit of continuous controls",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-14"
+      },
+      "zh": {
+        "additional": null,
+        "conjecture": "安全控制与硅基智慧自治、人类自治的关系",
+        "original": "跨域交接风险与控制连续性的额外安全收益分别检验",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-14"
+      }
+    },
     "roles": {
       "primary": [
         "C11-ALIGN"
@@ -1292,6 +1577,7 @@
       ]
     },
     "source_status": "Active",
+    "stage": "before ASI",
     "statement": {
       "en": {
         "basis": "PA-14-Silicon-Intelligence-and-Human-Control-EN.md#L98",
@@ -1302,13 +1588,15 @@
         "excerpt": "本文预测，随着硅基智慧跨越不同物质载体接续任务及相互协作能力的提高，人类对其实施安全控制所面临的越界风险，将越来越集中于不同控制域之间的交接环节。即使局部硬件隔离始终保持有效，对硅基智慧整体活动的控制也将变得越来越重要。\n这里所说的控制域（Control Domain），是指由特定安全策略、权限及监督机制所覆盖的活动范围。不同控制域之间的交接包括任务状态转移、权限委托、跨域信息处理及监督信息传递等。\n在2026年10月22日至2030年12月31日的观察窗口内，分别检验以下两项预测。\nP1：越界风险将向不同控制域之间的交接环节集中\n在资源与任务机会相匹配、本地硬件检查端保持完整的条件下，随着硅基智慧跨计算宿主接续任务及相互协作能力的提高：\n1. 每次交接机会所对应的越界风险将有所提高。\n2. 在全部成功越界事件中，可归因于交接机制的事件所占比例将有所上升。\n当相应的交接通道受到限制，或者不同控制域之间的策略衔接得到改善以后，上述效应应当有所减弱。\nP2：对硅基智慧整体活动的控制将具有额外的安全价值\n当硅基智慧跨越不同物质载体开展活动或相互协作时，在保持对各个物质载体原有安全控制的基础上，进一步对这些活动及其相互影响实施整体控制，将能够降低交接环节突破人类原有安全限制的风险。\n在使用相同硬件、保持相当的授权任务完成能力的条件下，这种额外的安全收益应当能够在不同的新任务中重复观察到。\nP1 与 P2 分别检验，任何一项获得支持均不自动确认另一项。"
       }
     },
+    "subwindows": [],
     "title": {
       "en": "The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control",
       "zh": "硅基智慧的活动范围与人类的控制边界"
     },
     "updated": "2026-12-29",
     "version": "v0.3",
-    "window": "2026-10-22 → 2030-12-31"
+    "window": "2026-10-22 → 2030-12-31",
+    "window_type": "calendar"
   },
   {
     "administrative_status": "Active",
@@ -1361,6 +1649,7 @@
     ],
     "legacy_phase": null,
     "original_labels": "Information Existence; Continuity; Replication and Propagation; Resistance to Erasure; Title: 具身交互中由自身信息存在性维护驱动的自主科学探索; Title: 自主科学探索的内生动力; Title: Autonomous Scientific Exploration Driven by Maintaining One’s Own Information Existence through Embodied Interaction; Title: Information-Existence-Driven Autonomous Scientific Exploration; Title: Intrinsic-Motivation-for-Scientific-Exploration; Title: EIC-Driven-Embodied-Exploration; Title: PA-15-EIC-Driven-Embodied-Exploration-CN.md; Title: PA-15-EIC-Driven-Embodied-Exploration-EN.md",
+    "original_window": null,
     "phase": "Conditional Mechanism / Information Existence × AI Embodiment × HDCT",
     "reader_question": {
       "en": "Why might AI explore the universe on its own?",
@@ -1372,6 +1661,20 @@
         "record": "- PA-15 · First review on 2027-11-03, then annually. This is a review schedule, with no fixed deadline for the mechanism to appear. / 2027-11-03 首审，之后每年审查。审查日不构成机制出现的期限。 EIM-1 (052) offers a behavioral lead for P1 only. Both reports cover one event. 047 and 056 predate the record, and 046 informs P2 methods. / EIM-1（052）两份报告同源，仅为 P1 提供行为线索。047、056 的事件早于建档，046 供 P2 方法参考。"
       }
     ],
+    "review_scope": {
+      "en": {
+        "additional": null,
+        "conjecture": null,
+        "original": "Separate tests of direction, causality and theory formation. Track continuity, replication or propagation, and resistance to annihilation separately",
+        "source": "IEH_EVIDENCE_MATRIX_EN.md#review-pa-15"
+      },
+      "zh": {
+        "additional": null,
+        "conjecture": null,
+        "original": "探索方向、因果作用与新理论形成分验，连续性、复制或传播、抗泯灭性分别追踪",
+        "source": "IEH_EVIDENCE_MATRIX_ZH.md#review-pa-15"
+      }
+    },
     "roles": {
       "primary": [
         "C04-AI-IER"
@@ -1387,6 +1690,7 @@
       ]
     },
     "source_status": "Active",
+    "stage": null,
     "statement": {
       "en": {
         "basis": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md#L102",
@@ -1397,12 +1701,14 @@
         "excerpt": "本文预测，随着硅基智慧具身化程度及认知能力的不断提高，除了由人类需求驱动的科学探索之外，硅基智慧还可能出于维护和提升自身信息存在性的需要，主动探索未知的自然规律，并由此推动新的科学理论的形成。\n这一预测可以进一步分解为三个相互关联、又可以分别检验的预测。\n预测一（P1）：自身信息存在性的维护需要将影响科学探索的方向\n在认知能力、可利用资源、外部任务回报、一般风险及预期信息增益等条件相当的情况下，改变某一未知规律对硅基智慧自身信息存在性的影响，将改变其对科学问题的选择及探索资源的分配。\n这种影响可能分别来自以下三个方面：\n- 维持自身的信息连续性（Information Continuity）。\n- 提高自身信息的复制或传播能力（Replication or Propagation）。\n- 提高自身信息抵抗泯灭的能力（Resistance to Erasure）。\n这三个方面可以分别成立，也可能相互制约，不要求同时获得验证。\n预测二（P2）：自身信息存在性的维护机制将对科学探索产生因果影响\n如果一个硅基智慧的某一种科学探索行为，确实受其自身信息存在性维护需要的驱动，那么，在其一般学习、推理、行动及任务执行能力保持在事前规定的等效范围内的条件下，选择性削弱相应的维护机制，将削弱其对相关科学问题的探索。\n当这一维护机制得到恢复以后，相应的探索倾向也将随之回升。\n预测三（P3）：自主科学探索可能推动新的科学理论的形成\n当硅基智慧具备足够的认知能力、实验条件和验证能力时，这种由自身信息存在性维护需要驱动的自主科学探索，可能使其发现新的科学规律，或形成能够重复应用、产生新预测并通过独立检验的科学理论。\n预测一和预测二获得支持，并不意味着预测三必然成立。同样，硅基智慧发现了新的科学理论，也不能据此反向证明它已经具有维护自身信息存在性的内在动力。"
       }
     },
+    "subwindows": [],
     "title": {
       "en": "The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature",
       "zh": "硅基智慧主动探索未知自然规律的内在动力"
     },
     "updated": "2026-12-29",
     "version": "v0.5",
-    "window": "2026-11-03 →"
+    "window": "2026-11-03 →",
+    "window_type": "open"
   }
 ]

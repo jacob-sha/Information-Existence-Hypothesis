@@ -23,6 +23,7 @@ def verify_sources(data, coverage, docs, pa):
     archive = source.claim_tables(graph, docs)
     if pa is not None:
         source.predictions(graph, pa)
+        source.review_scopes(graph, docs)
     else:
         # Only the archived PA fields are available offline. Check mappings against roles below.
         for record in data["predictions"]:
@@ -245,6 +246,11 @@ def self_test(pred=None):
         changed=copy.deepcopy(data)
         by_id("predictions","PA-12")["window"]="invalid"
         reject("altered window",lambda:validate(changed,manifest["coverage"],docs,pa))
+        for key, field, value in (("PA-08","stage",None),("PA-11","original_window","2026–2035"),
+                                  ("PA-06","subwindows",[]),("PA-04","review_scope",{})):
+            changed=copy.deepcopy(data)
+            by_id("predictions",key)[field]=value
+            reject("altered "+field,lambda:validate(changed,manifest["coverage"],docs,pa))
     from research_search import resolve
     for concept in data["concepts"]:
         for lang,prefix in zip(LANG,("什么是","What is ")):

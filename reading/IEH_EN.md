@@ -521,7 +521,7 @@ Related notes · —
 <a id="pa-08"></a>
 ### PA-08
 
-**v0.2 · Active / unverified · revised** · —
+**v0.2 · Active / unverified · revised** · before ASI
 
 [Energy–Compute Coupling and Its Implications for the Evolution of Silicon-based Intelligence](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-08-Energy-Compute-Coupling-and-Evolution-EN.md)
 
@@ -530,7 +530,7 @@ Related notes · —
 <a id="pa-09"></a>
 ### PA-09
 
-**v0.2 · Active / unverified · revised** · —
+**v0.2 · Active / unverified · revised** · before ASI
 
 [The Formation and Evolution of Physical Self-Maintenance Capabilities in Silicon-based Intelligence](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-09-Physical-Self-Maintenance-EN.md)
 
@@ -548,7 +548,7 @@ Related notes · —
 <a id="pa-11"></a>
 ### PA-11
 
-**v0.2 · Active / unverified · revised** · 2026–2035
+**v0.2 · Active / unverified · revised** · 2026–2035 · Original window 2026–2032
 
 [Relational Expansion of the Boundaries Within Which Silicon-based Intelligence Maintains Its Own Information Existence](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-11-Relational-IE-Maintenance-EN.md)
 

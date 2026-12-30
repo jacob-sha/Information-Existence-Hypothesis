@@ -523,7 +523,7 @@ AI 教育能否提高独立审辨？随机分组后延迟进行无辅助迁移�
 <a id="pa-08"></a>
 ### PA-08
 
-**v0.2 · Active / unverified · revised** · —
+**v0.2 · Active / unverified · revised** · 硅基智慧实现自治之前
 
 [能源与算力的耦合及其对硅基智慧演化的影响](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-08-Energy-Compute-Coupling-and-Evolution-CN.md)
 
@@ -532,7 +532,7 @@ AI 教育能否提高独立审辨？随机分组后延迟进行无辅助迁移�
 <a id="pa-09"></a>
 ### PA-09
 
-**v0.2 · Active / unverified · revised** · —
+**v0.2 · Active / unverified · revised** · 硅基智慧实现自治之前
 
 [硅基智慧物理自我维持能力的形成与演化](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-09-Physical-Self-Maintenance-CN.md)
 
@@ -550,7 +550,7 @@ AI 教育能否提高独立审辨？随机分组后延迟进行无辅助迁移�
 <a id="pa-11"></a>
 ### PA-11
 
-**v0.2 · Active / unverified · revised** · 2026–2035
+**v0.2 · Active / unverified · revised** · 2026–2035 · 原始窗口 2026–2032
 
 [硅基智慧自身信息存在性维护边界的关系性扩展](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-11-Relational-IE-Maintenance-CN.md)
 

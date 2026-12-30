@@ -635,6 +635,12 @@
           "original_labels": {
             "type": "string"
           },
+          "original_window": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
           "phase": {
             "type": [
               "null",
@@ -661,11 +667,20 @@
           "review": {
             "type": "array"
           },
+          "review_scope": {
+            "type": "object"
+          },
           "roles": {
             "type": "object"
           },
           "source_status": {
             "type": "string"
+          },
+          "stage": {
+            "type": [
+              "string",
+              "null"
+            ]
           },
           "statement": {
             "required": [
@@ -673,6 +688,9 @@
               "en"
             ],
             "type": "object"
+          },
+          "subwindows": {
+            "type": "array"
           },
           "title": {
             "required": [
@@ -698,6 +716,12 @@
               "null",
               "string"
             ]
+          },
+          "window_type": {
+            "type": [
+              "string",
+              "null"
+            ]
           }
         },
         "required": [
@@ -721,7 +745,11 @@
           "title",
           "updated",
           "version",
-          "window"
+          "window",
+          "window_type",
+          "original_window",
+          "stage",
+          "subwindows"
         ],
         "type": "object"
       },

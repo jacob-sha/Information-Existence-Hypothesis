@@ -24,7 +24,7 @@ TYPES = ("concepts", "corollaries", "claims", "predictions", "evidence", "source
 CID = r"C\d{2}-[A-Z0-9-]+"
 SUB = rf"(?:IEH|{CID})\.[a-z]"
 ROLE = ("primary", "supporting", "related")
-FORMAT = "1.3.0"
+FORMAT = "1.4.0"
 
 
 def require(test, message):
@@ -393,6 +393,9 @@ def predictions(g,pa):
                 require(line in pa[paths[lang]].splitlines(), "Keyword drift " + key)
             discovery = dict(keywords=words, reader_question=question)
         g.add("predictions",key,**common,**discovery,roles=ids,archive_state=state,
+              window_type=(record or {}).get("window_type"), stage=(record or {}).get("stage"),
+              original_window=(record or {}).get("original_window"),
+              subwindows=(record or {}).get("source_fields",{}).get("subwindows") or [],
               administrative_status=common["source_status"].split(" — ")[0],
               evidence_status=record["evidence"] if record else (state.split(" — ")[1] if " — " in state else
                                "unverified" if "unverified" in state else None),
@@ -571,12 +574,35 @@ def datasets(g, main, cross):
                 source_statements=pair(coverage["zh"],coverage["en"]))
 
 
+def review_scopes(graph, docs):
+    """Read the bilingual review once. Unreviewed new predictions have no scope yet."""
+    seen = {}
+    for lang, labels in (("zh", ("原始预测", "新增预测", "理论猜测")),
+                         ("en", ("Original", "Additional", "Conjecture"))):
+        path = f"IEH_EVIDENCE_MATRIX_{lang.upper()}.md"
+        parts = re.split(r'(?m)^<a id="review-(pa-\d+)"></a>$', docs[path])
+        for raw, block in zip(parts[1::2], parts[2::2]):
+            key = raw.upper()
+            row = graph.data["predictions"].get(key)
+            require(row and block.startswith("\n### "+key+" · ["), "Review ID "+key)
+            values = re.findall(r"(?m)^- \*\*([^*]+)\*\* (.+)$", block)
+            require(tuple(k for k,v in values)==labels and values[0][1]!="—", "Review labels "+key)
+            entry = dict(zip(("original","additional","conjecture"), (None if v=="—" else v for k,v in values)))
+            entry["source"] = path+"#review-"+raw
+            unique(seen.setdefault(key, {}), lang, entry)
+    for key, pair in seen.items():
+        require(set(pair)==set(LANG) and all(bool(v)==bool(pair["en"][k]) for k,v in pair["zh"].items()),
+                "Review language mismatch "+key)
+        graph.data["predictions"][key]["review_scope"] = pair
+
+
 def compile_data(main,pa):
     graph=Graph()
     concepts(graph,main)
     theory(graph,main)
     archive=claim_tables(graph,main)
     predictions(graph,pa)
+    review_scopes(graph,main)
     cross=evidence(graph,main,archive)
     info=datasets(graph,main,cross)
     return {k:[v[i] for i in sorted(v)] for k,v in graph.data.items()},info

@@ -1,4 +1,5 @@
 """Generate compact, single-column companions. Keep all substantive text upstream."""
+import json
 import re
 from urllib.parse import quote
 
@@ -122,6 +123,11 @@ def render(docs, archive):
             title = f"[{link[1]}]({ARCHIVE}{quote(link[2])})"
             target = anchor(key)
             timing = cells[3]
+            meta = json.loads(archive.get(f"metadata/{key}.json","{}"))
+            if timing == "—" and meta.get("stage") == "before ASI":
+                timing = t("硅基智慧实现自治之前","before ASI")
+            if meta.get("original_window") and meta["original_window"] != timing:
+                timing += t(" · 原始窗口 "," · Original window ") + meta["original_window"]
             if timing.endswith("→"):
                 # Use the dated review from the archive rather than inventing a deadline.
                 review = next((line for line in archive[INDEX].splitlines()

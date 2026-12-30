@@ -334,7 +334,17 @@ def render(result):
                 if k in [key,row.get("example"),row.get("primary_claim")] or k=="C05-PBP.b":
                     print(v["test_and_limits"][l])
             if "roles" in v:
-                print(k,v["title"][l],v["archive_state"],v["created"],v["window"] or t("未列窗口","No window listed"))
+                print(k,v["title"][l],v["archive_state"],v["created"],v["window"] or (t("硅基智慧实现自治之前","before ASI") if v.get("stage")=="before ASI" else v.get("stage") or t("未列窗口","No window listed")))
+                if v.get("original_window") and v["original_window"] != v["window"]:
+                    print(t("原始窗口","Original window"),v["original_window"])
+                if k == key:
+                    scope = v.get("review_scope",{}).get(l,{})
+                    for field,label in zip(("original","additional","conjecture","source"),
+                                           t(("原始预测","新增预测","理论猜测","核对表"),("Original","Additional","Conjecture","Review"))):
+                        if scope.get(field):
+                            print(label,scope[field])
+                    if v.get("subwindows"):
+                        print(t("原档分项","Archive subwindows")," · ".join(v["subwindows"]))
                 if k in focus:
                     print(v["source_status"],v["phase"])
                     print(t("预测节选，完整条件见原档","Prediction excerpt. Consult the full record for conditions."),v["statement"][l]["excerpt"])

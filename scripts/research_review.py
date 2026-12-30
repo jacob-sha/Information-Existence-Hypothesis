@@ -48,6 +48,31 @@ def links(data, archive):
     return result
 
 
+def unlinked_notes(data, archive):
+    """Flag possible plain IDs for human review, never infer an evidence edge."""
+    known = {r["id"] for r in data["evidence"]}
+    hits = {}
+    for row in data["predictions"]:
+        for name in row["files"].values():
+            linked = set(re.findall(r"evidence-notes/(\d{3})-",archive.get(name,"")))
+            active = False
+            for n,line in enumerate(archive.get(name,"").splitlines(),1):
+                if line.startswith("## "):
+                    active = bool(re.match(r"## (七、|VII\.|7\.)",line))
+                if not active:
+                    continue
+                plain = re.sub(r"\[[^]]*\]\([^)]*\)|https?://\S+", "",line)
+                plain = re.sub(r"001\s*[—–-]\s*"+max(known,default="000"),"",plain)
+                if re.search(r"笔记|\bnotes?\b|^\s*\|",plain,re.I):
+                    ids = known.intersection(re.findall(r"(?<![\d.])\d{3}(?!\d)",plain))
+                    for lo,hi in re.findall(r"(?<!\d)(\d{3})\s*[—–-]\s*(\d{3})(?!\d)",plain):
+                        ids.update(k for k in known if lo <= k <= hi)
+                    ids -= linked
+                    if ids:
+                        hits[f"{name}#L{n}"] = sorted(ids)
+    return hits
+
+
 def impact(data, archive, focus, quarterly=False):
     t = tables(data)
     notes, claims, predictions = set(), set(), set()
@@ -138,13 +163,13 @@ def report(manifest, old, current, data, archive, focus=(), quarterly=False):
     queue = {}
     for key in ids:
         row = after["predictions"].get(key) or before["predictions"][key]
-        queue[key] = {k:row[k] for k in ("created","window","version","files","review","title","keywords") if k in row}
+        queue[key] = {k:row[k] for k in ("created","window","stage","window_type","original_window","subwindows","review_scope","archive_state","evidence_status","version","files","review","title","keywords") if k in row}
         queue[key]["tests"] = {lang:dict(statement=row["statement"][lang]["basis"],
                                    falsifiers=[x["basis"] for x in row["falsification"][lang]]) for lang in b.LANG}
         queue[key]["current_record"] = key in after["predictions"]
     return dict(changed_files=paths, changed_fields=fields, current=mapped,
                 previous_mapping=prior if fields or any(paths.values()) else None,
-                review_queue=queue, scan="quarterly" if quarterly else "impact",
+                review_queue=queue, possible_unlinked_notes=unlinked_notes(data,archive), scan="quarterly" if quarterly else "impact",
                 coverage=current["coverage"]["current"], through=current["coverage"]["coverage_through"],
                 snapshot=current["status"], rules=RULE)
 
@@ -165,6 +190,8 @@ def summary(r):
         print("Shared corollary only / 仅共享推论",*a["shared_corollary_only"])
     if r["review_queue"]:
         print("Candidates / 候选",*r["review_queue"])
+    for ref, ids in r.get("possible_unlinked_notes",{}).items():
+        print("Check plain IDs / 核对裸编号",ref,*ids)
     print(RULE)
 
 
@@ -267,7 +294,7 @@ def review(root, pred, args):
             if paths:
                 print("Source changes / 原档变化",name,*paths)
         for key,r in result["review_queue"].items():
-            print(key,r["version"],r["window"] or "see original / 见原档",r["title"]["zh"],r["title"]["en"])
+            print(key,r["version"],r["window"] or r.get("stage") or "see original / 见原档",r["title"]["zh"],r["title"]["en"])
         print("Prior candidates / 前次候选",*result.get("previous_candidates",[]))
         print("Pending / 待办",*result["pending"])
         print("Derived changes / 索引变化",*result["derived_changes"])

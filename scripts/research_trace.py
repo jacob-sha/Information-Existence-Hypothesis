@@ -45,6 +45,9 @@ def trace(result, manifest, data, references):
         elif "roles" in row:
             item.update(layer="prediction", title=row["title"][lang], version=row["version"],
                         registered=row["created"], window=row["window"], declared_window=row["declared_window"],
+                        stage=row.get("stage"), original_window=row.get("original_window"),
+                        window_type=row.get("window_type"), subwindows=row.get("subwindows",[]),
+                        review_scope=row.get("review_scope",{}).get(lang), evidence_status=row["evidence_status"],
                         status=row["source_status"], mapping_roles=row["roles"],
                         statement_excerpt=row["statement"][lang]["excerpt"],
                         falsification_excerpts=[t["excerpt"] for t in row["falsification"][lang]])

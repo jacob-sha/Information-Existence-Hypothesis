@@ -79,7 +79,7 @@
     "predictions": {
       "path": "predictions.json",
       "records": 15,
-      "sha256": "a23085a241c209c50b383c11769d601aa6bcb839c53379857fbf261af85b53ef"
+      "sha256": "4d659f5175ec45b7bf3d35608edaefa999733d3eb416388bb3787ced512fbc86"
     },
     "relationships": {
       "path": "relationships.json",
@@ -92,7 +92,7 @@
       "sha256": "970fc9c5d9d465ee99e650f544e7dc8590c93f7f64ab66f9713d7dd22e83d534"
     }
   },
-  "format_version": "1.3.0",
+  "format_version": "1.4.0",
   "identity": {
     "account": "jacob-sha",
     "editions": [
@@ -224,12 +224,12 @@
       "repository": "Information-Existence-Hypothesis-Formalization"
     },
     "main": {
-      "commit": "b9129533f3dac61ef4dfb8c4990199dd8c6f21d8",
+      "commit": "6f8daac411daae263b26eda0b90cc13c5a026bb2",
       "dirty": false,
       "files": {
         "COROLLARY_REGISTRY.md": "6ec320240be9c32e07259fc8cc461a4927a989c12b8735bb06734a299117d4be",
-        "IEH_EVIDENCE_MATRIX_EN.md": "52bc60525b7a508fea625dfed482a326ed44a918744c463c0449a629460e4783",
-        "IEH_EVIDENCE_MATRIX_ZH.md": "147ecc26b6d52c19edc6f705a9d11eff25f73438ffe55ae0cd1111e6935af9ef",
+        "IEH_EVIDENCE_MATRIX_EN.md": "7f2cbca9ef6ecf89d69cd35e2f7c6fbb608ccf41534cfffaeb63a5dcef8dd69d",
+        "IEH_EVIDENCE_MATRIX_ZH.md": "a5d31fd906a5cb41764f315807eb722ea450781ce293e23f2d3a59152cfd21e5",
         "RESEARCH_OVERVIEW_EN.md": "93c7e0169aaf9306db391760adea43d2165a8498c621341a6cadf02201e9bc59",
         "RESEARCH_OVERVIEW_ZH.md": "2b6c910d1eb8210fae5bce822f7d297f0d0ec2e17c82c929441361f2f435fd03",
         "THEORY_MAP.md": "a38fa988e6bd54e6b96747f8b35a4336e01d824eab06550be10cbfc829481284",
@@ -325,29 +325,29 @@
       "repository": "Information-Existence-Hypothesis"
     },
     "predictions": {
-      "commit": "31cea2bd218c6490c46538c3c09e4a9dd5b8934a",
+      "commit": "ee5022143528060809ec00fea042ec64a99c9fe4",
       "dirty": false,
       "files": {
         "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md": "055bdde5d4089e18320d977897c83393b61da371cfaf07b667777220e6985708",
         "PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md": "ecaf1a8481b6a64a14b714c2c482bc545d9e8b5826189cf856a48285e31e3e51",
-        "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md": "3c6c2872697b083427d629c23f194a6f0bda13220dfb078b62f23b66d3e3335d",
-        "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md": "4f403a4699f380771f030b6d300011d04e8a224b7b9dfab10e2688ab7055277e",
+        "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md": "4cd12ce6c3e27b37d1c5915af8927e9f9fc689b1ce1db950d0e0d88722a6af4e",
+        "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md": "4d24c3148e431a161437d90b6358c3a08b5cece47e50f5497085838b6393cd45",
         "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md": "62154ddb7e2a75aa774797a125e1518b15f09b19a5815c248a49b097a0bcab4b",
         "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md": "cfd58d9242155767abee474d6c8c40616a7ce98f1c974ef0273938e2bc5bede6",
         "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md": "1ac01dfdd829c01aab2103213bb7bef72a817c3cb600e1ffaf6e958eee9014d3",
         "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md": "f0131bb3e0abaa8c839d6d384bf4897ab5e1036fcbf4e62d2d3be7cd4d7396c1",
         "PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md": "1c562a3d4d8d268c855c5c8b311fdc96a8acaca827f32ae3011460041cb36db6",
         "PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md": "5ed04a3f40a0bcdb00af94e6ecaf8f25e088f719ab04838ac77858ebb95e0593",
-        "PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md": "28eac75d328b227004ec0ef9352c41aa7e605d53a994b9610d5a3e5d1d48afc9",
-        "PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md": "030515bb9afaa3700af63e515de7b9fb933f1ae041b6a7a49df2bdb3eaefa822",
+        "PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md": "f93de7b8dc0fc4feeb0b8c587f3b14ac7cc3aa9eb4b5d8ad0979ae58e5ca5e30",
+        "PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md": "b93f0cfad5ab8ec3d58d77191b66d1e2d2b0177743373431b24005c268e29aaa",
         "PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md": "ed480700d3bf71954c23dac71c2275ec48317676acab521c0aff2035d59eff1f",
         "PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md": "ccc7281111b03003529688c31bfa2cc5d3be88d70b959fa3629f3a2a7ff7a1c0",
         "PA-08-Energy-Compute-Coupling-and-Evolution-CN.md": "08545448970b89f5886b287624369a6c3cf4de0d3af9f6427dc5db3bb9cdbfa3",
         "PA-08-Energy-Compute-Coupling-and-Evolution-EN.md": "34bfc90da9dba558158b9ad3c69e06267415eb4279c86c8c54b976cd86261620",
         "PA-09-Physical-Self-Maintenance-CN.md": "72e44c6c3066d2713348b8afde9e7ba949deb88ca86cca1ac34e45eab6ddce13",
         "PA-09-Physical-Self-Maintenance-EN.md": "293a7e1fecd2e3c89d00f2ed54823de18d7175f30c458944b2374621ab444238",
-        "PA-10-HDCT-Formation-and-Evolution-CN.md": "7f7152d7aea11a8b3f4db2403b880385b2e4b8f44430712265f36686957ff0f2",
-        "PA-10-HDCT-Formation-and-Evolution-EN.md": "fce8bb0800f6bb11172f9d8ce0d3fbe78c76e7c37e6f146db6c259b1e963ed41",
+        "PA-10-HDCT-Formation-and-Evolution-CN.md": "bb9b5cf6f73197a1137a1788a8050b04ddc847bad06783e3d4815bbb45d5f220",
+        "PA-10-HDCT-Formation-and-Evolution-EN.md": "1595b0b7fd862d9373b955d79f2c8f9607f6cd213b71fa30d555173a150de9b0",
         "PA-11-Relational-IE-Maintenance-CN.md": "9da0fd1513f6fe7b573be953e994bacc76ea5c64946c637abfb60e595293d3ae",
         "PA-11-Relational-IE-Maintenance-EN.md": "40b551a53b7e95a3e606758ab1e968d662adfc984aaa0857b6949cbff41a9304",
         "PA-12-Self-Continuity-and-Generational-Replacement-CN.md": "b8738a894410f35a1222d31059925122c6feac1fafd9aa46e05cde6c413c8068",
@@ -362,15 +362,15 @@
         "Prediction Archive Index.md": "e54f2bad5dec7f1e445b5eac5a8c75fb3d8d325b9b251c27aa07667d53b0ad9f",
         "identity.json": "bd6db9ddf586339469fb69abdab6f90b56c6379c9734646f2b2e172929aedb43",
         "metadata/PA-01.json": "a45ec79fcdc131257fdfa771698895593a9ec5d14658ac7fe3fae3dfde560901",
-        "metadata/PA-02.json": "408d077615dfee824b67f0ad400b50e3fed16af402a33bfe7d5807002714ec31",
+        "metadata/PA-02.json": "dacff7843c4e637626808b27d32fb6a1dc80d79ce51ca1aa319e3459f1440625",
         "metadata/PA-03.json": "19f4e56795126b9d4836a404acc9c7bf706e1ee6cf1e1ff25ee1258f1eaf6e90",
         "metadata/PA-04.json": "e02284dc2e73360cd48b1371c155906b9a51bb361e363dafd860aabb3343be51",
         "metadata/PA-05.json": "a11a3cc6f3fd856551a22936607f74643e20d366658c31f4bb82afdad9e762e3",
-        "metadata/PA-06.json": "81a2a726c2eb2f4533bf3a41ad012156e789f10439b6441a7b0860f41583c8b6",
+        "metadata/PA-06.json": "908da2759cf8098c637aabf2308076aa624344c19bfe71756b9798170b359086",
         "metadata/PA-07.json": "fc3b7f309931d8c000aba1e28a367b4abde89267b18b419b2205c361e24af019",
         "metadata/PA-08.json": "e20535aa510d855439bc929ca10da45ee7e50c518a8d0b51ebd060f661cc936d",
         "metadata/PA-09.json": "4c8b7dc76d2604e7c74751a6ec9d16d8c877ff05ab7f8b55fb886f5302f41354",
-        "metadata/PA-10.json": "ce2b26f06aca8d79dee5011568a0155bcd66fca908e890c39197365207d68b33",
+        "metadata/PA-10.json": "91491c1f0f0bd97b0c84984277ffbd5788babe460fc63aec2c0befeb74740263",
         "metadata/PA-11.json": "d37fcf60752ef7d46e4390b8821c3eb23147c2dae5b25e8e98494ddd6e09433b",
         "metadata/PA-12.json": "11fdb89b84f48e8924e45eafc1c388b166420cc686ed8470d0791687df696c8a",
         "metadata/PA-13.json": "65a133a089d4cf20a637273733cd5205433f3922cea2a44cbceb31fd5c218bae",
@@ -383,7 +383,7 @@
   "preparation": "2.0 (unreleased)",
   "released_version": "1.2",
   "schema": "schema.json",
-  "schema_sha256": "cf2ed383ab79e926b0bc36b1b96e8ffb3374d9e83f517018ad3ccb28922baee7",
+  "schema_sha256": "898e1630f623d14ed8991cc4821a3a8ca4ead1e7f268179997af11075303d930",
   "status": "committed_inputs",
   "theory": "Information Existence Hypothesis",
   "theory_status": "hypothesis",
