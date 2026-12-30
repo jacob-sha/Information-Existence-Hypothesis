@@ -1,10 +1,10 @@
-# IEH 核心命题与实证支持矩阵 V1.0 · 第五轮审阅稿
+# IEH 核心命题与实证支持矩阵 V1.0 · 持续更新
 
-第五轮基线 · 2026-12-16 · [9888c79](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/9888c79bdc58ee7952400cd228755e52e5c6c4a0) · [中文](IEH_EVIDENCE_MATRIX_ZH.md) · [English](IEH_EVIDENCE_MATRIX_EN.md) · [Map](THEORY_MAP.md) · [Registry](COROLLARY_REGISTRY.md)
+第五轮基线 · 2026-12-16 · [9888c79](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/9888c79bdc58ee7952400cd228755e52e5c6c4a0) · [中文](IEH_EVIDENCE_MATRIX_ZH.md) · [English](IEH_EVIDENCE_MATRIX_EN.md) · [Map](THEORY_MAP.md) · [Registry](COROLLARY_REGISTRY.md) · [研究统计](RESEARCH_METRICS_ZH.md)
 
 **当前覆盖（截至 2026-12-25）**　37 个分析子项，56 篇双语笔记（001–056），15 项预测。第五轮基线为 36 项、48 篇、15 项预测。笔记数不等于独立研究数。
 
-[命题](#claims) · [逐项阅读](./reading/IEH_ZH.md#claims) · [预测](#predictions) · [逆向索引](#reverse) · [来源](#sources) · [同源关系](evidence-notes/README.md#shared-sources) · [历史审查](#snapshot)
+[命题](#claims) · [逐项阅读](./reading/IEH_ZH.md#claims) · [预测](#predictions) · [逆向索引](#reverse) · [来源](#sources) · [同源关系](evidence-notes/README.md#shared-sources) · [历史审查](#snapshot) 证据截止日与预测修订日分别记录。[现行预测核对表](#predictions)同步至 2026-12-30。
 
 <details>
 <summary>第五轮后的增量记录</summary>

@@ -1,10 +1,10 @@
-# IEH core propositions and empirical support matrix V1.0 · Fifth review
+# IEH core propositions and empirical support matrix V1.0 · Living review
 
-Fifth-review baseline · 2026-12-16 · [9888c79](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/9888c79bdc58ee7952400cd228755e52e5c6c4a0) · [中文](IEH_EVIDENCE_MATRIX_ZH.md) · [English](IEH_EVIDENCE_MATRIX_EN.md) · [Map](THEORY_MAP.md) · [Registry](COROLLARY_REGISTRY.md)
+Fifth-review baseline · 2026-12-16 · [9888c79](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/9888c79bdc58ee7952400cd228755e52e5c6c4a0) · [中文](IEH_EVIDENCE_MATRIX_ZH.md) · [English](IEH_EVIDENCE_MATRIX_EN.md) · [Map](THEORY_MAP.md) · [Registry](COROLLARY_REGISTRY.md) · [Research metrics](RESEARCH_METRICS_EN.md)
 
 **Coverage through 2026-12-25**　37 analytical items, 56 bilingual notes (001–056) and 15 predictions. The fifth review covered 36 items, 48 notes and 15 predictions. Note counts do not measure independent studies.
 
-[Claims](#claims) · [Single-column view](./reading/IEH_EN.md#claims) · [Predictions](#predictions) · [Reverse index](#reverse) · [Sources](#sources) · [Shared sources](evidence-notes/README.md#shared-sources) · [Historical review](#snapshot)
+[Claims](#claims) · [Single-column view](./reading/IEH_EN.md#claims) · [Predictions](#predictions) · [Reverse index](#reverse) · [Sources](#sources) · [Shared sources](evidence-notes/README.md#shared-sources) · [Historical review](#snapshot) Evidence coverage and prediction revisions have distinct dates. [Current prediction review](#predictions) synchronized through 2026-12-30.
 
 <details>
 <summary>Updates since the fifth review</summary>
