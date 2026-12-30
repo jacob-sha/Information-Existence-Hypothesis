@@ -120,6 +120,44 @@ def comparison(text, data):
 
 
 def resolve(query, data, manifest=None):
+    """Preserve citation and identity routes. Topic matches are navigation only."""
+    base = _resolve(query, data, manifest)
+    ids, peers, mode, missing = base
+    if missing or mode not in {"title", "glossary", "research_question"}:
+        return base
+    text = clean(query).strip(" ?.。!")
+    if not text or re.search(r"https?://|doi:|arxiv:|^pa[- ]?\d", text):
+        return base
+    matches = []
+    for row in data["predictions"]:
+        prompts = row.get("reader_question", {}).values()
+        if any(norm(text) == norm(q.strip(" ?.。？！")) for q in prompts):
+            return [row["id"]], [], "reader_question", []
+        keywords = [v for pair in row.get("keywords", []) for v in pair.values()]
+        legacy = [v for v in (row.get("original_labels") or "").split("; ")
+                  if v and not v.startswith("Title: ")]
+        exact = any(norm(text) == norm(v) for v in keywords)
+        label = any(norm(text) == norm(v) for v in legacy)
+        # Prefer longer phrases. A label or a prompt cannot create an evidence edge.
+        spans = [len(norm(v)) for v in keywords if re.search(pattern(v), text)]
+        if exact or label or spans:
+            matches.append(((exact, label, max(spans, default=0)), row["id"]))
+    if not matches:
+        return base
+    matches.sort(key=lambda pair: pair[0], reverse=True)
+    topics = [key for score, key in matches if score[:2] != (False, False)
+              or score == matches[0][0]]
+    if mode == "glossary" and ids and ids[0].startswith("concept:"):
+        return list(dict.fromkeys(ids + topics)), peers, mode, []
+    if mode == "title" and ids:
+        exact_titles = [r["id"] for r in data["predictions"]
+                        if any(norm(text) == norm(v) for v in r["title"].values())]
+        if exact_titles:
+            return base
+    return list(dict.fromkeys(topics + ids)), [], "prediction_topic", []
+
+
+def _resolve(query, data, manifest=None):
     """Return ranked candidates, requested peers, match type and unresolved identifiers."""
     text = clean(query)
     records = {r["id"]:r for name,rows in data.items() if name!="relationships" for r in rows}

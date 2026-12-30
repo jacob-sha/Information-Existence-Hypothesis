@@ -145,7 +145,9 @@ def lookup(query,manifest,data,lang="zh",limit=1):
         if {key,*peers} & {"C07-ASI","concept:ASI","concept:Pre-ASI","PA-09","C07-ASI.b"}:
             for k in ["concept:ASI","concept:Pre-ASI","C07-ASI","C07-ASI.b","PA-09"]:add(k)
         # Navigation only. Keep reading suggestions out of the evidential graph.
-        suggestions=[]
+        suggestions = [candidate for candidate in candidates
+                       if candidate.startswith("PA-") and candidate != key
+                       and mode in {"glossary", "prediction_topic"}]
         for phrases,ids in [
             (("自我保存","self-preservation","人工生命","artificial life"),["C01-IER","C04-AI-IER","concept:IER-Test"]),
             (("规避关停","shutdown avoidance"),["C04-AI-IER","C11-ALIGN"]),

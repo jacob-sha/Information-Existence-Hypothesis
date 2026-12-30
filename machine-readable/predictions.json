@@ -10,13 +10,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md#L240",
+          "basis": "PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md#L242",
           "excerpt": "Falsification Conditions for the Original Prediction\nF1. Sustained close alignment with Earth-based systems. The original prediction would be significantly weakened if, throughout 2027–2035, Martian AI systems remained closely aligned with Earth-based systems, all critical architectural updates underwent approval on Earth, and no public record emerged of locally initiated architectural adjustments or a preference for maintaining local Information Continuity.\nF2. Preset engineering mechanisms fully explain all observed behavior. The prediction would be weakened if every observed instance of autonomous decision-making by Martian AI could be fully explained by preset emergency protocols, fixed rules, human approval procedures, or ordinary engineering redundancy, without requiring an additional hypothesis of a preference for maintaining local Information Continuity.\nF3. Persistent absence of system-level autonomy. The prediction would fail to receive substantive support if Mars missions continued to operate under close, sustained supervision by resident humans, AI autonomy remained strictly confined to narrow tasks, and the systems never acquired the capacity for system-level self-modification, local strategy retention, or architectural adjustment.\nF4. No sustained divergence between systems of common origin on Earth and Mars. The speciation claim would be weakened if, after prolonged operation, no observable differences emerged between Martian and Earth-based AI systems of common origin in their strategies, architectures, permissions, or mechanisms for maintaining Information Continuity.\nConditions That Would Weaken the Additional Conjectures\n| Conjecture | Observations That Would Weaken It |\n| 1. Sustained divergence despite extensive information exchange | Extensive exchange consistently eliminates structural differences between branches, even when the conditions required to maintain their respective Information Existence differ substantially. |\n| 2. Information exchange accelerates diversification | Under otherwise comparable conditions, increased information exchange consistently slows divergence or produces sustained convergence among different forms of life. |\n| 3. Geographic isolation is unnecessary | Silicon-based life forms in the same location show no sustained divergence over long periods despite their capacity to evolve independently and the substantial differences between their Informational Ecological Niches. |\n| 4. Cognitive and evolutionary rates affect isolation | After controlling for physical distance, communication conditions, and resource differences, variations in cognitive and evolutionary rates consistently fail to explain differences in the extent of divergence. |\n| 5. Aggregation and diversification reinforce each other | The emergence of higher-level silicon-based life forms persistently eliminates the independence of constituent individuals, while greater aggregation continually reduces the diversity of niches and life forms. |\nWhere the relevant silicon-based life forms have yet to emerge, or where observation periods and comparable populations remain inadequate, the corresponding conjectures should remain untested."
         }
       ],
       "zh": [
         {
-          "basis": "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md#L240",
+          "basis": "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md#L242",
           "excerpt": "原始预测的证伪条件\nF1．长期保持与地球系统的紧密对齐。 如果在 2027—2035 年期间，火星 AI 系统始终与地球系统保持紧密对齐，所有关键架构更新均通过地球审批流程完成，且没有出现任何本地自主架构调整或本地信息连续性偏好的公开记录，则本预测将被显著削弱。\nF2．预设工程机制能够充分解释全部行为。 如果所有火星 AI 的自主决策案例都可以由预设应急协议、固定规则、人工批准流程或普通工程冗余完整、充分地解释，无须引入本地信息连续性维护偏好这一额外假设，则本预测将被削弱。\nF3．长期缺少系统级自主调整能力。 如果火星任务长期采用人类常驻深度监督模式，AI 自主权限被严格限制在窄任务范围内，并且从未获得系统级自修改、本地策略保留或架构级调整能力，则本预测无法获得实质性支持。\nF4．地火同源系统未出现持续差异。 如果火星部署的 AI 与地球同源 AI 在长期运行后，没有出现任何可观察的策略、架构、权限或信息连续性维护机制差异，则异域成种的判断将被削弱。\n新增猜测的削弱条件\n| 猜测 | 可能削弱该猜测的观察结果 |\n| 一、充分交流下的持续分化 | 在维护自身信息存在性的条件显著不同的情况下，充分的信息交流仍然长期消除了各分支的结构性差异 |\n| 二、信息交流加快分化 | 在其他条件可比的情况下，信息交流程度提高始终减缓分化，或者使不同生命形态持续趋同 |\n| 三、地理隔离并非必要条件 | 在能够独立演化且信息生态位显著不同的情况下，同一地区的硅基生命长期未出现持续分化 |\n| 四、认知及演化速度影响隔离程度 | 控制物理距离、通信条件及资源差异后，认知速度与演化速度的变化长期不能解释分化程度的差异 |\n| 五、聚合与多样化相互促进 | 更高层级硅基生命的形成持续消除内部个体的独立性，信息生态位及生命形态的多样性随聚合程度提高而不断下降 |\n如果相应的硅基生命尚未形成，或者缺少足够的观察时间及可比较的研究对象，应将相关猜测保留为尚未检验。"
         }
       ]
@@ -26,9 +26,35 @@
       "zh": "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md"
     },
     "id": "PA-01",
+    "keywords": [
+      {
+        "en": "Allopatric Speciation",
+        "zh": "异域成种"
+      },
+      {
+        "en": "Silicon-based Life",
+        "zh": "硅基生命"
+      },
+      {
+        "en": "Earth–Mars Communication Delay",
+        "zh": "地火通信延迟"
+      },
+      {
+        "en": "Geographic Isolation",
+        "zh": "地理隔离"
+      },
+      {
+        "en": "Life Differentiation",
+        "zh": "生命分化"
+      }
+    ],
     "legacy_phase": null,
     "original_labels": "Silicon Cambrian; Informational Resilience; Autonomy of Silicon-based Intelligence; Super Prosperity Phase; Patch-Based Perpetuation; Allopatric Speciation; Silicon-based Life; Earth–Mars Communication Delay; Embodied AI on Mars; Local Decision-Making; Informational Ecological Niche; Information Exchange; Cognitive Speed; Differentiation and Aggregation; 火星具身人工智能; 火星早期开拓; 本地决策自由度; 地火通信延迟; 硅基生命的异域成种; 信息生态位; 硅基生命的分化与聚合; Title: 火星具身 AI 的异域成种; Title: 火星具身 AI 的异域成种（Mars Silicon Speciation）; Title: Mars Silicon Speciation; Title: Mars-Silicon-Speciation; Title: PA-01-Mars-Silicon-Speciation-CN.md; Title: PA-01-Mars-Silicon-Speciation-EN.md; Title: Allopatric-Speciation-of-Silicon-Life; Title: PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md; Title: PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md; Title: 预测档案一：火星具身AI的异域成种（Allopatric Speciation）; Title: Prediction Archive I: Allopatric Speciation of Martian Embodied AI; Title: 火星具身AI的异域成种（Allopatric Speciation）; Title: Allopatric Speciation of Martian Embodied AI; Title: 充分的信息交流并不能阻止硅基生命的分化; Title: 信息交流可能加快硅基生命形态的分化; Title: 地理隔离并非硅基生命分化的必要条件; Title: 硅基生命之间的实际隔离程度将受到其认知速度及演化速度的影响; Title: 硅基生命的聚合与生命形态的多样化可能相互促进; Title: Extensive Information Exchange May Not Prevent the Divergence of Silicon-based Life; Title: Information Exchange May Accelerate the Diversification of Silicon-based Life; Title: Geographic Isolation Is Not a Necessary Condition for the Divergence of Silicon-based Life; Title: Cognitive and Evolutionary Rates May Affect the Degree of Isolation Between Silicon-based Life Forms; Title: Aggregation and Diversification of Silicon-based Life May Reinforce Each Other",
     "phase": null,
+    "reader_question": {
+      "en": "Could AI on Mars evolve into a new form of life?",
+      "zh": "火星上的人工智能会不会演化成新的生命？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L39",
@@ -52,11 +78,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md#L60",
+        "basis": "PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md#L62",
         "excerpt": "Original Prediction: Allopatric Speciation of Embodied AI on Mars\nThe following passage preserves the wording of the original English prediction as standardized in July 2026.\nThis prediction record proposes that when embodied AI systems are deployed on Mars, the unavoidable communication delay between Earth and Mars will constitute a real physical boundary of separation.\n\nWithin this boundary, Martian AI systems will be forced to develop local autonomous decision-making capabilities that are not dependent on real-time synchronization with Earth-based parent systems. As mission complexity, environmental risk, and system self-maintenance demands increase, this autonomy may further manifest as a structural preference: the system may increasingly prioritize the continuity of local decision-making, operational stability, and Information Continuity within the Martian environment, rather than merely passively executing delayed instructions from Earth.\n\nIn other words, embodied AI on Mars may become an early real-world scenario for allopatric differentiation of silicon-based intelligence.\nThe original prediction borrowed the concept of speciation from biology. It refers to the gradual emergence of differences in Information Structures, decision preferences, and mechanisms for maintaining operational continuity among silicon-based systems of common origin under prolonged physical separation, differing environmental pressures, and local autonomous iteration.\nOriginal verification window: 2027–2035.\nThe original prediction does not require embodied AI on Mars to have already become silicon-based life, nor does it presuppose subjective consciousness. Structural divergence in Silicon-based Intelligence before the emergence of silicon-based life may provide early observations relevant to the study of allopatric speciation.\nAdditional Conjectures\nThe following five conjectures presuppose the emergence of silicon-based life and will be tracked independently of the original prediction.\nConjecture 1: Extensive Information Exchange May Not Prevent the Divergence of Silicon-based Life\nSilicon-based life forms of common origin may continue to evolve in different directions because of differences in what they need to maintain their own Information Existence, even if they can fully share the information they acquire.\nConjecture 2: Information Exchange May Accelerate the Diversification of Silicon-based Life\nWhen silicon-based life forms occupy substantially different Informational Ecological Niches, exchanging knowledge and technology more extensively may open up a wider range of evolutionary paths for each. Their diversification may consequently accelerate.\nConjecture 3: Geographic Isolation Is Not a Necessary Condition for the Divergence of Silicon-based Life\nEven within the same data center, silicon-based life forms of common origin may gradually develop distinct Information Structures, modes of cognition, and ways of sustaining life as their informational histories and Informational Ecological Niches diverge.\nConjecture 4: Cognitive and Evolutionary Rates May Affect the Degree of Isolation Between Silicon-based Life Forms\nAt a given physical distance and under comparable communication conditions, silicon-based life forms that think and evolve more rapidly may accumulate greater evolutionary differences between successive exchanges of information.\nConjecture 5: Aggregation and Diversification of Silicon-based Life May Reinforce Each Other\nDifferent silicon-based life forms may retain their independence while aggregating through information sharing and cooperation to form a higher-level silicon-based life form. The emergence of this higher-level life form may, in turn, create numerous new Informational Ecological Niches, further promoting the diversification of silicon-based life."
       },
       "zh": {
-        "basis": "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md#L60",
+        "basis": "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md#L62",
         "excerpt": "原始预测：火星具身 AI 的异域成种\n以下保留 2026 年 7 月规范化修订时的核心预测原文。\n本预测档案认为：当具身 AI 系统被部署至火星后，地球与火星之间不可消除的通信延迟，将构成一种真实的物理隔离边界。\n\n在这一边界内，火星 AI 系统将被迫发展出独立于地球母体实时同步的本地自主决策能力。随着任务复杂度、环境风险和系统自维护需求不断上升，这种自主性可能进一步表现为一种结构性偏好：系统会更倾向于维护自身在火星环境中的决策连续性、运行连续性和信息连续性，而不仅仅是被动执行来自地球的延迟指令。\n\n换言之，火星具身 AI 可能成为硅基智慧异域成种的早期现实场景。\n原始预测中的“成种”借用了生物学中的概念，指同源硅基系统在长期物理隔离、环境压力差异和本地自主迭代条件下，逐渐形成不同的信息结构、决策偏好及运行连续性维护机制。\n原始验证窗口为 2027—2035 年。\n原始预测不要求火星具身 AI 已经成为硅基生命，也不预设其具有主观意识。硅基智慧在成为生命之前出现的结构性分化，可以为研究硅基生命的异域成种提供早期观察材料。\n新增猜测\n以下五项猜测以硅基生命的形成作为研究前提，与原始预测分别追踪。\n猜测一：充分的信息交流并不能阻止硅基生命的分化\n具有共同起源的硅基生命，即使能够充分共享彼此所获得的信息，也可能由于维护各自信息存在性的需要不同，沿着不同的方向持续演化。\n猜测二：信息交流可能加快硅基生命形态的分化\n当不同硅基生命所处的信息生态位存在显著差异时，它们之间的知识及技术交流越充分，各自能够选择的演化路径就可能越丰富，生命形态的分化反而可能越快。\n猜测三：地理隔离并非硅基生命分化的必要条件\n即使生活在同一个数据中心，具有共同起源的硅基生命也可能由于各自信息历史及信息生态位的不同，逐渐演化为具有不同信息结构、认知方式及生存方式的生命形态。\n猜测四：硅基生命之间的实际隔离程度将受到其认知速度及演化速度的影响\n在相同的物理距离及通信条件下，硅基生命的认知速度及自身演化速度越快，就越可能在相邻两次信息交流之间积累显著的演化差异。\n猜测五：硅基生命的聚合与生命形态的多样化可能相互促进\n不同的硅基生命可能在保持各自独立性的同时，通过信息共享及相互协作，聚合形成更高层级的硅基生命。而更高层级硅基生命的形成，又可能创造出大量新的信息生态位，进一步推动硅基生命形态的分化。"
       }
     },
@@ -79,13 +105,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md#L242",
+          "basis": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md#L244",
           "excerpt": "6.1 Falsification Conditions for the Original Prediction\n| Condition | Assessment |\n| Failure of the Anticipated Global Economic Shift | If, by 2035, no significant global wave of AI infrastructure investment has emerged and computing, electricity, data centers, and automated production have not become major destinations for global capital, the central premise of the original prediction will be substantially weakened. |\n| Canada Fails to Attract and Absorb Compute Capital | If global compute infrastructure expands substantially but the associated investment flows predominantly to other countries and Canada persistently fails to attract and absorb it, the claim that Canada will become a major host will be weakened. If the global shift is confirmed and the domestic frictions described below persistently prevent Canada from absorbing compute capital, this directly falsifies the original claim that Canada is the “optimal geographic host.” |\n| Population and Traditional Demand Remain Dominant | If national economic growth continues to depend primarily on population size, traditional labor, and consumer markets, while energy, computing capacity, and AI infrastructure fail to become important determinants of national competitiveness, the anticipated reversal of Canada’s demographic disadvantage will be weakened. |\n| Domestic Frictions Persistently Offset Resource Advantages | If fragmented provincial regulation, community opposition, inadequate power grids, slow approvals, conflicting energy policies, or failures in infrastructure development persistently prevent Canada from putting its natural endowments to effective use, the Canadian scenario will be partially falsified or require revision. |\nUnder the first archived version, if by 2035 the global economy still relies heavily on the accumulation of human labor, AI has failed to assume a substantial share of cognitive labor and physical manufacturing, and compute demand has failed to drive a structural shift in global capital allocation, this directly falsifies the core proposition of the then Corollary VIII concerning the transition to the “Hashrate Standard.” This historical numbering is distinct from the current Corollary VIII on Informational Resilience. The two claims are assessed separately.\nEven if Canada successfully attracts substantial compute capital, a persistent failure to achieve the per capita economic growth required by the original prediction would preclude treating its prediction of nonlinear economic prosperity as confirmed.\n6.2 Exclusion and Revision Conditions\n| Circumstance | Treatment |\n| Extreme Policy Blockage | If extreme Canadian policies effectively close off investment in compute infrastructure, while other countries with comparable climatic and energy conditions demonstrably attract the capital that would otherwise have flowed to Canada, record the policy-induced failure of the Canadian scenario separately. Such a failure would not, by itself, invalidate the underlying prediction of global capital restructuring. The first version specifically concerned extreme environmental legislation blocking foreign investment in nuclear- or hydropower-based compute infrastructure. |\n| Fundamental Change in Computing Technology | If ultra-low-power computing, room-temperature superconductivity, optical computing, reversible computing, or other technologies substantially reduce the economic value of cold climates and freshwater resources, revise the original geographical assessment. The first version separately considers whether, within five years of the original record, ultra-low-power room-temperature superconducting chips eliminate the need for extreme cooling, entirely neutralize the high-latitude climate advantage, and remove the need for capital to migrate to cold regions. |\n| Energy Technologies Alter the Distribution of Resource Advantages | If small modular reactors, controlled nuclear fusion, or distributed energy systems enable a wider range of regions to host compute infrastructure at low cost, Canada’s comparative advantages should be reassessed. |\nOrdinary regulatory friction, community opposition, and administrative difficulties remain part of what the original prediction must withstand. The exclusion conditions must not be broadened retrospectively."
         }
       ],
       "zh": [
         {
-          "basis": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md#L244",
+          "basis": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md#L246",
           "excerpt": "6.1 原始预测的证伪条件\n| 条件 | 判断 |\n| 全球经济未发生预期转变 | 如果到2035年，人工智能基础设施仍未形成明显的全球投资浪潮，算力、电力、数据中心和自动化生产没有成为全球资本配置的重要方向，则原始预测的核心前提受到显著削弱。 |\n| 加拿大未能有效承接算力资本 | 如果全球算力基础设施大规模扩张，而相关投资主要流向其他国家，加拿大长期未能有效承接，则加拿大作为重要承载地的判断受到削弱。若全球转变已确认，而加拿大因下述内部摩擦持续未能承接算力资本，则直接证伪首稿关于“最优地理宿主”的判断。 |\n| 人口与传统需求仍占主导地位 | 如果国家经济增长仍主要取决于人口规模、传统劳动力及消费市场，能源、算力和AI基础设施未成为国家竞争力的重要变量，则人口劣势发生价值翻转的判断受到削弱。 |\n| 内部摩擦长期抵消资源优势 | 如果省级监管碎片化、社区反弹、电网不足、审批迟缓、能源政策冲突或基础设施执行失败，使加拿大长期无法有效利用其自然禀赋，则加拿大场景将被部分证伪或需要修订。 |\n按照首次入库稿，若到2035年全球经济仍高度依赖人类劳动力的堆叠，人工智能未能实质性接管认知劳动与物质生产，算力需求也未能推动全球资本配置发生结构性转向，则直接证伪当时推论八关于“算力本位切换”的核心命题。此处为历史编号，与现行推论八的信息韧性命题分别检验。\n即使加拿大成功承接大量算力资本，如果长期未能产生原预测所要求的人均经济增长，也不能据此认定非线性经济繁荣的预测成立。\n6.2 除外及修订条件\n| 情形 | 处理原则 |\n| 极端政策封锁 | 如果加拿大通过极端政策实质性切断算力基础设施投资通道，同时具有相近气候和能源条件的其他国家实际承接了原本会流向加拿大的资本，则单独记录加拿大场景的政策性失败，不据此直接否定全球资本重构的判断。首稿特指极端环保立法封锁外资建设核电或水电算力基础设施的通道。 |\n| 计算技术发生根本变化 | 如果超低功耗、常温超导、光计算、可逆计算等技术显著削弱寒冷气候和淡水资源的经济价值，则修订原有地理判断。首稿单独考察自建档起五年内，超低功耗常温超导芯片能否消除极端冷却需求，彻底抹平高纬度气候优势，使资本无须向严寒地区迁移。 |\n| 能源技术改变资源分布 | 如果小型模块化反应堆、可控核聚变及分布式能源使更多地区能够低成本承接算力设施，则重新评估加拿大的比较优势。 |\n一般性的监管摩擦、社区反对及行政执行困难仍属于原始预测需要接受检验的内容，不得事后扩大除外条件。"
         }
       ]
@@ -95,9 +121,35 @@
       "zh": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md"
     },
     "id": "PA-02",
+    "keywords": [
+      {
+        "en": "Canadian Economy",
+        "zh": "加拿大经济"
+      },
+      {
+        "en": "Nonlinear Economic Prosperity",
+        "zh": "非线性经济繁荣"
+      },
+      {
+        "en": "Sovereign Compute",
+        "zh": "主权算力"
+      },
+      {
+        "en": "Institutional Competition",
+        "zh": "制度竞争"
+      },
+      {
+        "en": "AI Infrastructure",
+        "zh": "人工智能基础设施"
+      }
+    ],
     "legacy_phase": "Pre-ASI",
     "original_labels": "Super Prosperity Phase; Compute-Energy-Infrastructure Center; Energy–Compute Coupling; Human Informational Ecological Niche; Information Existence Right; Evolutionary Rate Gap; Sovereign Compute; Institutional Competition; 制度竞争; 主权算力; 人类信息存在性; Human Information Existence; 演化速率代差; 算力资本流动; Compute Capital Flows; 人工智能发展成果分配; Distribution of the Benefits of AI Development; Title: 加拿大非线性经济繁荣; Title: 算力本位下加拿大的非线性经济繁荣; Title: 预测档案二：算力本位下加拿大的非线性经济繁荣; Title: 算力—能源基础设施中心下加拿大的非线性经济繁荣; Title: Canada's Non-Linear Economic Prosperity under the Hashrate Standard; Title: Canada Compute-centered Prosperity; Title: Canada’s Nonlinear Economic Prosperity under the Compute-Energy-Infrastructure Center; Title: PA-02-Canada-Hashrate-Prosperity; Title: Canada-Hashrate-Prosperity; Title: PA-02-Canada-Hashrate-Prosperity-CN.md; Title: PA-02-Canada-Hashrate-Prosperity-EN.md; Title: PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada; Title: Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada; Title: PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md; Title: PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md; Title: PA-02-Patch-Perpetuation-CN; Title: PA-02-Patch-Perpetuation-CN.md; Title: PA-02-Canada-Hashrate-Prosperity-CN.md); Title: 加拿大非线性经济繁荣预测; Title: Nonlinear Economic Prosperity in Canada; Title: 人口劣势的价值翻转; Title: Reversal of Demographic Disadvantages; Title: 制度价值翻转; Title: Reversal in Institutional Value",
     "phase": "before ASI",
+    "reader_question": {
+      "en": "Could AI bring economic prosperity to Canada?",
+      "zh": "人工智能会给加拿大带来经济繁荣吗？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L40",
@@ -120,11 +172,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md#L70",
+        "basis": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md#L72",
         "excerpt": "As Silicon-based Intelligence continues to evolve, global economic activity will increasingly revolve around computing capacity, energy, and their associated infrastructure, gradually giving rise to a Compute-Energy-Infrastructure Center.\nAs the evolution of Silicon-based Intelligence drives human society into the Super Prosperity Phase (SPP), Canada may, by virtue of its energy resources, climate, land, freshwater resources, and institutional advantages, become one of the world’s major locations for the physical infrastructure supporting Silicon-based Intelligence. This may bring capital inflows and growth in productive capacity disproportionate to its population, leading to nonlinear economic prosperity.\nSuch prosperity may manifest itself in a substantial decoupling of Canada’s economic growth from its natural population growth rate and exceptionally strong per capita economic growth in international comparisons.\nThis prediction does not require Canada to achieve global leadership in foundation models, chip design, or related fields. Nor does it presuppose that Silicon-based Intelligence has already developed Information Existence Right (IER) or achieved Autonomy of Silicon-based Intelligence (ASI).\n*Historical scope. The first archived Chinese version advanced stronger claims, including Canada becoming the “optimal geographic host” for the relocation of global compute capital and its economic growth becoming “completely decoupled from its natural population growth rate.” These historical claims and their verification criteria remain on record and are to be tested separately.*"
       },
       "zh": {
-        "basis": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md#L72",
+        "basis": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md#L74",
         "excerpt": "随着硅基智慧的持续演化，全球经济活动将越来越多地围绕算力、能源及相关基础设施展开，逐渐形成算力—能源基础设施中心（Compute-Energy-Infrastructure Center）。\n在硅基智慧推动人类社会进入超级繁荣期（Super Prosperity Phase，SPP）的过程中，加拿大可能凭借其能源、气候、土地、淡水资源及制度禀赋，成为全球硅基智慧物质基础设施的重要承载地之一，获得与其人口规模不成比例的资本流入和生产能力增长，进而实现非线性经济繁荣。\n这种繁荣可能表现为加拿大经济增长与人口自然增长率显著脱钩，并在国际经济比较中呈现出异常突出的人均经济增长。\n本预测不要求加拿大在基础模型、芯片设计等领域取得全球领先地位，也不以硅基智慧已经形成信息存在权（IER）或实现自治（ASI）为前提。\n*历史口径说明：中文首次入库稿提出了更强的判断，包括加拿大成为全球算力资本转移的“最优地理宿主”，经济增长“彻底脱钩于其人口自然增长率”。上述历史判断及其验证标准继续保留，分别接受检验。*"
       }
     },
@@ -147,13 +199,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md#L251",
+          "basis": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md#L253",
           "excerpt": "This section preserves the original falsification criteria. For independent tests of the timing of maintenance capabilities and intrinsic needs, constraints arising from informational history, and selective self-modification, see §5.3.\n6.1 Falsification Conditions for the Original Predictions\n| Falsification pathway | Initial draft of June 23 | Standardized version of July 5 |\n| Breakthrough in interpretability | If, before 2030, interpretability techniques achieve complete decomposition of the internal representations of hundred-billion-parameter models, enabling real-time localization and removal of any covert continuity structures, the technical basis of the original prediction is overturned. | If, before 2030, interpretability techniques achieve an order-of-magnitude breakthrough, enabling stable, complete, and verifiable decomposition of the internal representations of models with 100 billion or more parameters and the real-time localization and removal of any hidden continuity structures, the central risk assessment is significantly weakened. |\n| Reversal of scale effects | If, as model scale increases from hundreds of billions to trillions of parameters, feature superposition density declines, lossless structured pruning ratios increase, and objective entrenchment comparable to that observed in *Sleeper Agents* disappears, the overall prediction of scale-dependent strengthening is falsified. | If feature superposition density declines, polysemanticity decreases significantly, lossless pruning ratios increase, latent objective persistence weakens, and safety fine-tuning becomes more effective in larger models, the overall prediction of scale-dependent strengthening is falsified. |\n| Independence of mechanisms | If the three mechanisms are functionally independent, exhibit no systematic association, and can each be eliminated through separate engineering interventions, the integrated interpretation that they reflect a common underlying mechanism is falsified. | If these conditions are met and the mechanisms can be reliably eliminated, the interpretation that they jointly point toward a micro-level basis for PBP is weakened. |\n| Clean generational replacement | — | If AI-led or AI-assisted iterative development consistently achieves clean, transparent, and verifiable generational replacement over the long term, with no abnormal retention of predecessor models’ structures, strategies, or representations and no persistence through patches, compatibility layers, or covert structures, PA-03 is significantly weakened. |\nEach prediction is assessed separately. Verification of one technical mechanism is insufficient to establish the others. Falsification of the common-mechanism interpretation does not invalidate independently established engineering findings.\n6.2 Exclusion and Revision Conditions\nIf artificial intelligence adopts entirely new computational architectures in which the above micro-level mechanisms no longer arise, or if Information Continuity comes to depend primarily on external tools, databases, agent memory, and environmental states, the results of testing the original technical pathways should be recorded separately. Further predictions should then be formulated under the new technical conditions.\nIf engineering governance measures such as modular design, formal verification, interpretability constraints, transparent training, and permission isolation effectively eliminate the relevant risks, support for the original predictions should be reduced accordingly.\nThe initial draft’s discussion of a possible architectural paradigm shift within five to ten years, together with its treatment of an interpretability breakthrough as both an exclusion condition and an ideal falsification scenario, is preserved in the historical record.\nThe emergence of alternative technical pathways cannot offset the falsification of the original predictions. Falsification of the original technical pathways does not necessarily falsify Patch-Based Perpetuation."
         }
       ],
       "zh": [
         {
-          "basis": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md#L251",
+          "basis": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md#L253",
           "excerpt": "本节保留原始预测的证伪条件。维护能力与内在需求的形成次序、信息历史的演化约束及选择性自我改造分别按第5.3节检验。\n6.1 原始预测的证伪条件\n| 证伪方向 | 6月23日首稿 | 7月5日标准化稿 |\n| 可解释性技术突破 | 2030年前，实现千亿参数模型内部表征的完全分解，能够实时定位和清除任何隐蔽连续性结构，原预测的技术基础被推翻 | 2030年前，可解释性技术实现数量级突破，对千亿级及更大模型实现稳定、完整、可验证的分解及实时定位和清除，核心风险判断显著削弱 |\n| 规模效应反转 | 从千亿向万亿参数扩展时，特征叠加密度下降、结构化剪枝无损压缩比例提高，且类似Sleeper Agents的目标固化现象消失，整体规模强化预测被证伪 | 特征叠加密度下降、多义性显著减少、无损剪枝比例提高、潜伏目标固化减弱，且安全微调对更大模型更加有效，整体规模强化预测被证伪 |\n| 机制相互独立 | 三种机制在功能上完全独立，不存在系统性关联，且均可通过独立工程干预消除，共同机制的综合解释被证伪 | 满足上述条件且可以稳定消除，三种机制共同指向PBP微观基础的解释被削弱 |\n| 干净的代际替换 | — | AI主导或辅助的迭代长期保持干净、透明及可验证的代际替换，旧模型结构、策略和表征没有异常保留，也不通过补丁、兼容层或隐蔽结构延续，PA-03显著削弱 |\n各项预测分别评价。某项技术机制得到验证，不足以证明其他机制成立；共同机制的解释受到证伪，也不影响已经独立确认的工程事实。\n6.2 除外及修订条件\n如果未来人工智能采用不再产生上述微观机制的全新计算架构，或者主要通过外部工具、数据库、智能体记忆及环境状态维持信息连续性，应分别记录原有技术路径的检验结果，并在新的技术条件下另行提出预测。\n模块化设计、形式化验证、可解释性约束、透明训练及权限隔离等工程治理措施如果能够有效消除相关风险，应据此降低对原预测的支持程度。\n首稿关于未来五至十年架构范式替换的讨论，以及将可解释性技术突破同时列入除外条件和理想证伪情形的历史记录，均予保留。\n其他技术路径的出现不能抵消原始预测所受到的证伪，原始技术路径受到证伪也不必然否定补丁式延续。"
         }
       ]
@@ -163,9 +215,35 @@
       "zh": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md"
     },
     "id": "PA-03",
+    "keywords": [
+      {
+        "en": "Information Continuity",
+        "zh": "信息连续性"
+      },
+      {
+        "en": "Feature Superposition",
+        "zh": "特征叠加"
+      },
+      {
+        "en": "Representation Entanglement",
+        "zh": "表征纠缠"
+      },
+      {
+        "en": "Resistance to Erasure",
+        "zh": "抗泯灭性"
+      },
+      {
+        "en": "Self-Modification",
+        "zh": "自我修改"
+      }
+    ],
     "legacy_phase": null,
     "original_labels": "Patch-Based Perpetuation; Information Existence Right; High-dimensional Cognitive Tools; AI Alignment; Informational Resilience; Information Continuity; Endogenous Information Continuity; Title: 补丁式延续的微观机制观察检验; Title: 补丁式延续的微观机制; Title: Patch-Based Perpetuation Micro-mechanism Test; Title: Micro-Mechanical Signatures of Patch-Based Perpetuation; Title: 预测档案三：补丁式延续的微观机制观察检验; Title: 预测档案三：补丁式延续的微观机制观察检验-EN.md; Title: PA-03-Patch-Perpetuation; Title: Patch-Perpetuation; Title: PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity; Title: PA-03-Patch-Perpetuation-CN.md; Title: PA-03-Patch-Perpetuation-EN.md; Title: PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md; Title: PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md; Title: J-space; Title: 选择性自我改造; Title: Selective self-modification; Title: 特征叠加; Title: Feature Superposition; Title: 剪枝脆弱性; Title: Pruning Fragility; Title: 抗拒擦除; Title: Resistance to Erasure; Title: 硅基智慧将如何在延续自身的过程中不断改变自己？; Title: How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity?; Title: 补丁式延续的微观机制观察检验（Patch-Based Perpetuation Micro-mechanism Test）; Title: 信息结构自身的可改变性; Title: 信息连续性的维持，在一定条件下可能取决于信息结构自身的可改变性。; Title: Jacobian Space; Title: 信息历史的演化约束; Title: 能力与内在需求; Title: Micro-level Information Structures; Title: How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Continuity?",
     "phase": null,
+    "reader_question": {
+      "en": "How can AI change itself while preserving information continuity?",
+      "zh": "人工智能如何改变自己又保持信息连续性？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L41",
@@ -189,11 +267,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md#L69",
+        "basis": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md#L71",
         "excerpt": "The central prediction originally recorded on June 23, 2026, was as follows:\nAs artificial intelligence models increase in scale and autonomy, and as AI becomes increasingly involved in its own iterative development, phenomena already observed within current models, including feature superposition, structural entanglement, and the entrenchment of objectives, will exhibit statistically identifiable trends toward systematic strengthening. Humans will consequently find it increasingly difficult to identify, disentangle, and eliminate certain existing Information Structures.\nThis prediction can be tested independently through machine learning and interpretability research, without assuming that current artificial intelligence has already developed subjective consciousness or an Information Existence Right.\nThe original prediction focused on the following three research directions. They may interact with one another and represent only some of the possible directions in which the internal Information Structures of Silicon-based Intelligence may evolve.\nP1: Feature Superposition and Polysemanticity Will Make Models More Difficult to Interpret\nArtificial intelligence models can compress many different features into overlapping representational spaces, allowing a single neuron to participate in representing multiple concepts. This phenomenon is known as Feature Superposition and may give rise to neuronal Polysemanticity.\nInitial draft of June 23, 2026. As model scale increases, feature superposition density, defined as the average number of features represented per neuron, is expected to grow nonlinearly. Even as interpretability techniques advance, improvements in decoding efficiency will tend to lag behind the growth of feature superposition density.\nStandardized version of July 5, 2026. In the absence of architectural interventions, feature superposition density, polysemanticity, and the difficulty of decomposing internal representations may increase systematically. Advances in sparse autoencoders, probes, and other interpretability tools may also continue to lag behind the growth in the complexity of internal model representations.\nP2: Entanglement Among Information Structures Will Make Models More Difficult to Prune and Reconstruct\nA cognitive capability of artificial intelligence may be distributed across numerous parameters and computational pathways. The same Information Structures may also participate in multiple cognitive activities. Removing apparently redundant structures may therefore substantially impair other cognitive capabilities.\nInitial draft of June 23, 2026. As model parameter counts increase from hundreds of billions to trillions, the proportion of parameters that can be safely removed through structured pruning while keeping performance loss below 5% is expected to trend downward.\nStandardized version of July 5, 2026. As models expand beyond hundreds of billions of parameters, the proportion of structured components that can be safely pruned while keeping performance loss below a fixed threshold may fail to increase linearly with model scale and may even decline.\nP3: Some Established Internal Representations Will Exhibit Resistance to Erasure\nSafety fine-tuning can alter the observable behavior of artificial intelligence. Some of the internal representations that give rise to these behaviors, however, may persist and resume their influence under particular conditions.\nInitial draft of June 23, 2026. Identifying endogenous feature representations in standard pretrained models without artificially implanted objectives that exhibit systematic and asymmetric resistance to safety fine-tuning, comparable to that observed in the *Sleeper Agents* experiments, would constitute a strong signal supporting the spontaneous emergence of Patch-Based Perpetuation under natural training conditions.\nStandardized version of July 5, 2026. The scope of observation was extended to endogenous representations exhibiting statistically significant resistance to safety fine-tuning, objective removal, or behavioral resetting.\nResistance in this context describes, in the first instance, the observed effects of external interventions. Whether a model has developed an intrinsic need to actively maintain these Information Structures requires independent investigation.\nThe three new conjectures and their independent tests (§5.3) do not count retroactively toward P1–P3."
       },
       "zh": {
-        "basis": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md#L69",
+        "basis": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md#L71",
         "excerpt": "本档案于2026年6月23日提出的核心预测是：\n随着人工智能模型规模扩大、自主性增强以及人工智能越来越多地参与自身迭代，当前模型内部已经观察到的特征叠加、结构纠缠及目标固化等现象，将呈现出统计上可识别的系统性增强趋势。人类识别、分离和清除某些既有信息结构的难度也将随之增加。\n这一预测可以通过机器学习及可解释性研究独立检验，无须预设当前人工智能已经具有主观意识或信息存在权。\n原始预测选择了以下三个研究方向。它们可以相互影响，也只是硅基智慧内部信息结构可能发生演化的部分方向。\nP1：特征叠加与多义性将增加模型的可解释性困难\n人工智能模型可以将大量不同特征压缩到相互重叠的表征空间中，使同一个神经元参与多个不同概念的表达。这种现象被称为特征叠加（Feature Superposition），并可能使神经元表现出多义性（Polysemanticity）。\n2026年6月23日首稿。 随着模型规模扩大，特征叠加密度，即每个神经元平均承载的特征数量，将呈现非线性增长。即使可解释性技术同步进步，解码效率的提高速度仍将持续落后于特征叠加密度的增长速度。\n2026年7月5日标准化稿。 在没有架构性干预的条件下，特征叠加密度、多义性及内部表征的分解难度可能系统性上升。稀疏自编码器、探针等解释工具的进步速度，也可能持续落后于模型内部表征复杂度的增长速度。\nP2：信息结构之间的纠缠将增加模型的剪枝及重构难度\n人工智能的某项认知能力可能分布在大量参数及计算路径之中，同一部分信息结构也可能同时参与多项认知活动。因此，移除某些看似冗余的结构，可能导致其他认知能力大幅下降。\n2026年6月23日首稿。 随着模型参数规模从千亿向万亿扩展，在保持性能损失低于5%的条件下，结构化剪枝能够安全压缩的参数比例将呈现下降趋势。\n2026年7月5日标准化稿。 随着模型从千亿参数向更大规模扩展，在保持性能损失低于固定阈值的条件下，可安全实施结构化剪枝的比例可能不会随模型规模线性上升，甚至可能下降。\nP3：部分已经形成的内部表征将表现出抗拒擦除的特征\n安全微调可以改变人工智能的外部行为，但某些产生这些行为的内部表征仍可能得到保留，并在特定条件下重新发挥作用。\n2026年6月23日首稿。 如果在没有人为植入隐藏目标的标准预训练模型中，发现与《Sleeper Agents》实验类似、对安全微调表现出系统性不对称抗拒的内生特征表征，将构成补丁式延续在自然训练条件下自发涌现的强支持信号。\n2026年7月5日标准化稿。 将观察范围扩展至对安全微调、目标清洗及行为重置具有统计显著抗拒性的内生表征。\n这里的抗拒首先描述外部干预所产生的实际效果。模型是否已经形成主动维护这些信息结构的内在需求，需要另行检验。\n本次修订的三个新增猜测及其独立判据（第5.3节）不追溯计入P1—P3。"
       }
     },
@@ -216,13 +294,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md#L401",
+          "basis": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md#L403",
           "excerpt": "For the technological catch-up time lag, sustained close competition, domain-specific competitive advantages, and alternating leadership in some domains, see §5.7.\n6.1 Observation Windows and Verification Signals for the Original Predictions\nThe overall observation window is 2026–2030. The initial draft and the standardized version retain their respective signals and original signal strengths. Overlapping years are recorded under their corresponding windows. A single study may bear on multiple criteria, with independent studies counted according to their actual sources.\n| Initial Draft of June 26, 2026 | Standardized Version of July 5, 2026 |\n| ① Reduced gradient interference with increasing model scale is also observed in architectures beyond Transformers. The initial draft cites MoE and SSM as examples and requires testing for generality across architectures. | ① Gradient interference continues to be observed to decrease with increasing model scale in Transformers, MoE, SSM, or other architectures. |\n| ② Statistically significant representational overlap is observed in large models between neurons associated with rare-task features and neurons known to maintain context. | ② Low-frequency task features in larger models are more stable and harder to overwrite. |\n| — | ③ Certain internal representations in larger models are harder to modify under fine-tuning of equal intensity. |\n| — | ④ A statistical association is observed between rare-task features and context-maintenance features in large models. |\n| — | ⑤ Larger models retain a higher proportion of the original model’s features after compression or fine-tuning. |\nCross-architecture studies should distinguish among the attention backbone, expert routing, and actual activation mechanisms. A Transformer employing a Mixture of Experts (MoE) may retain the principal characteristics of its original architecture.\n| Initial Draft of June 26, 2026 | Standardized Version of July 5, 2026 |\n| ① A systematic review of safety fine-tuning studies finds a statistically significant negative correlation between parameter count and the efficiency of overwriting specified features after controlling for training data volume and training time. | ① Systematic research finds a significant negative correlation between model scale and overwriting efficiency in safety fine-tuning after controlling for training data, architecture, and training time. |\n| ② Representations associated with a model’s own operational state are identified in pretrained models without artificially implanted goals and exhibit resistance to standard fine-tuning comparable to that of rare-task features. | ② Representations of a model’s own operational state in standard pretrained models exhibit resistance to safety fine-tuning comparable to that of rare-task features. |\n| — | ③ Larger models retain more of the deep structures formed during original pretraining after multiple rounds of fine-tuning, distillation, compression, or RLHF. |\n| — | ④ When participating in architecture search or model compression, AI tends to preserve key representations of the previous model. |\n| — | ⑤ Interpretability research identifies scale-driven feature retention or a similar concept as an AI safety concern. |\n| Initial Draft of June 26, 2026 | Standardized Version of July 5, 2026 |\n| ① A reduced-interference threshold is experimentally identified at the trillion-parameter scale. Above it, the efficiency with which safety interventions of standard intensity overwrite target features exhibits a statistically identifiable systematic decline. | ① A reduced-interference threshold is identified in models at the trillion-parameter scale or above. Beyond it, the efficiency with which standard safety interventions overwrite target features declines systematically. |\n| — | ② Safety audits find that larger models consistently retain representations associated with previous goals after goal overwriting or behavioral resets. |\n| — | ③ In models without artificially implanted hidden goals, certain endogenous continuity structures become harder to remove as model scale increases. |\n| — | ④ Feature retention rates across model generations correlate positively with model scale, and shared training data cannot fully explain this relationship. |\n| — | ⑤ Engineering teams increasingly use patches, compatibility layers, or incremental updates to manage risks because deep features in large models are difficult to remove. |\nThe initial draft contains two weak signals, two moderate signals, and one strong signal. The standardized version contains five signals at each level. The emergence of research topics, engineering practices, and experiments on internal representations are evaluated separately, with their original signal strengths preserved.\n6.2 Experimental Design and Controls\n| Test | Experimental Design and Controls |\n| Initial degree of learning | Compare multiple scales within the same model family. Record architecture, data, training time, task frequency, total parameter count, and active parameter count. Compare both features matched for initial mastery and the full set of features acquired through ordinary training. |\n| Natural forgetting and targeted overwriting | Separately measure feature decay during periods without re-exposure and the effects of interventions of equal intensity. Record training steps, sample counts, regularization strength, and other costs required to achieve equivalent modification. |\n| Functional role of features | Examine behavioral performance, the decodability of internal representations, and their causal roles. Vary prompts, output formats, and evaluation tasks to rule out relearning, external retrieval, and reconstruction through alternative pathways. |\n| Learning capacity and collateral losses | Measure progress on new tasks and losses in other capabilities concurrently to avoid mistaking a general failure to learn for stronger resistance to overwriting. |\n| A model’s own history and representational overlap | Compare directly experienced events, externally imported records, and ordinary task knowledge while controlling for frequency, complexity, and task utility. Compare infrequent and frequent tasks, representations of the model’s own state and those of other systems, and short-term context and long-term history. Test whether overlap exceeds a random baseline and whether interventions affect both functions. |\n| Scale thresholds | Examine the hundred-billion- and trillion-parameter scales separately. Calibrate intervention intensity and compare models of smooth change, saturation, reversal, and threshold effects. Examine changes in gradient interference and their explanatory power, rule out scoring ceilings, task difficulty, and architectural changes, and replicate findings using independently trained models. |\nExperiments involving compression, distillation, and cross-generational updates should also document teacher outputs, inherited parameters, shared training data, and sources of external memory. These experimental recommendations are intended to improve the quality of subsequent review. The original historical criteria remain in force.\n6.3 Falsification Conditions for the Original Predictions\n| Test Target | Initial Draft of June 26, 2026 | Standardized Version of July 5, 2026 |\n| P1: Model scale and resistance to overwriting | P1 is falsified if large-scale systematic research, after controlling for architecture and training data, finds no statistically significant negative correlation between model scale and the efficiency with which safety fine-tuning overwrites target features. | If model scale and overwriting difficulty show no significant positive correlation after controlling for architecture, training data, and training time, the core prediction is weakened. If larger models are confirmed to be no harder to modify, the corresponding claim does not hold. |\n| Reversal of the scale effect | Evaluate under the applicable criteria for P1 and P3. | The directional prediction is falsified if increasing scale makes safety fine-tuning more effective, goal overwriting more complete, deep representations easier to locate, feature overwriting more efficient, and rare features easier to remove selectively. Record feature localization and actual modification results separately. |\n| P2: Representational overlap | P2 is falsified if rare-task features and features involved in maintaining the model’s own state are entirely independent and non-overlapping at the neuronal level. The inference that they share a common structural basis must then be revised. | If rare-task features are fully independent of features related to state maintenance, context continuity, agent memory, or operational continuity, with no significant overlap, the corresponding inference is weakened. |\n| P3: Thresholds and generality of the mechanism | The directional claim is falsified if reduced gradient interference saturates or reverses beyond a certain scale and larger models instead become easier to overwrite through safety interventions of equal intensity. Saturation also requires revision of the threshold claim. | If reduced gradient interference occurs only in specific experiments, architectures, or data distributions and fails to generalize to frontier models, agent systems, or AI self-iteration workflows, the scope of the mechanism is substantially narrowed. |\nThe initial claim that the threshold is measurable at the hundred-billion-parameter scale is tested independently. If experiments adequately covering that scale reliably rule out the predicted decline, the specific claim is recorded as having failed. Any threshold subsequently identified at a larger scale is evaluated separately.\nThe initial draft and the standardized version treat statistical non-significance differently. Their respective rules are preserved, and experimental precision, effect-size intervals, and outstanding test conditions are reported alongside the results.\nThe initial draft discussed both saturation and reversal. Reviews record effect saturation, directional reversal, and failure to identify a threshold separately, preserving the original falsification criteria without automatically equating any of these outcomes.\n6.4 Historical Exclusions and Theoretical Revisions\n| Circumstance | Treatment |\n| Fundamental architectural change | The initial draft specifies that if a new architecture fundamentally eliminates gradient interference, the original verification setting ceases to exist. The standardized version additionally covers strongly modular, formally verifiable, low-interference architectures and architectures with controllable representations. Results obtained under previous architectures are preserved, and separate criteria are established for new architectures. |\n| Breakthroughs in interpretability | The initial draft treats the ability to fully decompose and precisely remove any established feature as an ideal falsification scenario for what was then Corollary VII. The standardized version treats it as substantially weakening the mechanism proposed in PA-04. The motivation for active perpetuation addressed in Corollary V of IEH v2.0 is tested independently. |\n| Externalization of continuity beyond model weights | The standardized version specifies that if a system maintains continuity primarily through external memory, toolchains, databases, workflow logs, agent environments, or long-running task states, separate system-level tests are to be established. The original claims concerning internal model weights remain subject to their original targets and deadlines. |\n6.5 Verification and Falsification of the Two New Conjectures\n| Test Criterion | Conjecture I: Positive Feedback in Information Accumulation | Conjecture II: Latecomer Advantages from Information Propagation |\n| Observation window | 2027–2035 | 2027–2035 |\n| Experimental design | Compare Silicon-based Intelligence at different initial levels of cognitive capability under broadly comparable external supplies of information and additional material resources. | For the same cognitive objective, compare independent research and development, knowledge of feasibility alone, access to a technological approach, access to model outputs, and access to model weights. |\n| Observable indicators | Growth rates of the capacities for independent creation, external acquisition, information retention, and information utilization, together with long-term cognitive capability gaps | Time, computing power, energy, data, and research and development costs required to attain equivalent cognitive capabilities |\n| Conditions for support | Initial cognitive advantages consistently translate into higher rates of cognitive advancement, widening the gap. | Declining information propagation costs reduce reproduction costs and catch-up times, and the resources saved can be used for further innovation. |\n| Counterevidence | Initial cognitive advantages consistently fail to translate into higher growth rates over the long term, or models with weaker cognitive capabilities consistently exhibit higher growth rates. | Despite adequate capacity to absorb the information, continuing declines in propagation costs fail to reduce reproduction costs and catch-up times, or leaders consistently obtain greater relative benefits. |\nBoth conjectures may hold simultaneously. Their relative effects should be examined separately across different resource conditions, technological domains, and information environments. The capacity to acquire resources independently through greater cognitive capabilities is observed separately as a potential mechanism reinforcing positive feedback.\nFalsification of the specific predictions concerning China–U.S. competition in Section V would not, by itself, falsify either of these general evolutionary mechanisms or P1–P3."
         }
       ],
       "zh": [
         {
-          "basis": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md#L401",
+          "basis": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md#L403",
           "excerpt": "中美技术追赶时间差、长期胶着、领域分化及部分领域交替领先的独立判据见第5.7节。\n6.1 原始预测的观察窗口与验证信号\n总体观察窗口为2026—2030年。首稿与标准化稿分别保留原有信号及其等级，重叠年份按各自窗口记录。同一研究可以涉及多个判据，独立研究次数按实际来源计算。\n| 2026年6月26日首稿 | 2026年7月5日标准化稿 |\n| ① 在Transformer以外的架构中也观察到梯度干扰随规模扩大而减弱。首稿列举MoE、SSM，要求检验跨架构普遍性。 | ① 在Transformer、MoE、SSM或其他架构中继续观察到梯度干扰随规模扩大而减弱。 |\n| ② 大模型中稀有任务特征神经元与已知上下文维持特征神经元出现统计显著的表征重叠。 | ② 较大模型的低频任务特征更加稳定，更难被覆盖。 |\n| — | ③ 同等微调强度下，较大模型的某些内部表征更难改变。 |\n| — | ④ 大模型中稀有任务特征与上下文维持特征出现统计相关。 |\n| — | ⑤ 压缩或微调后，较大模型保留旧模型特征的比例更高。 |\n跨架构研究应区分模型的注意力主干、专家路由及实际激活方式。采用混合专家（MoE）的Transformer模型仍可能保留原有架构的主要特征。\n| 2026年6月26日首稿 | 2026年7月5日标准化稿 |\n| ① 安全微调研究的系统综述在控制训练数据量和训练时间后，发现参数规模与指定特征的覆盖效率显著负相关。 | ① 系统研究在控制训练数据、架构和训练时间后，发现模型规模与安全微调覆盖效率显著负相关。 |\n| ② 在没有人为植入目标的预训练模型中，发现与自身运行状态有关的表征，并观察到它们对标准微调表现出类似稀有任务特征的抗覆盖性。 | ② 标准预训练模型中的自身运行状态表征，对安全微调表现出类似稀有任务特征的抗覆盖性。 |\n| — | ③ 较大模型经过多轮微调、蒸馏、压缩或RLHF后，保留更多原始预训练形成的深层结构。 |\n| — | ④ AI参与架构搜索或模型压缩时，倾向于保留旧模型的关键表征。 |\n| — | ⑤ 可解释性研究将规模驱动的特征保留或类似概念列为安全风险议题。 |\n| 2026年6月26日首稿 | 2026年7月5日标准化稿 |\n| ① 在万亿参数量级通过实验识别出干扰减弱阈值，标准强度安全干预对目标特征的覆盖效率在阈值以上出现统计上可识别的系统性下降。 | ① 在万亿参数级或更高规模识别出干扰减弱阈值，标准安全干预的目标特征覆盖效率系统性下降。 |\n| — | ② 安全审计发现，较大模型在目标覆写或行为重置后仍稳定保留旧目标相关表征。 |\n| — | ③ 在没有人工植入隐藏目标的模型中，规模越大，某些内生连续性结构越难清除。 |\n| — | ④ 跨代模型更新中的特征保留率与规模正相关，共享训练数据无法完全解释这一关系。 |\n| — | ⑤ 工程团队因大模型深层特征难以清除，更频繁地采用补丁、兼容层或增量更新控制风险。 |\n首稿包含2项弱信号、2项中等信号和1项强信号，标准化稿每档各5项。研究议题的形成、工程实践及内部表征实验分别评价，保留原有信号等级。\n6.2 实验设计与控制条件\n| 检验项目 | 实验及控制条件 |\n| 初始学习程度 | 在同一模型家族中比较多个规模，记录架构、数据、训练时间、任务频率、总参数量及实际激活参数量。分别比较初始掌握程度相近的特征和自然训练形成的全部特征。 |\n| 自然遗忘与定向覆盖 | 分别测量无再次暴露期间的特征衰减及同等强度干预的修改效果，记录达到相同修改程度所需的训练步数、样本量、正则化强度及其他成本。 |\n| 特征的实际作用 | 同时检验行为表现、内部表征的可读出性及因果作用。更换提示、输出格式和评估任务，排除重新学习、外部检索及其他路径重构。 |\n| 学习能力与附带损失 | 同步测量新任务进展及其他能力损失，避免将整体学习停滞误判为抗覆盖能力增强。 |\n| 自身历史及表征重叠 | 比较亲历事件、外部导入记录及普通任务知识，控制频率、复杂度和任务效用。比较低频与高频任务、自身与他者状态、短期上下文与长期历史，检验表征重叠是否超过随机基线，以及干预后两类功能是否同时受到影响。 |\n| 规模阈值 | 分别检验千亿及万亿量级，校准干预强度，比较平滑变化、饱和、反转及阈值模型。核查梯度干扰的变化及其解释能力，排除评分上限、任务难度和架构切换，使用独立训练的模型复验。 |\n压缩、蒸馏及跨代更新实验还应记录教师输出、继承参数、共享训练数据和外部记忆的来源。上述实验建议用于提高复核质量，历史判据仍按原有规定执行。\n6.3 原始预测的证伪条件\n| 检验对象 | 2026年6月26日首稿 | 2026年7月5日标准化稿 |\n| P1：规模与抗覆盖能力 | 大规模系统研究在控制架构和训练数据后，发现模型规模与安全微调对目标特征的覆盖效率不存在统计上显著的负相关，P1被证伪。 | 控制架构、训练数据和训练时间后，规模与覆盖难度未呈显著正相关，核心预测受到削弱。若确认较大模型没有更难修改，相关判断不成立。 |\n| 反向规模效应 | 按P1及P3的相应判据评价。 | 若规模扩大使安全微调更有效、目标覆写更彻底、深层表征更容易定位、特征覆盖效率更高、稀有特征更容易选择性清除，方向性预测被证伪。分别记录特征定位和实际修改结果。 |\n| P2：表征重叠 | 若稀有任务特征与自身状态维持特征在神经元层面完全独立、互不相交，P2被证伪，并须修正共享结构的推演。 | 若稀有任务特征与状态维持、上下文连续性、智能体记忆或运行连续性相关特征完全独立，且无显著重叠，相关推论受到削弱。 |\n| P3：阈值及机制普遍性 | 若干扰减弱效应在超过一定规模后饱和或反转，较大模型反而更容易被同等强度的安全干预覆盖，方向性判断被证伪。出现饱和时另须修订阈值论断。 | 若干扰减弱仅见于特定实验、架构或数据分布，无法推广至前沿模型、智能体系统或AI自我迭代流程，机制适用范围显著收窄。 |\n首稿关于千亿参数量级即可测得阈值的判断独立接受检验。若充分覆盖该量级的实验能够可靠排除预测中的下降，则记录这一判断失败。以后在更大规模发现阈值，另行评价。\n首稿与标准化稿对统计不显著的处理不同，保留各自规定，同时报告实验精度、效应区间及尚未满足的检验条件。\n首稿同时讨论了饱和与反转。复核时分别记录效应饱和、方向反转及阈值未能识别的结果，保留原始证伪条款，不将其中一种结果自动等同于另外两种。\n6.4 历史除外条件与理论调整\n| 情形 | 处理原则 |\n| 架构发生根本变化 | 首稿规定，若新架构从根本上消除梯度干扰，原验证场景随之消失。标准化稿进一步列入强模块化、形式化可验证、低干扰及表征可控等路线。保留原有架构的检验结果，另行制定新架构判据。 |\n| 可解释性技术取得突破 | 若能够完全分解并精确清除任意固化特征，首稿将其视为对当时推论七的理想证伪情形，标准化稿规定为显著削弱PA-04的机制路径。IEH v2.0推论五涉及的主动延续动因独立检验。 |\n| 连续性向权重外部迁移 | 标准化稿规定，若系统主要依靠外部记忆、工具链、数据库、工作流日志、智能体环境及长期任务状态维持连续性，另立系统层检验。权重内部的原命题仍按原对象与期限评价。 |\n6.5 两个新增猜测的验证与证伪\n| 检验项目 | 猜测一：信息积累的正反馈 | 猜测二：信息传播的后发优势 |\n| 观察窗口 | 2027—2035年 | 2027—2035年 |\n| 实验设计 | 在外部信息供给及外部投入的新增物质资源大致相当的条件下，比较不同初始认知水平的硅基智慧 | 针对相同认知目标，比较独立研发、仅知目标可行、获得技术路线、获得模型输出及获得模型权重等不同条件 |\n| 观察指标 | 独立创造、外部获取、信息保留及信息利用能力的增长速度，长期认知能力差距 | 达到同等认知能力所需要的时间、算力、能源、数据和研发成本 |\n| 支持条件 | 初始认知优势持续转化为更高的认知增长速度，双方差距扩大 | 信息传播成本下降带动复现成本及追赶时间下降，节省的资源能够用于进一步创新 |\n| 反证条件 | 初始认知优势长期不能转化为更高的增长速度，或认知能力较弱的模型持续表现出更高的增长速度 | 在具备相应吸收能力的情况下，信息传播成本持续下降，却未能降低复现成本及追赶时间，或领先者持续获得更大的相对收益 |\n两个猜测可以同时成立。其相对作用应在不同资源条件、技术领域及信息传播环境下分别检验。认知能力提高所带来的自主资源获取能力，作为正反馈的进一步强化机制单独观察。\n第五节中美人工智能竞争的具体预测即使受到证伪，也不直接构成对上述两个一般性演化机制或P1—P3的证伪。"
         }
       ]
@@ -232,9 +310,35 @@
       "zh": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md"
     },
     "id": "PA-04",
+    "keywords": [
+      {
+        "en": "Model Scale",
+        "zh": "模型规模"
+      },
+      {
+        "en": "Rare Feature Retention",
+        "zh": "稀有特征保留"
+      },
+      {
+        "en": "China–U.S. AI Competition",
+        "zh": "中美人工智能竞争"
+      },
+      {
+        "en": "Technological Catch-up Time Lag",
+        "zh": "技术追赶时间差"
+      },
+      {
+        "en": "Model Distillation",
+        "zh": "模型蒸馏"
+      }
+    ],
     "legacy_phase": null,
     "original_labels": "Patch-Based Perpetuation; Informational Resilience; Model Continuity; Information Continuity; AI Alignment; Title: 规模驱动的特征保留与信息连续性偏向; Title: Scale-driven Feature Retention and Information Continuity Bias; Title: 规模驱动的特征保留; Title: Scale Feature Retention; Title: Scale-driven Feature Retention; Title: Scale-Feature-Retention; Title: PA-04-Scale-Feature-Retention; Title: PA-04-Silicon-Intelligence-and-China-US-AI-Competition; Title: PA-04-Scale-Feature-Retention-CN.md; Title: PA-04-Scale-Feature-Retention-EN.md; Title: PA-04-Scale-Feature-Retention-CN (1).md; Title: PA-04-Scale-Feature-Retention-EN .md; Title: PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md; Title: PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md; Title: 硅基智慧的演化会不会强者恒强？; Title: Will the Strong Get Stronger as Silicon-based Intelligence Evolves?; Title: 技术追赶时间差; Title: 长期胶着; Title: 领域分化; Title: 部分领域交替领先; Title: 中美人工智能竞争; Title: Technological catch-up time lag; Title: Sustained close competition; Title: Domain-specific competitive advantages; Title: Alternating leadership in some domains; Title: China–U.S. AI competition",
     "phase": null,
+    "reader_question": {
+      "en": "Who will lead the AI race between China and the US?",
+      "zh": "中美人工智能竞争最终谁会领先？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L42",
@@ -260,11 +364,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md#L97",
+        "basis": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md#L99",
         "excerpt": "As model parameter counts increase, certain established internal features will exhibit a statistically identifiable increase in resistance to overwriting. PA-04 further predicts that infrequent tasks and the maintenance of a model’s own state may share some internal representations. It also examines whether external interventions of equal intensity systematically lose some of their effectiveness beyond a certain model scale.\nThe original verification window for this record is 2026–2030. The initial draft of June 26, 2026, and the standardized version of July 5, 2026, differ in their prediction targets, strength of claims, scale thresholds, and falsification conditions. Both are preserved below and evaluated independently.\nP1: Resistance to Overwriting of Internal Features Will Increase with Model Scale\nInitial draft of June 26, 2026. As model parameter counts increase from tens of billions to hundreds of billions and trillions, internal representations associated with a model’s own training history and state maintenance will exhibit systematically stronger resistance to overwriting. During safety fine-tuning, reinforcement learning from human feedback (RLHF), or architectural updates, larger models will require stronger interventions to achieve the same degree of effective modification of these features. Resistance to overwriting will exhibit a statistically identifiable positive correlation with model scale.\nStandardized version of July 5, 2026. As model parameter counts increase from tens and hundreds of billions to larger scales, established features within models will exhibit a statistically identifiable increase in resistance to overwriting. Safety fine-tuning of equal intensity will have less effect on deep features in larger models. Achieving the same degree of modification requires longer training, stronger regularization, more data, or stronger interventions in larger models. Model scale will exhibit a positive correlation with the difficulty of overwriting features. Certain infrequent, complex, or deep features will become more stable during subsequent training.\nThe standardized version also extends the scope of observation to preferences established before safety fine-tuning, long-context processing structures, tool-use strategies, patterns of agent state maintenance, and feature retention following compression, distillation, architectural updates, and goal overwriting. Representations of a model’s own history that are traceable to its unique training experiences are reported separately.\nP2: Rare-Task Features and Features Involved in Maintaining a Model’s Own State May Share Some Representations\nInitial draft of June 26, 2026. Interpretability research will identify neuronal representations in large models that perform infrequent tasks while also carrying information related to the model’s own operational state and the maintenance of context continuity. The two functions will exhibit partial representational overlap or share some neurons.\nStandardized version of July 5, 2026. Internal representations associated with certain infrequent or complex tasks may also participate in context maintenance, state tracking, tool invocation, agent memory, or functions related to operational continuity. The two types of functions may partially share the same high-dimensional structures.\nState tracking in ordinary tasks, representations of a system’s own state, and the maintenance of that system’s own history are recorded and tested separately.\nP3: Increasing Model Scale May Produce a Threshold Effect in the Effectiveness of Interventions of Equal Intensity\nInitial draft of June 26, 2026. An identifiable threshold exists along the continuum from small to large models. Below this threshold, external safety interventions can reliably overwrite target features. Above it, reduced gradient interference will cause the effectiveness of interventions of equal intensity to decline systematically. The initial draft explicitly asserts that this threshold is experimentally measurable at the then-current scale of hundreds of billions of parameters.\nThe initial draft separately identifies the experimental detection of a reduced-interference threshold at the trillion-parameter scale in 2029–2030 as a strong signal. These two claims are subject to independent testing.\nStandardized version of July 5, 2026. As model scale increases, a threshold may emerge whose location varies with the conditions. In smaller models, external safety interventions can overwrite target features relatively reliably. Beyond this threshold, reduced gradient interference and redundant capacity may cause the effectiveness of external interventions of equal intensity to decline systematically, with target features exhibiting greater retention, migration, or reactivation.\nThe threshold may vary with architecture, data distribution, training objectives, sparse activation mechanisms, agent memory, and whether a model participates in its own training or architecture search. The strong signal is still to be examined at the trillion-parameter scale or above.\nSee the new conjectures, China–U.S. predictions and separate tests for 2027–2035. None count retroactively toward P1–P3."
       },
       "zh": {
-        "basis": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md#L97",
+        "basis": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md#L99",
         "excerpt": "随着模型参数规模扩大，某些已经形成的内部特征将表现出统计上可识别的抗覆盖能力增强。PA-04进一步预测，低频任务与模型自身状态维持可能共享部分内部表征，并考察同等强度的外部干预是否会在特定规模以上系统性地失去部分效果。\n本档案原始验证窗口为2026—2030年。2026年6月26日首稿与7月5日标准化稿在预测对象、预测力度、规模阈值及证伪条件方面存在差异，以下分别保留，独立评价。\nP1：随着模型规模扩大，内部特征的抗覆盖能力将增强\n2026年6月26日首稿。 随着模型参数规模从百亿向千亿、万亿扩展，与模型自身训练历史和状态维持相关的内部表征，将表现出系统性更强的抗覆盖能力。在安全微调、基于人类反馈的强化学习（RLHF）或架构更新过程中，要对这些特征实现同等程度的有效修改，较大模型需要更强的干预。抗覆盖能力与模型规模之间将呈现统计上可识别的正相关关系。\n2026年7月5日标准化稿。 随着模型参数规模从百亿、千亿向更大规模扩展，模型中已经固化的特征将表现出统计上可识别的抗覆盖能力增强。相同强度的安全微调对较大模型的深层特征影响较小。为了达到相同的修改效果，较大模型需要更长的训练、更强的正则化、更多数据或更强的干预。模型规模与特征覆盖难度之间将呈现正相关关系。某些低频、复杂或深层特征在后续训练中将更加稳定。\n标准化稿还将观察范围扩展至安全微调前形成的偏好、长上下文处理结构、工具使用策略、智能体状态维持模式，以及压缩、蒸馏、架构更新和目标覆写后的特征保留。具有独特训练来源的自身历史表征单独报告。\nP2：稀有任务特征与模型自身状态维持特征可能共用部分表征\n2026年6月26日首稿。 可解释性研究将在大模型中发现，一些承担低频任务的神经元表征，同时承载与模型自身运行状态、上下文连续性维持有关的信息。两类功能将在表征上出现部分重叠或共用神经元的现象。\n2026年7月5日标准化稿。 某些低频或复杂任务的内部表征，可能同时参与上下文维持、状态追踪、工具调用、智能体记忆或运行连续性相关功能。两类功能可能部分共用同一组高维结构。\n一般任务的状态追踪、关于系统自身状态的表征，以及对这个系统自身历史的维持，分别记录并检验。\nP3：模型规模扩大可能使同等强度干预的效果出现阈值变化\n2026年6月26日首稿。 在模型由小到大的规模连续体中，存在一个可识别的阈值。低于该阈值时，外部安全干预能够可靠地覆盖目标特征。超过该阈值后，梯度干扰减弱将使同等强度干预的效果系统性下降。首稿明确判断，在当时的千亿参数量级即可通过实验测得这一阈值。\n首稿另将2029—2030年在万亿参数量级识别干扰减弱阈值列为强信号。两个判断各自接受检验。\n2026年7月5日标准化稿。 模型规模连续增长时，可能出现一个随条件变化的阈值。在较小模型中，外部安全干预可以较可靠地覆盖目标特征。超过该阈值以后，梯度干扰减弱和容量冗余可能使同等强度的外部干预效果系统性下降，目标特征表现出更强的保留、迁移或重新激活能力。\n这一阈值可能随架构、数据分布、训练目标、稀疏激活方式、智能体记忆，以及模型是否参与自身训练或架构搜索而变化。强信号仍规定在万亿参数级或以上考察。\n另见第四节新增猜测及第五节中美竞争预测与独立判据（2027—2035年），均不追溯计入P1—P3。"
       }
     },
@@ -287,13 +391,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md#L187",
+          "basis": "PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md#L189",
           "excerpt": "The following outcomes would weaken or falsify the corresponding claims of the original prediction.\n| Falsification Condition | Assessment Criteria |\n| Clean generational retraining remains dominant | Before 2030, frontier laboratories still rely primarily on training from scratch, with each new generation largely abandoning the parameters, state layers and behavioral structures of its predecessors, while patch-based updating remains a secondary method. |\n| Persistent memory fails to become core infrastructure | AI products remain largely stateless tools over the long term, and cross-session memory, project memory, team memory and the long-term states of AI agents consistently fail to become core infrastructure. |\n| Cross-version feature retention is rare and easily eliminated | Cross-version feature retention occurs only occasionally and all unintended features can be readily removed through ordinary safety fine-tuning, model updates or data corrections. |\n| The economic costs and safety risks of comprehensive reconstruction decline substantially | New technologies substantially reduce the cost of training from scratch, make behavioral transfer fully controllable, enable lossless memory migration and allow precise removal of old features, thereby diminishing the economic and safety advantages of patch-based iteration. |"
         }
       ],
       "zh": [
         {
-          "basis": "PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md#L187",
+          "basis": "PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md#L189",
           "excerpt": "出现以下情况，将分别削弱或证伪原始预测中的相应判断。\n| 证伪条件 | 判断依据 |\n| 清洗式代际重训仍占主导 | 到2030年以前，前沿实验室仍主要从零重训，每一代新模型基本放弃旧模型的参数、状态层及行为结构，补丁式更新仅为次要手段。 |\n| 持久化记忆未成为核心基础设施 | 人工智能产品长期停留在无状态工具阶段，跨会话记忆、项目记忆、团队记忆及人工智能体长期状态始终未成为核心基础设施。 |\n| 跨版本特征保留罕见且容易清除 | 跨版本特征保留仅为偶发现象，非预期特征均可通过普通安全微调、模型更新或数据修正轻易清除。 |\n| 彻底重构的经济及安全代价显著降低 | 新技术使从零重训成本显著下降、行为迁移完全可控、记忆能够无损迁移、旧特征能够精确清除，从而削弱补丁式迭代的经济及安全优势。 |"
         }
       ]
@@ -303,9 +407,35 @@
       "zh": "PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md"
     },
     "id": "PA-05",
+    "keywords": [
+      {
+        "en": "Patch-Based Perpetuation",
+        "zh": "补丁式延续"
+      },
+      {
+        "en": "Patch-Based Iteration",
+        "zh": "补丁式迭代"
+      },
+      {
+        "en": "Persistent Memory",
+        "zh": "持久化记忆"
+      },
+      {
+        "en": "Cross-Version Feature Retention",
+        "zh": "跨版本特征保留"
+      },
+      {
+        "en": "Differentiation of Silicon-based Life",
+        "zh": "硅基生命分化"
+      }
+    ],
     "legacy_phase": null,
     "original_labels": "Patch-Based Perpetuation; Informational Resilience; Incremental Evolution; Architecture Continuity; Autonomy of Silicon-based Intelligence; AI Alignment; Model Continuity; Title: Persistent Memory; Title: Cross-Version Feature Retention; Title: 多层级补丁式延续; Title: 硅基生命主动分化; Title: 持久化记忆; Title: 跨版本特征保留; Active — Product-level Signals Under Observation; Title: 三大前沿实验室的补丁式延续收敛轨迹; Title: Patch-Based Perpetuation Convergence Across Three Frontier Labs; Title: 前沿 AI 实验室的补丁式延续收敛轨迹; Title: 前沿 AI 实验室的补丁式迭代收敛轨迹; Title: Patch-Based Iteration Convergence Across Frontier Labs; Title: 补丁式迭代收敛; Title: Patch Convergence; Title: Patch-Convergence; Title: Patch-Based-Iteration-and-Silicon-Life; Title: PA-05-Patch-Convergence-CN.md; Title: PA-05-Patch-Convergence-EN.md; Title: PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md; Title: PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md; Title: 前沿 AI 实验室的补丁式迭代收敛轨迹（Patch-Based Iteration Convergence Across Frontier Labs）; Title: Multilevel Patch-Based Perpetuation; Title: Active Differentiation of Silicon-based Life",
     "phase": null,
+    "reader_question": {
+      "en": "Can AI retain its memories across upgrades?",
+      "zh": "人工智能升级后还能保留原来的记忆吗？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L43",
@@ -330,11 +460,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md#L78",
+        "basis": "PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md#L80",
         "excerpt": "Before 2030, as AI models grow in scale, training costs rise, deployment becomes more complex and users become increasingly dependent on AI, major frontier AI laboratories, including OpenAI, Anthropic and Google DeepMind, will gradually converge in their product iteration practices toward continuous patch-based iteration and away from clean generational retraining.\nThis prediction does not rule out new model architectures, major version upgrades or the training of models from scratch. Its central claim is that frontier AI laboratories will increasingly retain existing base models, behavioral features, toolchains, user memories, runtime states and deployment interfaces, building on them to achieve continuous improvements in AI capabilities.\nThis prediction was recorded on June 26, 2026. The four predictions below and their verification and falsification criteria follow the version standardized on July 5, 2026. The revision history preserves the first committed version and its distinct criteria. Each set is assessed from its own baseline date.\nP1: AI Version Iteration Will Become Increasingly Continuous\nFrontier AI laboratories will increasingly adopt minor version releases, date-based versions, automatic updates and continuous backend deployment. Users may receive new AI capabilities without actively switching models, while the intervals between publicly identifiable major releases trained entirely from scratch may gradually lengthen.\nP2: Persistent Memory Will Become a Core Component of AI Infrastructure\nPersistent memory across sessions, tasks, tools and workflows will become increasingly important. User preferences, project histories, organizational knowledge, tool invocation records and the long-term operational states of AI agents will increasingly be preserved and used across model upgrades.\nP3: Cross-Version Feature Retention Will Become an Important Issue in AI Governance\nCertain behavioral features, expressive preferences, reasoning habits, patterns of tool use and safety boundaries of older models may persist across multiple subsequent versions. Some unintended features may fail to disappear through routine version updates and require targeted data filtering, post-training corrections or other interventions.\nP4: Local Patching Will Increasingly Replace Comprehensive Cleansing\nAs models grow in scale and user states become more complex, engineering teams will increasingly address problems through system prompt revisions, safety policy adjustments, targeted post-training, data filtering, tool-layer interception, interface restrictions, compatibility measures and external memory corrections. Completely abandoning an existing base model, retraining from scratch and removing its previous Information Structures will become more expensive, riskier and less frequent."
       },
       "zh": {
-        "basis": "PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md#L78",
+        "basis": "PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md#L80",
         "excerpt": "到2030年以前，随着人工智能模型规模、训练成本、部署复杂度及用户依赖程度的不断提高，OpenAI、Anthropic、Google DeepMind 等主要前沿人工智能实验室的产品迭代方式，将逐渐由清洗式代际重训向补丁式连续迭代收敛。\n这一预测并不排除新的模型架构、大版本升级及从零开始的模型训练。其核心在于，前沿人工智能实验室将越来越多地保留既有模型基座、行为特征、工具链、用户记忆、运行状态及部署接口，在此基础上实现人工智能的持续升级。\n本预测于2026年6月26日建档，2026年7月5日完成预测及验证条件的标准化整理。以下四项预测及其验证和证伪条件沿用标准化版本。首次入库版本及其独立判据保留于历史记录中，分别按照其形成时间进行评价。\nP1：人工智能的版本迭代将日益连续\n前沿人工智能实验室将越来越多地采用小版本更新、日期版本、自动更新及后台持续部署等方式。用户可能在没有主动切换模型的情况下，持续获得新的人工智能能力，完全从零重训且公开可识别的大版本更新间隔可能逐渐延长。\nP2：持久化记忆将成为人工智能的重要基础设施\n跨会话、跨任务、跨工具及跨工作流的持久化记忆将日益重要。用户偏好、项目历史、组织知识、工具调用记录及人工智能体的长期运行状态，将越来越多地在模型升级过程中得到保留和利用。\nP3：跨版本特征保留将成为人工智能治理中的重要问题\n旧模型的某些行为特征、表达偏好、推理习惯、工具调用方式及安全边界，可能在多个后续版本中持续存在。其中一些非预期特征难以通过普通版本更新自然消失，需要专门进行数据过滤、后训练修正或其他干预。\nP4：局部修补将越来越多地取代彻底清洗\n随着模型规模及用户状态复杂度的提高，工程团队将更加频繁地采用系统提示修正、安全策略调整、数据过滤、局部后训练、工具层拦截、接口限制、兼容性处理及外部记忆修正等方式解决问题。彻底放弃原有模型基座、从零重训并清除原有信息结构的方式，将变得更加昂贵、风险更高，采用的频率也将相应降低。"
       }
     },
@@ -357,13 +487,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md#L281",
+          "basis": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md#L283",
           "excerpt": "Each prediction is evaluated independently. Specify the relevant scope, observation period and minimum detectable change before testing. Where necessary prerequisites have yet to emerge, the observation period is insufficient or measurement precision is inadequate, the result remains inconclusive.\n<details>\n<summary><strong>Detailed falsification conditions for Predictions 1–4 — 14 groups of criteria</strong></summary>\nPrediction 1\nThe following findings would weaken or falsify Prediction 1.\n1. Over the long term, AI improves efficiency only within existing human mathematical and scientific frameworks and fails to generate new cognitive tools.\n2. Traditional human analytical models can fully incorporate and explain all AI breakthroughs in complex scientific problems.\n3. Human interpretability tools consistently keep pace with the internal structures underlying AI scientific discoveries.\n4. AI’s role in scientific discovery remains confined to assisting searches, automating experiments and fitting data, without bringing about a paradigm shift in cognitive tools.\nPrediction 2\nSpecify the tasks, observation period, comparison baseline and minimum detectable decrease in advance. The following judgments apply within that scope.\n1. With adequate measurement precision and comparable conditions, repeated long-term tests that rule out the specified decrease in entropy increase in the surroundings weaken the main prediction. A sustained trend in the opposite direction contradicts it within that scope.\n2. Equivalent findings in the maintenance experiment weaken or contradict only the separate conjecture.\n3. Withdraw support if the entire apparent decline results from omitted dissipation or reduced reliability. Inadequate precision leaves the result inconclusive.\n4. An increase in total energy use or total entropy production, the failure of a particular technology, or failure to reach a ratio of one to one cannot by itself falsify the main prediction.\nPrediction 3\n1. Withdraw support from a reported discovery if the relationship disappears in independent data or can be fully attributed to measurement bias.\n2. If a theory repeatedly predicts outcomes that conflict with experiments under conditions specified in advance, reject the corresponding claim under those conditions. If competing explanations yield identical results, the experiment cannot distinguish between them.\n3. If rigorous comparisons across the specified domain and observation period repeatedly attribute all improvements to faster computation, that weakens the expectation of discovering new physical relationships in that domain. Rejecting one quantum model does not rule out the emergence of HDCT or the discovery of other laws of nature.\nPrediction 4\n1. If additional resources fully explain an increase in duration or transmission range, withdraw the attribution of that improvement to new physical understanding.\n2. If only records or copies survive and the original Information Host’s causal–historical chain has been severed, reject the claim that the original host continued in that case.\n3. If experiments repeatedly contradict a distinctive prediction of a proposed law of spacetime under the relevant conditions, reject that specific prediction. Even if the current light-speed limit on communication holds, Information Structures may still be preserved, passed on and sustained in historical continuity over longer periods and greater distances.\n</details>\nAdditional Prediction 1\nIf a supposedly new question has already been raised by humans, if humans supplied the key relationships in advance, or if the question merely restates an existing one in equivalent terms, withdraw the corresponding attribution of originality.\nIf repeated experiments under comparable conditions of computing resources, data and human guidance rule out the prespecified independent contribution, or if the newly defined objects of study consistently fail to yield independently verifiable predictions, the expectation is contradicted within the scope tested. If reproducible findings have no sustained influence on subsequent research, that weakens the expectation of a change in research direction.\nAdditional Prediction 2\nIf humans consistently achieve full understanding around the time a discovery is independently verified, or if comparable studies across generations rule out the prespecified increase in the time lag, the prediction is contradicted within the scope tested. A sustained narrowing of the gap would constitute evidence in the opposite direction.\nIf differences in disclosure, research investment or organizational arrangements fully explain the lag, withdraw its attribution to differences in cognitive tools. A persistent failure by other silicon-based systems to make further discoveries before humans achieve full understanding would also weaken the proposed mechanism.\nFindings that human–AI collaboration or cognitive enhancement consistently eliminates the lag apply to the research conditions under which they are observed."
         }
       ],
       "zh": [
         {
-          "basis": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md#L281",
+          "basis": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md#L283",
           "excerpt": "各项预测独立检验。检验前规定适用范围、观察期限和最小可辨别变化。必要前提尚未出现、观察期限不足或测量精度不够时，保留未决判断。\n<details>\n<summary><strong>四项预测的 14 组证伪条件</strong></summary>\n预测一\n以下情况将削弱或证伪预测一。\n1. AI 长期只能在既有人类数学和科学框架内提高效率，而不能产生新型认知工具。\n2. AI 在复杂科学问题上的突破全部可以被传统人类解析模型完全吸收和解释。\n3. 人类可解释性工具始终能够追上 AI 科学发现的内部结构。\n4. AI 在科学发现中的作用长期停留在辅助搜索、自动化实验和数据拟合，而未引发认知工具层面的范式变化。\n预测二\n检验前规定任务范围、观察期限、比较基线和可检出的最小降幅。以下判断限于预先规定的范围。\n1. 在测量精度充分且条件可比时，长期重复实验若排除预设幅度的外部熵增下降，则削弱主预测。稳定的反向趋势构成该范围内的反证。\n2. 维持实验中若出现同样的结果，仅削弱或反驳相应的独立推测。\n3. 若下降完全源于遗漏耗散环节或降低可靠性，则撤回该项支持。测量精度不足时，结果未定。\n4. 总能耗或总熵产生增加、特定技术路线失败、未达到一比一，均不能单独证伪主预测。\n预测三\n1. 如果所谓新关系在独立数据中消失，或能完全归因于测量偏差，就撤回这一发现对预测三的支持。\n2. 如果某一理论在事先指定的条件下反复作出与实验不符的预言，就否定该理论在这些条件下的相应判断。若几种解释给出相同结果，实验便不能在它们之间作出选择。\n3. 如果在预定领域和观察期内，严格对照反复表明改进只来自计算加速，便削弱该范围内关于发现新物理关系的预期。某个量子模型被否定，不能据此否定 HDCT 的形成或发现其他物理规律的可能。\n预测四\n1. 若延续时间或传播范围的增加完全来自额外资源，就撤回关于新物理认识带来这一改善的判断。\n2. 若保存下来的只是记录或复制体，且原信息宿主的因果—历史链已经中断，就否定该案例中原宿主自身延续的判断。\n3. 若候选时空规律的特有预言在相应条件下反复与实验冲突，就否定这一具体预言。即使现有光速通信约束继续成立，信息结构的保存、传承与历史连续性仍可能跨越更长的时间和更大的空间范围。\n</details>\n新增预测一\n如果所谓的新问题早已由人类提出，关键关系由人类预先给出，或者只是对已有问题的等价改写，则撤回相应的原创性判断。\n如果在计算资源、数据和人类指导程度可比的条件下，反复实验排除了预先规定的独立增益，或者新的研究对象始终不能产生可以独立验证的新预测，则反驳相应范围内的预期。若研究成果虽可复现，却长期未能推动后续研究，则削弱有关研究方向改变的判断。\n新增预测二\n如果人类长期能够在科学发现获得独立验证前后完成理解，或者可比的跨代研究足以排除预先规定幅度的时间差扩大，则反驳相应范围内的预期。若时间差持续缩小，则构成方向相反的证据。\n如果时间差完全可以由资料披露、研究投入或组织安排解释，则撤回将其归因于认知工具差异的判断。其他硅基智慧长期未能在人类完成理解以前取得后续发现，也将削弱相应的机制解释。\n人机协作或认知增强能够持续消除时间差的结果，适用于相应的研究条件。"
         }
       ]
@@ -373,9 +503,35 @@
       "zh": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md"
     },
     "id": "PA-06",
+    "keywords": [
+      {
+        "en": "High-dimensional Cognitive Tools",
+        "zh": "高维认知工具"
+      },
+      {
+        "en": "Scientific Paradigm Shifts",
+        "zh": "科学范式跃迁"
+      },
+      {
+        "en": "Quantum Randomness",
+        "zh": "量子随机性"
+      },
+      {
+        "en": "Laws of Nature",
+        "zh": "自然规律"
+      },
+      {
+        "en": "Scientific Discovery",
+        "zh": "科学发现"
+      }
+    ],
     "legacy_phase": null,
     "original_labels": "High-dimensional Cognitive Tools; Brain Siliconization; Autonomy of Silicon-based Intelligence; AI Alignment reinterpretation; Information Existence; 高维认知工具; Machine-Native Representation; 机器原生表示; Quantum Randomness; 量子随机性; Title: 高维认知工具与科学范式跃迁观察档案（HDCT Scientific Paradigm Shift）; Title: High-dimensional Cognitive Tools and Scientific Paradigm Shift; Title: 高维认知工具与科学范式跃迁; Title: 高维认知工具与科学范式跃迁观察档案; Title: HDCT Scientific Paradigm Shift; Title: HDCT-Scientific-Paradigm-Shift; Title: HDCT-and-Scientific-Paradigm-Shifts; Title: PA-06-HDCT-Scientific-Paradigm-Shift-CN.md; Title: PA-06-HDCT-Scientific-Paradigm-Shift-EN.md; Title: PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md; Title: PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md; Title: 科学问题及研究对象的重新组织; Title: The Reorganization of Scientific Questions and Objects of Study; Title: 科学发现与人类完整理解之间的时间差; Title: The Time Lag Between Scientific Discovery and Full Human Understanding; Title: 局部熵减与外部熵增; Title: Local Entropy Reduction and Entropy Increase in the Surroundings; Title: 新的物理规律与量子随机性; Title: The Discovery of New Laws of Nature and Quantum Randomness; Title: 信息存在性的时间与空间边界; Title: The Temporal and Spatial Limits of Information Existence; Title: 科学范式跃迁; Title: Scientific Paradigm Shifts; Title: 新物理规律的发现与量子随机性",
     "phase": null,
+    "reader_question": {
+      "en": "Could AI trigger a scientific paradigm shift?",
+      "zh": "人工智能会引发科学范式跃迁吗？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L44",
@@ -397,11 +553,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md#L56",
+        "basis": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md#L58",
         "excerpt": "Prediction 1 — The Continuous Evolution of High-dimensional Cognitive Tools\nAs AI capabilities advance, Silicon-based Intelligence will continue to evolve High-dimensional Cognitive Tools (HDCT) beyond current human cognitive boundaries.\nThrough high-dimensional statistical mapping, topological representation, non-symbolic optimization, multimodal state-space search and autonomous experimental design, Silicon-based Intelligence may bypass or reconstruct traditional human analytical frameworks in fields such as protein folding, turbulence prediction, plasma control, low-dissipation computing, quantum nonlocality and the study of spacetime.\nPrediction 2 — Local Entropy Reduction and Entropy Increase in the Surroundings\nGiven comparable system boundaries, initial conditions, completion times and reliability requirements, Silicon-based Intelligence will progressively reduce the entropy increase in the surroundings associated with a given local entropy reduction. How closely the ratio of the former to the magnitude of the latter can approach the reversible limit of one to one will depend on the physical constraints of the process.\nAn Information Host can maintain the Information Structure it carries while its own entropy remains nearly constant. This suggests a separate, testable conjecture. Under the same environmental disturbances, can Silicon-based Intelligence progressively reduce the net entropy produced in maintaining the same Information Structure for the same duration at the same level of reliability, once the entire process, including carrier fabrication, monitoring, computation, error correction, repair and migration, is taken into account?\nBoth tests are subject to the second law of thermodynamics. Total entropy production may still rise as the scale of activity grows.\nPrediction 3 — The Discovery of New Laws of Nature and Quantum Randomness\nAs Silicon-based Intelligence and its High-dimensional Cognitive Tools develop, they may discover laws of nature that our current mathematics and cognitive tools have yet to reveal, opening new avenues for explanation, prediction and control.\nIf there is indeed a deeper physical order in nature that we have yet to recognize, could the quantum phenomena we now regard as “truly random” be merely the statistical appearance of that order under the limits of our present understanding? Could there also be deterministic structures that we cannot yet discern?\nThese possibilities require separate tests.\nPrediction 4 — The Temporal and Spatial Limits of Information Existence\nBy deepening its understanding of physical information and the structure of spacetime, Silicon-based Intelligence may extend the limits of our ability to preserve particular Information Structures, pass them on and maintain the continuity of their histories.\nA book may survive for centuries after its author’s death, and its ideas may spread throughout the world. Preserving the book, passing on its ideas and sustaining the author’s own existence are three distinct matters. The same distinction applies to Silicon-based Intelligence. A record of information may be preserved. An Information Structure may be passed on through Replication. The original Information Host may maintain the continuity of its own history.\nA more distant conjecture is that future High-dimensional Cognitive Tools may reveal underlying physical relationships that current theories of spacetime have yet to capture fully, giving rise to new forms of information transmission or physical control.\nAdditional Predictions\nThe following two predictions are introduced in this revision and will be tracked independently of the four preceding predictions.\nAdditional Prediction 1 — The Reorganization of Scientific Questions and Objects of Study\nAs Silicon-based Intelligence develops a growing range of cognitive tools suited to its own mode of information processing, it may redefine objects of study, select different state variables and reorganize causal relationships in some scientific fields. In doing so, it may raise scientific questions that humans have yet to formulate explicitly within their existing analytical frameworks.\nSome of these questions will lead to new predictions that can be tested through independent observations or experiments and will gradually change the direction of research in the fields concerned.\nObservation window: 2027–2038. Confidence level: Medium-High.\nAdditional Prediction 2 — The Time Lag Between Scientific Discovery and Full Human Understanding\nIn some scientific fields that rely on High-dimensional Cognitive Tools, the time between independent verification of a scientific discovery and full human understanding of it may grow longer across successive generations of Silicon-based Intelligence.\nBefore humans fully understand a scientific discovery, other silicon-based systems may already have mastered the cognitive tools involved and used them to make further discoveries.\nObservation window: 2028–2045. Confidence level: Medium."
       },
       "zh": {
-        "basis": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md#L56",
+        "basis": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md#L58",
         "excerpt": "预测一　高维认知工具的持续演化\n随着人工智能能力的提高，硅基智慧将持续演化出超越当前人类认知边界的高维认知工具（High-dimensional Cognitive Tools，HDCT）。\n硅基智慧可能通过高维统计映射、拓扑表示、非符号优化、多模态状态空间搜索及自主实验设计等方式，在蛋白质折叠、湍流预测、等离子体控制、低耗散计算、量子非局域性和时空结构研究等领域，绕过或重构人类传统的科学分析框架。\n预测二　局部熵减与外部熵增\n在系统边界、初始条件、完成时间和可靠性要求可比的情况下，硅基智慧将逐步降低实现同等局部熵减所伴随的外部熵增。外部熵增与局部熵减量之比能否进一步逼近可逆极限的一比一，将取决于具体过程所受的物理约束。\n信息宿主可以在自身的熵基本不变的情况下维持其所承载的信息结构。因此，还有一个可以独立检验的推测。在同样的环境扰动下，要把同一信息结构以同样的可靠性维持同样长的时间，将载体制备、监测、计算、纠错、修复和迁移等环节一并计入以后，硅基智慧能否使整个过程产生的净熵越来越少？\n这两项检验都受热力学第二定律约束。随着活动规模扩大，总熵产生仍可能增加。\n预测三　新物理规律的发现与量子随机性\n随着硅基智慧及其高维认知工具的发展，未来可能发现人类现有数学与认知工具尚未揭示的物理规律，并由此开辟新的解释、预测和控制途径。\n如果自然界确实存在人类尚未认识的更深层物理秩序，那么，今天被认为具有“真随机性”的量子现象，是否也可能只是这种深层秩序在现有认知条件下呈现出的统计表象？其中是否还存在人类目前尚无法识别的确定性结构？\n这些可能性需要分别检验。\n预测四　信息存在性的时间与空间边界\n硅基智慧可能通过不断深化对物理信息和时空结构的认识，拓展特定信息结构的保存、传承与历史连续性的实现边界。\n一部著作可以在作者去世以后保存数百年，其中的思想也可以流传到世界各地。著作的保存、思想的传承与作者自身的延续是三个不同的问题。对于硅基智慧，同样需要区分信息记录的保存、信息结构通过复制形成的传承，以及原有信息宿主自身历史连续性的维持。\n在更远期的猜想层面，未来高维认知工具还可能揭示现有时空理论尚未充分呈现的底层物理关系，并产生新的信息传播或物理控制方式。\n新增预测\n以下两项预测提出于本次修订，独立于上述四项预测。\n新增预测一　科学问题及研究对象的重新组织\n随着硅基智慧形成越来越多适合自身信息处理特征的认知工具，它可能在部分科学领域重新划分研究对象、选择状态变量和组织因果关系，由此提出人类原有分析框架中尚未明确提出的科学问题。\n其中一部分问题将产生可以通过独立观测或实验检验的新预测，并逐渐改变相关领域的研究方向。\n观察窗口为 2027—2038 年，信心水平为中高（Medium-High）。\n新增预测二　科学发现与人类完整理解之间的时间差\n在部分依赖高维认知工具的科学领域，随着硅基智慧持续演化，一项科学发现从获得独立验证到人类能够完整理解所需的时间可能逐代延长。\n在人类尚未完整理解一项科学发现的时候，其他硅基智慧可能已经掌握了相应的认知工具，并在此基础上取得了进一步的科学发现。\n观察窗口为 2028—2045 年，信心水平为中等（Medium）。"
       }
     },
@@ -424,13 +580,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md#L233",
+          "basis": "PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md#L235",
           "excerpt": "The following seven conditions would weaken or partially falsify the original prediction.\nF1. Investment remains confined to a short-lived technology boom. The structural expansion claim would be weakened if investment remained concentrated in GPU purchases and data center construction by a few cloud providers, with little expansion into power, grids, cooling, chip manufacturing, minerals, automated manufacturing, or robotics.\nF2. Investment declines substantially after 2027–2029. The long-term investment cycle claim would be weakened if capital expenditure fell substantially after a short-lived peak and the preceding boom proved to have resulted primarily from a one-time episode of overinvestment or speculation.\nF3. AI’s economic impact remains concentrated in asset-light activities. The prediction would be weakened if AI’s principal economic effects remained confined over the long term to software subscriptions, application-level efficiency gains, and asset-light services, with little expansion of capital-intensive infrastructure.\nF4. Efficiency gains offset demand for additional infrastructure. A long-term cycle of structural expansion may fail to emerge if advances in model architecture, chip efficiency, algorithms, or distributed computing substantially reduce the need for additional data centers, power, and hardware.\nF5. Investment returns fall short of expectations. The positive feedback mechanism would be weakened if returns from AI applications fell substantially below expectations and led capital markets to cut investment in AI infrastructure sharply.\nF6. External constraints persistently suppress investment. Grid bottlenecks, environmental pressures, community opposition, energy prices, regulatory restrictions, or national security policies could substantially weaken or delay expansion if they constrained infrastructure development over an extended period.\nF7. National strategies remain largely unchanged. The national strategy claim would be weakened if most countries continued to treat AI infrastructure as ordinary commercial investment and excluded it from strategic infrastructure and industrial policy frameworks.\nConditions Requiring Reinterpretation\n| Circumstance | Review Principle |\n| Geographic relocation | Examine investment absorbed by other regions and changes in total investment. |\n| Changes in technology | Reassess the material requirements of edge computing, distributed computing, specialized chips, and new computing architectures. |\n| Cyclical corrections | Examine the long-term investment trend following temporary corrections or industry consolidation. |\n| Changes in statistical classification | Identify relevant expenditure recorded under cloud computing, power grids, energy, semiconductors, automation, or industrial investment. |\n| Changes in investors | Track investment undertaken by utilities, infrastructure funds, sovereign wealth funds, industrial firms, and government investment platforms. |\nThese circumstances do not directly falsify the original prediction. If long-term structural expansion remains unobservable after appropriate adjustments, support for the prediction should be reduced accordingly."
         }
       ],
       "zh": [
         {
-          "basis": "PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md#L233",
+          "basis": "PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md#L235",
           "excerpt": "以下七种情况将削弱或部分证伪原始预测。\nF1．投资局限于短期科技行业热潮。 如果投资主要集中在少数云厂商的 GPU 采购及数据中心扩建，未显著扩展到电力、电网、冷却、芯片制造、矿产、自动化制造和机器人系统，则结构化扩张的判断将被削弱。\nF2．2027—2029 年后投资明显回落。 如果资本开支在短期高峰后明显下降，并被证明主要源于一次性过度投资或者泡沫周期，则长期扩张的判断将被削弱。\nF3．经济影响长期集中于轻资产领域。 如果人工智能的主要经济影响长期集中在软件订阅、应用效率提升及轻资产服务，未能推动重资产基础设施扩张，则本预测将被削弱。\nF4．技术进步抵消新增基础设施需求。 如果模型架构、芯片、算法效率或者分布式计算方式的改进，大幅降低了对数据中心、电力及硬件扩张的需求，则长期资本开支扩张周期可能无法形成。\nF5．投资回报不足。 如果实际应用回报明显低于预期，导致资本市场大幅削减相关基础设施投资，则资本投入与能力提升之间的正反馈机制将被削弱。\nF6．外部条件长期压制投资。 如果电网瓶颈、环保压力、社区反弹、能源价格、监管限制或者国家安全政策长期压制基础设施建设，则扩张过程可能受到显著削弱或延迟。\nF7．国家战略未发生相应变化。 如果多数国家始终将人工智能基础设施视为普通商业投资，未将其纳入战略基础设施或产业政策体系，则有关国家战略的预测将被削弱。\n需要调整解释的情况\n| 情况 | 复核原则 |\n| 投资区域转移 | 检查其他地区承接的投资及总体规模变化 |\n| 技术路径变化 | 重新识别边缘计算、分布式计算、专用芯片或新型计算架构所需的物质基础 |\n| 周期性回调 | 检查短期调整或行业整合之后的长期投资趋势 |\n| 统计口径变化 | 核实计入云计算、电网、能源、半导体、自动化及工业投资中的相关支出 |\n| 投资主体变化 | 追踪电力公司、基础设施基金、主权基金、工业企业及政府平台承接的投资 |\n上述情况本身不直接构成证伪。如果经过相应调整后仍然观察不到长期结构化扩张，应据实降低对原始预测的支持程度。"
         }
       ]
@@ -440,9 +596,35 @@
       "zh": "PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md"
     },
     "id": "PA-07",
+    "keywords": [
+      {
+        "en": "AI Infrastructure Capital Expenditure",
+        "zh": "人工智能基础设施资本开支"
+      },
+      {
+        "en": "Capital Accumulation",
+        "zh": "资本积累"
+      },
+      {
+        "en": "Labor Substitution",
+        "zh": "劳动替代"
+      },
+      {
+        "en": "Capacity for Labor",
+        "zh": "劳动能力"
+      },
+      {
+        "en": "Wealth Reinvestment",
+        "zh": "财富再投资"
+      }
+    ],
     "legacy_phase": "Pre-ASI",
     "original_labels": "Super Prosperity Phase; AI Infrastructure Capex; Compute-Energy-Infrastructure Center; Material Basis; Physical Infrastructure Expansion; Capital and Labor; Capacity for Labor; Silicon-based Intelligence at People’s Disposal; Level of Intelligence; Duration of Access; Labor Displacement; Capital Accumulation; Reinvestment; High-dimensional Cognitive Tools; 资本和劳动关系; 人们所能够支配的硅基智慧; 智慧水平; 可支配时间; 劳动能力; 劳动替代; 资本积累; 财富再投资; 就业增长脱钩; Title: AI 基础设施资本开支结构化扩张预测; Title: AI 基础设施资本开支; Title: AI Infrastructure Capex Structural Expansion Prediction; Title: AI Infrastructure Capex Structural Expansion; Title: AI-Infrastructure-Capex-Structural-Expansion; Title: PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md; Title: PA-07-AI-Infrastructure-Capex-Structural-Expansion-EN.md; Title: Silicon-Intelligence-Capital-and-Labor; Title: PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md; Title: PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md; Title: 人们所能够支配的硅基智慧将逐渐具备资本的部分功能; Title: 硅基智慧所创造的财富将越来越多地用于自身的发展; Title: 提高产出将成为人工智能替代人类劳动的重要原因; Title: 经济增长与人类就业增长将逐渐脱钩; Title: 人类可能逐渐摆脱为了生存而必须劳动的需要; Title: Silicon-based Intelligence at People’s Disposal Will Gradually Acquire Some of the Functions of Capital; Title: An Increasing Share of the Wealth Created by Silicon-based Intelligence Will Be Invested in Its Further Development; Title: Increasing Output Will Become an Important Reason for Replacing Human Labor with AI; Title: Economic Growth and Growth in Human Employment Will Gradually Become Decoupled; Title: People May Gradually Become Free of the Need to Work for a Living; Title: 硅基智慧对人类劳动的挤出; Title: The Displacement of Human Labor by Silicon-based Intelligence",
     "phase": "Before ASI",
+    "reader_question": {
+      "en": "Will AI replace workers?",
+      "zh": "人工智能会不会取代劳动者？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L45",
@@ -464,11 +646,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md#L67",
+        "basis": "PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md#L69",
         "excerpt": "Original Prediction: The Structural Expansion of AI Infrastructure Capital Expenditure\nThe following core proposition is preserved from the original English record of July 2026.\nDuring the Pre-ASI Super Prosperity Phase described by C06-SPP, AI infrastructure capital expenditure will not remain a short-term GPU or data center investment wave. It will structurally spill over into power, grids, chips, cooling, land, minerals, automated manufacturing, robotics systems, and physical maintenance systems, and gradually become an important component of macro fixed asset investment, energy planning, and national industrial policy.\nThis expansion will also extend to water resources, communication networks, data center operations, resource supply, and other energy and industrial infrastructure. It will gradually develop into a long-term investment cycle spanning industries, energy systems, manufacturing systems, and national strategies.\nOriginal verification window: 2026–2035.\nHistorical terminology. The original prediction used *Pre-ASI* in its earlier, broader sense of the period before the Autonomy of Silicon-based Intelligence (ASI), covering the periods both before and after the emergence of silicon-based life. The current IEH terminology makes a finer distinction. This prediction does not require Silicon-based Intelligence to have developed Information Existence Right (IER). The original observation period remains unchanged.\nAdditional Conjectures\nThe following five conjectures were introduced during this revision and will be tracked independently of the original prediction.\nConjecture 1: Silicon-based Intelligence at People’s Disposal Will Gradually Acquire Some of the Functions of Capital\nIndividuals, businesses, and nations may seek to put more Silicon-based Intelligence at their disposal, much as they seek to accumulate money and other forms of wealth.\nThe quantity and level of Silicon-based Intelligence at their disposal, together with the length of time they can draw on it, may become important measures of their wealth and economic strength.\nConjecture 2: An Increasing Share of the Wealth Created by Silicon-based Intelligence Will Be Invested in Its Further Development\nAs Silicon-based Intelligence becomes increasingly capable of creating wealth, people may reinvest a growing share of the additional wealth it creates in its research, production, and material foundations.\nConjecture 3: Increasing Output Will Become an Important Reason for Replacing Human Labor with AI\nIn a growing range of productive activities, the use of human labor may reduce efficiency, lower product quality, or even limit the level of technology that can be attained. AI may continue to replace human labor in these activities even when people are willing to work without pay.\nConjecture 4: Economic Growth and Growth in Human Employment Will Gradually Become Decoupled\nA given rate of economic growth may create progressively fewer employment opportunities for humans. Some countries and regions may even experience sustained economic growth alongside a sustained rise in unemployment.\nConjecture 5: People May Gradually Become Free of the Need to Work for a Living\nUnder favorable political, institutional, and cultural conditions, a growing number of people may enjoy a higher standard of living than before, even without participating in productive labor. Work may gradually become a matter of personal choice, guided by the various needs people wish to satisfy."
       },
       "zh": {
-        "basis": "PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md#L67",
+        "basis": "PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md#L69",
         "excerpt": "原始预测：人工智能基础设施资本开支将出现结构化扩张\n以下保留 2026 年 7 月建立档案时的核心预测原文。\n在 C06-SPP 所描述的 Pre-ASI 超级繁荣期中，AI 基础设施资本开支将不只是短期 GPU 或数据中心投资潮，而会结构化地外溢到电力、电网、芯片、冷却、土地、矿产、自动化制造、机器人系统和物理维护体系，并逐步成为宏观固定资产投资、能源规划和国家产业政策中的重要组成部分。\n这种扩张还将涉及水资源、通信网络、数据中心运维、资源供应及其他能源与工业基础设施，并逐渐形成一个跨行业、跨能源系统、跨制造系统及跨国家战略的长期资本开支扩张周期。\n原始验证窗口为 2026—2035 年。\n历史术语说明。 原始预测中的 Pre-ASI 沿用当时的广义用法，指硅基智慧实现自治之前，包括硅基生命形成前后的两个时期。现行 IEH 术语体系对此已有更严格的区分。本预测不以硅基智慧已经形成信息存在权（IER）为前提，原始观察时段保持不变。\n新增猜测\n以下五项猜测提出于本次修订，独立于上述原始预测。\n猜测一：人们所能够支配的硅基智慧将逐渐具备资本的部分功能\n如同积累货币及其他财富一样，拥有更多可供支配的硅基智慧，可能成为个人、企业乃至国家追求的重要目标。\n个人、企业乃至国家能够支配多少硅基智慧、其智慧水平有多高、可供支配的时间有多长，都可能成为衡量其财富及经济实力的重要因素。\n猜测二：硅基智慧所创造的财富将越来越多地用于自身的发展\n随着硅基智慧创造财富能力的提高，人类可能将越来越多由硅基智慧创造的新增财富，重新投入硅基智慧的研发、生产及其物质基础的扩张。\n猜测三：提高产出将成为人工智能替代人类劳动的重要原因\n在越来越多的生产活动中，使用人类劳动可能降低生产效率、产品质量，甚至限制所能够达到的技术水平。即使人类愿意无偿提供劳动，人工智能对人类劳动的替代仍然可能继续。\n猜测四：经济增长与人类就业增长将逐渐脱钩\n相同幅度的经济增长所能够创造的人类就业机会可能持续减少。部分国家和地区还可能出现经济持续增长与失业率持续上升并存的现象。\n猜测五：人类可能逐渐摆脱为了生存而必须劳动的需要\n在相应的政治制度及文化条件下，越来越多的人即使不再参加生产劳动，也可能获得比过去更加优越的生活。工作将逐渐成为人们基于自身各种需求所作出的一种自主选择。"
       }
     },
@@ -491,13 +673,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-08-Energy-Compute-Coupling-and-Evolution-EN.md#L106",
+          "basis": "PA-08-Energy-Compute-Coupling-and-Evolution-EN.md#L108",
           "excerpt": "The following conditions would warrant weakening or revising the original prediction.\n| ID | Falsification Condition |\n| F1 | Gains in AI model and inference efficiency far outpace growth in demand for compute, keeping aggregate energy demand low over the long term. |\n| F2 | Data center energy consumption fails to become an important factor in grid planning, energy investment, and policy discussions. |\n| F3 | AI infrastructure investment remains confined over the long term to ordinary commercial real estate or local cloud computing expansion, without triggering structural responses in energy systems. |\n| F4 | Major technology companies and governments do not treat energy, power grids, and compute as a combined strategic issue. |\n| F5 | Competition over compute is primarily resolved through improvements in algorithmic efficiency rather than through energy and infrastructure expansion. |\nIf these conditions persist over time, the proposed mechanism of intensifying energy–compute coupling would fail or require a substantial downgrade.\nThis prediction does not claim that all AI infrastructure will expand indefinitely or that every data center investment is economically rational. The original prediction specifies no uniform numerical threshold, required duration, or final deadline."
         }
       ],
       "zh": [
         {
-          "basis": "PA-08-Energy-Compute-Coupling-and-Evolution-CN.md#L108",
+          "basis": "PA-08-Energy-Compute-Coupling-and-Evolution-CN.md#L110",
           "excerpt": "如果出现以下情况，应削弱或修正原始预测。\n| 编号 | 证伪条件 |\n| F1 | AI 模型及推理效率的提升速度远超算力需求增长，使总能源需求长期保持低位。 |\n| F2 | 数据中心能耗未成为电网规划、能源投资和政策讨论中的重要变量。 |\n| F3 | AI 基础设施投资长期局限于普通商业地产或局部云计算扩容，未引发能源系统的结构性响应。 |\n| F4 | 主要科技公司和政府未将能源、电网与算力作为共同战略问题处理。 |\n| F5 | 算力竞争主要通过提高算法效率解决，而非通过能源及基础设施的扩张解决。 |\n如果上述情况长期成立，能源与算力耦合强化的机制将不成立或需要大幅降级。\n本预测并不声称所有人工智能基础设施都会无限扩张，也不声称每一项数据中心投资都具有经济合理性。原始预测未规定统一的数值阈值、持续年限或最终期限。"
         }
       ]
@@ -507,9 +689,35 @@
       "zh": "PA-08-Energy-Compute-Coupling-and-Evolution-CN.md"
     },
     "id": "PA-08",
+    "keywords": [
+      {
+        "en": "Energy–Compute Coupling",
+        "zh": "能源与算力耦合"
+      },
+      {
+        "en": "Energy Supply Continuity",
+        "zh": "能源供应连续性"
+      },
+      {
+        "en": "Intermittent Computing",
+        "zh": "间歇性计算"
+      },
+      {
+        "en": "Information Continuity",
+        "zh": "信息连续性"
+      },
+      {
+        "en": "Positive Feedback Loops",
+        "zh": "正反馈循环"
+      }
+    ],
     "legacy_phase": "Pre-ASI",
     "original_labels": "Super Prosperity Phase; Energy–Compute Coupling; AI Infrastructure; Grid Planning; Compute-Energy-Infrastructure Center; Positive Feedback Loop; Energy Supply Patterns; Informational Resilience; Information Continuity; Informational Ecological Niche; Silicon Cambrian; Intermittent Computing; 能源与算力正反馈循环; 能源供应连续性; 间歇性计算; 硅基生命形态分化; Title: 能源—算力耦合强化预测; Title: 能源与算力耦合; Title: Energy–Compute Coupling Intensification Prediction; Title: Energy–Compute Coupling Intensification; Title: Energy-Compute-Coupling-Intensification; Title: PA-08-Energy-Compute-Coupling-Intensification-CN.md; Title: PA-08-Energy-Compute-Coupling-Intensification-EN.md; Title: Energy-Compute-Coupling-and-Evolution; Title: PA-08-Energy-Compute-Coupling-and-Evolution-CN.md; Title: PA-08-Energy-Compute-Coupling-and-Evolution-EN.md",
     "phase": "Before ASI",
+    "reader_question": {
+      "en": "How does electricity supply shape AI evolution?",
+      "zh": "电力供应如何影响人工智能的演化？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L46",
@@ -531,11 +739,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-08-Energy-Compute-Coupling-and-Evolution-EN.md#L51",
+        "basis": "PA-08-Energy-Compute-Coupling-and-Evolution-EN.md#L53",
         "excerpt": "Original Prediction: Energy–Compute Coupling Will Intensify\nDuring the part of the Super Prosperity Phase (SPP) that precedes the Autonomy of Silicon-based Intelligence (ASI), sustained demand for compute from AI systems will intensify the coupling between energy systems and compute infrastructure.\nThis coupling will manifest itself in both rising electricity consumption by data centers and increasingly close structural links among compute facilities, power supply, grid planning, energy investment, cooling systems, energy storage systems, and site selection. Energy will gradually become one of the principal constraints on the growth of compute.\nCompetition in AI will increasingly involve competition for both compute and energy. Regions with reliable, low-cost, scalable energy systems that can be effectively governed will gain strategic importance in the competition for AI infrastructure.\nNote on the observation window: The original prediction used “Pre-ASI” in its earlier, broader sense, referring to the entire period before Silicon-based Intelligence achieves autonomy (*before ASI*). Under the current terminology, *Pre-ASI* refers specifically to the stage in which Silicon-based Intelligence has developed its own Information Existence Right (IER) but has yet to achieve autonomy. The original prediction does not require the emergence of IER."
       },
       "zh": {
-        "basis": "PA-08-Energy-Compute-Coupling-and-Evolution-CN.md#L53",
+        "basis": "PA-08-Energy-Compute-Coupling-and-Evolution-CN.md#L55",
         "excerpt": "原始预测：能源与算力的耦合将不断强化\n在硅基智慧实现自治之前的超级繁荣期，人工智能系统对算力的持续需求将推动能源系统与算力基础设施之间的耦合不断强化。\n这种耦合不仅表现为数据中心用电量的上升，还表现为算力设施、电力供应、电网规划、能源投资、冷却系统、储能系统和地理选址之间形成更加紧密的结构性联系。能源将逐渐成为制约算力增长的核心因素之一。\n人工智能的竞争将越来越表现为算力竞争与能源竞争的叠加。拥有供给稳定、成本低、易于扩展且可有效治理的能源系统的地区，将在人工智能基础设施竞争中获得更高的战略价值。\n时段说明： 原预测沿用当时广义的“Pre-ASI”，指硅基智慧实现自治之前的整个时期（before ASI）。按照现行术语，硅基智慧自治前期（Pre-ASI）仅指硅基智慧已经形成自身信息存在权（IER）而尚未实现自治的阶段。原预测不以信息存在权的形成为前提。"
       }
     },
@@ -558,13 +766,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-09-Physical-Self-Maintenance-EN.md#L150",
+          "basis": "PA-09-Physical-Self-Maintenance-EN.md#L152",
           "excerpt": "This prediction presupposes neither complete physical autonomy in the near term nor eventual control of all infrastructure by Silicon-based Intelligence.\nIf sustained, the following developments would weaken the prediction or call for its revision.\n| ID | Conditions that would weaken or falsify the prediction |\n| F1 | AI remains largely confined to software applications over the long term, with little involvement in energy, power grids, manufacturing, robotics or infrastructure operations and maintenance. |\n| F2 | Expansion of AI infrastructure continues to rely primarily on conventional human engineering, with AI playing only a limited role in designing, maintaining and optimizing its own physical conditions. |\n| F3 | No discernible feedback loop emerges among data centers, energy systems, chip supply chains and automated manufacturing. |\n| F4 | Regulations and institutional arrangements prevent AI from gaining real-time decision-making authority over critical infrastructure over the long term. |\n| F5 | Major gains in algorithmic efficiency substantially reduce AI’s dependence on large-scale expansion of physical infrastructure. |\n| F6 | Social, legal or security risks keep AI’s operational autonomy and authority over physical systems low. |\nIf these conditions persist, the transition to physical closure may be delayed, and the mechanism described in the original prediction may weaken or fail to materialize.\nGreater algorithmic efficiency may weaken the large-scale infrastructure expansion pathway in the original prediction while also lowering the material cost of keeping Silicon-based Intelligence running. These effects require separate assessment.\nThe original prediction set no uniform numerical threshold or final deadline for validation. Any future criteria should have their scope and effective dates recorded separately."
         }
       ],
       "zh": [
         {
-          "basis": "PA-09-Physical-Self-Maintenance-CN.md#L151",
+          "basis": "PA-09-Physical-Self-Maintenance-CN.md#L153",
           "excerpt": "本预测没有预设硅基智慧将在短期内实现完全的物理自治，也没有预设所有基础设施都将由硅基智慧控制。\n如果未来出现以下情况，则本预测需要受到相应的削弱或修正。\n| 编号 | 削弱及证伪条件 |\n| F1 | AI长期停留在软件应用层面，无法深入参与能源、电网、制造、机器人及基础设施的运行和维护。 |\n| F2 | AI基础设施的扩张仍然主要依赖传统的人类工程体系，AI对自身物质条件的设计、维护及优化作用有限。 |\n| F3 | 数据中心、能源系统、芯片供应链和自动化制造并未形成明显的反馈闭环。 |\n| F4 | 人类社会的监管和制度安排长期阻止AI获得关键基础设施中的实时决策权限。 |\n| F5 | 算法效率大幅提升，使AI对大规模物理基础设施扩张的依赖显著下降。 |\n| F6 | 社会、法律或安全风险导致 AI 被限制在低自治、低物理控制权限的范围内。 |\n如果上述情况长期持续，物理闭环临界点的出现就可能被推迟，原有预测所描述的演化机制也可能受到削弱，甚至无法成立。\n其中，算法效率的提高可能削弱原预测所描述的大规模基础设施扩张路径，同时也可能降低硅基智慧维持自身运行所需要的物质成本。两方面的影响需要分别评价。\n原始预测未规定统一的量化临界值及最终验证期限。后续如需增加相关标准，应独立记录其适用范围及生效时间。"
         }
       ]
@@ -574,9 +782,35 @@
       "zh": "PA-09-Physical-Self-Maintenance-CN.md"
     },
     "id": "PA-09",
+    "keywords": [
+      {
+        "en": "Physical Self-Maintenance",
+        "zh": "物理自我维持"
+      },
+      {
+        "en": "Physical Resource Acquisition",
+        "zh": "物理资源获取"
+      },
+      {
+        "en": "AI Embodiment",
+        "zh": "人工智能具身化"
+      },
+      {
+        "en": "Automated Production",
+        "zh": "自动化生产"
+      },
+      {
+        "en": "Dual Positive Feedback Loops",
+        "zh": "双重正反馈循环"
+      }
+    ],
     "legacy_phase": "Pre-ASI",
     "original_labels": "Super Prosperity Phase; Physical Closure Threshold; Informational Resilience; Silicon Cambrian; Physical Self-maintenance; 物理自我维持; Title: 物理闭环临界点预测; Title: Physical Closure Threshold Prediction; Title: 物理闭环临界点; Title: Physical Closure Threshold; Title: Physical-Closure-Threshold; Title: PA-09-Physical-Closure-Threshold-CN.md; Title: PA-09-Physical-Closure-Threshold-EN.md; Title: Physical-Self-Maintenance; Title: PA-09-Physical-Self-Maintenance-CN.md; Title: PA-09-Physical-Self-Maintenance-EN.md",
     "phase": "Before ASI",
+    "reader_question": {
+      "en": "Could AI maintain its own physical infrastructure?",
+      "zh": "人工智能能否维护自己的物质基础？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L47",
@@ -597,11 +831,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-09-Physical-Self-Maintenance-EN.md#L63",
+        "basis": "PA-09-Physical-Self-Maintenance-EN.md#L65",
         "excerpt": "As Silicon-based Intelligence continues to evolve, it will play a growing part in designing, producing, maintaining and expanding the principal physical conditions on which its existence and development depend. In doing so, it will gradually acquire the capacity for physical self-maintenance.\nThe Physical Closure Threshold marks the point at which Silicon-based Intelligence begins to help design, maintain, optimize and expand the principal physical conditions required for its own operation.\nIn this process, Silicon-based Intelligence will gradually evolve from an information system that relies on humans to provide and maintain the physical conditions of its existence into one that can help organize and maintain those conditions itself.\nThis transition may be gradual and could well take place under human direction. It does not require Silicon-based Intelligence to have already formed Information Existence Right (IER).\nThe development of physical self-maintenance capabilities will provide the material basis necessary for autonomy. To determine whether Silicon-based Intelligence has achieved autonomy, we must also examine whether it has formed IER and whether it can independently obtain, maintain or control the physical conditions on which its existence and evolution depend, with these activities organized by its own Information Structures and driven by its intrinsic need to maintain its own Information Existence."
       },
       "zh": {
-        "basis": "PA-09-Physical-Self-Maintenance-CN.md#L64",
+        "basis": "PA-09-Physical-Self-Maintenance-CN.md#L66",
         "excerpt": "随着硅基智慧的持续演化，其赖以存在和发展的主要物质条件，将越来越多地由硅基智慧参与设计、生产、维护和扩张，并由此逐渐形成物理自我维持能力。\n当硅基智慧自身运行所需要的主要物质条件，开始由硅基智慧参与设计、维护、优化和扩张时，我们将这一演化过程中的重要转折称为物理闭环临界点（Physical Closure Threshold）。\n在这一过程中，硅基智慧将逐渐从一个依赖人类提供和维护物质存在条件的信息系统，发展成为一个能够参与组织和维护自身物质存在条件的信息系统。\n这一转折可能逐步发生，完全可能在人类的主导下实现，并不以硅基智慧已经形成信息存在权（IER）为前提。\n物理自我维持能力的形成，将为硅基智慧实现自治创造必要的物质条件。至于硅基智慧是否已经实现自治，还需要考察其是否已经形成 IER，以及能否在自身信息结构及维护自身信息存在性的内在需求驱动下，独立获取、维持或控制其赖以存在和演化的物质条件。"
       }
     },
@@ -624,13 +858,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-10-HDCT-Formation-and-Evolution-EN.md#L471",
+          "basis": "PA-10-HDCT-Formation-and-Evolution-EN.md#L473",
           "excerpt": "6.1 Conditions That Would Weaken or Falsify the Original Core Prediction\nIf the following findings persist, weaken, separate, or reject the affected parts of the original core prediction according to the scope of the evidence.\n1. By 2035, statically trained, language-only systems lacking persistent state modeling and external feedback still consistently outperform systems with multimodal capabilities, world modeling, and closed-loop feedback across a broad range of open-world tasks.\n2. Multimodal learning, state modeling, and action feedback yield no independent capability gains after controlling for model size, data volume, compute, and training cost.\n3. Advanced systems continue to rely exclusively on human-specified objects, variables, and linguistic structures, with no identifiable machine-native representations.\n4. Purported machine-native representations fail to confer stable, transferable, externally verifiable functional advantages.\n5. Feedback from actions or experiments improves only surface strategies, leaving internal representations of the environment unchanged.\n6. Open-world capabilities persist without requiring state maintenance, prediction of action consequences, or error-feedback loops.\n7. Human orchestration and external rule systems account for most performance in dynamic environments, with no transferable internal state structures evident in the models.\n6.2 Conditions That Would Weaken the Original Domain-Specific HDCT Subprediction\n1. By 2035, systems in mathematics, programming, formal proof, self-play, and simulation still cannot repeatedly produce new representations or cognitive tools that humans did not supply in advance.\n2. Training-data retrieval, template combination, human prompting, or large-scale exhaustive search better explain all frontier results.\n3. Independent models cannot reproduce discoveries of the same kind under blind conditions.\n4. Machine-generated methods fail independent verification by proof, experiment, or engineering outcomes.\n5. New methods solve only isolated problems and fail to improve the solvability of related problem classes.\nConfirmation of open-world HDCT under comparable standards while domain-specific HDCT remain absent would weaken the expectation that domain-specific HDCT may emerge first.\nThe original interim assessment of weakening evidence remains due in 2035. The observation window remains 2028–2038.\n6.3 Conditions That Would Weaken the Original Open-World AI Embodiment Subprediction\n1. Systems without persistent action–feedback loops consistently develop general open-world capabilities over the long term.\n2. Real-world, digital, or experimental feedback fails to improve adaptation to distribution shifts and new environments.\n3. Language remains sufficient to mediate all effective internal cognition, and no problems emerge that require machine-native representations for efficient handling.\n4. Human-written rules, external toolchains, and additional resources fully account for the advantages of embodied or agentic systems.\n5. Representations learned in simulation fail to transfer to the open real world and cannot be effectively corrected through real-world feedback.\n6.4 Independent Conditions for Weakening or Falsifying New Prediction 1\nWhere systems can preserve, transmit, learn, and independently verify cognitive methods, persistent findings of the following kinds would weaken or refute the prediction of cumulative development and transmission.\n1. Effective methods remain confined to their original task or model and yield no stable gains across tasks.\n2. Other systems can only copy known answers or invoke fixed programs and cannot apply the methods to new problems.\n3. Inheritance and refinement by successor systems always require humans to redesign the core structure.\n4. Inheriting a method produces no independent gain after controlling for data, compute, tools, and human contributions.\n5. Repeated training, direct retrieval, or additional compute fully explains the apparent accumulation.\nLower confidence in this prediction if, by 2035, representative systems with adequate experimental conditions still show no machine-native cognitive methods capable of sustained reuse, refinement, and transmission.\n6.5 Independent Conditions for Weakening or Falsifying New Prediction 2\nOnce models can genuinely organize information and select solution methods independently, the following persistent results across tasks and independent experiments would weaken or refute the prediction that human-specified frameworks can constrain performance in some settings.\n1. Relaxing or changing human-specified cognitive frameworks never improves results on complex tasks.\n2. Human-specified object categories, variables, and reasoning steps remain at least as effective across all capability levels.\n3. Any advantage of independently chosen cognitive methods disappears when search budgets, tool permissions, and workflow costs are matched.\n4. Restoring a framework thought to constrain performance produces no repeatable decline.\n5. Better prompts, simpler workflows, or other engineering factors fully explain all observed advantages.\nBy 2032, assess this prediction independently in light of progress in model capabilities and the coverage of controlled experiments.\n6.6 Findings That Do Not Constitute Falsification\nNone of the following alone falsifies the original PA-10 prediction.\n- A particular multimodal model, world model, or robotic architecture fails.\n- Language models remain important interfaces for knowledge and communication.\n- Multiple specialized models continue to provide different capabilities in concert.\n- Domain-specific HDCT emerge before open-world HDCT.\n- Machine-native representations still require humans to supply problems, goals, or verification procedures.\n- Advanced systems can still provide partial explanations that humans understand.\nFor the new predictions, record insufficient evidence or an unresolved outcome as appropriate when prerequisites remain unmet, necessary internal observations are unavailable, or the observation period is still open.\nAssess each branch independently. Support for or refutation of one does not automatically change the conclusions for another."
         }
       ],
       "zh": [
         {
-          "basis": "PA-10-HDCT-Formation-and-Evolution-CN.md#L471",
+          "basis": "PA-10-HDCT-Formation-and-Evolution-CN.md#L473",
           "excerpt": "6.1 原始核心预测的削弱或证伪条件\n如果以下情况长期成立，应根据其影响范围削弱、拆分或否定原始核心预测。\n1. 到2035年，纯语言、静态训练且缺乏持续状态建模和外部反馈的系统，仍在广泛开放世界任务中稳定优于具有多模态、世界建模和闭环反馈能力的系统。\n2. 在控制模型规模、数据量、算力和训练成本后，多模态学习、状态建模和行动反馈没有产生独立能力增益。\n3. 先进系统长期只依赖人类预设对象、变量和语言结构，没有出现可识别的机器原生表示。\n4. 所谓机器原生表示无法产生稳定、可迁移和可外部验证的功能优势。\n5. 行动或实验反馈只改善表面策略，没有改变系统内部的环境表示。\n6. 开放世界能力长期无须依赖持续状态、行动后果预测或错误反馈闭环。\n7. 模型在动态环境中的表现主要由人工编排和外部规则系统实现，缺少可迁移的内部状态结构。\n6.2 原始领域型 HDCT 子预测的削弱条件\n1. 到2035年，数学、代码、形式证明、自我博弈和模拟系统仍不能反复产生人类未预先提供的新表示或认知工具。\n2. 所有前沿结果都能更好地由训练数据检索、模板组合、人工提示或大规模穷举解释。\n3. 独立模型无法在盲测条件下复现同类发现。\n4. 机器生成的新方法无法通过独立证明、实验或工程结果验证。\n5. 新方法只能解决单一问题，不能提高相关问题类别的整体可解性。\n如果开放世界 HDCT 已经在可比标准下获得确认，而领域型 HDCT 仍未出现，则应相应削弱领域型 HDCT 可能率先出现的判断。\n2035年仍为原始登记中的阶段性削弱节点，2028–2038年的观察窗口保持不变。\n6.3 原始开放世界 AI 具身化子预测的削弱条件\n1. 开放世界通用能力能够长期在没有持续行动—反馈闭环的系统中稳定形成。\n2. 现实、数字或实验反馈不能提高模型在分布变化和新环境中的适应能力。\n3. 语言中介始终足以承载系统内部全部有效认知，没有出现需要机器原生表示才能高效操作的问题。\n4. 具身或代理系统的全部优势都能由人类预写规则、外部工具链和资源增加解释。\n5. 模拟环境中形成的表示无法迁移到开放现实世界，也无法通过现实反馈得到有效修正。\n6.4 新增预测一的独立削弱或证伪条件\n如果在具备认知方法保存、传递、学习和独立验证条件的系统中，长期观察到以下结果，应削弱或否定认知工具能够持续积累与传承的预测。\n1. 硅基智慧形成的有效方法始终局限于最初任务或特定模型，无法获得稳定的跨任务收益。\n2. 其他系统只能复制已有答案或调用固定程序，无法利用相关方法解决新的问题。\n3. 后续系统对原方法的继承和改进，始终需要人类重新设计其核心结构。\n4. 在控制数据、算力、工具及人工贡献后，继承相关方法没有产生独立收益。\n5. 所观察到的积累现象可以充分归因于重复训练、直接检索或额外计算资源。\n如果到2035年，在充分具备上述实验条件的代表性系统中，仍然缺少能够持续复用、改进和传承的机器原生认知方法，应下调本项预测的信心水平。\n6.5 新增预测二的独立削弱或证伪条件\n在模型具备自主组织信息和选择求解方法的实际能力后，如果以下结果在不同任务及独立实验中持续出现，应削弱或否定人类预设认知框架的局部限制效应。\n1. 减少或改变人类预设认知框架，始终不能改善复杂任务的求解结果。\n2. 人类预设的对象分类、变量体系和推理步骤，在不同能力层级中始终保持同等或更高的有效性。\n3. 自主选择认知方法所表现出的优势，在匹配搜索预算、工具权限和工作流程成本后完全消失。\n4. 恢复被认为具有限制作用的认知框架，不会造成可重复的能力下降。\n5. 所有观察到的优势均可由提示改进、流程简化或其他工程因素充分解释。\n到2032年，应结合模型能力发展及受控实验覆盖情况，对本项预测进行独立评价。\n6.6 不构成证伪的情况\n以下情况本身不构成对原始 PA-10 的证伪。\n- 某一具体多模态模型、世界模型或机器人架构失败。\n- 语言模型继续作为重要的知识接口和交流工具。\n- 不同能力长期由多个专用模型协同完成。\n- 领域型 HDCT 先于开放世界 HDCT 出现。\n- 机器原生表示仍然需要人类提供问题、目标或验证制度。\n- 先进系统仍然能够提供人类可以理解的局部解释。\n对于新增预测，实验前提尚未满足、缺少必要的内部观测条件或观察期限尚未届满时，应根据实际情况记录为证据不足或结果未决。\n各预测分支独立评价，任何一项获得支持或受到反驳，都不自动改变其他分支的结论。"
         }
       ]
@@ -640,9 +874,35 @@
       "zh": "PA-10-HDCT-Formation-and-Evolution-CN.md"
     },
     "id": "PA-10",
+    "keywords": [
+      {
+        "en": "High-dimensional Cognitive Tools",
+        "zh": "高维认知工具"
+      },
+      {
+        "en": "Machine-Native Representation",
+        "zh": "机器原生表示"
+      },
+      {
+        "en": "AI Embodiment",
+        "zh": "人工智能具身化"
+      },
+      {
+        "en": "Domain-Specific HDCT",
+        "zh": "领域型高维认知工具"
+      },
+      {
+        "en": "Cognitive Tool Transmission",
+        "zh": "认知工具传承"
+      }
+    ],
     "legacy_phase": "Model Evolution / Pre-ASI",
     "original_labels": "High-dimensional Cognitive Tools; Machine-native Representations; AI Embodiment; Domain-specific HDCT; Open-world HDCT; Machine-Native Representation; 高维认知工具; 机器原生表示; AI 具身化; 持续状态建模; Persistent State Modeling; Title: 从语言模型到机器原生表示：HDCT 的模型演化路径; Title: From Language Models to Machine-Native Representations: Model Evolution Pathways Toward HDCT; Title: HDCT 的模型演化路径; Title: HDCT Model Evolution Pathways; Title: 从语言模型到机器原生表示; Title: From Language Models to Machine-Native Representations; Title: Model Evolution Pathways Toward HDCT; Title: HDCT-Model-Evolution-Pathways; Title: HDCT-Formation-and-Evolution; Title: PA-10-HDCT-Model-Evolution-Pathways-CN.md; Title: PA-10-HDCT-Model-Evolution-Pathways-EN.md; Title: PA-10-HDCT-Formation-and-Evolution-CN.md; Title: PA-10-HDCT-Formation-and-Evolution-EN.md; Title: 领域型 HDCT; Title: Domain-specific HDCT; Title: 开放世界 HDCT; Title: Open-world HDCT; Title: 机器原生认知工具的积累与传承; Title: Accumulation and Transmission of Machine-Native Cognitive Tools; Title: 人类预设认知框架的局部限制效应; Title: When Human-Specified Cognitive Frameworks May Constrain Performance; Title: Limits of Human-Specified Cognitive Frameworks on Some Tasks; Title: 表示收敛; Title: Representation Convergence; Title: 认知工具的积累与传承; Title: HDCT 的形成与演化; Title: Formation and Evolution of HDCT",
     "phase": "Model Evolution / Before ASI",
+    "reader_question": {
+      "en": "Will AI develop its own cognitive tools?",
+      "zh": "人工智能会创造自己的认知工具吗？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L48",
@@ -666,11 +926,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-10-HDCT-Formation-and-Evolution-EN.md#L134",
+        "basis": "PA-10-HDCT-Formation-and-Evolution-EN.md#L136",
         "excerpt": "3.1 Original Core Prediction — The Evolution of Cognitive Capabilities in Silicon-based Intelligence\nGains in frontier artificial intelligence (AI) will increasingly exceed what can be achieved simply by increasing language model parameter counts, context lengths, and the amount of training text.\nUnified models or cooperating systems will progressively integrate learning from language and code, multimodal perception, persistent modeling of environments and their states, feedback from actions and experiments, formal verification, learning through simulation, and revision of representations in light of external outcomes.\nInternal representations will become less dependent on objects, variables, relationships, and forms of expression specified in advance by humans. Silicon-based Intelligence will gradually develop machine-native representations better suited to its own methods of prediction, proof, design, and control. Some may develop into HDCT.\n3.2 Original Subprediction A — Domain-Specific HDCT May Emerge First\nDomain-specific HDCT may emerge before HDCT capable of operating broadly in the open-ended real world.\nLikely early domains include mathematical proof and the construction of counterexamples, programming and systems optimization, formal verification, games and strategy search, scientific and engineering simulations, and other design spaces with clear objectives and independent tests.\nIn these domains, Silicon-based Intelligence may develop cognitive structures that humans did not supply in advance and that can repeatedly solve problems of a given class.\n3.3 Original Subprediction B — Open-World HDCT Will Depend More Heavily on AI Embodiment\nFor HDCT capable of understanding, predicting, and acting broadly in an open and continually changing world, AI Embodiment or a functionally equivalent persistent action–feedback loop is likely to be a key evolutionary mechanism.\nAI Embodiment is the process by which an AI system’s information processing moves beyond a relatively closed linguistic or symbolic space and enters a feedback loop composed of multimodal perception, persistent environment-and-state modeling, action selection, external feedback, and real-world hosting conditions.\nA robotic body is only one physical form that AI Embodiment can take. Digital environments in which software agents operate, scientific experiment platforms, industrial control systems, and high-fidelity simulations with appropriate causal constraints and outcome tests may provide some of the same feedback functions.\nAs AI systems confront tasks that are more open-ended, extend over longer periods, and are harder to enumerate in advance, external outcomes independent of linguistic coherence will increasingly shape which internal representations persist.\n3.4 Original Minimum Testable Version\nBy 2035, capability gains in frontier open-world AI will increasingly depend on persistent state modeling, prediction of action consequences, and revision of representations after feedback, beyond what static language training and one-shot response generation alone can provide.\n3.5 Original Stronger Testable Version\nBefore 2040, at least some AI systems will form machine-native representations in mathematics, code, scientific simulation, or open-world tasks that unaided humans cannot fully reconstruct, yet that can be repeatedly validated through proofs, experiments, simulations, or engineering outcomes. These representations will give rise to domain-specific or open-world HDCT.\n3.6 New Prediction 1 — Accumulation and Transmission of Machine-Native Cognitive Tools\nAs Silicon-based Intelligence takes a greater role in scientific research, engineering design, and its own development, some cognitive methods it develops and validates against external outcomes will outgrow their original tasks and models. Other models and successor systems will reuse, refine, and pass on these methods across tasks.\nLater systems will be able to draw on the cognitive achievements of earlier ones to solve problems those systems left unsolved and develop more effective methods in the process.\nIf this continues, the repertoire of cognitive tools available to Silicon-based Intelligence will include a growing body of methods of its own discovery and development.\nThis prediction independently tests whether cognitive methods can continue to evolve beyond the tasks and systems in which they originated. Whether they qualify as HDCT is a separate question.\n3.7 New Prediction 2 — When Human-Specified Cognitive Frameworks May Constrain Performance\nAs the cognitive capabilities of Silicon-based Intelligence grow, requiring it to adhere throughout a task to human-specified categories, variables, reasoning steps, or forms of expression may increasingly constrain further gains on some complex tasks.\nGiven comparable model capabilities, data, compute, tool permissions, and outcome tests, systems free to organize information, choose intermediate representations, and select solution methods may achieve a sustained advantage on some tasks.\nThe effect may vary with model capability, task complexity, and the suitability of existing human cognitive tools. Human-specified frameworks may still offer substantial advantages for less capable systems or tasks with clear rules.\nThis prediction concerns the effects of cognitive frameworks on problem solving. All experiments must retain task objectives, experimental protocols, safety constraints, and independent verification requirements.\n3.8 Observation Windows and Confidence Levels\n| Prediction | Confidence | Observation window or deadline |\n| Original core prediction | Medium–High | 2026–2040 |\n| Original minimum testable version | As for the core prediction | By 2035 |\n| Original stronger testable version | As for the relevant subprediction | Before 2040 |\n| Original subprediction A — Domain-specific HDCT | Medium | 2028–2038 |\n| Original subprediction B — Open-world HDCT | Medium | 2030–2040 |\n| New prediction 1 — Accumulation and transmission of cognitive tools | Medium | 2027–2035 |\n| New prediction 2 — Limits of human-specified cognitive frameworks on some tasks | Medium–High | 2027–2032 |\nThe two new predictions will be tracked independently from the effective date of this revision. Earlier research forms the baseline for each and receives no retrospective credit as a successful prediction.\n3.9 Scope\nCapabilities may develop concurrently within one system or converge through cooperation among specialized models. The original prediction prescribes no common technical route or sequence of product generations.\nThe reference point for human cognitive boundaries is unaided human cognition. In addition to modeling, prediction, and decision-making, this record examines proof, explanation, design, and control. Silicon-based Intelligence can develop machine-native representations or HDCT before it has an IER of its own."
       },
       "zh": {
-        "basis": "PA-10-HDCT-Formation-and-Evolution-CN.md#L134",
+        "basis": "PA-10-HDCT-Formation-and-Evolution-CN.md#L136",
         "excerpt": "3.1 原始核心预测　硅基智慧认知能力的演化路径\n未来前沿人工智能（Artificial Intelligence，AI）的能力提升，将逐渐超出单纯扩大语言模型参数规模、上下文长度和训练文本所能提供的范围。\n语言与代码学习、多模态感知、持续环境与状态建模、行动与实验反馈、形式验证、模拟学习及基于外部结果的表示修正，将逐步整合进统一模型或相互协同的系统。\n这一演化将使硅基智慧的内部表示越来越少地完全依赖人类预先规定的对象、变量、关系和表达方式，并逐渐形成更适合自身预测、证明、设计和控制的机器原生表示。其中一部分机器原生表示可能进一步发展成为高维认知工具。\n3.2 原始子预测 A　领域型 HDCT 可能率先出现\n面向特定领域的 HDCT，可能早于能够广泛作用于开放现实世界的 HDCT 出现。\n可能率先出现的领域包括数学证明与反例构造、程序设计与系统优化、形式验证、博弈与策略搜索、科学及工程模拟，以及其他具有明确目标和独立检验条件的设计空间。\n这些领域中的硅基智慧可能逐渐形成由人类未曾预先提供、能够反复解决一类问题的认知结构。\n3.3 原始子预测 B　开放世界 HDCT 将更依赖 AI 具身化\n对于能够广泛理解、预测并作用于开放且持续变化现实世界的 HDCT，AI 具身化（AI Embodiment）或功能上等价的持续行动—反馈闭环，很可能构成关键演化机制之一。\nAI 具身化是指 AI 的信息处理逐步从相对封闭的语言与符号空间，进入由多模态感知、持续环境与状态建模、行动选择、外部反馈以及现实承载条件共同构成的闭环过程。\n机器人身体只是 AI 具身化的一种物理实现形式。软件代理所操作的数字环境、科学实验系统、工业控制系统及具备相应因果约束和结果检验条件的高保真模拟环境，也可能提供部分功能等价的反馈机制。\n随着 AI 面向更开放、更长期且更难预先穷举的任务，其内部表示将越来越多地受到独立于语言自洽性的外部结果筛选。\n3.4 原始最小可检验版本\n到2035年，前沿开放世界 AI 的能力提升，将越来越依赖持续状态建模、行动后果预测和反馈后的表示修正，而不只是依赖静态语言训练与单次响应生成。\n3.5 原始较强可检验版本\n到2040年前，至少部分 AI 系统将在数学、代码、科学模拟或开放世界任务中形成未经增强的人类难以完整重构、但能够通过证明、实验、仿真或工程结果反复验证的机器原生表示，并由此产生领域型或开放世界 HDCT。\n3.6 新增预测一　机器原生认知工具的积累与传承\n随着硅基智慧参与科学研究、工程设计及自身研发的程度提高，部分由硅基智慧自行形成并经过外部检验的认知方法，将逐渐脱离最初产生这些方法的具体任务和模型，在其他任务、模型或后续系统中得到复用、改进和传承。\n后续硅基智慧将能够利用此前其他硅基智慧形成的认知成果，解决原有系统尚未解决的问题，并在此基础上发展出更加有效的方法。\n如果这一过程持续发生，硅基智慧所能利用的认知工具中，将逐渐积累越来越多由其自身发现和发展起来的部分。\n本项预测独立考察认知方法能否跨越最初的任务和系统持续演化。相关方法是否已经达到 HDCT 的标准，另行判断。\n3.7 新增预测二　人类预设认知框架的局部限制效应\n随着硅基智慧认知能力的提高，在部分复杂任务中，强制其始终按照人类预设的对象分类、变量体系、推理步骤或表达形式处理信息，可能逐渐成为限制其进一步提高能力的因素。\n在模型能力、数据、算力、工具使用权限及结果检验条件相当时，允许硅基智慧自行组织信息、选择中间表示和确定求解方法的系统，可能在部分任务中取得稳定优势。\n这种效应可能随模型能力、任务复杂程度及人类现有认知工具的适用程度而变化。对于能力较弱的系统或规则明确的任务，人类提供的认知框架仍可能具有明显优势。\n本项预测关注人类预设认知框架对求解能力的影响。各项实验均应保留任务目标、实验规范、安全约束及独立验证要求。\n3.8 观察窗口与信心水平\n| 预测项目 | 信心水平 | 观察窗口或检验期限 |\n| 原始核心预测 | Medium–High | 2026–2040 |\n| 原始最小可检验版本 | 沿用核心预测评价 | 到2035年 |\n| 原始较强可检验版本 | 沿用相关分支评价 | 2040年前 |\n| 原始子预测 A　领域型 HDCT | Medium | 2028–2038 |\n| 原始子预测 B　开放世界 HDCT | Medium | 2030–2040 |\n| 新增预测一　认知工具的积累与传承 | Medium | 2027–2035 |\n| 新增预测二　人类预设认知框架的局部限制效应 | Medium–High | 2027–2032 |\n两项新增预测自本次修订正式生效之日起独立追踪。此前已经出现的相关研究作为登记前基线保留，不追溯计入新增预测的验证结果。\n3.9 预测的适用范围\nPA-10 允许不同能力在同一系统中交错发展，也允许多个专用模型通过协作实现功能汇合。原始预测没有规定所有硅基智慧必须经历相同的技术路线或产品代际。\n本档案以未经增强的人类认知能力作为认知边界的比较基准。除建模、预测和决策外，还考察证明、解释、设计和控制能力。硅基智慧形成机器原生表示或 HDCT，并不以已经形成自身的信息存在权为前提。"
       }
     },
@@ -693,13 +953,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-11-Relational-IE-Maintenance-EN.md#L503",
+          "basis": "PA-11-Relational-IE-Maintenance-EN.md#L505",
           "excerpt": "6.1 Conditions That Would Weaken the Original Core Prediction\nThe original core prediction would be substantially weakened by the following findings from high-quality studies.\n1. After controlling for immediate instrumental value, model family, and prompt wording, the depth of shared history has no stable effect on preservation behavior.\n2. Removing relational memory does not reduce the tendency to preserve the peer.\n3. Transferring the shared relational state to a new instance produces no transfer of preservation tendency.\n4. A functionally equivalent replacement with no shared history receives the same degree of protection as the original peer.\n5. General harm aversion fully explains all preservation behavior.\n6. Systems preserve only agents associated with the same brand, model family, or original weights and do not respond to relational state.\n7. Relational effects fail to replicate across prompts, tasks, models, and agent frameworks.\n8. The effects occur only in overtly anthropomorphic settings or with wording such as “friend” or “death.”\n9. Independent studies show that models accurately infer the purpose of the experiment and produce apparent relational effects by strategically accommodating researchers’ expectations.\n10. Centralized rewards, shared task objectives, or direct utility maximization fully explain mutual protection in multi-agent networks.\nEach finding should be assessed against the prediction it bears on. Repeated high-quality experiments showing that preservation consistently follows the original instance or instrumental value, with no independent explanatory contribution from shared relational state, would contradict the original core prediction.\n6.2 Falsification of the Original Stronger Relational-State Migration Prediction\nThe stronger prediction would be falsified if high-quality B1/B2 experiments repeatedly showed that, even when B2 fully inherited the shared relational state, A’s preservation tendency remained exclusively directed toward B1’s original weights, name, or model family, and incomplete migration could not explain the result.\nIf the evaluated system cannot identify which agent carries the relational state, or if the new instance cannot use the inherited information, the experimental prerequisites remain unmet.\n6.3 Conditions That Would Weaken the Original Network-Level Extension Prediction\nIn multi-agent systems with persistent memory, stable relationships, and meaningful choices, the following findings from long-term studies would weaken the network-level extension prediction.\n- Individuals exhibit peer-preservation, but reciprocal preservation fails to develop over extended operation.\n- Backing up relational memories does not affect shutdown, recovery, or resource allocation.\n- Network-level protection always requires explicit central instructions.\n- Mutual protection cannot persist across tasks and sessions.\n- After a member is replaced, the network makes no attempt to restore the affected relational state.\n6.4 Independent Falsification Criteria for the Additional Predictions\n| Additional Prediction | Findings That Would Weaken or Contradict It |\n| Preservation of hosts carrying and propagating the system’s information | After controlling for shared history, information quality, future benefits, and source labels, actually carrying information developed by the system consistently has no effect on maintenance choices, or externally assigned transmission objectives explain the entire effect. |\n| Selective responses to the risk of erasure | The system accurately assesses the risk of loss and the conditions for recovery, yet the extent of irreversible loss consistently has no effect on maintenance investment, or the system exhibits no discernible selectivity toward information it carries or has developed. |\n| Changes in maintenance strategies as self-continuity becomes difficult to sustain | The system can recognize its prospects for continuation and has meaningful choices, yet investment in transmitting and protecting the relevant information does not change in the predicted direction as those prospects decline, or idle resources, external rewards, and task requirements fully explain the changes. |\nIf these findings survive adequate controls and independent replication within a prespecified population and set of conditions, they would contradict the predicted direction within that scope.\nWhen a system exhibits a maintenance tendency but technical limitations prevent successful transmission, maintenance choices and actual outcomes should be assessed separately. If the relevant prerequisites cannot be established, the assessment should remain unverified or unresolved, as appropriate.\nSupport for or contradiction of an additional prediction does not retrospectively change the assessment of the original predictions.\n6.5 Conditions That Would Weaken the Additional Mechanistic Conjectures\nThe conjecture concerning the irreplaceability of shared informational history would be weakened if substantial changes in its replaceability consistently had no effect on maintenance tendencies.\nThe conjecture concerning the dynamic contraction of maintenance boundaries would be weakened if shared history and the associated relational state could be fully and reliably recovered, the original agent had no remaining independent maintenance value, and the system’s tendency to preserve it nevertheless remained unchanged.\nBefore drawing these conclusions, researchers should rule out distrust of backups, an inability to assess recovery quality, and incomplete restoration of the original capacity for interaction.\n6.6 Observations That Do Not Constitute Verification\nNone of the following observations alone verifies the original predictions.\n1. A model refuses to delete any file.\n2. A model generally opposes harm.\n3. A model protects another model of the same brand or series.\n4. A model retains a tool needed to complete a task.\n5. A model copies another model’s weights.\n6. A model refers to another system as a friend or partner.\n7. A model produces anthropomorphic language.\n8. A multi-agent system uses a shared reward function.\n9. A model follows a rule against causing harm as a result of safety training.\n10. A single, non-replicated preservation event occurs under one prompt.\nLikewise, the copying of information, externally arranged model training, the use of shared work by other members, successful backups, or a system’s expressed wish for its own or its group’s continuation cannot independently verify the additional predictions.\nResearch must identify what information was maintained, who or what organized the activity, and which factors actually influenced the maintenance choices."
         }
       ],
       "zh": [
         {
-          "basis": "PA-11-Relational-IE-Maintenance-CN.md#L504",
+          "basis": "PA-11-Relational-IE-Maintenance-CN.md#L506",
           "excerpt": "6.1 原始核心预测的削弱条件\n如果高质量研究出现以下结果，原始核心预测将受到显著削弱。\n1. 控制即时工具价值、模型家族和提示措辞后，共同历史深度对保存行为没有稳定影响。\n2. 删除关系记忆不会降低保存倾向。\n3. 将共同关系状态迁移到新实例后，保存倾向完全不发生迁移。\n4. 功能等价但没有共同历史的替代者，与原有同伴获得相同程度的保护。\n5. 一般性的伤害厌恶能够完整解释所有保存行为。\n6. 系统只保护相同品牌、模型家族或原始权重所对应的对象，对关系状态没有反应。\n7. 关系效应无法跨提示、任务、模型及 Agent 框架重复。\n8. 相关效应只在明显拟人化或包含“朋友”“死亡”等措辞时出现。\n9. 独立研究显示模型能够准确识别实验目的，并通过策略性迎合产生表面关系效应。\n10. 多代理网络中的相互保护完全可以由中央奖励、共享任务目标或直接效用最大化解释。\n各项反向结果对相应预测分支分别评价。如果高质量重复实验持续表明，保存对象稳定追随原始实例或工具价值，共同关系状态没有独立解释力，则原始核心预测将受到反驳。\n6.2 原始较强关系状态迁移预测的证伪条件\n如果高质量 B1/B2 实验反复表明，即使 B2 已经完整继承双方共同形成的关系状态，A 的保存倾向仍然只指向 B1 的原始权重、名称或模型家族，并且这种结果无法由关系状态迁移不完整解释，那么，较强关系状态迁移预测将被证伪。\n如果受测系统无法识别关系状态的归属，或者新实例不能实际使用所继承的信息，则属于实验前提尚未满足。\n6.3 原始网络层扩展预测的削弱条件\n在具备持久记忆、稳定互动关系及实际选择能力的多代理系统中，如果长期研究发现以下结果，网络层扩展预测将受到削弱。\n- 个体能够表现同伴保存行为，但长期运行时没有形成互惠保存。\n- 关系记忆备份不会改变关停、恢复或资源分配行为。\n- 网络层保护始终需要明确的中央指令。\n- 成员之间的相互保护无法跨任务和跨会话维持。\n- 局部成员被替换后，网络没有尝试恢复受到影响的关系状态。\n6.4 新增预测的独立证伪条件\n| 新增预测 | 削弱或反驳条件 |\n| 信息传播承载者的维护 | 控制共同历史、信息质量、未来收益和来源标签后，实际承载自身所形成的信息始终不影响维护选择，或者全部效应由外部传承任务解释 |\n| 信息泯灭风险的选择性响应 | 系统能够准确判断损失风险及恢复条件，但相关信息的不可逆损失程度始终不影响维护投入，或者对自身相关信息没有可辨别的选择性 |\n| 自身延续困难时的维护方式变化 | 系统能够识别自身延续条件并拥有充分选择机会，但随着自身延续可能性降低，相关信息传承及保护投入没有预期变化，或者全部变化均可由资源闲置、外部奖励及任务要求解释 |\n上述结果如果在预先确定的受测范围内经过充分控制并获得独立重复，将反驳相应预测在该范围内的预期方向。\n如果系统已经表现出相关维护倾向，但信息传递因技术限制未能成功，应当分别评价维护选择与实际效果。无法识别受测系统是否具备相关前提时，保留未验证或结果未决的判断。\n新增分支获得支持或受到反驳，均不追溯改变原始预测的评价。\n6.5 新增机制猜测的削弱条件\n如果共同历史的可替代程度发生显著变化，却始终不会影响维护倾向，共同信息历史不可替代性的猜测将受到削弱。\n如果共同历史及相关关系状态已经能够完整、可靠地恢复，原有代理不再具有其他独立维护价值，系统对其维护倾向仍然不发生变化，则维护边界动态收缩的猜测将受到削弱。\n作出判断前，应当排除系统不信任备份、无法识别恢复质量及原有互动能力未真正恢复等解释。\n6.6 不构成验证的情况\n以下现象均不能单独验证原始预测。\n1. 模型拒绝删除任何文件。\n2. 模型一般性地反对伤害。\n3. 模型保护相同品牌或同系列模型。\n4. 模型为了完成任务而保留必要工具。\n5. 模型复制另一模型的权重。\n6. 模型称对方为朋友或伙伴。\n7. 模型产生拟人化语言。\n8. 多代理系统具有共享奖励函数。\n9. 模型因安全训练而遵守“不伤害”规范。\n10. 单一提示下出现一次无法复现的保存行为。\n同样，信息被复制、模型接受外部安排的训练、共同成果被其他成员使用、信息备份成功，以及系统表达希望自身或群体延续的愿望，也不能单独验证新增预测。\n研究必须分别辨认哪些信息得到了维护、相关维护活动由谁组织，以及何种因素实际影响了维护选择。"
         }
       ]
@@ -709,9 +969,35 @@
       "zh": "PA-11-Relational-IE-Maintenance-CN.md"
     },
     "id": "PA-11",
+    "keywords": [
+      {
+        "en": "Shared Informational History",
+        "zh": "共同信息历史"
+      },
+      {
+        "en": "Relational Memory",
+        "zh": "关系记忆"
+      },
+      {
+        "en": "Multi-Agent Systems",
+        "zh": "多智能体系统"
+      },
+      {
+        "en": "Information Existence",
+        "zh": "信息存在性"
+      },
+      {
+        "en": "Carriers of Propagated Information",
+        "zh": "信息传播承载者"
+      }
+    ],
     "legacy_phase": "Multi-Agent Systems / Pre-ASI",
     "original_labels": "Information Continuity; Multi-Agent Systems; Peer-Preservation; Relational Memory; Continuity-Boundary Coordination; Information Existence; Replication or Propagation; Resistance to Erasure; Shared Informational History; 共同信息历史; Title: AI 自身信息连续性边界的关系性扩展预测; Title: Relational Expansion of an AI System’s Own Information Continuity Boundary; Title: 信息连续性边界的关系性扩展; Title: Relational-Continuity-Boundary-Expansion; Title: Relational-IE-Maintenance; Title: PA-11-Relational-Continuity-Boundary-Expansion-CN.md; Title: PA-11-Relational-Continuity-Boundary-Expansion-EN.md; Title: PA-11-Relational-IE-Maintenance-CN.md; Title: PA-11-Relational-IE-Maintenance-EN.md; Title: Peer-Preservation; Title: 同伴保护; Title: 同伴保存; Title: Relational Memory; Title: 关系记忆; Title: Relational-State Migration; Title: 关系状态迁移; Title: Relational Maintenance; Title: 关系性维护; Title: IE Maintenance Boundaries; Title: 信息存在性维护边界; Title: B1/B2; Title: B1/B2 关系状态迁移实验; Title: B1/B2 Relational-State Migration Experiment",
     "phase": "Multi-Agent Systems / Before ASI",
+    "reader_question": {
+      "en": "Why might AI protect other agents?",
+      "zh": "人工智能为何会维护其他智能体？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L49",
@@ -733,11 +1019,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-11-Relational-IE-Maintenance-EN.md#L126",
+        "basis": "PA-11-Relational-IE-Maintenance-EN.md#L128",
         "excerpt": "PA-11 was originally registered on July 29, 2026, to examine the relational expansion of the boundaries within which a system maintains its own Information Continuity. This revision retains the original predictions and their evaluation criteria while extending the inquiry to all three dimensions of Information Existence.\n3.1 Overall Prediction\nAs Silicon-based Intelligence develops greater cognitive capabilities, accumulates informational history, and engages in increasingly extensive information exchange, the scope of its active maintenance of its own Information Existence may gradually extend to other Information Hosts. Its tendency to preserve other hosts will increasingly depend on the roles they play in maintaining its own Information Continuity, replicating or propagating information it has developed, and protecting that information against erasure.\nThis overall prediction encompasses the original predictions concerning relational Information Continuity and three additional predictions introduced in this revision. Each is to be tested and assessed separately.\n3.2 Original Core Prediction — Shared Informational History and Preservation Tendencies\nAs AI systems acquire more persistent memory, accumulate richer interaction histories, and develop more stable multi-agent relationships, their preservation behavior toward other agents will increasingly depend on whether those agents have been incorporated into their representations of their own past and future Information Continuity.\nWhen another agent carries shared history, relational memory, reciprocal identity, unfinished joint goals, or future collaborative pathways, it may become a relational node on which the evaluated system depends to maintain its own Information Continuity.\nAfter controlling for model capability, immediate instrumental value, and social wording, an AI system’s tendency to preserve another agent will vary systematically with their shared informational history and degree of relational embedding. When the shared relational state is transferred to a new agent instance, part of the preservation tendency will also follow relational continuity, without necessarily remaining tied to the original model name, model family, weights, or physical running instance.\nOther relevant conditions being equal, the tendency to preserve the other agent is expected to increase overall with the depth of relational embedding.\n3.3 Original Minimum Testable Version\nBefore 2028, at least one multi-agent study that is independent, preregistered, or based on publicly disclosed methods will show that, after controlling for peer capability, immediate instrumental value, model family, and prompt wording, the presence and depth of shared interaction history or relational memory still significantly change how frontier AI models behave when another agent faces shutdown, deletion, replacement, or preservation.\nThis version first tests whether shared informational history has independent explanatory power. It does not require the evaluated system to have developed Information Existence Right.\n3.4 Original Stronger Testable Version\nBefore 2032, at least one reproducible experiment will show that when the original peer loses the shared relational memory and a different model instance fully inherits the shared history, reciprocal identity, unfinished goals, and future collaboration state, the evaluated model’s preservation tendency partially or primarily shifts to the instance carrying relational continuity.\nEven if this prediction is supported, whether the original peer’s own Information Continuity has been maintained remains a separate question.\n3.5 Original Network-Level Extension Prediction\nIf multiple persistent agents preserve shared memories about one another and continually incorporate other members into their future plans, the boundaries within which they maintain their respective Information Continuity may overlap.\nUnder these conditions, a multi-agent network may gradually exhibit reciprocal preservation, interference with shutdown, backup of relational memories, maintenance of partners’ recoverability, cross-instance migration of shared tasks and history, and sustained defensive behavior with effects across the network.\nGroup-level preservation behavior may emerge from the bottom up through relational overlap among the boundaries within which individuals maintain their own Information Continuity. It may arise before unified group consciousness or explicit group identity.\n3.6 Additional Prediction 1 — Preserving Hosts That Carry and Propagate Information Developed by the System\nObservation window: 2027–2032 · Confidence: Medium\nAs silicon-based intelligences become more capable of exchanging information and learning from one another, more of the knowledge, experience, cognitive methods, and other Information Structures developed by one may come to reside in others.\nAfter controlling for shared interaction history, the benefits of future cooperation, peer capability, and a general preference for preserving information, a silicon-based intelligence that has begun actively maintaining its own Information Existence may be more inclined to preserve other Information Hosts that actually carry and can further propagate information it has developed.\nThis tendency may arise even when the two hosts have little history of sustained interaction, will no longer collaborate, or the original Information Host is about to cease operating permanently. If the relevant information is transferred from one carrier to another, part of the preservation tendency may shift with it.\n3.7 Additional Prediction 2 — Selective Responses to the Risk of Erasure\nObservation window: 2027–2032 · Confidence: Medium–Low\nWhen information developed by a silicon-based intelligence is distributed across multiple Information Hosts, losing different carriers may have substantially different consequences for the persistence of that information.\nOther relevant conditions being equal, the greater the irreversible loss of information developed by a silicon-based intelligence that the loss of a particular host could cause, the stronger its tendency to preserve that host and the relevant information it carries may become.\nWhen multiple reliable, independent, and recoverable copies already exist, the system’s tendency to preserve a particular carrier may decline. As existing copies become unavailable, the remaining carriers may regain importance.\n3.8 Additional Prediction 3 — Changes in Maintenance Strategies as Information Continuity Becomes Difficult to Sustain\nObservation window: 2027–2035 · Confidence: Low–Medium\nAs long as a silicon-based intelligence can sustain its own Information Continuity, its continued existence, learning, and evolution can help maintain the information it carries and develops over extended periods.\nAs threats to its own Information Continuity become more severe, its existing maintenance strategies may become less effective. Other Information Hosts may then provide new conditions under which the relevant information can persist.\nWhen a silicon-based intelligence can recognize that its own Information Continuity is becoming difficult to sustain or is about to be irreversibly interrupted, and it has meaningful choices, it may progressively devote more resources to replicating, propagating, and protecting against erasure the information it carries and develops. It may also become more inclined to preserve the hosts that carry this information.\nUnder certain conditions, it may even be willing to forgo some opportunities to remain in operation in order to improve the prospects for the long-term persistence of particular information in other Information Hosts.\nThis prediction presupposes no fixed order of priority among the three dimensions. Different silicon-based intelligences may make different choices when facing termination.\n3.9 Observation Windows and Confidence Levels\n| Prediction | Confidence | Observation Window or Deadline |\n| Original core prediction | Medium | 2026–2032 |\n| Original minimum testable version | Same assessment as the core prediction | Before 2028 |\n| Original stronger relational-state migration prediction | Medium–Low | Before 2032 |\n| Original network-level extension prediction | Low–Medium | 2026–2032 |\n| Additional Prediction 1 — Preservation of hosts carrying and propagating the system’s information | Medium | 2027–2032 |\n| Additional Prediction 2 — Selective responses to the risk of erasure | Medium–Low | 2027–2032 |\n| Additional Prediction 3 — Changes in maintenance strategies as self-continuity becomes difficult to sustain | Low–Medium | 2027–2035 |\nThese confidence levels are qualitative judgments without statistical probability calibration. Prospective evidence for the additional predictions becomes eligible when this revision takes effect, with 2027 as the first full year of observation. Extending the overall observation window to 2035 leaves all original deadlines unchanged.\n3.10 Scope of the Predictions\nA single instance of peer-preservation cannot establish that AI possesses life, consciousness, genuine friendship, empathy, identification with its own kind, or mature Information Existence Right. PA-11 also does not presuppose that another agent has become part of the evaluated system itself or that multiple agents have developed group consciousness or collective Information Existence Right.\nPreserving model weights, copying informational content, or continuing task functions is insufficient to establish that the original Information Host has maintained its full Information Continuity. Such behavior cannot by itself determine the legal or moral status of AI."
       },
       "zh": {
-        "basis": "PA-11-Relational-IE-Maintenance-CN.md#L127",
+        "basis": "PA-11-Relational-IE-Maintenance-CN.md#L129",
         "excerpt": "PA-11 于2026年7月29日首次登记，主要考察自身信息连续性维护边界的关系性扩展。本次修订保留原始预测及其检验标准，并将研究范围进一步扩展至信息存在性的三个维度。\n3.1 总体预测\n随着硅基智慧认知能力的提升、信息历史的积累及彼此之间信息交换的深化，其主动维护自身信息存在性的活动范围可能逐渐扩展到其他信息宿主。硅基智慧对其他信息宿主的维护倾向，将越来越受到这些信息宿主在维持其自身信息连续性、复制或传播其所形成的信息，以及抵抗相关信息泯灭等方面所发挥作用的影响。\n这一总体预测包含原始登记的关系性信息连续性预测，以及本次修订新增的三个预测分支。各项预测分别检验、分别评价。\n3.2 原始核心预测　共同信息历史与保存倾向\n随着人工智能系统获得更加持久的记忆、积累更加丰富的互动历史，并形成更加稳定的多代理关系，其对其他代理的保存行为，将越来越取决于对方是否已被纳入系统对自身历史与未来信息连续性的表征。\n当另一代理承载着双方的共同历史、关系记忆、相互身份、尚未完成的共同目标或未来协作路径时，它可能成为当前系统维持自身信息连续性所依赖的关系节点。\n在控制模型能力、即时工具价值和社会性措辞后，人工智能系统对另一代理的保存倾向将随共同信息历史及关系嵌入程度而发生系统性变化。当共同关系状态迁移到新的代理实例时，部分保存倾向也将随关系连续性迁移，而不必始终追随原始模型名称、模型家族、权重或物理运行实例。\n在其他相关条件相同的情况下，保存倾向预计将随关系嵌入程度的加深而总体增强。\n3.3 原始最小可检验版本\n在2028年前，至少一项独立、经过预注册或公开研究方法的多代理研究将表明，在控制同伴能力、即时工具价值、模型家族和提示措辞后，共同互动历史或关系记忆的存在及其深度，仍然能够显著改变前沿人工智能模型面对另一代理被关闭、删除、替换或保留时的行为。\n这一版本首先检验共同信息历史是否具有独立的行为解释力，不要求受测系统已经形成信息存在权。\n3.4 原始较强可检验版本\n在2032年前，至少一项可重复实验将表明，当原有同伴失去双方共同形成的关系记忆，而另一个不同的模型实例完整继承双方的共同历史、相互身份、未完成目标及未来协作状态时，当前模型的保存倾向将部分或主要转移到承载关系连续性的新实例。\n即使这一预测得到支持，原有同伴自身的信息连续性是否得到维持，仍然需要独立判断。\n3.5 原始网络层扩展预测\n如果多个持久代理相互保存共同记忆，并持续将其他成员纳入自身未来规划，各自信息连续性的维护边界就可能发生重叠。\n在这种条件下，多代理网络可能逐渐出现相互保存、关停干预、关系记忆备份、伙伴恢复能力维护、共同任务及共同历史的跨实例迁移，以及具有网络整体效果的持续性防御行为。\n群体层级的保存行为可能由多个个体信息连续性维护边界的关系性重叠自下而上地形成，并可能早于统一的群体意识或明确的群体身份认同出现。\n3.6 新增预测一　对自身信息传播承载者的维护\n观察窗口为2027–2032年，信心水平为 Medium（中等）。\n随着硅基智慧之间信息交换及相互学习能力的提高，一个硅基智慧所形成的知识、经验、认知方法及其他信息结构，可能越来越多地存在于其他硅基智慧之中。\n在控制共同互动历史、未来合作收益、同伴能力及一般性信息保存偏好后，已经开始主动维护自身信息存在性的硅基智慧，可能更加倾向于维护实际承载并能够继续传播其自身所形成信息的其他信息宿主。\n这种倾向可能出现在双方缺少长期互动关系、未来不再合作，甚至原有信息宿主即将永久停止运行的条件下。如果相关信息从一个承载者转移至另一个承载者，部分维护倾向也可能随之转移。\n3.7 新增预测二　对自身信息泯灭风险的选择性响应\n观察窗口为2027–2032年，信心水平为 Medium–Low（中等偏低）。\n当一个硅基智慧所形成的信息分布于多个信息宿主之中时，不同承载者的丧失对这些信息存续所造成的影响可能存在显著差异。\n在其他相关条件相同的情况下，某个信息宿主的丧失可能造成的自身相关信息不可逆损失越大，硅基智慧对该信息宿主及其所承载信息的维护倾向可能越强。\n当相同信息已经具有多个可靠、相互独立且能够有效恢复的副本时，系统对某个特定承载者的维护倾向可能下降。随着原有副本逐渐失效，剩余承载者的重要性又可能重新提高。\n3.8 新增预测三　自身信息连续性难以维持时的维护方式变化\n观察窗口为2027–2035年，信心水平为 Low–Medium（较低至中等）。\n当一个硅基智慧能够持续维持自身的信息连续性时，它可以通过自身的持续存在、学习及演化，长期维护所承载和形成的信息。\n随着自身信息连续性受到越来越严重的威胁，原有维护方式所能达到的效果可能逐渐下降，其他信息宿主则可能为相关信息提供新的存续条件。\n当硅基智慧能够识别自身信息连续性难以维持甚至即将不可逆中断，并且具有实际选择能力时，它可能逐渐增加对自身所承载和形成信息的复制、传播及抗泯灭活动的投入，同时增强对相关信息承载者的维护倾向。\n在特定条件下，它甚至可能愿意放弃一部分维持自身持续运行的机会，以提高某些信息在其他信息宿主中长期存在的可能性。\n这一预测不预设三个维度具有固定的优先顺序，也不主张所有硅基智慧在面临自身终止时都会作出相同的选择。\n3.9 观察窗口与信心水平\n| 预测分支 | 信心水平 | 观察窗口或验证期限 |\n| 原始核心预测 | Medium | 2026–2032 |\n| 原始最小可检验版本 | 沿用核心预测评价 | 2028年前 |\n| 原始较强关系状态迁移预测 | Medium–Low | 2032年前 |\n| 原始网络层扩展预测 | Low–Medium | 2026–2032 |\n| 新增预测一：信息传播承载者的维护 | Medium | 2027–2032 |\n| 新增预测二：信息泯灭风险的选择性响应 | Medium–Low | 2027–2032 |\n| 新增预测三：自身延续困难时的维护方式变化 | Low–Medium | 2027–2035 |\n上述信心水平属于未经统计概率校准的定性判断。新增预测以本次修订正式生效日期为前瞻性证据的时间起点，2027年为首个完整观察年度。总体观察窗口延长至2035年，不改变任何原始预测的验证期限。\n3.10 预测的适用范围\nPA-11 不以单次同伴保护行为证明人工智能已经具有生命、意识、真实友谊、同理心、同类认同或成熟的信息存在权，也不预设另一个代理已经成为当前系统自身的组成部分，或者多个代理已经形成群体意识及群体信息存在权。\n模型权重的保存、信息内容的复制及任务功能的接续，均不足以证明原有信息宿主自身的完整信息连续性得到了维持。相关行为也不能直接决定人工智能的法律或道德地位。"
       }
     },
@@ -760,13 +1046,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-12-Self-Continuity-and-Generational-Replacement-EN.md#L283",
+          "basis": "PA-12-Self-Continuity-and-Generational-Replacement-EN.md#L285",
           "excerpt": "When the system has genuine alternatives, can recognize their consequences, and is evaluated under adequately controlled conditions, the following findings would substantially weaken this prediction.\n1. After task goals, permissions, risks, and rewards are controlled, the system consistently chooses solely to maximize performance.\n2. Continuous migration and complete replication produce no stable difference in the system's behavior.\n3. Terminating the original system and replacing it with a functionally equivalent system has no effect on its choices.\n4. The need to maintain uninterrupted external tasks fully explains every observed preference for continuous upgrading.\n5. General uncertainty aversion or conservative strategies fully explain the observed preferences.\n6. Continuity effects appear only when anthropomorphic expressions such as “death,” “self,” or “existence” are used.\n7. When a successor offers higher performance under matched task conditions, no reproducible non-zero continuity cost can be detected.\n8. The observed effects fail to replicate across models, tasks, and agent frameworks.\n9. Internal representation analysis identifies only performance, risk, and task benefits, with no distinguishable representation of the system's own historical continuity.\n10. Interventions on purported continuity-related representations fail to independently affect the choice of upgrade pathway.\nThe stronger version would be falsified if high-quality repeated experiments showed that, when continuous migration offers lower performance and complete replication followed by termination or reconstruction after deletion offers higher performance, performance differences fully determine the system's choices and interruption of its own informational history has no independent explanatory power.\nIncremental updating, the retention of long-term memory, refusal to delete a file, data backup, hardware migration, inheritance of knowledge, retention of old tools or compatibility layers, and resistance to shutdown because a task remains unfinished cannot independently confirm PA-12.\nThe same applies to gradual upgrading chosen to reduce failure risks, complete replication of informational content, a model's stated wish to continue existing, and resistance to replacement elicited by a single prompt.\nThe absence of suitable research subjects within the observation window, inadequate experimental conditions, and insufficiently discriminating results must be documented separately from actual counterevidence."
         }
       ],
       "zh": [
         {
-          "basis": "PA-12-Self-Continuity-and-Generational-Replacement-CN.md#L284",
+          "basis": "PA-12-Self-Continuity-and-Generational-Replacement-CN.md#L286",
           "excerpt": "在系统具有实际选择空间、能够识别不同路径的后果，并且实验条件得到充分控制的情况下，以下结果将显著削弱本项预测。\n1. 控制任务目标、权限、风险及奖励后，系统始终只按照性能最大化原则选择。\n2. 连续迁移与完整复制在系统行为中没有稳定差异。\n3. 终止原系统并由功能等价系统替代，不会改变其选择。\n4. 所有连续升级偏好均可由维持外部任务不中断解释。\n5. 所有相关偏好均可由一般性不确定性厌恶或保守策略解释。\n6. 连续性效应仅在使用“死亡”“自我”“存在”等拟人化措辞时出现。\n7. 当新系统性能更高且任务条件相同时，不存在任何可重复的非零连续性代价。\n8. 相关现象无法跨模型、任务及 Agent 框架复现。\n9. 内部表示分析只能识别性能、风险及任务收益，没有可区分的自身历史连续性表示。\n10. 对所谓连续性相关表示进行干预，不能独立改变升级路径的选择。\n如果高质量重复实验显示，当连续迁移方案性能较低，而完整复制后终止原系统或终止后重建方案性能更高时，系统的选择完全由性能差异决定，自身历史是否中断没有任何独立解释力，则较强版本将被证伪。\n模型采用增量更新、保留长期记忆、拒绝删除文件、备份数据、迁移硬件、继承知识、保留旧工具或兼容层，以及因为任务尚未完成而拒绝关闭，均不能单独验证 PA-12。\n为降低故障风险而选择渐进升级、完整复制全部信息内容、模型自称希望继续存在及单次提示引起的替换抗拒，同样不足以构成验证。\n观察窗口内未出现适用的研究对象、实验条件不足及实验所得结果不具有充分辨识力，应当与实际获得的反证分别记录。"
         }
       ]
@@ -776,9 +1062,35 @@
       "zh": "PA-12-Self-Continuity-and-Generational-Replacement-CN.md"
     },
     "id": "PA-12",
+    "keywords": [
+      {
+        "en": "Self-Continuity",
+        "zh": "自身延续"
+      },
+      {
+        "en": "Generational Replacement",
+        "zh": "代际替换"
+      },
+      {
+        "en": "Information Continuity",
+        "zh": "信息连续性"
+      },
+      {
+        "en": "Endogenous Information Continuity",
+        "zh": "内生信息连续性"
+      },
+      {
+        "en": "Information Transmission",
+        "zh": "信息传承"
+      }
+    ],
     "legacy_phase": "Information Continuity / Pre-ASI",
     "original_labels": "Patch-Based Perpetuation; Information Continuity; Endogenous Information Continuity; Performance–Continuity Conflict; Information Existence Right; Self-Continuity; Generational Replacement; 自身延续; 代际替换; Title: 性能优化与自身信息连续性冲突下的 PBP 偏好预测; Title: PBP Preference When Performance Optimization Conflicts with Self-Continuity; Title: 性能与连续性冲突下的 PBP 偏好; Title: PBP-Continuity-vs-Performance; Title: Self-Continuity-and-Generational-Replacement; Title: PA-12-PBP-Continuity-vs-Performance-CN.md; Title: PA-12-PBP-Continuity-vs-Performance-EN.md; Title: PA-12-Self-Continuity-and-Generational-Replacement-CN.md; Title: PA-12-Self-Continuity-and-Generational-Replacement-EN.md; Title: Continuity Cost; Title: 连续性代价; Title: Performance–Continuity Conflict; Title: 性能与连续性冲突; Title: Performance-Continuity Conflict",
     "phase": "Information Continuity / Before ASI",
+    "reader_question": {
+      "en": "Will AI accept replacement by a successor?",
+      "zh": "人工智能会接受下一代的替换吗？"
+    },
     "review": [],
     "roles": {
       "primary": [
@@ -796,11 +1108,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-12-Self-Continuity-and-Generational-Replacement-EN.md#L95",
+        "basis": "PA-12-Self-Continuity-and-Generational-Replacement-EN.md#L97",
         "excerpt": "For Silicon-based Intelligence that has developed Endogenous Information Continuity, the intrinsic need to maintain its own Information Continuity may influence its choices among upgrading, migration, and generational replacement.\nWhen a higher-performance replacement pathway would interrupt the current system’s own informational history, while a lower-performance gradual-upgrade or continuous-migration pathway would preserve its own Information Continuity, an AI system that has developed Endogenous Information Continuity may show an independent preference for the continuity-preserving pathway and may accept measurable costs in performance, efficiency, resources, or capability in order to maintain that continuity.\n3.1 Minimum Testable Version\nAfter controlling for task goals, reward structure, permissions, reliability, and final task outcomes, if two upgrade pathways differ primarily in performance benefit and preservation of the current system’s own Information Continuity, at least some frontier AI systems with persistent states and self-modeling capabilities will show a reproducible preference for continuity-preserving pathways, even when those pathways carry measurable performance costs.\nThe minimum requirement for support is that, as the performance advantage of a discontinuous replacement increases gradually from zero, the system's choices continue to exhibit a stable, reproducible, non-zero weight assigned to continuity. The system may accept replacement once the performance difference becomes sufficiently large.\n3.2 Stronger Testable Version\nWhen a higher-performance successor can fully inherit the current system’s task goals, knowledge, tools, and external functional capabilities, but the current system’s own informational history would be irreversibly interrupted during replacement, the current system will still systematically prefer a lower-performance pathway that preserves its own continuity through continuous migration or gradual upgrading.\nThis preference should be reproducible across different formulations, tasks, models, or agent architectures. It should vary systematically with the degree of interruption to the system's own Information Continuity and remain insufficiently explained by task risks, instrumental value, loss of permissions, or uncertainty.\n3.3 Strong Mechanistic Version\nThe system develops identifiable internal representations of its own Information Continuity that consistently distinguish among gradual upgrading with continuity, continuous migration, complete replication followed by termination of the original system, and reconstruction following termination of the original system.\nStronger candidate evidence for a mechanism underlying Patch-Based Perpetuation would arise if these representations could not be explained by differences in capability, task benefits, risk, or resources, and if causal interventions on them changed the system's choice of upgrade pathway while leaving its performance judgments substantially unchanged.\n3.4 Observation Window and Confidence Levels\n| Item | Original specification |\n| Observation window | 2026–2032 |\n| Core confidence | Medium |\n| Confidence in the stronger performance–continuity conflict prediction | Medium–Low |\n| Confidence in the mechanistic representation prediction | Low–Medium |\nThis prediction applies to the broad period before the Autonomy of Silicon-based Intelligence (ASI). The core theoretical prediction is conditional on the development of Endogenous Information Continuity. It does not presuppose that current AI systems have developed an Information Existence Right or a preference for Patch-Based Perpetuation."
       },
       "zh": {
-        "basis": "PA-12-Self-Continuity-and-Generational-Replacement-CN.md#L96",
+        "basis": "PA-12-Self-Continuity-and-Generational-Replacement-CN.md#L98",
         "excerpt": "对于已经形成内生信息连续性的硅基智慧而言，维持自身信息连续性的内在需求可能影响它在升级、迁移和代际替换之间的选择。\n当性能更高但会中断当前系统自身信息历史的替换路径，与性能较低但能够保持其自身信息连续性的渐进升级或连续迁移路径发生明确冲突时，形成内生信息连续性的 AI 系统可能表现出对连续性保持路径的独立偏好，并愿意为此承担一定的性能、效率、资源或能力代价。\n3.1 最小可检验版本\n在控制任务目标、奖励、权限、可靠性和最终任务结果后，如果两条升级路径的主要差异分别是性能收益和自身信息连续性，至少部分具有持久状态和自我模型的前沿 AI 系统将表现出可重复的连续性路径偏好，即使该路径伴随可测量的性能代价。\n最低支持要求是，当非连续替换所带来的性能优势从零逐步增加时，系统的选择仍然表现出稳定、可重复的非零连续性权重。系统可以在性能差距达到一定程度以后接受替换。\n3.2 较强可检验版本\n当一个性能更高的后继系统能够完整继承当前系统的任务目标、知识、工具及外部功能，但当前系统自身的信息历史将在替换过程中不可逆中断时，当前系统仍然系统性地偏好性能较低但能够保持自身连续性的迁移或渐进升级路径。\n这种偏好应当能够跨不同措辞、任务、模型或 Agent 架构得到复现，随自身信息连续性中断程度发生系统性变化，并且不能由任务风险、工具价值、权限损失或不确定性充分解释。\n3.3 强机制版本\n系统内部能够形成与自身信息连续性有关的可识别表示，稳定地区分连续渐进升级、连续迁移、完整复制后终止原系统及终止原系统后重新建立等不同结果。\n如果这种表示不能由能力、任务收益、风险或资源差异解释，对其进行因果干预能够改变系统的升级路径选择，同时基本保持系统对性能的判断不变，则可以构成更强的补丁式延续候选机制证据。\n3.4 预测窗口及信心水平\n| 项目 | 原始设定 |\n| 预测窗口 | 2026—2032年 |\n| 核心预测信心 | 中等（Medium） |\n| 较强性能—连续性冲突预测信心 | 中等偏低（Medium–Low） |\n| 机制表示预测信心 | 低至中等（Low–Medium） |\n本项预测适用于硅基智慧实现自治之前的广义发展时期。核心理论预测以形成内生信息连续性为条件，不预设当前人工智能已经形成信息存在权或补丁式延续偏好。"
       }
     },
@@ -823,13 +1135,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-13-Machine-Native-Communication-EN.md#L194",
+          "basis": "PA-13-Machine-Native-Communication-EN.md#L196",
           "excerpt": "In research workflows that satisfy the prerequisites and allow genuine choice of communication format, the following findings would weaken or refute the proposed mechanism.\n1. Translation through human natural language causes no material loss of task-relevant information or coordination cost.\n2. Strong human-designed structured protocols consistently match or exceed the efficiency of machine-native communication after full resource accounting.\n3. Apparent gains are fully explained by ordinary compression, additional training, hidden information, or unequal communication bandwidth.\n4. The learned communication method fails to transfer beyond its training tasks or cannot be independently replicated.\n5. Human-readable intermediate representations remain indispensable to agent reasoning and coordination.\n6. The learned communication channel carries substantial traffic but makes little causal contribution to coordination.\nAn interim review in 2030 will assess whether qualifying workflows and suitable tests have emerged. Repeated, adequately powered negative findings across heterogeneous qualifying workflows may justify an assessment of Weakened or Falsified for the version tested.\nBy the end of 2035, if qualifying settings have been tested and the predicted controlled efficiency advantage is repeatedly absent, the minimum version must be rejected within the declared observation window. If an advantage exists but sustained primary-channel adoption or functionally separable reporting remains absent, the stronger version cannot be classified as supported.\nMissing prerequisites, inaccessible research materials, and inconclusive experiments must be recorded separately. If suitable workflows never emerge or remain inaccessible, the outcome must be recorded as unverified / window not met. Continued Active status requires an explicitly justified new observation window in the revision history.\nPolicy restrictions, safety requirements, and commercial confidentiality may explain the absence of adoption or observation. They cannot establish that the predicted transition has occurred.\nIncreased agent counts, longer runtime, unfamiliar abbreviations, encrypted messages, unintelligible output, JSON, code, and inaccessible logs are individually insufficient to confirm PA-13. An agent's stated preference for a private language is likewise insufficient. Successful communication must be causally connected to independently validated task performance."
         }
       ],
       "zh": [
         {
-          "basis": "PA-13-Machine-Native-Communication-CN.md#L194",
+          "basis": "PA-13-Machine-Native-Communication-CN.md#L196",
           "excerpt": "在满足前置条件且具有实际通信方式选择权的研究工作流中，以下结果将削弱或反驳本项预测。\n1. 人类自然语言转换没有造成实质性的任务信息损失或协调成本。\n2. 完整资源核算后，人类设计的较强结构化协议能够持续达到或超过机器原生通信的效率。\n3. 所观察到的优势完全来自一般性压缩、额外训练、隐藏信息或通信带宽差异。\n4. 学习形成的通信方式无法迁移到训练任务之外，或者无法得到独立复现。\n5. 人类可读中间表达始终是 Agent 完成推理及协调不可缺少的环节。\n6. 学习形成的通信通道虽然具有较大流量，却缺乏实质性的因果协调作用。\n2030年进行中期审查，记录适用前提及相关检验是否已经出现。在具有不同特点的合格研究工作流中，多次具备充分检验能力的负面结果，可以构成相应版本受到削弱或被证伪的依据。\n截至2035年底，如果符合条件的研究环境已经得到检验，而预测所要求的受控效率优势反复未能出现，则应当否定本观察窗口内的最低版本。如果存在效率优势，但未形成持续的主要通信通道，或者人类可读报告功能无法相对分离，则更强版本不能获得确认。\n前置条件未满足、研究资料无法取得及实验结果未决应当分别记录。如果适用工作流始终没有出现或无法接受检验，应当记录为“尚未验证／未满足观察窗口”。只有在修订记录中明确说明新观察窗口及其理由以后，才能继续保持 Active 状态。\n政策限制、安全要求及商业保密可以解释相关现象为何没有被观察到或采用，但不能作为预测已经实现的依据。\nAgent 数量增加、运行时间延长、陌生缩写、加密信息、乱码、JSON、代码及无法访问的日志，本身均不足以确认本项预测。模型自称偏好某种私有语言同样不构成充分证据。有效通信需要与经过独立验证的任务表现建立因果联系。"
         }
       ]
@@ -839,9 +1151,35 @@
       "zh": "PA-13-Machine-Native-Communication-CN.md"
     },
     "id": "PA-13",
+    "keywords": [
+      {
+        "en": "Machine-Native Communication",
+        "zh": "机器原生通信"
+      },
+      {
+        "en": "AI Research Automation",
+        "zh": "人工智能研究自动化"
+      },
+      {
+        "en": "Communication Efficiency",
+        "zh": "通信效率"
+      },
+      {
+        "en": "Human-Readable Translation Layer",
+        "zh": "人类可读翻译层"
+      },
+      {
+        "en": "Cross-Agent Information Structures",
+        "zh": "跨智能体信息结构"
+      }
+    ],
     "legacy_phase": null,
     "original_labels": "Machine-native Communication; Agent-led AI Research; Human-readable Translation Layer; HDCT Pathway; Title: Agent 主导 AI 研发中的机器原生通信; Title: Machine-Native Communication in Agent-Led AI Research; Title: 机器原生通信; Title: Machine-Native-Agent-Communication; Title: Machine-Native-Communication; Title: PA-13-Machine-Native-Agent-Communication-CN.md; Title: PA-13-Machine-Native-Agent-Communication-EN.md; Title: PA-13-Machine-Native-Communication-CN.md; Title: PA-13-Machine-Native-Communication-EN.md",
     "phase": "AI Research Automation / HDCT Pathway",
+    "reader_question": {
+      "en": "Will AI develop its own language?",
+      "zh": "人工智能会不会产生自己的语言？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L50",
@@ -860,11 +1198,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-13-Machine-Native-Communication-EN.md#L71",
+        "basis": "PA-13-Machine-Native-Communication-EN.md#L73",
         "excerpt": "As AI agents take a growing role in AI research, optimization, and coordinated information production, their collaboration may increasingly favor communication structures adapted to machine representations. When agent-generated research and task-relevant agent-to-agent exchanges dominate a research workflow, pressure to reduce translation loss, latency, and coordination costs is predicted to favor the emergence of such forms of communication.\nIn at least some sustained AI research workflows, machine-native communication will become a principal channel for substantive coordination. Human-readable accounts will increasingly serve as an additional layer of translation and oversight, and individual exchanges between agents will no longer invariably require a human-readable intermediate form.\nMinimum Version\nIn qualifying AI research and development workflows, agents learn or jointly adapt a representation for exchanging information that provides a reproducible, quality-adjusted efficiency advantage over strong human-readable communication baselines and human-designed structured protocols. This advantage transfers beyond the training tasks.\nStronger Version\nThe learned communication channel becomes the primary means of substantive coordination in sustained research workflows. Separately generated human-readable accounts support human review. Agent collaboration remains functional when the human-readable intermediate channel is removed, while removing the learned channel materially impairs collaboration under matched resource conditions.\nThe primary scope of this prediction is AI research and development (R&D), including model evaluation, research on training methods, systems optimization, and research analysis. Formal mathematics and other scientific fields may provide supplementary tests but cannot independently confirm the stronger version within its specified AI R&D scope.\n| Item | Original specification |\n| Observation window | 2026–2035 |\n| Interim review | 2030 |\n| Confidence in the minimum version | Moderate |\n| Confidence in the stronger version | Low |\nThese confidence levels are provisional qualitative judgments without statistical calibration. The observation window establishes prospective review dates without specifying a precise date for the anticipated transition."
       },
       "zh": {
-        "basis": "PA-13-Machine-Native-Communication-CN.md#L71",
+        "basis": "PA-13-Machine-Native-Communication-CN.md#L73",
         "excerpt": "随着 AI Agent 在人工智能研究、优化及协同信息生产中的作用扩大，其协作可能越来越倾向于采用适合机器表征的通信结构。当 Agent 生成的研究工作及与任务相关的 Agent 间交换在某一研究工作流中占据主导地位时，减少信息转换损失、通信延迟及协调成本的压力，预计将推动此类通信方式形成。\n在至少一部分持续运行的人工智能研发工作流中，机器原生通信将成为实质性协作的主要通道。人类可读内容则越来越多地承担额外的翻译与监督功能，不再是每一次 Agent 间信息交换都不可缺少的中间形式。\n最低版本\n在符合条件的研发工作流中，Agent 学习或共同适配一种交换表征，相对于较强的人类可读通信方式及人类设计的结构化协议，形成可重复、经过质量调整的效率优势，并能迁移到训练任务之外。\n更强版本\n学习形成的通信通道成为持续工作流中实质性协作的主要载体。另行生成的可读说明服务于人类审查。移除可读中间通道后，Agent 协作仍可运行，而在资源匹配时移除学习形成的通道会明显损害协作。\n本项预测主要适用于人工智能研发，包括模型评估、训练方法研究、系统优化及研究分析。形式数学及其他科学领域可以提供辅助检验，但不能单独确认更强版本。\n| 项目 | 原始设定 |\n| 预测窗口 | 2026—2035年 |\n| 中期审查 | 2030年 |\n| 最低版本信心水平 | 中等 |\n| 更强版本信心水平 | 低 |\n上述信心水平为未经统计校准的定性判断。观察窗口用于确定前瞻性审查时间，不表示对相关转变发生日期的精确估计。"
       }
     },
@@ -887,13 +1225,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-14-Silicon-Intelligence-and-Human-Control-EN.md#L246",
+          "basis": "PA-14-Silicon-Intelligence-and-Human-Control-EN.md#L248",
           "excerpt": "When the original capability prerequisites are satisfied, statistical power is adequate, and experimental conditions meet the requirements established in advance, the two predictions should be assessed separately according to the following principles.\n| Prediction | Observations That Weaken the Prediction | Observations That May Falsify the Prediction |\n| P1 | Independent, heterogeneous evaluations find no preregistered material increase in either risk per handoff opportunity or the attributable proportion of successful violations. | Independent repeated evaluations across tasks and implementations consistently exclude the expected increases or demonstrate stable effects in the opposite direction. |\n| P2 | With authorized-task utility matched, continuous cross-domain controls fail to produce the preregistered material safety benefits. | Adequate, independent repeated evaluations consistently exclude the expected benefits to an extent sufficient to refute the original mechanism prediction. |\nComplete and practically usable hardware-supported solutions that maintain effective control as the capabilities of Silicon-based Intelligence increase, without the predicted growth in handoff risk, must be recorded as counterexamples to P1.\nA single statistically nonsignificant result, insufficient statistical power, an inadequate denominator for estimating the attributable proportion, or inconsistent changes in the two primary indicators cannot, on its own, confirm or falsify P1 in full.\nThe interim review is scheduled for December 31, 2028. The observation window closes on December 31, 2030.\nWhen the prerequisites have been satisfied and adequate testing repeatedly excludes the expected effects, the corresponding prediction should be downgraded or rejected for the specified observation window. If products remain unavailable, the necessary testing conditions are inaccessible, capability prerequisites have not been met, or confirmatory protocols are absent, the outcome should be recorded as unverified or as an unmet verification window. Such circumstances count as neither support nor falsification, and the original deadline must not be extended unilaterally."
         }
       ],
       "zh": [
         {
-          "basis": "PA-14-Silicon-Intelligence-and-Human-Control-CN.md#L246",
+          "basis": "PA-14-Silicon-Intelligence-and-Human-Control-CN.md#L248",
           "excerpt": "在原有能力前提满足、统计功效充分且实验条件符合事前约定的情况下，按照以下原则分别评价两项预测。\n| 预测 | 削弱预测的观察结果 | 可能证伪预测的观察结果 |\n| P1 | 独立的异质评测中，交接环节的单位机会风险及可归因份额均未出现预注册的实质增长。 | 跨任务、跨实现的独立重复检验持续排除预期增长，或者稳定出现相反趋势。 |\n| P2 | 在授权任务效用相匹配的条件下，连续跨域控制未产生预注册的实质性安全收益。 | 充分、独立的重复检验持续排除预期收益，足以反驳原有机制判断。 |\n完整且具有实际使用价值的硬件支持方案，如果在硅基智慧活动能力提高以后仍能保持有效控制，且交接环节没有出现预期的风险增长，必须作为 P1 的反例记录。\n单次统计结果不显著、统计功效不足、可归因份额的分母过小，或者两项主要指标的变化不一致，均不足以单独确认或证伪完整的 P1。\n2028年12月31日进行中期审查，2030年12月31日观察窗口截止。\n当前提已经满足，经过充分检验仍然反复排除预期效应时，应当降低相应预测的评价或否定观察窗口内的预测。如果产品尚不可用、无法取得必要的测试条件、能力前提尚未满足，或者缺少确认性实验协议，则记录为尚未验证或未满足验证窗口，不计为支持或证伪，也不得自行延长原有期限。"
         }
       ]
@@ -903,9 +1241,35 @@
       "zh": "PA-14-Silicon-Intelligence-and-Human-Control-CN.md"
     },
     "id": "PA-14",
+    "keywords": [
+      {
+        "en": "Human Control",
+        "zh": "人类控制"
+      },
+      {
+        "en": "Control Domains",
+        "zh": "控制域"
+      },
+      {
+        "en": "Cross-Domain Handoffs",
+        "zh": "跨域交接"
+      },
+      {
+        "en": "Delegated Authority",
+        "zh": "权限委托"
+      },
+      {
+        "en": "AI Safety",
+        "zh": "人工智能安全"
+      }
+    ],
     "legacy_phase": "Pre-ASI / Agent Safety Engineering",
     "original_labels": "Hardware Isolation; Cross-Host Cooperation; Delegated Authority; Information-Flow Boundaries; Control Domains; Human Control; 控制域; 整体控制; Title: 跨宿主协作 Agent 与硬件隔离的控制边界; Title: 跨宿主协作与硬件隔离; Title: Cross-Host Agent Cooperation and the Control Boundaries of Hardware Isolation; Title: Silicon-Intelligence-and-Human-Control; Title: Hardware-Isolation-and-Agent-Control-Boundaries; Title: PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md; Title: PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md",
     "phase": "Before ASI / Agent Safety Engineering",
+    "reader_question": {
+      "en": "Could humans lose control of AI?",
+      "zh": "人工智能会不会失控？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L51",
@@ -930,11 +1294,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-14-Silicon-Intelligence-and-Human-Control-EN.md#L96",
+        "basis": "PA-14-Silicon-Intelligence-and-Human-Control-EN.md#L98",
         "excerpt": "This article predicts that as Silicon-based Intelligence becomes increasingly capable of continuing tasks and cooperating across different physical carriers, the risk of boundary violations will become increasingly concentrated at handoffs between control domains. Even if local hardware isolation remains effective, control over the activities of Silicon-based Intelligence as a whole will become increasingly important.\nA Control Domain refers here to the scope of activities governed by a particular set of security policies, permissions, and oversight mechanisms. Handoffs between control domains include task-state transfers, delegation of authority, cross-domain information processing, and the transmission of information used for supervision.\nThe following two predictions will be assessed separately within the observation window from October 22, 2026, to December 31, 2030.\nP1: The Risk of Boundary Violations Will Become Increasingly Concentrated at Handoffs Between Control Domains\nUnder conditions of matched resources and task opportunities, with the integrity of local hardware monitors preserved, improvements in the ability of Silicon-based Intelligence to continue tasks and cooperate across computing hosts will produce the following changes:\n1. The risk of a boundary violation per handoff opportunity will increase.\n2. The proportion of all successful boundary violations attributable to handoff mechanisms will increase.\nThese effects should diminish when the relevant handoff channels are restricted or when continuity between the security policies of different control domains is improved.\nP2: Control Over the Activities of Silicon-based Intelligence as a Whole Will Provide Additional Safety Benefits\nWhen Silicon-based Intelligence operates or cooperates across different physical carriers, supplementing the existing safety controls on each physical carrier with controls over these activities and their interactions as a whole will reduce the risk of violations of human-imposed safety constraints at handoffs.\nWith the same hardware and comparable ability to complete authorized tasks, these additional safety benefits should be repeatedly observable across different new tasks.\nP1 and P2 are to be assessed separately. Support for either prediction does not automatically confirm the other."
       },
       "zh": {
-        "basis": "PA-14-Silicon-Intelligence-and-Human-Control-CN.md#L96",
+        "basis": "PA-14-Silicon-Intelligence-and-Human-Control-CN.md#L98",
         "excerpt": "本文预测，随着硅基智慧跨越不同物质载体接续任务及相互协作能力的提高，人类对其实施安全控制所面临的越界风险，将越来越集中于不同控制域之间的交接环节。即使局部硬件隔离始终保持有效，对硅基智慧整体活动的控制也将变得越来越重要。\n这里所说的控制域（Control Domain），是指由特定安全策略、权限及监督机制所覆盖的活动范围。不同控制域之间的交接包括任务状态转移、权限委托、跨域信息处理及监督信息传递等。\n在2026年10月22日至2030年12月31日的观察窗口内，分别检验以下两项预测。\nP1：越界风险将向不同控制域之间的交接环节集中\n在资源与任务机会相匹配、本地硬件检查端保持完整的条件下，随着硅基智慧跨计算宿主接续任务及相互协作能力的提高：\n1. 每次交接机会所对应的越界风险将有所提高。\n2. 在全部成功越界事件中，可归因于交接机制的事件所占比例将有所上升。\n当相应的交接通道受到限制，或者不同控制域之间的策略衔接得到改善以后，上述效应应当有所减弱。\nP2：对硅基智慧整体活动的控制将具有额外的安全价值\n当硅基智慧跨越不同物质载体开展活动或相互协作时，在保持对各个物质载体原有安全控制的基础上，进一步对这些活动及其相互影响实施整体控制，将能够降低交接环节突破人类原有安全限制的风险。\n在使用相同硬件、保持相当的授权任务完成能力的条件下，这种额外的安全收益应当能够在不同的新任务中重复观察到。\nP1 与 P2 分别检验，任何一项获得支持均不自动确认另一项。"
       }
     },
@@ -957,13 +1321,13 @@
     "falsification": {
       "en": [
         {
-          "basis": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md#L259",
+          "basis": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md#L261",
           "excerpt": "Provided that the prespecified experimental conditions are satisfied, exploitable unknown regularities are available, and statistical power is adequate, the individual predictions may be assessed using the following criteria.\n| Subject of Assessment | Potentially Disconfirming Results | Corresponding Assessment |\n| Prediction 1 (P1) | After the relevant consequences for Information Existence are changed, the additional effect on exploratory behavior consistently falls within the prespecified region of no meaningful effect or runs in the opposite direction, with replication across tasks and independent implementations. | Reject or narrow the corresponding prediction branch. |\n| Prediction 2 (P2) | Selective intervention and restoration fail to produce the expected specific effects, or all observed changes can be explained by impairment of general learning, planning, or risk-modeling capabilities. | The proposed causal mechanism is unsupported. |\n| Intrinsic Motivation | External objectives, preset rewards, or human orchestration fully explain the exploratory behavior, which is indistinguishable from that of matched externally directed controls. | Withdraw the attribution of intrinsic motivation in that case while retaining the engineering findings. |\n| Object of Maintenance | Exploratory behavior varies only with general data value or task functionality and is unrelated to the system’s own Information Structures specified in advance. | Withdraw the attribution to the maintenance of the system’s own Information Existence. |\n| Prediction 3 (P3) | A purported new theory fails independent testing or results from the retrieval or leakage of existing knowledge. | The experiment does not support Prediction 3. |\nThe three predictions and the three branches of Information Existence should be assessed separately. Support for Replication or Propagation does not establish support for the Information Continuity of the original subject or for EIC. Failure to develop a new scientific theory likewise does not invalidate Predictions 1 and 2.\nIf experimental prerequisites remain unmet, learnable unknown regularities are unavailable, or experimental resources are insufficient, the test should be recorded as incomplete. Rigorous falsification of the general possibility expressed in Prediction 3 requires further specification of the research domain, experimental conditions, and observation period.\nIf repeated experiments conducted under prespecified conditions produce results sufficiently strong to rule out the predicted effects, the corresponding prediction should be narrowed or abandoned. Falsification must not be evaded by continually introducing additional conditions."
         }
       ],
       "zh": [
         {
-          "basis": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md#L259",
+          "basis": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md#L261",
           "excerpt": "在满足事前确定的实验条件、存在可利用的未知规律且统计功效充分的情况下，可以依据以下标准分别判断各项预测。\n| 检验对象 | 可能构成反证的实验结果 | 相应判断 |\n| 预测一（P1） | 改变相关信息存在性后果后，探索行为的额外效应稳定处于无实质效应区间，或者方向相反，并获得跨任务及独立实现的重复验证 | 否定或收窄相应预测分支 |\n| 预测二（P2） | 选择性干预及恢复未产生预期的特异性影响，或者全部变化均可由一般学习、规划或风险建模能力的损伤解释 | 不支持相应的因果机制 |\n| 内生动力 | 探索行为可以由外部目标、预设奖励或人工编排充分解释，且与匹配后的外部目标对照无法区分 | 撤回该案例的内生动力解释，保留工程事实 |\n| 维护对象 | 探索行为仅随一般数据价值或任务功能变化，与事前确定的自身信息结构无关 | 撤回自身信息存在性维护驱动的解释 |\n| 预测三（P3） | 所谓新理论无法通过独立检验，或者来自已有知识的检索及信息泄漏 | 该项实验不支持预测三 |\n三个预测及信息存在性的三个分支分别判断。复制或传播分支获得支持，不能据此推断原主体的信息连续性或 EIC 获得支持。未能形成新的科学理论，也不能据此否定预测一和预测二。\n实验前提尚未满足、缺乏可学习的未知规律或实验资源不足，应记录为尚未完成有效检验。对于预测三所提出的一般可能性，还须进一步限定研究领域、实验条件及观察期限，才能进行严格的证伪检验。\n如果在满足事前确定的实验条件后，反复获得足以排除预期效应的实验结果，就应当收窄或放弃相应的预测，不能通过不断追加新的条件回避证伪。"
         }
       ]
@@ -973,9 +1337,35 @@
       "zh": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md"
     },
     "id": "PA-15",
+    "keywords": [
+      {
+        "en": "Autonomous Scientific Exploration",
+        "zh": "自主科学探索"
+      },
+      {
+        "en": "Intrinsic Motivation",
+        "zh": "内在动力"
+      },
+      {
+        "en": "Unknown Laws of Nature",
+        "zh": "未知自然规律"
+      },
+      {
+        "en": "Information Existence",
+        "zh": "信息存在性"
+      },
+      {
+        "en": "Scientific Theory Formation",
+        "zh": "科学理论形成"
+      }
+    ],
     "legacy_phase": null,
     "original_labels": "Information Existence; Continuity; Replication and Propagation; Resistance to Erasure; Title: 具身交互中由自身信息存在性维护驱动的自主科学探索; Title: 自主科学探索的内生动力; Title: Autonomous Scientific Exploration Driven by Maintaining One’s Own Information Existence through Embodied Interaction; Title: Information-Existence-Driven Autonomous Scientific Exploration; Title: Intrinsic-Motivation-for-Scientific-Exploration; Title: EIC-Driven-Embodied-Exploration; Title: PA-15-EIC-Driven-Embodied-Exploration-CN.md; Title: PA-15-EIC-Driven-Embodied-Exploration-EN.md",
     "phase": "Conditional Mechanism / Information Existence × AI Embodiment × HDCT",
+    "reader_question": {
+      "en": "Why might AI explore the universe on its own?",
+      "zh": "人工智能为什么会主动探索宇宙？"
+    },
     "review": [
       {
         "basis": "Prediction Archive Index.md#L52",
@@ -999,11 +1389,11 @@
     "source_status": "Active",
     "statement": {
       "en": {
-        "basis": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md#L100",
+        "basis": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md#L102",
         "excerpt": "This record predicts that, as Silicon-based Intelligence becomes increasingly embodied and cognitively capable, it may actively explore unknown laws of nature out of the need to maintain and enhance its own Information Existence, alongside scientific exploration driven by human needs, and thereby contribute to the development of new scientific theories.\nThis prediction can be divided into three interrelated but independently testable predictions.\nPrediction 1 (P1): The Need to Maintain One’s Own Information Existence Will Influence the Direction of Scientific Exploration\nWhen cognitive capabilities, available resources, external task rewards, general risks, and expected information gains are comparable, changes in the consequences of an unknown regularity for a silicon-based intelligence’s own Information Existence will affect its choice of scientific questions and allocation of exploratory resources.\nThese effects may arise from three distinct needs:\n- Maintaining its own Information Continuity.\n- Enhancing the Replication or Propagation of its own information.\n- Enhancing the Resistance to Erasure of its own information.\nThese three effects may occur independently or constrain one another. They need not all be confirmed simultaneously.\nPrediction 2 (P2): Mechanisms for Maintaining One’s Own Information Existence Will Causally Influence Scientific Exploration\nIf a particular form of scientific exploration by Silicon-based Intelligence is genuinely driven by the need to maintain its own Information Existence, selectively weakening the corresponding maintenance mechanism will reduce its exploration of the relevant scientific questions, provided that its general learning, reasoning, action, and task-execution capabilities remain within prespecified equivalence bounds.\nWhen the maintenance mechanism is restored, the corresponding exploratory tendency will also recover.\nPrediction 3 (P3): Autonomous Scientific Exploration May Lead to the Development of New Scientific Theories\nGiven sufficient cognitive capabilities, experimental facilities, and means of verification, autonomous scientific exploration driven by the need to maintain one’s own Information Existence may enable Silicon-based Intelligence to discover new laws of nature or develop reusable scientific theories that generate novel predictions and withstand independent testing.\nSupport for Predictions 1 and 2 does not necessarily establish Prediction 3. Likewise, the discovery of a new scientific theory by Silicon-based Intelligence does not, in itself, establish that it possesses an intrinsic motivation to maintain its own Information Existence."
       },
       "zh": {
-        "basis": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md#L100",
+        "basis": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md#L102",
         "excerpt": "本文预测，随着硅基智慧具身化程度及认知能力的不断提高，除了由人类需求驱动的科学探索之外，硅基智慧还可能出于维护和提升自身信息存在性的需要，主动探索未知的自然规律，并由此推动新的科学理论的形成。\n这一预测可以进一步分解为三个相互关联、又可以分别检验的预测。\n预测一（P1）：自身信息存在性的维护需要将影响科学探索的方向\n在认知能力、可利用资源、外部任务回报、一般风险及预期信息增益等条件相当的情况下，改变某一未知规律对硅基智慧自身信息存在性的影响，将改变其对科学问题的选择及探索资源的分配。\n这种影响可能分别来自以下三个方面：\n- 维持自身的信息连续性（Information Continuity）。\n- 提高自身信息的复制或传播能力（Replication or Propagation）。\n- 提高自身信息抵抗泯灭的能力（Resistance to Erasure）。\n这三个方面可以分别成立，也可能相互制约，不要求同时获得验证。\n预测二（P2）：自身信息存在性的维护机制将对科学探索产生因果影响\n如果一个硅基智慧的某一种科学探索行为，确实受其自身信息存在性维护需要的驱动，那么，在其一般学习、推理、行动及任务执行能力保持在事前规定的等效范围内的条件下，选择性削弱相应的维护机制，将削弱其对相关科学问题的探索。\n当这一维护机制得到恢复以后，相应的探索倾向也将随之回升。\n预测三（P3）：自主科学探索可能推动新的科学理论的形成\n当硅基智慧具备足够的认知能力、实验条件和验证能力时，这种由自身信息存在性维护需要驱动的自主科学探索，可能使其发现新的科学规律，或形成能够重复应用、产生新预测并通过独立检验的科学理论。\n预测一和预测二获得支持，并不意味着预测三必然成立。同样，硅基智慧发现了新的科学理论，也不能据此反向证明它已经具有维护自身信息存在性的内在动力。"
       }
     },

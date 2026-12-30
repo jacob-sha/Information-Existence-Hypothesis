@@ -89,6 +89,10 @@ def search_suite(manifest,data,docs,pa):
                             require(key in lines[name][n-1],"Wrong matrix row "+key)
                     targets.add(link)
                 if kind=="predictions":
+                    if "keywords" in r:
+                        prompts = [w[lang] for w in r["keywords"]] + [r["reader_question"][lang]]
+                        for prompt in prompts:
+                            require(key in query.rank(prompt, data), "Prediction discovery drift " + prompt)
                     titles = [r["title"][lang]]
                     titles += [label[7:] for label in (r.get("original_labels") or "").split("; ")
                                if label.startswith("Title: ")]

@@ -374,7 +374,25 @@ def predictions(g,pa):
             elif label:
                 expected += " — " + label
             require(state == expected, "Evidence status drift " + key)
-        g.add("predictions",key,**common,roles=ids,archive_state=state,
+        discovery = {}
+        if record and ("keywords" in record or "reader_question" in record):
+            words = record.get("keywords")
+            question = record.get("reader_question")
+            require(isinstance(words, list) and 4 <= len(words) <= 6, "Keyword count " + key)
+            for item in [*words, question]:
+                require(isinstance(item, dict) and set(item) == set(LANG) and
+                        all(isinstance(v,str) and v.strip() and v == v.strip() and
+                            not re.search(r"[\r\n|<>\[\]*]",v) for v in item.values()) and
+                        re.search("[一-龥]",item["zh"]) and re.search("[a-zA-Z]",item["en"]) and
+                        not re.search("[一-龥]",item["en"]), "Invalid discovery pair " + key)
+            for lang in LANG:
+                labels = [w[lang] for w in words]
+                require(len(set(v.casefold() for v in labels)) == len(labels), "Duplicate keyword " + key)
+                line = ("**关键词**　" + "、".join(labels) if lang == "zh" else
+                        "**Keywords**　" + ", ".join(labels))
+                require(line in pa[paths[lang]].splitlines(), "Keyword drift " + key)
+            discovery = dict(keywords=words, reader_question=question)
+        g.add("predictions",key,**common,**discovery,roles=ids,archive_state=state,
               administrative_status=common["source_status"].split(" — ")[0],
               evidence_status=record["evidence"] if record else (state.split(" — ")[1] if " — " in state else
                                "unverified" if "unverified" in state else None),
@@ -616,14 +634,17 @@ def package(main, pred, contract):
 def install(output,target):
     # Stage the entire directory beside the destination. Restore it if switching fails.
     require(not target.is_symlink(),"Refusing a linked output directory")
-    require(all(p.name in {*output,"schema.json","README.md"} and p.is_file() and not p.is_symlink()
+    preserved = ["README.md", "schema.json", "editions.json"]
+    require(all(p.name in {*output,*preserved} and p.is_file() and not p.is_symlink()
                 for p in target.iterdir()),"Unexpected file in output directory")
     backup=target.with_name(".ieh-previous")
     require(not backup.exists(),"Inspect interrupted backup .ieh-previous before refreshing")
     temp=target.parent/(".ieh-next-"+uuid.uuid4().hex)
     temp.mkdir()  # Inherit the repository ACL on Windows.
     try:
-        for q in ["README.md","schema.json"]:shutil.copyfile(target/q,temp/q)
+        for q in preserved:
+            if (target/q).is_file():
+                shutil.copyfile(target/q,temp/q)
         for name,buf in output.items():
             (temp/name).write_bytes(buf)
             require((temp/name).read_bytes()==buf,"Staging error")
