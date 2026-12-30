@@ -232,11 +232,11 @@ J-space 是外部研究的分析对象。它与内部评价、稀疏奖励、状
 
 **时序裁定**　005 的五月核验、009 的三月首投、046 的二月首投及 048 早期工作均早于相应档案，作回溯解释。007 早于 PA-10 当前路径登记。027 的 09-15 预印本晚于 PA-13 的 09-10 登记，但笔记所载试验于 06-29 开始，属于研究重叠。029、031 的公开材料晚于 PA-12，却没测性能与连续性冲突。047 晚于 PA-15，测量对象不同。本轮未认定严格前瞻命中。
 
-<a id="predictions"></a>
+<a id="predictions-history"></a>
 
-### 预测档案交叉核对
+### 历史核查 · 旧版预测档案
 
-日期为预测仓当前中文路径在 2026 年的首次新增月份和日期，按编号链接到对应语言快照。PA-10 前一文件名见 07-20。关联列为本表选取的核查方向，均未判为预测命中。
+**[转至现行核对表](#predictions)** · 以下保留 de17fdc 的路径、版本及当时用语，不代表现行判定。 日期为预测仓当前中文路径在 2026 年的首次新增月份和日期，按编号链接到对应语言快照。PA-10 前一文件名见 07-20。关联列为本表选取的核查方向，均未判为预测命中。
 
 **[现行预测索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md)**　路径入库日、预测原始日期、检验条件生效日、材料产生与公开日期分别记录。PA-06 对照 C02-HDCT.d（2026-12-17）及 .e、.f（2026-12-18）的修订边界。PA-08、09 的关联不能单独确证 ASI 或 IR。
 
@@ -601,3 +601,152 @@ A 期刊或会议摘要，P 作者稿或形式接口，R 一手报告、声明�
 2026-12-23 增量。053 主映射为 IEH.a，054 主映射为 C11-ALIGN.a。054 对 C04-AI-IER.d 仅提供检验边界。评级与预测状态不变。
 
 新增独立复现、反例、来源更正或改变评级时，记录旧判断、新依据、日期和版本。先核对研究对象与数据重叠，再更新双向链接。
+
+<a id="predictions"></a>
+
+## 现行预测核对表
+
+以下按 Jacob Sha 的 IEH 预测档案分列原始预测、新增预测与理论猜测。PA-15 的探索方向分化及正反馈仅作理论推演。标题链接固定于 ee50221，另附实时索引。所列窗口为档案总览，分项日期、验证和证伪条件以对应原档为准。破折号表示本表未单列。
+
+Active 仅指在跟踪。推论映射、论文推导或笔记引用均不等于验证。区分建档前基线与后续观察，052 的两份报告按同一事件处理，054 与 056 的重叠部分不重复计数。PA-06 的 C02-HDCT.d 与 .e、.f 分别按 2026-12-17 和 2026-12-18 的修订边界核查。
+
+<a id="review-pa-01"></a>
+### PA-01 · [硅基生命的异域成种——从地球到火星](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md)
+
+v1.3 · Active / unverified · revised · 2027–2035 · C09-SC · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-01)
+
+- **原始预测** 火星分支的持续分化，隔离本身不足
+- **新增预测** —
+- **理论猜测** 五项，交流、隔离、演化速度及聚合与分化
+
+数学形式化 · [IEH-F01 v0.4](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/a9f7a280734dbee239a39f0b50a95e93c1389114/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s08) · C09-SC.a, C09-SC.b。仅作条件推导，不增加实证权重。
+
+<a id="review-pa-02"></a>
+### PA-02 · [硅基智慧的演化会给加拿大带来非线性经济繁荣吗？](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md)
+
+v1.3 · Active · 2028–2040 · C06-SPP · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-02)
+
+- **原始预测** 加拿大非线性经济繁荣，算力扩张本身不足
+- **新增预测** —
+- **理论猜测** 人口劣势反转与制度文化作用反转
+
+<a id="review-pa-03"></a>
+### PA-03 · [硅基智慧将如何在延续自身的过程中不断改变自己？——从人工智能的微观信息结构到硅基生命的形成](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md)
+
+v1.3 · Active — Early Signals Detected · 2026–2032 · C05-PBP · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-03)
+
+- **原始预测** 特征叠加、结构纠缠与目标固化的增强趋势，早期信号不足以确认趋势
+- **新增预测** —
+- **理论猜测** 维护能力先于需求、信息历史约束、选择性自我修改
+
+<a id="review-pa-04"></a>
+### PA-04 · [硅基智慧的演化会不会强者恒强？——以中美人工智能竞争为例](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md)
+
+v1.3 · Active — Mechanism Partially Validated · 2026–2030 · C05-PBP · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-04)
+
+- **原始预测** 抗覆盖、共享表征与干预阈值，首稿和标准化稿独立评价，局部机制支持不外推至整体竞争
+- **新增预测** 2027–2035 年中美技术追赶时间差缩短为主，长期胶着为次要预测核心，领域优势和部分领域交替领先分别检验
+- **理论猜测** 积累反馈与后发优势，2027–2035
+
+<a id="review-pa-05"></a>
+### PA-05 · [人工智能的补丁式迭代与硅基生命的延续](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md)
+
+v1.3 · Active / unverified · revised · 2026–2030 · C05-PBP · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-05)
+
+- **原始预测** 补丁式迭代与既有信息保留
+- **新增预测** —
+- **理论猜测** 多层级延续及主动分化的动力与条件
+
+<a id="review-pa-06"></a>
+### PA-06 · [硅基智慧的高维认知工具与科学范式跃迁](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md)
+
+v1.1 · Active / unverified · revised · 2026–2050+ · C02-HDCT · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-06)
+
+- **原始预测** 高维认知工具、熵变、物理规律与量子随机性、时空边界四项分验
+- **新增预测** 问题与研究对象重组（2027–2038）、发现与完整理解的时间差（2028–2045）
+- **理论猜测** —
+
+<a id="review-pa-07"></a>
+### PA-07 · [硅基智慧的演化与资本和劳动关系的重构](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md)
+
+v1.1 · Active / unverified · revised · 2026–2035 · C06-SPP · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-07)
+
+- **原始预测** 人工智能基础设施资本开支的结构化扩张
+- **新增预测** —
+- **理论猜测** 五项，资本功能、再投入、劳动替代、就业脱钩与生存需要
+
+数学形式化 · [IEH-F02 v0.1](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/a9f7a280734dbee239a39f0b50a95e93c1389114/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s7) · C06-SPP.a, C06-SPP.b, C06-SPP.c, C07-ASI.a, C07-ASI.b。仅作条件推导，不增加实证权重。
+
+<a id="review-pa-08"></a>
+### PA-08 · [能源与算力的耦合及其对硅基智慧演化的影响](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-08-Energy-Compute-Coupling-and-Evolution-CN.md)
+
+v0.2 · Active / unverified · revised · 硅基智慧实现自治之前 · 未指定主推论 · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-08)
+
+- **原始预测** 能源与算力耦合，单个项目不足以确认趋势
+- **新增预测** —
+- **理论猜测** 演化加速与未来硅基生命形态
+
+<a id="review-pa-09"></a>
+### PA-09 · [硅基智慧物理自我维持能力的形成与演化](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-09-Physical-Self-Maintenance-CN.md)
+
+v0.2 · Active / unverified · revised · 硅基智慧实现自治之前 · 未指定主推论 · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-09)
+
+- **原始预测** 物理自我维持能力，指标不能单独确证自治
+- **新增预测** —
+- **理论猜测** 双重正反馈循环
+
+<a id="review-pa-10"></a>
+### PA-10 · [硅基智慧高维认知工具的形成与演化](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-10-HDCT-Formation-and-Evolution-CN.md)
+
+v0.2 · Active / unverified · revised · 2026–2040 · C02-HDCT · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-10)
+
+- **原始预测** 领域型与开放世界高维认知工具的形成及具身化作用
+- **新增预测** 机器原生认知工具的积累与传承（2027–2035）、人类预设框架的局部限制（2027–2032）
+- **理论猜测** —
+
+<a id="review-pa-11"></a>
+### PA-11 · [硅基智慧自身信息存在性维护边界的关系性扩展](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-11-Relational-IE-Maintenance-CN.md)
+
+v0.2 · Active / unverified · revised · 2026–2035 · C01-IER · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-11)
+
+- **原始预测** 共同信息历史与保存倾向及网络层扩展，原始窗口 2026–2032
+- **新增预测** 传播承载者维护、选择性响应泯灭风险（均为 2027–2032）、连续性受限时维护方式变化（2027–2035）
+- **理论猜测** 第 4.6 节两项机制猜测分别审查
+
+<a id="review-pa-12"></a>
+### PA-12 · [硅基智慧的自身延续与代际替换](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-12-Self-Continuity-and-Generational-Replacement-CN.md)
+
+v0.2 · Active / unverified · revised · 2026–2032 · C05-PBP · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-12)
+
+- **原始预测** 形成内生信息连续性后，连续性与性能提升冲突下的选择
+- **新增预测** —
+- **理论猜测** 自身延续与信息传承的选择
+
+<a id="review-pa-13"></a>
+### PA-13 · [硅基智慧之间的机器原生通信](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-13-Machine-Native-Communication-CN.md)
+
+v0.2 · Active / unverified · revised · 2026–2035 · C02-HDCT · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-13)
+
+- **原始预测** 机器原生通信在实质协作中的作用
+- **新增预测** —
+- **理论猜测** 跨多个硅基智慧的信息组织结构
+
+<a id="review-pa-14"></a>
+### PA-14 · [硅基智慧的活动范围与人类的控制边界](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-14-Silicon-Intelligence-and-Human-Control-CN.md)
+
+v0.3 · Active / unverified · revised · 2026-10-22 → 2030-12-31 · C11-ALIGN · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-14)
+
+- **原始预测** 跨域交接风险与控制连续性的额外安全收益分别检验
+- **新增预测** —
+- **理论猜测** 安全控制与硅基智慧自治、人类自治的关系
+
+<a id="review-pa-15"></a>
+### PA-15 · [硅基智慧主动探索未知自然规律的内在动力](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md)
+
+v0.5 · Active / unverified · revised · 2026-11-03 → 开放，2027-11-03 首审，非截止日 · C04-AI-IER · [实时索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-15)
+
+- **原始预测** 探索方向、因果作用与新理论形成分验，连续性、复制或传播、抗泯灭性分别追踪
+- **新增预测** —
+- **理论猜测** —
+
+**维护记录 C-A01–C-A07** · 增补现行分类与固定引用。保留[历史核查](#predictions-history)、第五轮快照、证据截止日和原评级。

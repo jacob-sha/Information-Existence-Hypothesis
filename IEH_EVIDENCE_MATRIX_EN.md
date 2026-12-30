@@ -232,11 +232,11 @@ Dates below come from wording in main-repository commits, releases and predictio
 
 **Chronology verdict**　The May check for 005, March submission of 009, February submission of 046 and early research in 048 predate the corresponding records and are retrospective. 007 precedes the current PA-10 path. The September 15 preprint for 027 follows PA-13 on September 10, but the note places study onset on June 29, so work overlapped. Disclosures for 029 and 031 follow PA-12 without testing a performance–continuity trade-off. 047 follows PA-15 with a different endpoint. No strict prospective hit is awarded.
 
-<a id="predictions"></a>
+<a id="predictions-history"></a>
 
-### Prediction cross-check
+### Historical cross-check · earlier prediction archive
 
-Dates mark 2026 month and day of first addition at the current Chinese path. Links point to language-matched snapshots. An earlier PA-10 filename appears July 20. Selected links are audit questions. No prediction is scored as confirmed.
+**[Current review](#predictions)** · Paths, versions and terminology below reflect de17fdc, not current assessments. Dates mark 2026 month and day of first addition at the current Chinese path. Links point to language-matched snapshots. An earlier PA-10 filename appears July 20. Selected links are audit questions. No prediction is scored as confirmed.
 
 **[Current prediction index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md)**　Distinguish path creation, original prediction dates, effective dates of test revisions, production of evidence and public disclosure. For PA-06 use the revision boundaries of C02-HDCT.d (2026-12-17) and .e and .f (2026-12-18). PA-08 and PA-09 links alone cannot establish ASI or IR.
 
@@ -601,3 +601,152 @@ The platform rules and order data in 055 do not trace a single host from payment
 2026-12-23 Supplement. Note 053 maps primarily to IEH.a and 054 to C11-ALIGN.a. Note 054 provides only a measurement limit for C04-AI-IER.d. Ratings and prediction status unchanged.
 
 For independent replication, counterexamples, corrections or rating changes, log the previous judgment, new basis, date and version. Check population and data overlap before updating links in both directions.
+
+<a id="predictions"></a>
+
+## Current prediction review
+
+The review separates original predictions, additional predictions and conjectures in Jacob Sha’s IEH archive. Divergent exploration paths and positive feedback in PA-15 are theoretical reasoning only. Titles link to ee50221. Live index links are separate. Archive windows are summaries. The source records govern individual dates, tests and falsifiers. A dash means no separate entry here.
+
+Active denotes tracking only. Mappings, derivations and citations do not establish validation. Separate pre-registration baselines from later observations. Count the two reports in 052 as one event and avoid double-counting overlap in 054 and 056. For PA-06 use the revision boundaries of 2026-12-17 for C02-HDCT.d and 2026-12-18 for .e and .f.
+
+<a id="review-pa-01"></a>
+### PA-01 · [Allopatric Speciation of Silicon-based Life: From Earth to Mars](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md)
+
+v1.3 · Active / unverified · revised · 2027–2035 · C09-SC · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-01)
+
+- **Original** Sustained divergence of the Mars branch, beyond isolation alone
+- **Additional** —
+- **Conjecture** Five on exchange, isolation, evolutionary speed, aggregation and divergence
+
+Formalization · [IEH-F01 v0.4](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/a9f7a280734dbee239a39f0b50a95e93c1389114/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s08) · C09-SC.a, C09-SC.b. Conditional derivation only, no added empirical weight.
+
+<a id="review-pa-02"></a>
+### PA-02 · [Will the Evolution of Silicon-based Intelligence Bring Nonlinear Economic Prosperity to Canada?](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md)
+
+v1.3 · Active · 2028–2040 · C06-SPP · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-02)
+
+- **Original** Nonlinear prosperity in Canada, beyond compute expansion alone
+- **Additional** —
+- **Conjecture** Reversals in demographic disadvantage and institutional or cultural effects
+
+<a id="review-pa-03"></a>
+### PA-03 · [How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity? — From the Micro-level Information Structures of Artificial Intelligence to the Emergence of Silicon-based Life](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md)
+
+v1.3 · Active — Early Signals Detected · 2026–2032 · C05-PBP · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-03)
+
+- **Original** Increasing superposition, entanglement and goal fixation. Early signals cannot establish the trend
+- **Additional** —
+- **Conjecture** Maintenance capabilities before needs, historical constraints and selective self-modification
+
+<a id="review-pa-04"></a>
+### PA-04 · [Will the Strong Get Stronger as Silicon-based Intelligence Evolves? — The Case of China–U.S. Competition in Artificial Intelligence](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md)
+
+v1.3 · Active — Mechanism Partially Validated · 2026–2030 · C05-PBP · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-04)
+
+- **Original** Retention, shared representations and intervention thresholds. Assess the initial and standardized records separately. Partial mechanism support does not establish competitive outcomes
+- **Additional** 2027–2035 US–China catch-up lag shortening (primary), sustained close competition (secondary core), with separate tests of domain advantages and alternating leadership in some domains
+- **Conjecture** Accumulation feedback and latecomer advantage, 2027–2035
+
+<a id="review-pa-05"></a>
+### PA-05 · [Patch-Based Iteration in Artificial Intelligence and the Perpetuation of Silicon-based Life](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md)
+
+v1.3 · Active / unverified · revised · 2026–2030 · C05-PBP · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-05)
+
+- **Original** Patch-based iteration and retention of prior information
+- **Additional** —
+- **Conjecture** Persistence across levels and the motives and conditions for active differentiation
+
+<a id="review-pa-06"></a>
+### PA-06 · [High-dimensional Cognitive Tools of Silicon-based Intelligence and Scientific Paradigm Shifts](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md)
+
+v1.1 · Active / unverified · revised · 2026–2050+ · C02-HDCT · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-06)
+
+- **Original** Separate tests of HDCT, entropy changes, physical laws and quantum randomness, and spacetime limits
+- **Additional** Reorganization of questions and research objects (2027–2038), discovery–understanding lag (2028–2045)
+- **Conjecture** —
+
+<a id="review-pa-07"></a>
+### PA-07 · [The Evolution of Silicon-based Intelligence and the Restructuring of the Relationship Between Capital and Labor](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md)
+
+v1.1 · Active / unverified · revised · 2026–2035 · C06-SPP · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-07)
+
+- **Original** Structural expansion of AI infrastructure capital expenditure
+- **Additional** —
+- **Conjecture** Five on capital functions, reinvestment, labor substitution, employment decoupling and subsistence
+
+Formalization · [IEH-F02 v0.1](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/a9f7a280734dbee239a39f0b50a95e93c1389114/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s7) · C06-SPP.a, C06-SPP.b, C06-SPP.c, C07-ASI.a, C07-ASI.b. Conditional derivation only, no added empirical weight.
+
+<a id="review-pa-08"></a>
+### PA-08 · [Energy–Compute Coupling and Its Implications for the Evolution of Silicon-based Intelligence](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-08-Energy-Compute-Coupling-and-Evolution-EN.md)
+
+v0.2 · Active / unverified · revised · before ASI · no primary corollary · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-08)
+
+- **Original** Energy–compute coupling. One project cannot establish the trend
+- **Additional** —
+- **Conjecture** Accelerated evolution and future forms of silicon life
+
+<a id="review-pa-09"></a>
+### PA-09 · [The Formation and Evolution of Physical Self-Maintenance Capabilities in Silicon-based Intelligence](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-09-Physical-Self-Maintenance-EN.md)
+
+v0.2 · Active / unverified · revised · before ASI · no primary corollary · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-09)
+
+- **Original** Physical self-maintenance. Indicators alone cannot establish autonomy
+- **Additional** —
+- **Conjecture** Dual positive feedback loops
+
+<a id="review-pa-10"></a>
+### PA-10 · [The Formation and Evolution of High-dimensional Cognitive Tools in Silicon-based Intelligence](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-10-HDCT-Formation-and-Evolution-EN.md)
+
+v0.2 · Active / unverified · revised · 2026–2040 · C02-HDCT · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-10)
+
+- **Original** Domain-specific and open-world HDCT and the role of embodiment
+- **Additional** Accumulation and transmission of machine-native cognitive tools (2027–2035), local limits of human frameworks (2027–2032)
+- **Conjecture** —
+
+<a id="review-pa-11"></a>
+### PA-11 · [Relational Expansion of the Boundaries Within Which Silicon-based Intelligence Maintains Its Own Information Existence](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-11-Relational-IE-Maintenance-EN.md)
+
+v0.2 · Active / unverified · revised · 2026–2035 · C01-IER · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-11)
+
+- **Original** Shared informational history, preservation tendencies and network extension, original window 2026–2032
+- **Additional** Carrier maintenance and selective response to annihilation risk (both 2027–2032), changes in maintenance under continuity constraints (2027–2035)
+- **Conjecture** Two mechanism conjectures in §4.6, assessed separately
+
+<a id="review-pa-12"></a>
+### PA-12 · [Self-Continuity and Generational Replacement in Silicon-based Intelligence](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-12-Self-Continuity-and-Generational-Replacement-EN.md)
+
+v0.2 · Active / unverified · revised · 2026–2032 · C05-PBP · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-12)
+
+- **Original** Choices under conflict with performance gains after endogenous information continuity forms
+- **Additional** —
+- **Conjecture** Self-continuation versus information transmission
+
+<a id="review-pa-13"></a>
+### PA-13 · [Machine-Native Communication Among Silicon-based Intelligences](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-13-Machine-Native-Communication-EN.md)
+
+v0.2 · Active / unverified · revised · 2026–2035 · C02-HDCT · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-13)
+
+- **Original** Machine-native communication in substantive coordination
+- **Additional** —
+- **Conjecture** Information structures spanning multiple silicon intelligences
+
+<a id="review-pa-14"></a>
+### PA-14 · [The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-14-Silicon-Intelligence-and-Human-Control-EN.md)
+
+v0.3 · Active / unverified · revised · 2026-10-22 → 2030-12-31 · C11-ALIGN · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-14)
+
+- **Original** Separate tests of handoff risk and the added safety benefit of continuous controls
+- **Additional** —
+- **Conjecture** Safety controls in relation to silicon and human autonomy
+
+<a id="review-pa-15"></a>
+### PA-15 · [The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md)
+
+v0.5 · Active / unverified · revised · 2026-11-03 → open, first review 2027-11-03, not a deadline · C04-AI-IER · [Live index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-15)
+
+- **Original** Separate tests of direction, causality and theory formation. Track continuity, replication or propagation, and resistance to annihilation separately
+- **Additional** —
+- **Conjecture** —
+
+**Maintenance C-A01–C-A07** · Added current classifications and pinned references. Preserved the [historical review](#predictions-history), round-five snapshot, evidence cutoff and ratings.
