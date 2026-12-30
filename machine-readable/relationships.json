@@ -8376,7 +8376,7 @@
     "target": "concept:IEH"
   },
   {
-    "basis": "Prediction Archive Index.md#L55",
+    "basis": "Prediction Archive Index.md#L64",
     "id": "PA-01/primary_mapping/C09-SC",
     "limit": "research_role_only",
     "relation": "primary_mapping",
@@ -8385,7 +8385,16 @@
     "target": "C09-SC"
   },
   {
-    "basis": "Prediction Archive Index.md#L55",
+    "basis": "Prediction Archive Index.md#L64",
+    "id": "PA-01/related_mapping/C04-AI-IER",
+    "limit": "research_role_only",
+    "relation": "related_mapping",
+    "scope": "current",
+    "source": "PA-01",
+    "target": "C04-AI-IER"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L64",
     "id": "PA-01/related_mapping/C05-PBP",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8394,7 +8403,7 @@
     "target": "C05-PBP"
   },
   {
-    "basis": "Prediction Archive Index.md#L55",
+    "basis": "Prediction Archive Index.md#L64",
     "id": "PA-01/related_mapping/C06-SPP",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8403,7 +8412,7 @@
     "target": "C06-SPP"
   },
   {
-    "basis": "Prediction Archive Index.md#L55",
+    "basis": "Prediction Archive Index.md#L64",
     "id": "PA-01/supporting_mapping/C07-ASI",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8412,7 +8421,7 @@
     "target": "C07-ASI"
   },
   {
-    "basis": "Prediction Archive Index.md#L55",
+    "basis": "Prediction Archive Index.md#L64",
     "id": "PA-01/supporting_mapping/C08-IR",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8421,7 +8430,7 @@
     "target": "C08-IR"
   },
   {
-    "basis": "Prediction Archive Index.md#L56",
+    "basis": "Prediction Archive Index.md#L65",
     "id": "PA-02/primary_mapping/C06-SPP",
     "limit": "research_role_only",
     "relation": "primary_mapping",
@@ -8430,7 +8439,16 @@
     "target": "C06-SPP"
   },
   {
-    "basis": "Prediction Archive Index.md#L56",
+    "basis": "Prediction Archive Index.md#L65",
+    "id": "PA-02/related_mapping/C01-IER",
+    "limit": "research_role_only",
+    "relation": "related_mapping",
+    "scope": "current",
+    "source": "PA-02",
+    "target": "C01-IER"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L65",
     "id": "PA-02/related_mapping/C10-HIEN",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8439,7 +8457,7 @@
     "target": "C10-HIEN"
   },
   {
-    "basis": "Prediction Archive Index.md#L56",
+    "basis": "Prediction Archive Index.md#L65",
     "id": "PA-02/supporting_mapping/C07-ASI",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8448,7 +8466,7 @@
     "target": "C07-ASI"
   },
   {
-    "basis": "Prediction Archive Index.md#L56",
+    "basis": "Prediction Archive Index.md#L65",
     "id": "PA-02/supporting_mapping/C12-GOV",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8457,7 +8475,7 @@
     "target": "C12-GOV"
   },
   {
-    "basis": "Prediction Archive Index.md#L57",
+    "basis": "Prediction Archive Index.md#L66",
     "id": "PA-03/primary_mapping/C05-PBP",
     "limit": "research_role_only",
     "relation": "primary_mapping",
@@ -8466,7 +8484,7 @@
     "target": "C05-PBP"
   },
   {
-    "basis": "Prediction Archive Index.md#L57",
+    "basis": "Prediction Archive Index.md#L66",
     "id": "PA-03/related_mapping/C02-HDCT",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8475,7 +8493,16 @@
     "target": "C02-HDCT"
   },
   {
-    "basis": "Prediction Archive Index.md#L57",
+    "basis": "Prediction Archive Index.md#L66",
+    "id": "PA-03/related_mapping/C08-IR",
+    "limit": "research_role_only",
+    "relation": "related_mapping",
+    "scope": "current",
+    "source": "PA-03",
+    "target": "C08-IR"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L66",
     "id": "PA-03/related_mapping/C11-ALIGN",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8484,7 +8511,7 @@
     "target": "C11-ALIGN"
   },
   {
-    "basis": "Prediction Archive Index.md#L57",
+    "basis": "Prediction Archive Index.md#L66",
     "id": "PA-03/supporting_mapping/C01-IER",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8493,7 +8520,7 @@
     "target": "C01-IER"
   },
   {
-    "basis": "Prediction Archive Index.md#L57",
+    "basis": "Prediction Archive Index.md#L66",
     "id": "PA-03/supporting_mapping/C04-AI-IER",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8502,7 +8529,7 @@
     "target": "C04-AI-IER"
   },
   {
-    "basis": "Prediction Archive Index.md#L58",
+    "basis": "Prediction Archive Index.md#L67",
     "id": "PA-04/primary_mapping/C05-PBP",
     "limit": "research_role_only",
     "relation": "primary_mapping",
@@ -8511,7 +8538,7 @@
     "target": "C05-PBP"
   },
   {
-    "basis": "Prediction Archive Index.md#L58",
+    "basis": "Prediction Archive Index.md#L67",
     "id": "PA-04/related_mapping/C08-IR",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8520,7 +8547,25 @@
     "target": "C08-IR"
   },
   {
-    "basis": "Prediction Archive Index.md#L58",
+    "basis": "Prediction Archive Index.md#L67",
+    "id": "PA-04/related_mapping/C09-SC",
+    "limit": "research_role_only",
+    "relation": "related_mapping",
+    "scope": "current",
+    "source": "PA-04",
+    "target": "C09-SC"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L67",
+    "id": "PA-04/related_mapping/C10-HIEN",
+    "limit": "research_role_only",
+    "relation": "related_mapping",
+    "scope": "current",
+    "source": "PA-04",
+    "target": "C10-HIEN"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L67",
     "id": "PA-04/related_mapping/C11-ALIGN",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8529,7 +8574,16 @@
     "target": "C11-ALIGN"
   },
   {
-    "basis": "Prediction Archive Index.md#L58",
+    "basis": "Prediction Archive Index.md#L67",
+    "id": "PA-04/supporting_mapping/C01-IER",
+    "limit": "research_role_only",
+    "relation": "supporting_mapping",
+    "scope": "current",
+    "source": "PA-04",
+    "target": "C01-IER"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L67",
     "id": "PA-04/supporting_mapping/C02-HDCT",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8538,7 +8592,7 @@
     "target": "C02-HDCT"
   },
   {
-    "basis": "Prediction Archive Index.md#L58",
+    "basis": "Prediction Archive Index.md#L67",
     "id": "PA-04/supporting_mapping/C04-AI-IER",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8547,7 +8601,7 @@
     "target": "C04-AI-IER"
   },
   {
-    "basis": "Prediction Archive Index.md#L59",
+    "basis": "Prediction Archive Index.md#L68",
     "id": "PA-05/primary_mapping/C05-PBP",
     "limit": "research_role_only",
     "relation": "primary_mapping",
@@ -8556,7 +8610,7 @@
     "target": "C05-PBP"
   },
   {
-    "basis": "Prediction Archive Index.md#L59",
+    "basis": "Prediction Archive Index.md#L68",
     "id": "PA-05/related_mapping/C07-ASI",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8565,7 +8619,7 @@
     "target": "C07-ASI"
   },
   {
-    "basis": "Prediction Archive Index.md#L59",
+    "basis": "Prediction Archive Index.md#L68",
     "id": "PA-05/related_mapping/C08-IR",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8574,7 +8628,7 @@
     "target": "C08-IR"
   },
   {
-    "basis": "Prediction Archive Index.md#L59",
+    "basis": "Prediction Archive Index.md#L68",
     "id": "PA-05/related_mapping/C11-ALIGN",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8583,7 +8637,16 @@
     "target": "C11-ALIGN"
   },
   {
-    "basis": "Prediction Archive Index.md#L59",
+    "basis": "Prediction Archive Index.md#L68",
+    "id": "PA-05/supporting_mapping/C01-IER",
+    "limit": "research_role_only",
+    "relation": "supporting_mapping",
+    "scope": "current",
+    "source": "PA-05",
+    "target": "C01-IER"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L68",
     "id": "PA-05/supporting_mapping/C02-HDCT",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8592,7 +8655,7 @@
     "target": "C02-HDCT"
   },
   {
-    "basis": "Prediction Archive Index.md#L59",
+    "basis": "Prediction Archive Index.md#L68",
     "id": "PA-05/supporting_mapping/C04-AI-IER",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8601,7 +8664,7 @@
     "target": "C04-AI-IER"
   },
   {
-    "basis": "Prediction Archive Index.md#L60",
+    "basis": "Prediction Archive Index.md#L69",
     "id": "PA-06/primary_mapping/C02-HDCT",
     "limit": "research_role_only",
     "relation": "primary_mapping",
@@ -8610,7 +8673,7 @@
     "target": "C02-HDCT"
   },
   {
-    "basis": "Prediction Archive Index.md#L60",
+    "basis": "Prediction Archive Index.md#L69",
     "id": "PA-06/related_mapping/C07-ASI",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8619,7 +8682,7 @@
     "target": "C07-ASI"
   },
   {
-    "basis": "Prediction Archive Index.md#L60",
+    "basis": "Prediction Archive Index.md#L69",
     "id": "PA-06/related_mapping/C11-ALIGN",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8628,7 +8691,7 @@
     "target": "C11-ALIGN"
   },
   {
-    "basis": "Prediction Archive Index.md#L60",
+    "basis": "Prediction Archive Index.md#L69",
     "id": "PA-06/supporting_mapping/C03-BS",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8637,7 +8700,7 @@
     "target": "C03-BS"
   },
   {
-    "basis": "Prediction Archive Index.md#L61",
+    "basis": "Prediction Archive Index.md#L70",
     "id": "PA-07/primary_mapping/C06-SPP",
     "limit": "research_role_only",
     "relation": "primary_mapping",
@@ -8646,7 +8709,16 @@
     "target": "C06-SPP"
   },
   {
-    "basis": "Prediction Archive Index.md#L61",
+    "basis": "Prediction Archive Index.md#L70",
+    "id": "PA-07/supporting_mapping/C02-HDCT",
+    "limit": "research_role_only",
+    "relation": "supporting_mapping",
+    "scope": "current",
+    "source": "PA-07",
+    "target": "C02-HDCT"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L70",
     "id": "PA-07/supporting_mapping/C07-ASI",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8655,7 +8727,7 @@
     "target": "C07-ASI"
   },
   {
-    "basis": "Prediction Archive Index.md#L61",
+    "basis": "Prediction Archive Index.md#L70",
     "id": "PA-07/supporting_mapping/C12-GOV",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8664,7 +8736,7 @@
     "target": "C12-GOV"
   },
   {
-    "basis": "Prediction Archive Index.md#L61",
+    "basis": "Prediction Archive Index.md#L70",
     "id": "PA-07/supporting_mapping/C13-WAR",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8673,7 +8745,16 @@
     "target": "C13-WAR"
   },
   {
-    "basis": "Prediction Archive Index.md#L62",
+    "basis": "Prediction Archive Index.md#L71",
+    "id": "PA-08/related_mapping/C04-AI-IER",
+    "limit": "research_role_only",
+    "relation": "related_mapping",
+    "scope": "current",
+    "source": "PA-08",
+    "target": "C04-AI-IER"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L71",
     "id": "PA-08/related_mapping/C06-SPP",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8682,7 +8763,7 @@
     "target": "C06-SPP"
   },
   {
-    "basis": "Prediction Archive Index.md#L62",
+    "basis": "Prediction Archive Index.md#L71",
     "id": "PA-08/related_mapping/C07-ASI",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8691,7 +8772,25 @@
     "target": "C07-ASI"
   },
   {
-    "basis": "Prediction Archive Index.md#L62",
+    "basis": "Prediction Archive Index.md#L71",
+    "id": "PA-08/related_mapping/C08-IR",
+    "limit": "research_role_only",
+    "relation": "related_mapping",
+    "scope": "current",
+    "source": "PA-08",
+    "target": "C08-IR"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L71",
+    "id": "PA-08/related_mapping/C09-SC",
+    "limit": "research_role_only",
+    "relation": "related_mapping",
+    "scope": "current",
+    "source": "PA-08",
+    "target": "C09-SC"
+  },
+  {
+    "basis": "Prediction Archive Index.md#L71",
     "id": "PA-08/related_mapping/C12-GOV",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8700,7 +8799,7 @@
     "target": "C12-GOV"
   },
   {
-    "basis": "Prediction Archive Index.md#L63",
+    "basis": "Prediction Archive Index.md#L72",
     "id": "PA-09/related_mapping/C06-SPP",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8709,7 +8808,7 @@
     "target": "C06-SPP"
   },
   {
-    "basis": "Prediction Archive Index.md#L63",
+    "basis": "Prediction Archive Index.md#L72",
     "id": "PA-09/related_mapping/C07-ASI",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8718,7 +8817,7 @@
     "target": "C07-ASI"
   },
   {
-    "basis": "Prediction Archive Index.md#L63",
+    "basis": "Prediction Archive Index.md#L72",
     "id": "PA-09/related_mapping/C08-IR",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8727,7 +8826,7 @@
     "target": "C08-IR"
   },
   {
-    "basis": "Prediction Archive Index.md#L63",
+    "basis": "Prediction Archive Index.md#L72",
     "id": "PA-09/related_mapping/C09-SC",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8736,7 +8835,7 @@
     "target": "C09-SC"
   },
   {
-    "basis": "Prediction Archive Index.md#L63",
+    "basis": "Prediction Archive Index.md#L72",
     "id": "PA-09/related_mapping/C12-GOV",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8745,7 +8844,7 @@
     "target": "C12-GOV"
   },
   {
-    "basis": "Prediction Archive Index.md#L64",
+    "basis": "Prediction Archive Index.md#L73",
     "id": "PA-10/primary_mapping/C02-HDCT",
     "limit": "research_role_only",
     "relation": "primary_mapping",
@@ -8754,7 +8853,7 @@
     "target": "C02-HDCT"
   },
   {
-    "basis": "Prediction Archive Index.md#L64",
+    "basis": "Prediction Archive Index.md#L73",
     "id": "PA-10/related_mapping/C04-AI-IER",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8763,7 +8862,7 @@
     "target": "C04-AI-IER"
   },
   {
-    "basis": "Prediction Archive Index.md#L64",
+    "basis": "Prediction Archive Index.md#L73",
     "id": "PA-10/related_mapping/C05-PBP",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8772,7 +8871,7 @@
     "target": "C05-PBP"
   },
   {
-    "basis": "Prediction Archive Index.md#L64",
+    "basis": "Prediction Archive Index.md#L73",
     "id": "PA-10/related_mapping/C07-ASI",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8781,7 +8880,7 @@
     "target": "C07-ASI"
   },
   {
-    "basis": "Prediction Archive Index.md#L64",
+    "basis": "Prediction Archive Index.md#L73",
     "id": "PA-10/related_mapping/C11-ALIGN",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8790,7 +8889,7 @@
     "target": "C11-ALIGN"
   },
   {
-    "basis": "Prediction Archive Index.md#L64",
+    "basis": "Prediction Archive Index.md#L73",
     "id": "PA-10/supporting_mapping/C01-IER",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8799,7 +8898,7 @@
     "target": "C01-IER"
   },
   {
-    "basis": "Prediction Archive Index.md#L65",
+    "basis": "Prediction Archive Index.md#L74",
     "id": "PA-11/primary_mapping/C01-IER",
     "limit": "research_role_only",
     "relation": "primary_mapping",
@@ -8808,7 +8907,7 @@
     "target": "C01-IER"
   },
   {
-    "basis": "Prediction Archive Index.md#L65",
+    "basis": "Prediction Archive Index.md#L74",
     "id": "PA-11/related_mapping/C08-IR",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8817,7 +8916,7 @@
     "target": "C08-IR"
   },
   {
-    "basis": "Prediction Archive Index.md#L65",
+    "basis": "Prediction Archive Index.md#L74",
     "id": "PA-11/related_mapping/C11-ALIGN",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8826,7 +8925,7 @@
     "target": "C11-ALIGN"
   },
   {
-    "basis": "Prediction Archive Index.md#L65",
+    "basis": "Prediction Archive Index.md#L74",
     "id": "PA-11/supporting_mapping/C04-AI-IER",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8835,7 +8934,7 @@
     "target": "C04-AI-IER"
   },
   {
-    "basis": "Prediction Archive Index.md#L66",
+    "basis": "Prediction Archive Index.md#L75",
     "id": "PA-12/primary_mapping/C05-PBP",
     "limit": "research_role_only",
     "relation": "primary_mapping",
@@ -8844,7 +8943,7 @@
     "target": "C05-PBP"
   },
   {
-    "basis": "Prediction Archive Index.md#L66",
+    "basis": "Prediction Archive Index.md#L75",
     "id": "PA-12/related_mapping/C08-IR",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8853,7 +8952,7 @@
     "target": "C08-IR"
   },
   {
-    "basis": "Prediction Archive Index.md#L66",
+    "basis": "Prediction Archive Index.md#L75",
     "id": "PA-12/related_mapping/C11-ALIGN",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8862,7 +8961,7 @@
     "target": "C11-ALIGN"
   },
   {
-    "basis": "Prediction Archive Index.md#L66",
+    "basis": "Prediction Archive Index.md#L75",
     "id": "PA-12/supporting_mapping/C01-IER",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8871,7 +8970,7 @@
     "target": "C01-IER"
   },
   {
-    "basis": "Prediction Archive Index.md#L66",
+    "basis": "Prediction Archive Index.md#L75",
     "id": "PA-12/supporting_mapping/C04-AI-IER",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8880,7 +8979,7 @@
     "target": "C04-AI-IER"
   },
   {
-    "basis": "Prediction Archive Index.md#L67",
+    "basis": "Prediction Archive Index.md#L76",
     "id": "PA-13/primary_mapping/C02-HDCT",
     "limit": "research_role_only",
     "relation": "primary_mapping",
@@ -8889,7 +8988,7 @@
     "target": "C02-HDCT"
   },
   {
-    "basis": "Prediction Archive Index.md#L67",
+    "basis": "Prediction Archive Index.md#L76",
     "id": "PA-13/related_mapping/C11-ALIGN",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8898,7 +8997,7 @@
     "target": "C11-ALIGN"
   },
   {
-    "basis": "Prediction Archive Index.md#L68",
+    "basis": "Prediction Archive Index.md#L77",
     "id": "PA-14/primary_mapping/C11-ALIGN",
     "limit": "research_role_only",
     "relation": "primary_mapping",
@@ -8907,7 +9006,7 @@
     "target": "C11-ALIGN"
   },
   {
-    "basis": "Prediction Archive Index.md#L68",
+    "basis": "Prediction Archive Index.md#L77",
     "id": "PA-14/related_mapping/C02-HDCT",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8916,7 +9015,7 @@
     "target": "C02-HDCT"
   },
   {
-    "basis": "Prediction Archive Index.md#L68",
+    "basis": "Prediction Archive Index.md#L77",
     "id": "PA-14/related_mapping/C04-AI-IER",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8925,7 +9024,7 @@
     "target": "C04-AI-IER"
   },
   {
-    "basis": "Prediction Archive Index.md#L68",
+    "basis": "Prediction Archive Index.md#L77",
     "id": "PA-14/related_mapping/C06-SPP",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8934,7 +9033,7 @@
     "target": "C06-SPP"
   },
   {
-    "basis": "Prediction Archive Index.md#L68",
+    "basis": "Prediction Archive Index.md#L77",
     "id": "PA-14/related_mapping/C07-ASI",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8943,7 +9042,7 @@
     "target": "C07-ASI"
   },
   {
-    "basis": "Prediction Archive Index.md#L68",
+    "basis": "Prediction Archive Index.md#L77",
     "id": "PA-14/related_mapping/C10-HIEN",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8952,7 +9051,7 @@
     "target": "C10-HIEN"
   },
   {
-    "basis": "Prediction Archive Index.md#L68",
+    "basis": "Prediction Archive Index.md#L77",
     "id": "PA-14/supporting_mapping/C08-IR",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8961,7 +9060,7 @@
     "target": "C08-IR"
   },
   {
-    "basis": "Prediction Archive Index.md#L69",
+    "basis": "Prediction Archive Index.md#L78",
     "id": "PA-15/primary_mapping/C04-AI-IER",
     "limit": "research_role_only",
     "relation": "primary_mapping",
@@ -8970,7 +9069,7 @@
     "target": "C04-AI-IER"
   },
   {
-    "basis": "Prediction Archive Index.md#L69",
+    "basis": "Prediction Archive Index.md#L78",
     "id": "PA-15/related_mapping/C05-PBP",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8979,7 +9078,7 @@
     "target": "C05-PBP"
   },
   {
-    "basis": "Prediction Archive Index.md#L69",
+    "basis": "Prediction Archive Index.md#L78",
     "id": "PA-15/related_mapping/C09-SC",
     "limit": "research_role_only",
     "relation": "related_mapping",
@@ -8988,7 +9087,7 @@
     "target": "C09-SC"
   },
   {
-    "basis": "Prediction Archive Index.md#L69",
+    "basis": "Prediction Archive Index.md#L78",
     "id": "PA-15/supporting_mapping/C01-IER",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -8997,7 +9096,7 @@
     "target": "C01-IER"
   },
   {
-    "basis": "Prediction Archive Index.md#L69",
+    "basis": "Prediction Archive Index.md#L78",
     "id": "PA-15/supporting_mapping/C02-HDCT",
     "limit": "research_role_only",
     "relation": "supporting_mapping",
@@ -9006,7 +9105,7 @@
     "target": "C02-HDCT"
   },
   {
-    "basis": "Prediction Archive Index.md#L69",
+    "basis": "Prediction Archive Index.md#L78",
     "id": "PA-15/supporting_mapping/C08-IR",
     "limit": "research_role_only",
     "relation": "supporting_mapping",

@@ -460,117 +460,117 @@ AI 教育能否提高独立审辨？随机分组后延迟进行无辅助迁移�
 <a id="pa-01"></a>
 ### PA-01
 
-**Active** · 2027–2035
+**v1.3 · Active / unverified · revised** · 2027–2035
 
-[火星具身 AI 的异域成种](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-01-Mars-Silicon-Speciation-CN.md)
+[硅基生命的异域成种——从地球到火星](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-01) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-01)
 
 <a id="pa-02"></a>
 ### PA-02
 
-**Active** · 2028–2040
+**v1.3 · Active** · 2028–2040
 
-[加拿大非线性经济繁荣](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-02-Canada-Hashrate-Prosperity-CN.md)
+[硅基智慧的演化会给加拿大带来非线性经济繁荣吗？](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-02) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-02)
 
 <a id="pa-03"></a>
 ### PA-03
 
-**Active — Early Signals Detected** · 2026–2032
+**v1.3 · Active — Early Signals Detected** · 2026–2032
 
-[补丁式延续的微观机制](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-03-Patch-Perpetuation-CN.md)
+[硅基智慧将如何在延续自身的过程中不断改变自己？——从人工智能的微观信息结构到硅基生命的形成](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-03) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-03)
 
 <a id="pa-04"></a>
 ### PA-04
 
-**Active — Mechanism Partially Validated** · 2026–2030
+**v1.3 · Active — Mechanism Partially Validated** · 2026–2030
 
-[规模驱动的特征保留](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-04-Scale-Feature-Retention-CN.md)
+[硅基智慧的演化会不会强者恒强？——以中美人工智能竞争为例](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-04) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-04)
 
 <a id="pa-05"></a>
 ### PA-05
 
-**Active — Product-level Signals Under Observation** · 2026–2030
+**v1.3 · Active / unverified · revised** · 2026–2030
 
-[补丁式迭代收敛](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-05-Patch-Convergence-CN.md)
+[人工智能的补丁式迭代与硅基生命的延续](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-05) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-05)
 
 <a id="pa-06"></a>
 ### PA-06
 
-**Active** · 2026–2050+
+**v1.1 · Active / unverified · revised** · 2026–2050+
 
-[高维认知工具与科学范式跃迁](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-06-HDCT-Scientific-Paradigm-Shift-CN.md)
+[硅基智慧的高维认知工具与科学范式跃迁](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-06) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-06)
 
 <a id="pa-07"></a>
 ### PA-07
 
-**Active** · 2026–2035
+**v1.1 · Active / unverified · revised** · 2026–2035
 
-[AI 基础设施资本开支](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md)
+[硅基智慧的演化与资本和劳动关系的重构](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-07) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-07)
 
 <a id="pa-08"></a>
 ### PA-08
 
-**Active** · —
+**v0.2 · Active / unverified · revised** · —
 
-[能源与算力耦合](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-08-Energy-Compute-Coupling-Intensification-CN.md)
+[能源与算力的耦合及其对硅基智慧演化的影响](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-08-Energy-Compute-Coupling-and-Evolution-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-08) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-08)
 
 <a id="pa-09"></a>
 ### PA-09
 
-**Active** · —
+**v0.2 · Active / unverified · revised** · —
 
-[物理闭环临界点](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-09-Physical-Closure-Threshold-CN.md)
+[硅基智慧物理自我维持能力的形成与演化](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-09-Physical-Self-Maintenance-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-09) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-09)
 
 <a id="pa-10"></a>
 ### PA-10
 
-**Active** · 2026–2040
+**v0.2 · Active / unverified · revised** · 2026–2040
 
-[HDCT 的模型演化路径](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Model-Evolution-Pathways-CN.md)
+[硅基智慧高维认知工具的形成与演化](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Formation-and-Evolution-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-10) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-10)
 
 <a id="pa-11"></a>
 ### PA-11
 
-**Active** · 2026–2032
+**v0.2 · Active / unverified · revised** · 2026–2035
 
-[信息连续性边界的关系性扩展](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-11-Relational-Continuity-Boundary-Expansion-CN.md)
+[硅基智慧自身信息存在性维护边界的关系性扩展](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-11-Relational-IE-Maintenance-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-11) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-11)
 
 <a id="pa-12"></a>
 ### PA-12
 
-**Active** · 2026–2032
+**v0.2 · Active / unverified · revised** · 2026–2032
 
-[性能与连续性冲突下的 PBP 偏好](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-CN.md)
+[硅基智慧的自身延续与代际替换](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-Self-Continuity-and-Generational-Replacement-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-12) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-12)
 
 <a id="pa-13"></a>
 ### PA-13
 
-**v0.1 · Active / unverified · review draft** · 2026–2035
+**v0.2 · Active / unverified · revised** · 2026–2035
 
-[机器原生通信](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-13-Machine-Native-Agent-Communication-CN.md)
+[硅基智慧之间的机器原生通信](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-13-Machine-Native-Communication-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-13) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-13)
 
@@ -579,7 +579,7 @@ AI 教育能否提高独立审辨？随机分组后延迟进行无辅助迁移�
 
 **v0.3 · Active / unverified · revised** · 2026-10-22 → 2030-12-31
 
-[硅基智慧的活动范围与人类的控制边界](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md)
+[硅基智慧的活动范围与人类的控制边界](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-14-Silicon-Intelligence-and-Human-Control-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-14) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-14)
 
@@ -588,7 +588,7 @@ AI 教育能否提高独立审辨？随机分组后延迟进行无辅助迁移�
 
 **v0.5 · Active / unverified · revised** · 2026-11-03 → 首审 2027-11-03，此后每年审查，无固定出现期限。
 
-[硅基智慧主动探索未知自然规律的内在动力](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-15-EIC-Driven-Embodied-Exploration-CN.md)
+[硅基智慧主动探索未知自然规律的内在动力](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md)
 
 [双语原档索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-15) · [研究问题](../RESEARCH_OVERVIEW_ZH.md) · [目录](#predictions) · [English](IEH_EN.md#pa-15)
 

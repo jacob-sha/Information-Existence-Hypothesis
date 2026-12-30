@@ -84,6 +84,9 @@ def files(root, prediction=False):
     if prediction:
         paths = [INDEX, "PREDICTION_MAPPING_POLICY.md"] + [
             p.name for p in root.glob("PA-*.md") if re.fullmatch(r"PA-\d+-[\w.-]+-(?:CN|EN)\.md", p.name)]
+        paths += ["metadata/" + p.name for p in (root / "metadata").glob("PA-*.json")]
+        if (root / "identity.json").exists():
+            paths.append("identity.json")
     else:
         paths = [REG, MAP, GUIDE, "glossary/ABBREVIATIONS.md"]
         for lang in LANG:
@@ -248,7 +251,7 @@ def claim_tables(g,data):
 
 
 
-def prediction_fields(s, q, key):
+def prediction_fields(s, q, key, record=None):
     """Read the two archive conventions, retaining the precision of original dates."""
     yaml=s.startswith("---\n")
     top=s.split("\n---",1)[0] if yaml else s.split("## Metadata",1)[-1].split("\n## ",1)[0]
@@ -256,7 +259,8 @@ def prediction_fields(s, q, key):
         pat=rf"^{a}:[ \t]*(.*)$" if yaml else rf"^- \*\*(?:{b}):\*\*[ \t]*(.*)$"
         match=re.search(pat,top,re.M|re.I)
         return (match[1].strip(' " ') or None) if match else None
-    require(field("prediction_id","Prediction ID|ID")==key or (not yaml and s.startswith("# "+key)),q+" ID")
+    if not record or yaml:
+        require(field("prediction_id","Prediction ID|ID")==key or (not yaml and s.startswith("# "+key)),q+" ID")
     roles={}
     for role in ROLE:
         pat=rf"^{role}_corollaries:" if yaml else rf"^- \*\*{role} (?:IEH )?Corollaries:\*\*"
@@ -265,6 +269,22 @@ def prediction_fields(s, q, key):
     meta=dict(created=field("created","Date Created|Created"), updated=field("last_updated","Date Updated|Updated"),
               source_status=field("status","Status"), legacy_phase=field("legacy_phase","Legacy Phase"),
               phase=field("phase","Phase"), declared_window=field("window","Estimated Verification Window"))
+    if record:
+        source = record.get("source_fields", {})
+        shared = dict(created=record["created"], updated=record["updated"],
+                      source_status=record["status"], legacy_phase=record["history"].get("legacy_phase"),
+                      phase=source.get("phase", record.get("stage")), declared_window=source.get("window"))
+        if yaml:
+            require(meta == shared and roles == record["roles"], "Conflicting prediction sources " + q)
+        else:
+            require(s.startswith("# " + key), "Missing prediction heading " + q)
+            marker = re.search(r"(?m)^## (?:一、|I\. )", s)
+            require(marker, "Missing first section " + q)
+            body = re.sub(r'<a id="(?:a3-core|a3-history|a3-evidence)"></a>\n\n', '', s[marker.start():])
+            language = "zh" if q.endswith("-CN.md") else "en"
+            require(digest(body.encode()) == record["languages"][language]["body_sha256"],
+                    "Unreviewed body change " + q)
+        meta, roles = shared, record["roles"]
     require(meta["created"] and meta["source_status"],q+" missing status or creation")
     headings=list(re.finditer(r"(?m)^#{2,3} (.+)$",s))
     # Article-style records put the predictions after the introduction.
@@ -295,6 +315,18 @@ def prediction_fields(s, q, key):
 
 def predictions(g,pa):
     text=pa[INDEX]
+    shared = {}
+    identity = json.loads(pa["identity.json"]) if "identity.json" in pa else None
+    for filename in pa:
+        if not filename.startswith("metadata/"):
+            continue
+        record = json.loads(pa[filename])
+        key = record["id"]
+        require(identity and identity["author"] == "Jacob Sha" and
+                identity["orcid"] == "https://orcid.org/0009-0002-0142-2048", "Archive attribution")
+        require(filename == "metadata/" + key + ".json" and set(record["languages"]) == set(LANG),
+                "Unexpected prediction metadata " + filename)
+        unique(shared, key, record)
     maps,reverse,legacy={},{},{}
     files_seen=set()
     for n,r in rows(text):
@@ -309,6 +341,7 @@ def predictions(g,pa):
         if not r[0].startswith('<a id="pa-'):continue
         key=r[0].split("</a>")[-1]
         ids,basis=maps[key]
+        record = shared.get(key)
         review=[(i,plain(s)) for i,s in enumerate(text.splitlines(),1) if s.startswith("- ["+key+"]")]
         state=r[4]
         paths,statements,tests={},{},{}
@@ -316,8 +349,14 @@ def predictions(g,pa):
         for lang,col,tag in zip(LANG,(1,2),("CN","EN")):
             q=links(r[col])[0].removeprefix("./")
             require(q.startswith(key+"-") and q.endswith("-"+tag+".md"),key+" filename")
+            if record:
+                edition = record["languages"][lang]
+                require(edition["file"] == q and edition["title"] == plain(r[col]), "Edition drift " + q)
+                if not pa[q].startswith("---\n"):
+                    require(identity["orcid"] in pa[q] and identity["theory"][lang] in pa[q],
+                            "Attribution drift " + q)
             files_seen.add(q)
-            meta,roles,statements[lang],tests[lang]=prediction_fields(pa[q],q,key)
+            meta,roles,statements[lang],tests[lang]=prediction_fields(pa[q],q,key,record)
             require(common in (None,meta),f"Metadata drift {q} {meta} {common}")
             common=meta
             require(roles==ids,f"Mapping drift {q} {roles} {ids}")
@@ -325,11 +364,21 @@ def predictions(g,pa):
         require(common["source_status"] in state,key+" status drift")
         require(common["declared_window"] in (None,r[3]),key+" window drift")
         pieces=state.split(" · ")
+        if record:
+            require(record["version"] == pieces[0] and record["window"] == (None if r[3]=="—" else r[3]),
+                    "Version or window drift " + key)
+            label = record["evidence"]
+            expected = record["version"] + " · " + record["status"]
+            if label == "unverified":
+                expected += " / unverified · " + record["editorial"].lower()
+            elif label:
+                expected += " — " + label
+            require(state == expected, "Evidence status drift " + key)
         g.add("predictions",key,**common,roles=ids,archive_state=state,
               administrative_status=common["source_status"].split(" — ")[0],
-              evidence_status=(state.split(" — ")[1] if " — " in state else
+              evidence_status=record["evidence"] if record else (state.split(" — ")[1] if " — " in state else
                                "unverified" if "unverified" in state else None),
-              editorial_status=pieces[-1] if len(pieces)>1 else None,
+              editorial_status=record["editorial"].lower() if record else pieces[-1] if len(pieces)>1 else None,
               version=pieces[0] if pieces[0].startswith("v") else None,
               window=None if r[3]=="—" else r[3],
               review=[dict(record=v,basis=at(INDEX,i)) for i,v in review],
@@ -338,7 +387,9 @@ def predictions(g,pa):
         for role,cs in ids.items():
             for code in cs:
                 g.edge(key,role+"_mapping",code,basis,limit="research_role_only")
-    require(files_seen==set(pa)-{INDEX,"PREDICTION_MAPPING_POLICY.md"},"Unindexed PA file")
+    require(set(shared) <= set(maps), "Unindexed prediction metadata")
+    auxiliary = {"metadata/" + k + ".json" for k in shared} | {"identity.json"}
+    require(files_seen==set(pa)-auxiliary-{INDEX,"PREDICTION_MAPPING_POLICY.md"},"Unindexed PA file")
     require(set(maps)==set(g.data["predictions"]),"PA index mismatch")
     for key in g.data["corollaries"]:
         for i,role in enumerate(ROLE):

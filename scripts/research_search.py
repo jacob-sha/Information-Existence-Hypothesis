@@ -158,6 +158,15 @@ def resolve(query, data, manifest=None):
         if any(needle == norm(name).replace("’", "'") for name in names):
             title_hits.append(row["id"])
     if title_hits:
+        # A historical search alias can also be an exact IEH concept.
+        # Keep the definition first and the archive searchable by the same label.
+        for concept in data["concepts"]:
+            names = list(concept["name"].values())
+            labels = names + [s.split("（")[0].split(" (")[0] for s in names]
+            if concept["abbreviation"]:
+                labels.append(concept["abbreviation"])
+            if any(norm(label) == norm(text) for label in labels):
+                return [concept["id"], *title_hits], [], "glossary", []
         return title_hits, [], "title", []
     if manifest and re.fullmatch(r"(?:https?://orcid\.org/\S+|\d{4}-\d{4}-\S+)", text):
         if text in (manifest["identity"]["orcid"], manifest["identity"]["orcid"].split("/")[-1]):

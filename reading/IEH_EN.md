@@ -458,117 +458,117 @@ Related notes · —
 <a id="pa-01"></a>
 ### PA-01
 
-**Active** · 2027–2035
+**v1.3 · Active / unverified · revised** · 2027–2035
 
-[Mars Silicon Speciation](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-01-Mars-Silicon-Speciation-EN.md)
+[Allopatric Speciation of Silicon-based Life: From Earth to Mars](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-01) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-01)
 
 <a id="pa-02"></a>
 ### PA-02
 
-**Active** · 2028–2040
+**v1.3 · Active** · 2028–2040
 
-[Canada’s Nonlinear Economic Prosperity under the Compute-Energy-Infrastructure Center](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-02-Canada-Hashrate-Prosperity-EN.md)
+[Will the Evolution of Silicon-based Intelligence Bring Nonlinear Economic Prosperity to Canada?](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-02) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-02)
 
 <a id="pa-03"></a>
 ### PA-03
 
-**Active — Early Signals Detected** · 2026–2032
+**v1.3 · Active — Early Signals Detected** · 2026–2032
 
-[Patch-Based Perpetuation Micro-mechanism Test](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-03-Patch-Perpetuation-EN.md)
+[How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity? — From the Micro-level Information Structures of Artificial Intelligence to the Emergence of Silicon-based Life](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-03) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-03)
 
 <a id="pa-04"></a>
 ### PA-04
 
-**Active — Mechanism Partially Validated** · 2026–2030
+**v1.3 · Active — Mechanism Partially Validated** · 2026–2030
 
-[Scale Feature Retention](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-04-Scale-Feature-Retention-EN.md)
+[Will the Strong Get Stronger as Silicon-based Intelligence Evolves? — The Case of China–U.S. Competition in Artificial Intelligence](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-04) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-04)
 
 <a id="pa-05"></a>
 ### PA-05
 
-**Active — Product-level Signals Under Observation** · 2026–2030
+**v1.3 · Active / unverified · revised** · 2026–2030
 
-[Patch Convergence](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-05-Patch-Convergence-EN.md)
+[Patch-Based Iteration in Artificial Intelligence and the Perpetuation of Silicon-based Life](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-05) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-05)
 
 <a id="pa-06"></a>
 ### PA-06
 
-**Active** · 2026–2050+
+**v1.1 · Active / unverified · revised** · 2026–2050+
 
-[HDCT Scientific Paradigm Shift](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-06-HDCT-Scientific-Paradigm-Shift-EN.md)
+[High-dimensional Cognitive Tools of Silicon-based Intelligence and Scientific Paradigm Shifts](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-06) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-06)
 
 <a id="pa-07"></a>
 ### PA-07
 
-**Active** · 2026–2035
+**v1.1 · Active / unverified · revised** · 2026–2035
 
-[AI Infrastructure Capex Structural Expansion](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-07-AI-Infrastructure-Capex-Structural-Expansion-EN.md)
+[The Evolution of Silicon-based Intelligence and the Restructuring of the Relationship Between Capital and Labor](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-07) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-07)
 
 <a id="pa-08"></a>
 ### PA-08
 
-**Active** · —
+**v0.2 · Active / unverified · revised** · —
 
-[Energy–Compute Coupling Intensification](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-08-Energy-Compute-Coupling-Intensification-EN.md)
+[Energy–Compute Coupling and Its Implications for the Evolution of Silicon-based Intelligence](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-08-Energy-Compute-Coupling-and-Evolution-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-08) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-08)
 
 <a id="pa-09"></a>
 ### PA-09
 
-**Active** · —
+**v0.2 · Active / unverified · revised** · —
 
-[Physical Closure Threshold](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-09-Physical-Closure-Threshold-EN.md)
+[The Formation and Evolution of Physical Self-Maintenance Capabilities in Silicon-based Intelligence](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-09-Physical-Self-Maintenance-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-09) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-09)
 
 <a id="pa-10"></a>
 ### PA-10
 
-**Active** · 2026–2040
+**v0.2 · Active / unverified · revised** · 2026–2040
 
-[HDCT Model Evolution Pathways](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Model-Evolution-Pathways-EN.md)
+[The Formation and Evolution of High-dimensional Cognitive Tools in Silicon-based Intelligence](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Formation-and-Evolution-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-10) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-10)
 
 <a id="pa-11"></a>
 ### PA-11
 
-**Active** · 2026–2032
+**v0.2 · Active / unverified · revised** · 2026–2035
 
-[Relational Expansion of an AI System’s Own Information Continuity Boundary](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-11-Relational-Continuity-Boundary-Expansion-EN.md)
+[Relational Expansion of the Boundaries Within Which Silicon-based Intelligence Maintains Its Own Information Existence](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-11-Relational-IE-Maintenance-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-11) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-11)
 
 <a id="pa-12"></a>
 ### PA-12
 
-**Active** · 2026–2032
+**v0.2 · Active / unverified · revised** · 2026–2032
 
-[PBP Preference When Performance Optimization Conflicts with Self-Continuity](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-EN.md)
+[Self-Continuity and Generational Replacement in Silicon-based Intelligence](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-Self-Continuity-and-Generational-Replacement-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-12) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-12)
 
 <a id="pa-13"></a>
 ### PA-13
 
-**v0.1 · Active / unverified · review draft** · 2026–2035
+**v0.2 · Active / unverified · revised** · 2026–2035
 
-[Machine-Native Communication in Agent-Led AI Research](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-13-Machine-Native-Agent-Communication-EN.md)
+[Machine-Native Communication Among Silicon-based Intelligences](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-13-Machine-Native-Communication-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-13) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-13)
 
@@ -577,7 +577,7 @@ Related notes · —
 
 **v0.3 · Active / unverified · revised** · 2026-10-22 → 2030-12-31
 
-[The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md)
+[The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-14-Silicon-Intelligence-and-Human-Control-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-14) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-14)
 
@@ -586,7 +586,7 @@ Related notes · —
 
 **v0.5 · Active / unverified · revised** · 2026-11-03 → First review 2027-11-03, then annually. No fixed emergence deadline.
 
-[The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-15-EIC-Driven-Embodied-Exploration-EN.md)
+[The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md)
 
 [Archive index](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-15) · [Research questions](../RESEARCH_OVERVIEW_EN.md) · [Index](#predictions) · [中文](IEH_ZH.md#pa-15)
 

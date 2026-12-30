@@ -184,6 +184,11 @@ def drills(docs,pa,data,manifest):
             len(records["sources"])==len(data["sources"])+1,"Supplement counted as note")
     altered=pa.copy()
     r=data["predictions"][0]
+    shared = "metadata/" + r["id"] + ".json"
+    if shared in pa:
+        record = json.loads(pa[shared])
+        record["status"] = "AuditFixture"
+        altered[shared] = json.dumps(record, ensure_ascii=False)
     for path in [b.INDEX,*r["files"].values()]:
         lines=pa[path].splitlines()
         for i,line in enumerate(lines):
