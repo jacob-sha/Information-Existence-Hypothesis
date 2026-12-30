@@ -444,7 +444,7 @@ These dimensions should not be combined into an inference that shared memory, pl
 
 **PA-10:** The existing record explicitly includes mathematics and formal verification as possible early domains. Its registered pathway predates this event. This case is compatible with that domain-specific pathway but does not measure representation revision, machine-native representation, or PA-10's stronger HDCT threshold. It is not an exact prediction hit for this theorem, architecture, or date.
 
-**Internal cross-references:** [Corollary registry](../COROLLARY_REGISTRY.md); [PA-10 English](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Model-Evolution-Pathways-EN.md); [PA-10 Chinese](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Model-Evolution-Pathways-CN.md). These are theoretical references, not independent external evidence.
+**Internal cross-references:** [Corollary registry](../COROLLARY_REGISTRY.md); [PA-10 English](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Formation-and-Evolution-EN.md); [PA-10 Chinese](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Formation-and-Evolution-CN.md). These are theoretical references, not independent external evidence.
 
 ---
 
@@ -454,7 +454,7 @@ These dimensions should not be combined into an inference that shared memory, pl
 
 **PA-10：** 既有档案明确把数学与形式验证列为可能较早发展的领域，其建档早于本事件。本案例与这条领域型路径相容，但没有测量表征修订、机器原生表示或 PA-10 更强的 HDCT 阈值。不能把它写成对该定理、该架构或该日期的精确预测命中。
 
-**内部交叉引用：** [推论登记表](../COROLLARY_REGISTRY.md)；[PA-10 英文](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Model-Evolution-Pathways-EN.md)；[PA-10 中文](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Model-Evolution-Pathways-CN.md)。这些是理论引用，不是独立外部证据。
+**内部交叉引用：** [推论登记表](../COROLLARY_REGISTRY.md)；[PA-10 英文](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Formation-and-Evolution-EN.md)；[PA-10 中文](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Formation-and-Evolution-CN.md)。这些是理论引用，不是独立外部证据。
 
 ---
 

@@ -402,9 +402,9 @@ Together these are distinct evidence dimensions, not interchangeable confirmatio
 
 **PA-10:** Contextual pathway relevance to feedback and representation revision. The report does not directly test whether external research outcomes select new internal representations. Its publication after PA-10's registration does not make it an exact prediction hit.
 
-**PA-13:** The separate prediction record tracks a possible transition toward machine-native exchange and a human-readable translation layer. This note supplies motivating precursor evidence only. The source predates PA-13's local creation and cannot count as a prospective prediction hit. See [PA-13 English](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-13-Machine-Native-Agent-Communication-EN.md) and [PA-13 Chinese](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-13-Machine-Native-Agent-Communication-CN.md). These companion files are local review drafts; remote links become available after a later publication.
+**PA-13:** The separate prediction record tracks a possible transition toward machine-native exchange and a human-readable translation layer. This note supplies motivating precursor evidence only. The source predates PA-13's local creation and cannot count as a prospective prediction hit. See [PA-13 English](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-13-Machine-Native-Agent-Communication-EN.md) and [PA-13 Chinese](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-13-Machine-Native-Agent-Communication-CN.md). These companion files are local review drafts; remote links become available after a later publication.
 
-**Internal references:** [Corollary registry](../COROLLARY_REGISTRY.md); [PA-10 English](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Model-Evolution-Pathways-EN.md); [PA-10 Chinese](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Model-Evolution-Pathways-CN.md). These are theoretical cross-references, not additional external evidence.
+**Internal references:** [Corollary registry](../COROLLARY_REGISTRY.md); [PA-10 English](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Formation-and-Evolution-EN.md); [PA-10 Chinese](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Formation-and-Evolution-CN.md). These are theoretical cross-references, not additional external evidence.
 
 ---
 
@@ -414,9 +414,9 @@ Together these are distinct evidence dimensions, not interchangeable confirmatio
 
 **PA-10：** 对反馈与表征修订路径具有背景性关联。该报告没有直接检验外部研究结果是否筛选出新内部表征。其发表于 PA-10 建档之后，不构成精确预测命中。
 
-**PA-13：** 独立预测档案追踪向机器原生交换与人类可读翻译层迁移的可能性。本笔记只提供启发性前置证据。来源早于 PA-13 本地建档，不能计为前瞻性预测命中。参见 [PA-13 英文](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-13-Machine-Native-Agent-Communication-EN.md)与 [PA-13 中文](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-13-Machine-Native-Agent-Communication-CN.md)。配套文件目前是本地审阅草稿，远程链接需待后续发布后生效。
+**PA-13：** 独立预测档案追踪向机器原生交换与人类可读翻译层迁移的可能性。本笔记只提供启发性前置证据。来源早于 PA-13 本地建档，不能计为前瞻性预测命中。参见 [PA-13 英文](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-13-Machine-Native-Agent-Communication-EN.md)与 [PA-13 中文](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-13-Machine-Native-Agent-Communication-CN.md)。配套文件目前是本地审阅草稿，远程链接需待后续发布后生效。
 
-**内部引用：** [推论登记表](../COROLLARY_REGISTRY.md)；[PA-10 英文](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Model-Evolution-Pathways-EN.md)；[PA-10 中文](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Model-Evolution-Pathways-CN.md)。这些是理论交叉引用，不是新增外部证据。
+**内部引用：** [推论登记表](../COROLLARY_REGISTRY.md)；[PA-10 英文](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Formation-and-Evolution-EN.md)；[PA-10 中文](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-10-HDCT-Formation-and-Evolution-CN.md)。这些是理论交叉引用，不是新增外部证据。
 
 ---
 

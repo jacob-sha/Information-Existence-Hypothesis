@@ -23,7 +23,7 @@
 
 [中文实证矩阵](./IEH_EVIDENCE_MATRIX_ZH.md) · [Evidence matrix](./IEH_EVIDENCE_MATRIX_EN.md) · [Evidence Notes](./evidence-notes/) · [Prediction Archive](https://github.com/jacob-sha/IEH-predictions)
 
-Further reading　[Published essays](https://github.com/jacob-sha/Publications-and-Essays) · [Exploratory Silicon Cambrian model v0.3](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization)
+Further reading　[Published essays](https://github.com/jacob-sha/Publications-and-Essays) · [Mathematical Formalization](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization) · [Silicon Cambrian](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md) · [Super Prosperity Phase](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md)
 
 ---
 

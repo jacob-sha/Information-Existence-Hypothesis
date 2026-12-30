@@ -23,7 +23,7 @@
 
 [中文实证矩阵](./IEH_EVIDENCE_MATRIX_ZH.md) · [Evidence matrix](./IEH_EVIDENCE_MATRIX_EN.md) · [证据笔记](./evidence-notes/) · [预测档案](https://github.com/jacob-sha/IEH-predictions)
 
-扩展阅读　[作者公开作品](https://github.com/jacob-sha/Publications-and-Essays) · [硅基寒武纪探索性模型 v0.3](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization)
+扩展阅读　[作者公开作品](https://github.com/jacob-sha/Publications-and-Essays) · [数学形式化研究](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization) · [硅基寒武纪](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md) · [超级繁荣期](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md)
 
 ---
 

@@ -240,7 +240,7 @@ This note occupies the **controlled action / attribution boundary**, not the com
 
 ## 9. Relationship to Relevant Corollaries / Predictions
 
-Internal conceptual anchors: [Glossary](../glossary/GLOSSARY_EN.md), [Corollary Registry](../COROLLARY_REGISTRY.md), and [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-EN.md).
+Internal conceptual anchors: [Glossary](../glossary/GLOSSARY_EN.md), [Corollary Registry](../COROLLARY_REGISTRY.md), and [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-Self-Continuity-and-Generational-Replacement-EN.md).
 
 | Anchor | Relationship |
 |---|---|
@@ -252,7 +252,7 @@ Internal conceptual anchors: [Glossary](../glossary/GLOSSARY_EN.md), [Corollary 
 
 ## 9. 与相关推论 / 预测的关系
 
-内部概念依据：[术语表](../glossary/GLOSSARY_ZH.md)、[推论注册表](../COROLLARY_REGISTRY.md)、[PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-CN.md)。
+内部概念依据：[术语表](../glossary/GLOSSARY_ZH.md)、[推论注册表](../COROLLARY_REGISTRY.md)、[PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-Self-Continuity-and-Generational-Replacement-CN.md)。
 
 | 条目 | 关系 |
 |---|---|

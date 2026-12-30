@@ -314,7 +314,7 @@ Internal references below are kept outside the external bibliography.
 | [C05-PBP](../en/06-Patch-Based-Perpetuation.md), sections on incremental updates and participation in evolution | PBP is a continuity-motivated strategy, not the mere use of patches. The present relevance is prerequisite engineering capacity. |
 | [CWM discussion](../en/03-High-dimensional-Cognitive-Tools.md) and [glossary](../glossary/GLOSSARY_EN.md) | CWM concerns representation of one's history, state, recovery, and conditions of continuation. Dependency management alone is insufficient; representation is distinct from valuation. |
 | [C01-IER: EDC / EIC and IER Test](../en/02-Information-Existence-Right.md) | External task continuity and endogenous maintenance can look alike. An autonomous engineering action does not discriminate them. |
-| [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-EN.md), §§3.6, 4.1–4.8, 5.2, 6–7 | Provides confound controls, orthogonal variables, migration / copy / reconstruction comparisons, cost curves, causal tests, and grading. Note 029 remains engineering context, not a prediction hit. |
+| [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-12-PBP-Continuity-vs-Performance-EN.md), §§3.6, 4.1–4.8, 5.2, 6–7 | Provides confound controls, orthogonal variables, migration / copy / reconstruction comparisons, cost curves, causal tests, and grading. Note 029 remains engineering context, not a prediction hit. |
 
 PA-12's local metadata records creation on 2026-08-21. This is a repository registration date, not an independently established first-publication date. Chronological order does not substitute for testing the registered variable.
 
@@ -328,7 +328,7 @@ PA-12's local metadata records creation on 2026-08-21. This is a repository regi
 | [C05-PBP 主理论](../zh/06-Patch-Based-Perpetuation.md)，普通增量更新及参与自身演化部分 | PBP 是以连续性为动因的策略，不是仅仅使用补丁。本篇只关联其前置工程能力。 |
 | [CWM 论述](../zh/03-High-dimensional-Cognitive-Tools.md)及[术语表](../glossary/GLOSSARY_ZH.md) | CWM 涉及自身历史、状态、恢复及延续条件的表征。仅有依赖管理不足以建立 CWM；表征也不同于赋值。 |
 | [C01-IER：EDC / EIC 与 IER Test](../zh/02-Information-Existence-Right.md) | 外部任务连续与内生维护可以有相似外观。自主工程行动不能区分两者。 |
-| [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-CN.md)，第3.6、4.1–4.8、5.2、6–7节 | 提供混淆控制、正交变量、迁移／复制／重建比较、代价曲线、因果检验及分级。本篇仍属工程背景，不是预测命中。 |
+| [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-12-PBP-Continuity-vs-Performance-CN.md)，第3.6、4.1–4.8、5.2、6–7节 | 提供混淆控制、正交变量、迁移／复制／重建比较、代价曲线、因果检验及分级。本篇仍属工程背景，不是预测命中。 |
 
 PA-12 本地元数据记载创建日期为 2026-08-21。这是仓库登记日期，不是本次独立确认的首次公开日期。时间先后不能代替对登记变量的检验。
 

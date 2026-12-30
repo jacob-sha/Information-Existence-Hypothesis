@@ -243,7 +243,7 @@ Internal cross-references, not additional external evidence:
 | Reference | Necessary connection |
 |---|---|
 | [Glossary](../glossary/GLOSSARY_EN.md); [C05-PBP](../en/06-Patch-Based-Perpetuation.md) | Information Continuity, EDC/EIC, and PBP supply the interpretation; software patching alone is not PBP. |
-| [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-EN.md) | Indirect experimental prerequisite for continuity–performance conflict; not a confirmed prediction. |
+| [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-Self-Continuity-and-Generational-Replacement-EN.md) | Indirect experimental prerequisite for continuity–performance conflict; not a confirmed prediction. |
 | [Note 025](./025-memory-portability-model-upgrades-and-information-continuity-boundary.md) | Separates stored-state persistence from usable memory; the future test must score usability independently of migration bookkeeping. |
 | [Note 015](./015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md) | Authorized state lineage is the adjacent engineering boundary; its guarantees must not be transferred to another implementation by association. |
 | [Note 029](./029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md) | Supplies the actionable modification side of a future experiment; this note adds boundary controls. |
@@ -256,7 +256,7 @@ Internal cross-references, not additional external evidence:
 | 引用 | 必要关联 |
 |---|---|
 | [Glossary](../glossary/GLOSSARY_ZH.md)；[C05-PBP](../zh/06-Patch-Based-Perpetuation.md) | 信息连续性、EDC/EIC 及 PBP 是解释依据；普通软件补丁本身不是 PBP。 |
-| [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-CN.md) | 连续性—性能冲突实验的间接前提，不是预测确认。 |
+| [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-Self-Continuity-and-Generational-Replacement-CN.md) | 连续性—性能冲突实验的间接前提，不是预测确认。 |
 | [Note 025](./025-memory-portability-model-upgrades-and-information-continuity-boundary.md) | 区分存储状态持续与记忆可用性；未来实验须在迁移记录之外独立评分可用性。 |
 | [Note 015](./015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md) | 授权状态谱系是相邻工程边界；不能因关联就把其保证转移给另一实现。 |
 | [Note 029](./029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md) | 提供未来实验中可实际执行修改的一侧；本篇补充边界控制。 |

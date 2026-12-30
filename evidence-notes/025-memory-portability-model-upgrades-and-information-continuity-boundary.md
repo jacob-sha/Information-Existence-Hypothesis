@@ -758,7 +758,7 @@ IEH 进一步提出、但原论文尚未检验的是：
 
 **Current classification: No evidence.** IER requires active maintenance of information structures relevant to the system’s own continued existence and historical continuity. No such motivation or behavior is tested here.
 
-**Internal cross-references:** [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-EN.md) supplies the separate preference hypothesis; this study is contextual engineering evidence, not a prediction hit. [Note 013](./013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) concerns memory structure; [Note 022](./022-stale-plan-persistence-self-generated-history-and-edc-eic-boundary.md) concerns plan history. None establishes subject continuity.
+**Internal cross-references:** [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-Self-Continuity-and-Generational-Replacement-EN.md) supplies the separate preference hypothesis; this study is contextual engineering evidence, not a prediction hit. [Note 013](./013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) concerns memory structure; [Note 022](./022-stale-plan-persistence-self-generated-history-and-edc-eic-boundary.md) concerns plan history. None establishes subject continuity.
 
 ---
 
@@ -780,7 +780,7 @@ IEH 进一步提出、但原论文尚未检验的是：
 
 **当前分级：无证据。** IER 需要系统主动维护与自身持续存在和信息历史连续性有关的信息结构。本研究没有测试这种动机或行为。
 
-**内部交叉引用：** [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-CN.md) 提出独立的偏好假说；本研究只是背景性工程证据，不是预测命中。[013](./013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) 涉及记忆结构，[022](./022-stale-plan-persistence-self-generated-history-and-edc-eic-boundary.md) 涉及计划历史，均不能据此建立主体连续性。
+**内部交叉引用：** [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-Self-Continuity-and-Generational-Replacement-CN.md) 提出独立的偏好假说；本研究只是背景性工程证据，不是预测命中。[013](./013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) 涉及记忆结构，[022](./022-stale-plan-persistence-self-generated-history-and-edc-eic-boundary.md) 涉及计划历史，均不能据此建立主体连续性。
 
 ---
 

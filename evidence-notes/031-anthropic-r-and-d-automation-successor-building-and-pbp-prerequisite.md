@@ -232,7 +232,7 @@ Internal theory and evidence cross-references are not additional external source
 |---|---|
 | [Glossary](../glossary/GLOSSARY_EN.md) | Definitions of Information Continuity, EDC, EIC, CWM, IER, and PBP. |
 | [C05-PBP](../en/06-Patch-Based-Perpetuation.md), introduction and §§III–IV | Conditional continuity-motivated evolution, distinguished from engineering patching. |
-| [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-EN.md), §1 | Performance–continuity conflict; this note is prerequisite context, not a prediction hit. |
+| [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-12-PBP-Continuity-vs-Performance-EN.md), §1 | Performance–continuity conflict; this note is prerequisite context, not a prediction hit. |
 | [Note 025](./025-memory-portability-model-upgrades-and-information-continuity-boundary.md) | Usable memory across upgrades is distinct from continuation of the original system. |
 | [Note 029](./029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md) | Actionable successor modification complements this note's organizational R&D context. Combining them does not establish EIC. |
 
@@ -246,7 +246,7 @@ The duplicate check also inspected Note 024: its OpenAI / HDCT–PA-13 focus is 
 |---|---|
 | [Glossary](../glossary/GLOSSARY_ZH.md) | 信息连续性、EDC、EIC、CWM、IER及PBP的定义依据。 |
 | [C05-PBP](../zh/06-Patch-Based-Perpetuation.md)，导论及第三至四节 | 有条件的连续性动机演化，与普通工程补丁区分。 |
-| [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-CN.md)，第1节 | 性能—连续性冲突；本篇是前提背景，不是预测命中。 |
+| [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/de17fdc37f386533140cc93f8bbe5ca24cf5ee93/PA-12-PBP-Continuity-vs-Performance-CN.md)，第1节 | 性能—连续性冲突；本篇是前提背景，不是预测命中。 |
 | [Note 025](./025-memory-portability-model-upgrades-and-information-continuity-boundary.md) | 升级后记忆可用，不等于原系统自身延续。 |
 | [Note 029](./029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md) | 可执行的后继修改，与本篇组织层面的研发背景互补；合并两者仍不建立EIC。 |
 

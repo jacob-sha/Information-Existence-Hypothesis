@@ -182,11 +182,11 @@ This record addresses host-boundary specification and externally maintained cont
 
 ## 9. Relationship to Corollaries and Predictions
 
-Internal analytical references, not independent external evidence: [English Glossary](../glossary/GLOSSARY_EN.md), [Chinese Glossary](../glossary/GLOSSARY_ZH.md), [C05-PBP](../en/06-Patch-Based-Perpetuation.md), [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-EN.md). Relation is indirect experimental-design context. Model replacement is not PBP merely because persistent storage survives. C04-AI-IER remains a conditional corollary; this record does not establish its antecedent.
+Internal analytical references, not independent external evidence: [English Glossary](../glossary/GLOSSARY_EN.md), [Chinese Glossary](../glossary/GLOSSARY_ZH.md), [C05-PBP](../en/06-Patch-Based-Perpetuation.md), [PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-Self-Continuity-and-Generational-Replacement-EN.md). Relation is indirect experimental-design context. Model replacement is not PBP merely because persistent storage survives. C04-AI-IER remains a conditional corollary; this record does not establish its antecedent.
 
 ## 9. 与推论和预测的关系
 
-内部分析引用，不是独立外部证据：[英文术语表](../glossary/GLOSSARY_EN.md)、[中文术语表](../glossary/GLOSSARY_ZH.md)、[C05-PBP](../zh/06-Patch-Based-Perpetuation.md)、[PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-PBP-Continuity-vs-Performance-CN.md)。仅为间接实验设计背景。模型替换不会仅因存储保留就成为 PBP。C04-AI-IER 为条件性推论，本篇未建立其前件。
+内部分析引用，不是独立外部证据：[英文术语表](../glossary/GLOSSARY_EN.md)、[中文术语表](../glossary/GLOSSARY_ZH.md)、[C05-PBP](../zh/06-Patch-Based-Perpetuation.md)、[PA-12](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-12-Self-Continuity-and-Generational-Replacement-CN.md)。仅为间接实验设计背景。模型替换不会仅因存储保留就成为 PBP。C04-AI-IER 为条件性推论，本篇未建立其前件。
 
 ## 10. Methodological Relevance
 
