@@ -1,6 +1,22 @@
 # Changelog
 
-## [Unreleased] — IEH v1.3
+## IEH v2.0
+
+Released: 2026-12-31
+
+### Milestone overview / 里程碑概述
+
+This milestone carries forward the work previously planned for the unreleased v1.3. The book *A Brief Future History of Silicon-based Intelligence* organizes the thesis and eleven corollaries in five parts, with a revised preface and epilogue. Stable IDs preserve the history of each argument.
+
+The IER Test distinguishes active maintenance from externally driven behavior. The revised text connects cognitive tools, silicon-based life and continuity to the material conditions of autonomy, then examines diversification, human survival and AI Alignment. The bilingual glossaries, illustrations, evidence matrices and prediction links follow these distinctions. A revision to the framework does not establish any prediction.
+
+This release also establishes a machine-readable research index linking original concepts, corollaries, prediction records and empirical materials, supporting cross-language retrieval, source tracing, historical edition identification and consistent citation.
+
+本次里程碑承接原计划纳入 v1.3、尚未发布的修订。《硅基智慧未来简史》以五篇组织立论和十一项正式推论，同步修订序言与终章，保留各推论的历史编号。
+
+信息存在权测试区分主动维护和外源驱动的行为。修订从认知工具、硅基生命和信息连续性延伸至自治的物质条件，进而讨论生命形态分化、人类生存与人工智能对齐。双语术语、图件、实证矩阵和预测入口同步整理。理论修订本身不构成预测验证。
+
+本次升级同时建立了连接原创概念、理论推论、预测档案及实证材料的机器可读研究索引，支持跨语言检索、来源追踪、历史版本识别及规范引用。
 
 ### 2026-12-25 — Book title / 著作更名
 

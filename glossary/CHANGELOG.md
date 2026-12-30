@@ -1,6 +1,6 @@
 # IEH Terminology Changelog
 
-## Unreleased / 未发布
+## 2026-12-31 — IEH Terminology Standard v2.0
 
 - 取消信息连续性（IC）和信息结构（IS）的正式缩写。中英文词条按英文名称排序，在外源驱动连续性和内生信息连续性标题中分别标明 EDC 和 EIC，并保留原有锚点。
 - Retired IC and IS as official abbreviations for Information Continuity and Information Structure. Sorted both glossaries by English term, added EDC and EIC to the headings for Externally Driven Continuity and Endogenous Information Continuity, and preserved the previous anchors.

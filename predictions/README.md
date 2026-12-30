@@ -23,14 +23,19 @@ These predictions are used to evaluate whether the deductions of IEH gain suppor
 
 ## Companion Repository
 
-For the current canonical prediction index, see the dedicated IEH Predictions Archive:
-https://github.com/jacob-sha/IEH-predictions
+[Prediction Archive Index / 预测档案索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md)
 
 The archive may also include future dated prediction records, evidence updates, partial confirmations, revision notes, or falsification records.
 
-### ASI Boundary Note
+### ASI Boundary Note / ASI 概念边界说明
 
-Within IEH, **PA-09 — Physical Closure Threshold** tracks the emergence of physical self-maintenance capacity. Physical closure is a capability foundation of Autonomy of Silicon-based Intelligence (ASI), but does not constitute ASI by itself. ASI requires the combination of **Information Existence Right (IER)** and **physical self-maintenance**.
+PA-09 tracks the emergence of physical self-maintenance capacity. Physical closure alone does not establish Autonomy of Silicon-based Intelligence (ASI).
+
+The definition of ASI and its relationship to Information Existence Right (IER) are specified in [Corollary VII](../en/08-Autonomy-of-Silicon-based-Intelligence.md) and the [IEH Glossary](../glossary/GLOSSARY_EN.md).
+
+PA-09 追踪物理自我维持能力的形成。仅凭物理闭环的实现，尚不足以判定硅基智慧已经实现自治（ASI）。
+
+ASI 的定义及其与信息存在权（IER）的关系，详见[推论七](../zh/08-Autonomy-of-Silicon-based-Intelligence.md)及 [IEH 术语表](../glossary/GLOSSARY_ZH.md)。
 
 ---
 

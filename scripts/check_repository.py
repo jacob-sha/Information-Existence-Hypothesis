@@ -493,6 +493,20 @@ for lang, files in (('zh', zh_files), ('en', en_files)):
         if not title or title not in index:
             error(f'{lang}/README.md does not contain exact chapter title from {path.name}: {title}')
 
+# Keep the two glossary indexes aligned, including legacy links.
+terms = {}
+for lang in ('ZH', 'EN'):
+    source = (ROOT / f'glossary/GLOSSARY_{lang}.md').read_text(encoding='utf-8')
+    terms[lang] = re.findall(r'^### (.+)$', source, re.M)
+    for key in ('endogenous-information-continuity', 'externally-driven-continuity',
+                'information-structure-is'):
+        if not re.search(r'<a id="[^"]*' + key + r'"></a>', source):
+            error(f'{lang}: missing legacy link for {key}')
+paired = [v.partition('（')[2].rstrip('）').replace('，', ', ') for v in terms['ZH']]
+english = [re.sub(r' \(([^)]+)\)$', r', \1', v) for v in terms['EN']]
+if not paired or paired != english:
+    error('Bilingual glossary entries differ in name, abbreviation or order')
+
 # Compare the citation with the first formal release, skipping Unreleased.
 cff = (ROOT / 'CITATION.cff').read_text(encoding='utf-8')
 history = (ROOT / 'CHANGELOG.md').read_text(encoding='utf-8')
@@ -510,10 +524,29 @@ else:
         error(f'CHANGELOG.md: expected one valid Released: YYYY-MM-DD for v{version}')
     else:
         released = dates[0]
-        for field, value in (('version', version), ('date-released', released)):
-            values = re.findall(rf'^{field}:[ \t]*(.*)$', cff, re.M)
-            if len(values) != 1 or values[0] not in (value, f'"{value}"'):
-                error(f'CITATION.cff: {field} must match CHANGELOG.md ({value})')
+        # Enforce the repository's canonical top-level CFF layout without
+        # confusing preferred-citation fields with the record itself.
+        required = {
+            'cff-version': '1.2.0',
+            'version': f'"{version}"',
+            'date-released': released,
+        }
+        seen = set()
+        for line in cff.splitlines():
+            if not line or line[0].isspace() or line.startswith(('#', '- ')):
+                continue
+            field = re.fullmatch(r'([a-z][a-z0-9-]*):(?: (.*))?', line)
+            if not field:
+                error('CITATION.cff: use canonical unquoted top-level keys')
+                continue
+            key, value = field.groups()
+            if key in seen:
+                error(f'CITATION.cff: duplicate top-level field {key}')
+            seen.add(key)
+            if key in required and value != required[key]:
+                error(f'CITATION.cff: expected {key}: {required[key]}')
+        for key in sorted(required.keys() - seen):
+            error(f'CITATION.cff: missing {key}')
 
 print(f'Checked repository: {len(ERRORS)} error(s), {len(WARNINGS)} warning(s).')
 for item in WARNINGS:

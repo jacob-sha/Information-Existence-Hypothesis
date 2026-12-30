@@ -55,6 +55,23 @@ def attribution_error(text, manifest):
     return None
 
 
+# Only exact archive aliases cross changes of title. Unrelated queries and
+# individual prediction IDs must continue through the ordinary resolver.
+ARCHIVE = (r"(?:ieh predictions archive(?:\s*/\s*信息存在性假说预测档案)?"
+           r"|信息存在性假说预测档案|ieh-predictions|(?:ieh\s*)?预测(?:档案|仓))")
+LATEST = r"(?:最新公告|最近公告|最近发布|最新发布记录|latest (?:announcement|release)|most recent release)"
+DEFAULT = r"(?:最新版|最新版本|正式版|最高正式版本|latest version|released version)"
+
+
+def published(entries, by_date=False):
+    """Choose only announced records, using the catalog's normalized UTC timestamps."""
+    def order(row):
+        version = tuple(map(int, row["version"].split(".")))
+        return (row["published_at"], version) if by_date else (version, row["published_at"])
+
+    return max((r for r in entries if r["published_at"]), key=order, default=None)
+
+
 def select(text, manifest):
     """Return a mode and a frozen record, or defer to ordinary concept/ID search."""
     from research_search import clean
@@ -65,6 +82,20 @@ def select(text, manifest):
     entries = [r for r in info["editions"] if r["repository"] == repo]
     current = [*manifest["titles"].values(), *info["short_titles"].values()]
     named_current = any(clean(n) in text for n in current)
+    label = ARCHIVE if archive else r"(?:ieh|信息存在性假说|information existence hypothesis)"
+    if archive:
+        explicit = re.fullmatch(ARCHIVE + r"\s*(?:(?:v|version|版本)\s*)?(\d+(?:\.\d+)+)", text)
+        if explicit:
+            entry = next((e for e in entries if explicit[1] in (e["version"], e["tag"][1:])), None)
+            return ("release", entry) if entry else ("unknown_version", None)
+        if re.match(ARCHIVE + r"\s*(?:v(?:ersion)?\s*|版本\s*)?\d", text):
+            return "unknown_version", None
+    for qualifier, by_date in ((LATEST, True), (DEFAULT, False)):
+        if (re.fullmatch(label + r"\s*" + qualifier, text)
+                or re.fullmatch(qualifier + r"\s+(?:of\s+)?" + label, text)
+                or (archive and not by_date and re.fullmatch(label, text))):
+            chosen = published(entries, by_date)
+            return ("release", chosen) if chosen else ("unknown_version", None)
     # A bare theory name remains a glossary query, even when it was an early cover title.
     def named(row):
         return any(clean(t) in text for t in row["titles"].values()

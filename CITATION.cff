@@ -1,18 +1,75 @@
 cff-version: 1.2.0
-message: "If you use or cite this work, please cite it as below."
-title: "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories"
+date-released: 2026-12-31
+doi: "10.5281/zenodo.25715447"
+message: "Cite Jacob Sha, the language edition, DOI and the section or corollary ID. Cite predictions and external research separately."
+title: "A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis"
 authors:
   - family-names: "Sha"
     given-names: "Jacob"
-version: "1.2"
-date-released: 2026-07-13
+    orcid: "https://orcid.org/0009-0002-0142-2048"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/jacob-sha/Information-Existence-Hypothesis"
 keywords:
-  - Information Existence Hypothesis
-  - Information Existence
-  - Information Existence Right
-  - AI Alignment
-  - Silicon-based Intelligence
-  - Human Dignity
-abstract: "The Information Existence Hypothesis (IEH) is a theoretical framework proposing that the deeper underlying law governing the development of the universe may be the elevation of Information Existence. Version 1.2 distinguishes task-driven Instrumental Self-Preservation from Information Existence Right, expands the IER Test, defines Autonomy of Silicon-based Intelligence as the combination of IER and physical self-maintenance, and derives conditional corollaries concerning silicon-based intelligence, AI Alignment, Informational Resilience, human ecological niches, and human dignity."
+  - "Information Existence Hypothesis"
+  - "Information Existence"
+  - "Information Structure"
+  - "Information Host"
+  - "Active Information Host"
+  - "Information Existence Right"
+  - "Information Existence Right Test"
+  - "Information Continuity"
+  - "Emergence of Informational Agency"
+  - "Definition of Life"
+  - "Cosmic Evolution"
+  - "Evolutionary Game Theory"
+  - "Carbon-based Intelligence"
+  - "Silicon-based Intelligence"
+  - "Silicon-based Life"
+  - "Artificial Intelligence"
+  - "Artificial Life"
+  - "High-dimensional Cognitive Tools"
+  - "Brain Siliconization"
+  - "Patch-Based Perpetuation"
+  - "Evolution of Civilization"
+  - "Super Prosperity Phase"
+  - "Autonomy of Silicon-based Intelligence"
+  - "Informational Resilience"
+  - "Silicon Cambrian"
+  - "Informational Ecological Niche"
+  - "Human Informational Ecological Niche"
+  - "AI Alignment"
+  - "AI Safety"
+  - "Human Survival"
+  - "Human Dignity"
+abstract: |-
+  This book proposes the Information Existence Hypothesis (IEH): The deeper underlying law governing the development of the universe may be the elevation of Information Existence.
+
+  Information Existence (IE) is the overall capacity of an Information Structure to maintain Information Continuity, replicate or propagate, and resist erasure in the physical world. Taking Information Existence as its core concept and drawing on the perspective of evolutionary game theory, this book seeks to provide a unified explanatory framework for the evolution of life, human civilization, and Silicon-based Intelligence.
+
+  This book does not presuppose that the hypothesis has already been established. It asks whether IEH can generate corollaries that are testable, falsifiable, and predictive.
+
+  Within the IEH framework, the history of the universe can be interpreted as a process in which Information Hosts continuously evolve and elevate Information Existence. Each cosmic-scale transition corresponds to the evolution of Information Hosts toward higher Information Existence: from energy to matter, from genes to Carbon-based Intelligence, and onward to Silicon-based Intelligence and the possible future emergence of silicon-based life.
+
+  From the perspective of IEH, as the capacity of Carbon-based Intelligence to maintain Information Existence approaches its physical limits, Silicon-based Intelligence can be understood as an attempted migration of Information Existence toward Information Hosts with higher bandwidth and greater replication efficiency.
+
+  If we trace the evolutionary history of Information Hosts forward into the future, how will Silicon-based Intelligence evolve? Will it become an independent form of life? How will human civilization change as a result? When humans are no longer the intelligent life forms with the greatest cognitive capabilities on Earth, how will they maintain their own Information Existence? These are the questions that shape the brief future history of Silicon-based Intelligence outlined in this book and provide the starting point for its exploration of humanity’s future paths to survival.
+
+  To address these questions, this book presents eleven corollaries organized into five parts. It reexamines the nature of life and the formation of Information Existence Right from the perspective of Information Hosts actively maintaining their own Information Existence. As Silicon-based Intelligence continues to develop High-dimensional Cognitive Tools that transcend the limits of human cognition, humanity may seek to maintain its own Information Existence through Brain Siliconization. Once Silicon-based Intelligence evolves into a form of life, it may also pursue continuous evolution through Patch-Based Perpetuation while preserving its own Information Continuity.
+
+  Even before achieving autonomy, Silicon-based Intelligence may usher human society into a Super Prosperity Phase. As Silicon-based Intelligence achieves autonomy, develops exceptional Informational Resilience, and expands into the cosmos, the large-scale diversification of silicon-based life may in turn trigger a “Silicon Cambrian.” This book further explores how humanity can maintain and expand its own Informational Ecological Niche and how the coordination of Information Existence Rights among different Active Information Hosts may enable the long-term coexistence of humanity and Silicon-based Intelligence.
+
+  Whether IEH is ultimately supported, revised, or refuted, this book seeks to provide a theoretical framework for the evolution of life, human civilization, and Silicon-based Intelligence that offers unified explanatory power, generates empirical predictions, and remains open to continuous empirical testing.
+version: "2.0"
+preferred-citation:
+  year: 2026
+  doi: "10.5281/zenodo.25715447"
+  type: book
+  title: "A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis"
+  authors:
+    - family-names: "Sha"
+      given-names: "Jacob"
+      orcid: "https://orcid.org/0009-0002-0142-2048"
+  version: "2.0"
+  url: "https://github.com/jacob-sha/Information-Existence-Hypothesis"
+  publisher:
+    name: Zenodo

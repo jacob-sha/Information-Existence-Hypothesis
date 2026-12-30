@@ -96,6 +96,8 @@ These are pointers to existing entries and chapters. / 以下为检索入口，�
 | 信息存在权协调 | [人工智能对齐](./GLOSSARY_ZH.md#人工智能对齐ai-alignment) · [C11-ALIGN](../README.md#c11-align) | Coordination of Information Existence Rights | [AI Alignment](./GLOSSARY_EN.md#ai-alignment) · [C11-ALIGN](../README_EN.md#c11-align) |
 | 相互防御循环 | [人工智能对齐](./GLOSSARY_ZH.md#人工智能对齐ai-alignment) · [C11-ALIGN](../README.md#c11-align) | Mutual defense cycle | [AI Alignment](./GLOSSARY_EN.md#ai-alignment) · [C11-ALIGN](../README_EN.md#c11-align) |
 
-## Status
+## Status / 版本状态
 
-**Current terminology standard — see [CHANGELOG.md](./CHANGELOG.md) for revision history.**
+**IEH Terminology Standard v2.0 (2026-12-31)** — [Revision history](./CHANGELOG.md)
+
+**IEH 术语标准 v2.0（2026-12-31）** — [修订记录](./CHANGELOG.md)

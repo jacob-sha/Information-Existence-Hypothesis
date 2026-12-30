@@ -2,7 +2,7 @@
 
 This directory contains the English chapters of *A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis*. The book draws on the Information Existence Hypothesis (IEH).
 
-The chapter collection and the root English full text are maintained as synchronized representations of **IEH v1.2**. Chapter files are the canonical source for substantive revision; the root full text is generated from them.
+The chapter collection and the root English full text are maintained as synchronized representations of [IEH](../CHANGELOG.md). Chapter files are the canonical source for substantive revision; the root full text is generated from them.
 
 ---
 

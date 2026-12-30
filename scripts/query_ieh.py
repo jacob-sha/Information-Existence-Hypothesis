@@ -398,9 +398,17 @@ if __name__=="__main__":
             else:
                 print(json.dumps(saved,ensure_ascii=False,indent=2))
             sys.exit(0)
+        from publication_lookup import dispatch,show
+        publication=dispatch(ROOT,args)
         result=lookup(args.query,manifest,data,args.lang,args.limit)
-        if args.format == "trace":
-            print(json.dumps(trace(result, manifest, data, references), ensure_ascii=False, indent=2))
+        if publication:
+            if not result["results"]:
+                show(publication,args)
+                sys.exit(0)
+            result['publication']=publication
+            if args.format=='text':show(publication,args)
+        if args.format=="trace":
+            print(json.dumps(dict(trace(result, manifest, data, references),**({"publication":publication} if publication else {})), ensure_ascii=False, indent=2))
         elif args.format=="json":print(json.dumps(result,ensure_ascii=False,indent=2))
         else:render(result)
         if not result["results"]:
