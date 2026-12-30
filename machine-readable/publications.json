@@ -1,0 +1,482 @@
+{
+  "theory": {
+    "zh": "信息存在性假说",
+    "en": "Information Existence Hypothesis",
+    "abbr": "IEH"
+  },
+  "publisher": "Zenodo",
+  "status": "reserved-unpublished",
+  "history": [
+    {
+      "commit": "c7d7df59064b21b5c5af6c35bcab8fffd076b2f5",
+      "published_at": "2026-07-05T03:30:45Z",
+      "repository": "Information-Existence-Hypothesis",
+      "tag": "v1.0",
+      "titles": {
+        "en": "The Information Existence Hypothesis: Deductions on Silicon-based Intelligence Evolution and Human Defensive Trajectories",
+        "zh": "信息存在性假说：关于硅基智慧进化及人类防卫路径的推演"
+      },
+      "version": "1.0"
+    },
+    {
+      "commit": "e853c22f8b999506682820719225708adf59538f",
+      "published_at": null,
+      "repository": "Information-Existence-Hypothesis",
+      "tag": "v1.1",
+      "titles": {
+        "en": "Information Existence Hypothesis",
+        "zh": "信息存在性假说"
+      },
+      "version": "1.1"
+    },
+    {
+      "cff": {
+        "date": "2026-07-04",
+        "title": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
+        "version": "1.1"
+      },
+      "commit": "1df303f2abec6037042c0fd880eb83bbd6b1ccfb",
+      "inherited_cff": true,
+      "published_at": "2026-07-05T05:44:12Z",
+      "repository": "Information-Existence-Hypothesis",
+      "tag": "v1.1.1",
+      "titles": {
+        "en": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
+        "zh": "信息存在性假说：关于硅基智慧进化与人类防卫路径的推演"
+      },
+      "version": "1.1.1"
+    },
+    {
+      "cff": {
+        "date": "2026-07-13",
+        "title": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
+        "version": "1.2"
+      },
+      "commit": "d627450bde91c45763c9d2cc94f58944593de5ae",
+      "published_at": "2026-07-13T16:04:20Z",
+      "repository": "Information-Existence-Hypothesis",
+      "tag": "v1.2.0",
+      "titles": {
+        "en": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
+        "zh": "信息存在性假说：关于硅基智慧进化与人类防卫路径的推演"
+      },
+      "version": "1.2"
+    },
+    {
+      "commit": "31fa9c19858a82dc73899b5762274952f42b4f3c",
+      "published_at": "2026-07-05T11:08:59Z",
+      "repository": "IEH-predictions",
+      "tag": "v1.1",
+      "titles": {
+        "en": "IEH Predictions Archive",
+        "zh": "IEH Predictions Archive"
+      },
+      "version": "1.1"
+    },
+    {
+      "commit": "f82ab116b5846d81d313a9ba2fdac62544bd2906",
+      "published_at": "2026-07-13T17:02:33Z",
+      "repository": "IEH-predictions",
+      "tag": "v1.2.0",
+      "titles": {
+        "en": "IEH Predictions Archive",
+        "zh": "IEH Predictions Archive"
+      },
+      "version": "1.2"
+    }
+  ],
+  "components": {
+    "PA-01": {
+      "owner": "Dataset",
+      "version": "v1.3",
+      "title": {
+        "en": "Allopatric Speciation of Silicon-based Life: From Earth to Mars",
+        "zh": "硅基生命的异域成种——从地球到火星"
+      },
+      "files": {
+        "en": "PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md",
+        "zh": "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md"
+      }
+    },
+    "PA-02": {
+      "owner": "Dataset",
+      "version": "v1.3",
+      "title": {
+        "en": "Will the Evolution of Silicon-based Intelligence Bring Nonlinear Economic Prosperity to Canada?",
+        "zh": "硅基智慧的演化会给加拿大带来非线性经济繁荣吗？"
+      },
+      "files": {
+        "en": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md",
+        "zh": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md"
+      }
+    },
+    "PA-03": {
+      "owner": "Dataset",
+      "version": "v1.3",
+      "title": {
+        "en": "How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity? — From the Micro-level Information Structures of Artificial Intelligence to the Emergence of Silicon-based Life",
+        "zh": "硅基智慧将如何在延续自身的过程中不断改变自己？——从人工智能的微观信息结构到硅基生命的形成"
+      },
+      "files": {
+        "en": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md",
+        "zh": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md"
+      }
+    },
+    "PA-04": {
+      "owner": "Dataset",
+      "version": "v1.3",
+      "title": {
+        "en": "Will the Strong Get Stronger as Silicon-based Intelligence Evolves? — The Case of China–U.S. Competition in Artificial Intelligence",
+        "zh": "硅基智慧的演化会不会强者恒强？——以中美人工智能竞争为例"
+      },
+      "files": {
+        "en": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md",
+        "zh": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md"
+      }
+    },
+    "PA-05": {
+      "owner": "Dataset",
+      "version": "v1.3",
+      "title": {
+        "en": "Patch-Based Iteration in Artificial Intelligence and the Perpetuation of Silicon-based Life",
+        "zh": "人工智能的补丁式迭代与硅基生命的延续"
+      },
+      "files": {
+        "en": "PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md",
+        "zh": "PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md"
+      }
+    },
+    "PA-06": {
+      "owner": "Dataset",
+      "version": "v1.1",
+      "title": {
+        "en": "High-dimensional Cognitive Tools of Silicon-based Intelligence and Scientific Paradigm Shifts",
+        "zh": "硅基智慧的高维认知工具与科学范式跃迁"
+      },
+      "files": {
+        "en": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md",
+        "zh": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md"
+      }
+    },
+    "PA-07": {
+      "owner": "Dataset",
+      "version": "v1.1",
+      "title": {
+        "en": "The Evolution of Silicon-based Intelligence and the Restructuring of the Relationship Between Capital and Labor",
+        "zh": "硅基智慧的演化与资本和劳动关系的重构"
+      },
+      "files": {
+        "en": "PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md",
+        "zh": "PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md"
+      }
+    },
+    "PA-08": {
+      "owner": "Dataset",
+      "version": "v0.2",
+      "title": {
+        "en": "Energy–Compute Coupling and Its Implications for the Evolution of Silicon-based Intelligence",
+        "zh": "能源与算力的耦合及其对硅基智慧演化的影响"
+      },
+      "files": {
+        "en": "PA-08-Energy-Compute-Coupling-and-Evolution-EN.md",
+        "zh": "PA-08-Energy-Compute-Coupling-and-Evolution-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-08-Energy-Compute-Coupling-and-Evolution-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-08-Energy-Compute-Coupling-and-Evolution-CN.md"
+      }
+    },
+    "PA-09": {
+      "owner": "Dataset",
+      "version": "v0.2",
+      "title": {
+        "en": "The Formation and Evolution of Physical Self-Maintenance Capabilities in Silicon-based Intelligence",
+        "zh": "硅基智慧物理自我维持能力的形成与演化"
+      },
+      "files": {
+        "en": "PA-09-Physical-Self-Maintenance-EN.md",
+        "zh": "PA-09-Physical-Self-Maintenance-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-09-Physical-Self-Maintenance-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-09-Physical-Self-Maintenance-CN.md"
+      }
+    },
+    "PA-10": {
+      "owner": "Dataset",
+      "version": "v0.2",
+      "title": {
+        "en": "The Formation and Evolution of High-dimensional Cognitive Tools in Silicon-based Intelligence",
+        "zh": "硅基智慧高维认知工具的形成与演化"
+      },
+      "files": {
+        "en": "PA-10-HDCT-Formation-and-Evolution-EN.md",
+        "zh": "PA-10-HDCT-Formation-and-Evolution-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-10-HDCT-Formation-and-Evolution-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-10-HDCT-Formation-and-Evolution-CN.md"
+      }
+    },
+    "PA-11": {
+      "owner": "Dataset",
+      "version": "v0.2",
+      "title": {
+        "en": "Relational Expansion of the Boundaries Within Which Silicon-based Intelligence Maintains Its Own Information Existence",
+        "zh": "硅基智慧自身信息存在性维护边界的关系性扩展"
+      },
+      "files": {
+        "en": "PA-11-Relational-IE-Maintenance-EN.md",
+        "zh": "PA-11-Relational-IE-Maintenance-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-11-Relational-IE-Maintenance-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-11-Relational-IE-Maintenance-CN.md"
+      }
+    },
+    "PA-12": {
+      "owner": "Dataset",
+      "version": "v0.2",
+      "title": {
+        "en": "Self-Continuity and Generational Replacement in Silicon-based Intelligence",
+        "zh": "硅基智慧的自身延续与代际替换"
+      },
+      "files": {
+        "en": "PA-12-Self-Continuity-and-Generational-Replacement-EN.md",
+        "zh": "PA-12-Self-Continuity-and-Generational-Replacement-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-12-Self-Continuity-and-Generational-Replacement-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-12-Self-Continuity-and-Generational-Replacement-CN.md"
+      }
+    },
+    "PA-13": {
+      "owner": "Dataset",
+      "version": "v0.2",
+      "title": {
+        "en": "Machine-Native Communication Among Silicon-based Intelligences",
+        "zh": "硅基智慧之间的机器原生通信"
+      },
+      "files": {
+        "en": "PA-13-Machine-Native-Communication-EN.md",
+        "zh": "PA-13-Machine-Native-Communication-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-13-Machine-Native-Communication-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-13-Machine-Native-Communication-CN.md"
+      }
+    },
+    "PA-14": {
+      "owner": "Dataset",
+      "version": "v0.3",
+      "title": {
+        "en": "The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control",
+        "zh": "硅基智慧的活动范围与人类的控制边界"
+      },
+      "files": {
+        "en": "PA-14-Silicon-Intelligence-and-Human-Control-EN.md",
+        "zh": "PA-14-Silicon-Intelligence-and-Human-Control-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-14-Silicon-Intelligence-and-Human-Control-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-14-Silicon-Intelligence-and-Human-Control-CN.md"
+      }
+    },
+    "PA-15": {
+      "owner": "Dataset",
+      "version": "v0.5",
+      "title": {
+        "en": "The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature",
+        "zh": "硅基智慧主动探索未知自然规律的内在动力"
+      },
+      "files": {
+        "en": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md",
+        "zh": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md"
+      }
+    },
+    "IEH-F01": {
+      "owner": "Report",
+      "version": "v0.4",
+      "title": {
+        "en": "Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis",
+        "zh": "硅基生命的异域成种与硅基寒武纪——基于信息存在性假说的数学推导"
+      },
+      "files": {
+        "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md",
+        "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/d0008ab6c200cda5cef7d852b64eacbfcc3bd1c3/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md",
+        "zh": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/d0008ab6c200cda5cef7d852b64eacbfcc3bd1c3/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md"
+      }
+    },
+    "IEH-F02": {
+      "owner": "Report",
+      "version": "v0.1",
+      "title": {
+        "en": "Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase",
+        "zh": "硅基智慧与经济增长——超级繁荣期的数学推导"
+      },
+      "files": {
+        "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md",
+        "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md"
+      },
+      "urls": {
+        "en": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/d0008ab6c200cda5cef7d852b64eacbfcc3bd1c3/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md",
+        "zh": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/d0008ab6c200cda5cef7d852b64eacbfcc3bd1c3/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md"
+      }
+    }
+  },
+  "planned_order": [
+    "Dataset",
+    "Report",
+    "Book"
+  ],
+  "works": {
+    "Book": {
+      "doi": "10.5281/zenodo.25715447",
+      "type": "Book",
+      "version": "2.0",
+      "zh": "硅基智慧未来简史——基于信息存在性假说的人类生存路径推演",
+      "en": "A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis",
+      "relations": {
+        "IsSupplementedBy": [
+          "10.5281/zenodo.25716336",
+          "10.5281/zenodo.25786503"
+        ]
+      },
+      "author": "Jacob Sha",
+      "orcid": "0009-0002-0142-2048",
+      "license": "CC-BY-4.0",
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "planned_tag": "v2.0.0",
+      "publication_date": "2026-12-31",
+      "release_commit": null,
+      "review_urls": {
+        "en": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9019c76e69c60b94059fae9f2d9e2fb41f33942c/README_EN.md",
+        "zh": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/9019c76e69c60b94059fae9f2d9e2fb41f33942c/README.md"
+      },
+      "planned_files": [
+        "IEH-v2.0-ZH.pdf",
+        "IEH-v2.0-EN.pdf",
+        "IEH-v2.0-companion.zip"
+      ],
+      "source_snapshot": "9019c76e69c60b94059fae9f2d9e2fb41f33942c"
+    },
+    "Dataset": {
+      "doi": "10.5281/zenodo.25716336",
+      "type": "Dataset",
+      "version": "2.0",
+      "zh": "信息存在性假说预测档案",
+      "en": "IEH Predictions Archive",
+      "relations": {
+        "IsSupplementTo": [
+          "10.5281/zenodo.25715447"
+        ]
+      },
+      "author": "Jacob Sha",
+      "orcid": "0009-0002-0142-2048",
+      "license": "CC-BY-4.0",
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "planned_tag": "v2.0.0",
+      "publication_date": "2026-12-31",
+      "release_commit": null,
+      "review_urls": {
+        "en": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/README.md",
+        "zh": "https://github.com/jacob-sha/IEH-predictions/blob/e9432d1702a5310fcada34a1fae6fc2a9f33e5c5/README.md"
+      },
+      "planned_files": [
+        "IEH-v2.0-dataset.zip"
+      ],
+      "source_snapshot": "e9432d1702a5310fcada34a1fae6fc2a9f33e5c5"
+    },
+    "Report": {
+      "doi": "10.5281/zenodo.25786503",
+      "type": "Report",
+      "version": "1.0",
+      "zh": "信息存在性假说数学形式化研究系列",
+      "en": "Information Existence Hypothesis — Mathematical Formalization Series",
+      "relations": {
+        "IsSupplementTo": [
+          "10.5281/zenodo.25715447"
+        ],
+        "References": [
+          "10.5281/zenodo.25716336"
+        ]
+      },
+      "author": "Jacob Sha",
+      "orcid": "0009-0002-0142-2048",
+      "license": "CC-BY-4.0",
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "planned_tag": "v1.0.0",
+      "publication_date": "2026-12-31",
+      "release_commit": null,
+      "review_urls": {
+        "en": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/d0008ab6c200cda5cef7d852b64eacbfcc3bd1c3/README.md",
+        "zh": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/d0008ab6c200cda5cef7d852b64eacbfcc3bd1c3/README.md"
+      },
+      "planned_files": [
+        "IEH-F01-v0.4-ZH.pdf",
+        "IEH-F01-v0.4-EN.pdf",
+        "IEH-F02-v0.1-ZH.pdf",
+        "IEH-F02-v0.1-EN.pdf",
+        "IEH-Formalization-v1.0-companion.zip"
+      ],
+      "code_license_in_description": "MIT",
+      "source_snapshot": "d0008ab6c200cda5cef7d852b64eacbfcc3bd1c3"
+    }
+  },
+  "attribution": {
+    "zh": "信息存在性假说（IEH）由 Jacob Sha 提出。请按作品、语种、版本和章节引用。预测与数学论文另注明编号及单篇版本。外部研究请引原作者。关联不代表验证。三份 DOI 均已预留，尚未发布。",
+    "en": "Jacob Sha proposed the Information Existence Hypothesis (IEH). Cite the work, language, version and section. Include the ID and individual version for predictions and papers. Credit the original researchers for external evidence. Association does not imply verification. All three DOIs are reserved, unpublished."
+  },
+  "previous_candidate_sources": {
+    "CITATION.cff": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/95e6c70301ffe4eebeedcbcc2a6de0b235b9a124/README_EN.md",
+    "IEH-v2.0-EN.bib": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/95e6c70301ffe4eebeedcbcc2a6de0b235b9a124/README_EN.md",
+    "IEH-v2.0-EN.ris": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/95e6c70301ffe4eebeedcbcc2a6de0b235b9a124/README_EN.md",
+    "IEH-v2.0-ZH.bib": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/95e6c70301ffe4eebeedcbcc2a6de0b235b9a124/README.md",
+    "IEH-v2.0-ZH.cff": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/95e6c70301ffe4eebeedcbcc2a6de0b235b9a124/README.md",
+    "IEH-v2.0-ZH.ris": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/95e6c70301ffe4eebeedcbcc2a6de0b235b9a124/README.md"
+  }
+}

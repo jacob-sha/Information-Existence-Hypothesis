@@ -179,16 +179,16 @@
     "orcid": "https://orcid.org/0009-0002-0142-2048",
     "orcid_source": "author_supplied",
     "release": {
-      "date": "2026-07-13",
-      "title": "The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories",
-      "version": "1.2"
+      "date": "2026-12-31",
+      "title": "A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis",
+      "version": "2.0"
     },
     "short_titles": {
       "en": "A Brief Future History of Silicon-based Intelligence",
       "zh": "硅基智慧未来简史"
     },
     "sources": {
-      "CITATION.cff": "7c04b8081406a572673e96fa805270906269bcd17280eac4ff7f11a41762f600",
+      "CITATION.cff": "a7d8aa7003b5b340b0f69c5727c9fd4cfbbf9cb425c25d26ea11eacd0f9505b1",
       "README.md": "7f6fa0b832f244653dd0f7cd037831d5b268dd4089ab98cbfd37ca68f5908ec1",
       "README_EN.md": "c0484d073f14611b993bd1cc1f5be7544869964e2db7f354594c42b9fb226d02",
       "machine-readable/README.md": "9f6b20d86c056d957c62fe897ce1a430788fe9d7d425f55e40a9a4eb08780c25",
@@ -207,12 +207,12 @@
   "matrix_version": "1.0",
   "metrics": {
     "path": "metrics.json",
-    "sha256": "2aa9a0eedb955fc25ff40e5440f327f2f1613beb5a7b7bfc6c301b1097bcb627"
+    "sha256": "c055c3219d3eb39279225fee8b7b8bca17774fe28894b386beb2430afbbb69bf"
   },
   "null_policy": "Unknown or unspecified. See original record. No imputation.",
   "origins": {
     "formalization": {
-      "commit": "a9f7a280734dbee239a39f0b50a95e93c1389114",
+      "commit": "d0008ab6c200cda5cef7d852b64eacbfcc3bd1c3",
       "dirty": false,
       "files": {
         "citations/IEH-F01.cff": "5bf3736894e63bd2b29fa0ce303f17d7c49785e72c0e4aab16a0757096a9d35f",
@@ -223,12 +223,12 @@
         "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md": "e7a71b599fcdaabb273ac64cb9e95967f12669bda083b71fa73d24bce8ad50cd",
         "machine-readable/IEH-F02.json": "cd29b7bb0f9c8bedcc30f1ed7282bd90dc65454240b844fdc9e02c26c91cbb8e",
         "machine-readable/models.json": "190e5490b6392ded4e54958747d904a7d535a5f825df9da3b33c155da0e97d29",
-        "machine-readable/series.json": "8d233104f3145f1151588572a90aa5f751b51b2a79cd1f229e09b930980152f3"
+        "machine-readable/series.json": "c3081689116b42c50eb2c7b014599e1ac7b0e71d31073f32248ebb21a948f499"
       },
       "repository": "Information-Existence-Hypothesis-Formalization"
     },
     "main": {
-      "commit": "bbfb89a0820585ebcacd092c37fa0668372ade05",
+      "commit": "9019c76e69c60b94059fae9f2d9e2fb41f33942c",
       "dirty": false,
       "files": {
         "COROLLARY_REGISTRY.md": "6ec320240be9c32e07259fc8cc461a4927a989c12b8735bb06734a299117d4be",
@@ -329,7 +329,7 @@
       "repository": "Information-Existence-Hypothesis"
     },
     "predictions": {
-      "commit": "08942ed80805d35b4f253504fbe4dad289c297b3",
+      "commit": "e9432d1702a5310fcada34a1fae6fc2a9f33e5c5",
       "dirty": false,
       "files": {
         "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md": "055bdde5d4089e18320d977897c83393b61da371cfaf07b667777220e6985708",
@@ -364,7 +364,7 @@
         "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md": "9acb253a4bc9d3b94ff75cf26f41155a3c1b549624d6113e9dd523d229ef25f4",
         "PREDICTION_MAPPING_POLICY.md": "9b721c04c292d8a2814fa8c4c1d123c397396f2b3166421dd2b0030b65cacedc",
         "Prediction Archive Index.md": "ff37b2e046a2ad16918ad2262244b89d502dc3067b6f465818f34fa29fd5af46",
-        "identity.json": "bd6db9ddf586339469fb69abdab6f90b56c6379c9734646f2b2e172929aedb43",
+        "identity.json": "f58ffb30891981e0136bbe1760382d0a0ba2975c60fc1cbc0fa916597ae2430e",
         "metadata/PA-01.json": "a45ec79fcdc131257fdfa771698895593a9ec5d14658ac7fe3fae3dfde560901",
         "metadata/PA-02.json": "dacff7843c4e637626808b27d32fb6a1dc80d79ce51ca1aa319e3459f1440625",
         "metadata/PA-03.json": "19f4e56795126b9d4836a404acc9c7bf706e1ee6cf1e1ff25ee1258f1eaf6e90",
@@ -384,8 +384,8 @@
       "repository": "IEH-predictions"
     }
   },
-  "preparation": "2.0 (unreleased)",
-  "released_version": "1.2",
+  "preparation": "none",
+  "released_version": "2.0",
   "schema": "schema.json",
   "schema_sha256": "1a7cdf6c23d8f1d5eb01e557f9e68a59c125e3ee169ad0465040c1edefb853cd",
   "status": "committed_inputs",
