@@ -1,5 +1,6 @@
 """Offline IEH lookup. Full records, provenance and limits via --format json."""
 import argparse
+import research_formal as formal
 import json
 import sys
 from urllib.parse import quote
@@ -26,6 +27,8 @@ def url(manifest,loc):
 
 def references(manifest, row, lang):
     """Prefer the record supporting the assertion over a general chapter link."""
+    if "paper" in row or "entries" in row:
+        return formal.citations(manifest,row,lang)
     paths = {}
     basis = row["basis"]
     if "definition" in row:
@@ -65,6 +68,7 @@ def references(manifest, row, lang):
 
 def lookup(query,manifest,data,lang="zh",limit=1):
     records={r["id"]:r for name in TYPES[:-1] for r in data[name]}
+    records.update(formal.records(data))
     candidates, peers, mode, unresolved = resolve(query,data,manifest)
     chosen=candidates[:limit]
     edition = None
@@ -102,6 +106,13 @@ def lookup(query,manifest,data,lang="zh",limit=1):
             for n in c["notes"]:add(n)
             for e in edges:
                 if e["source"]==k and e["relation"]=="research_context":add(e["target"])
+        routes = formal.context(key,row,edges)
+        for edge in routes:
+            add(edge["source"])
+            if edge["relation"] == "references_claim":
+                claim(edge["target"])
+            elif edge["relation"] != "has_entry":
+                add(edge["target"])
         for peer in peers:
             add(peer)
         if key.startswith("concept:"):
@@ -175,10 +186,12 @@ def lookup(query,manifest,data,lang="zh",limit=1):
             if "primary_claim" in v:
                 for claim_id in v["claims"]:
                     detail[k]["analysis_"+claim_id]=url(manifest,records[claim_id]["basis"][lang])
-        results.append(dict(further_reading=list(dict.fromkeys(suggestions)),match=key,record=row,
+        results.append(dict(formalization_links=routes,further_reading=list(dict.fromkeys(suggestions)),match=key,record=row,
                             related=related,links=links,citations=refs,citation_details=detail,
                             boundaries=[e for e in links if e["relation"]=="does_not_establish"]))
     warnings = []
+    if any(h.get("formalization_links") for h in results):
+        warnings.append(formal.WARNING[lang])
     notices = {
         "different_work": ("近名作品，不能归入 IEH。", "Similar title, distinct work. Do not attribute it to IEH."),
         "unknown_author": ("作者与 IEH 署名不符。", "Author does not match IEH."),
@@ -237,7 +250,7 @@ def lookup(query,manifest,data,lang="zh",limit=1):
 def render(result):
     l=result["lang"]
     def t(z,e):return z if l=="zh" else e
-    if result["results"] and result["match_mode"] not in ("release", "author", "work"):
+    if result["results"] and result["match_mode"] not in ("release", "author", "work", "formalization", "formalization_topic"):
         print(result["author"],"·",result["work"],"·",result["preparation"],"·",result["status"])
     print(t("离线快照，未联网核实最新状态。关联不代表验证。","Offline snapshot. Upstream freshness unknown. Associations do not establish validation."))
     if result["results"]:
@@ -261,6 +274,26 @@ def render(result):
             print(row["theory_names"][l], "(IEH)")
             continue
         context={key:row,**hit["related"]}
+        if hit.get("formalization_links"):
+            papers = list(dict.fromkeys(e["source"] for e in hit["formalization_links"]))
+            for ref in papers:
+                print(t("相关数学论文","Related paper"), ref, context[ref]["version"], hit["citations"][ref])
+        if "entries" in row or "paper" in row:
+            parent = row.get("paper", key)
+            paper = context[parent]
+            print(parent, paper["version"], paper["title"][l])
+            print(paper["author"], paper["orcid"], paper["manuscript_type"])
+            if "paper" in row:
+                print(key, row["status"][l], row["claim"][l])
+                if "counterevidence" in row:
+                    print(t("反证条件","Counterevidence"),row["counterevidence"][l])
+            else:
+                print(*row["entries"])
+            print(t("论文关联","Paper context"), paper["prediction"], *paper["matrix"])
+            for ref in dict.fromkeys([key,parent]):
+                for role, link in hit["citation_details"][ref].items():
+                    print(role,link)
+            continue
         if key=="coverage":
             print(row["source_statements"][l])
             print(t("Active 表示登记有效。没有笔记链接不等于证伪。无笔记链接的子项数",

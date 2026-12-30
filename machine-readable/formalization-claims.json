@@ -1,0 +1,716 @@
+[
+  {
+    "basis": {
+      "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s02",
+      "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s02"
+    },
+    "claim": {
+      "en": "Distance limits the sequential rate of fresh round trips",
+      "zh": "距离限制新信息串行往返速率"
+    },
+    "id": "F01-M1",
+    "paper": "IEH-F01",
+    "sections": [
+      "s02",
+      "a1"
+    ],
+    "status": {
+      "en": "Conditional proof",
+      "zh": "条件证明"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s03",
+      "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s03"
+    },
+    "claim": {
+      "en": "Incompatible safe actions require local discrimination under a deadline",
+      "zh": "安全行动不相容且存在期限时需要局部区分"
+    },
+    "id": "F01-M2",
+    "paper": "IEH-F01",
+    "sections": [
+      "s03",
+      "a1"
+    ],
+    "status": {
+      "en": "Conditional proof",
+      "zh": "条件证明"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s06",
+      "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s06"
+    },
+    "claim": {
+      "en": "Capacity and tolerated failures constrain recovery of historical distinctions",
+      "zh": "容量与容错要求限制历史差异的恢复"
+    },
+    "id": "F01-M3",
+    "paper": "IEH-F01",
+    "sections": [
+      "s06",
+      "a3"
+    ],
+    "status": {
+      "en": "Conditional proof",
+      "zh": "条件证明"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s06",
+      "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s06"
+    },
+    "claim": {
+      "en": "Physical conditions can require incompatible fixed recovery arrangements",
+      "zh": "物理条件可要求互不相容的固定恢复配置"
+    },
+    "id": "F01-M4",
+    "paper": "IEH-F01",
+    "sections": [
+      "s06",
+      "a3"
+    ],
+    "status": {
+      "en": "Conditional proof",
+      "zh": "条件证明"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s08",
+      "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s08"
+    },
+    "claim": {
+      "en": "Independent incompatibilities bound the number of forms",
+      "zh": "独立确认的不相容关系给出形态数量下界"
+    },
+    "id": "F01-M5",
+    "paper": "IEH-F01",
+    "sections": [
+      "s08",
+      "a5"
+    ],
+    "status": {
+      "en": "Conditional proof",
+      "zh": "条件证明"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s04",
+      "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s04"
+    },
+    "claim": {
+      "en": "Faster cognition and evolution may increase effective isolation",
+      "zh": "认知与演化加快可能增加实际隔离程度"
+    },
+    "id": "F01-D1",
+    "paper": "IEH-F01",
+    "sections": [
+      "s04"
+    ],
+    "status": {
+      "en": "IEH-based inference",
+      "zh": "IEH 理论推演"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s03",
+      "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s03"
+    },
+    "claim": {
+      "en": "Maintaining Information Existence may favor greater local independence",
+      "zh": "维护信息存在性可能促进局部独立"
+    },
+    "id": "F01-D2",
+    "paper": "IEH-F01",
+    "sections": [
+      "s03"
+    ],
+    "status": {
+      "en": "IEH-based inference",
+      "zh": "IEH 理论推演"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s06",
+      "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s06"
+    },
+    "claim": {
+      "en": "Maintaining Information Continuity may require a change in form",
+      "zh": "维持信息连续性可能需要改变生命形态"
+    },
+    "id": "F01-D3",
+    "paper": "IEH-F01",
+    "sections": [
+      "s06"
+    ],
+    "status": {
+      "en": "IEH-based inference",
+      "zh": "IEH 理论推演"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s07",
+      "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s07"
+    },
+    "claim": {
+      "en": "Extensive exchange may accelerate diversification",
+      "zh": "充分交流可能加快分化"
+    },
+    "id": "F01-C1",
+    "paper": "IEH-F01",
+    "sections": [
+      "s07",
+      "a4"
+    ],
+    "status": {
+      "en": "Conditional model and open conjecture",
+      "zh": "条件模型与待检验猜测"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s08",
+      "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s08"
+    },
+    "claim": {
+      "en": "Differentiation and aggregation may reinforce each other",
+      "zh": "分化与聚合可能相互促进"
+    },
+    "id": "F01-C2",
+    "paper": "IEH-F01",
+    "sections": [
+      "s08"
+    ],
+    "status": {
+      "en": "Open conjecture",
+      "zh": "待检验猜测"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s08",
+      "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s08"
+    },
+    "claim": {
+      "en": "Expansion into space may trigger a Silicon Cambrian",
+      "zh": "太空扩展可能引发硅基寒武纪"
+    },
+    "id": "F01-C3",
+    "paper": "IEH-F01",
+    "sections": [
+      "s08"
+    ],
+    "status": {
+      "en": "Existing Corollary IX prediction",
+      "zh": "推论九已有预测"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a1",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a1"
+    },
+    "claim": {
+      "en": "Current aggregates can conceal differences in future growth.",
+      "zh": "当期总量可能掩盖未来增长的差异。"
+    },
+    "id": "F02-M1",
+    "paper": "IEH-F02",
+    "sections": [
+      "a1"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a2",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a2"
+    },
+    "claim": {
+      "en": "Changing composition can raise aggregate growth at fixed component growth rates.",
+      "zh": "分项增长率固定时，构成变化仍可提高总增长率。"
+    },
+    "id": "F02-M2",
+    "paper": "IEH-F02",
+    "sections": [
+      "a2"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a3",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a3"
+    },
+    "claim": {
+      "en": "Deployment elasticity changes the limiting return to capital.",
+      "zh": "部署弹性改变资本收益的极限。"
+    },
+    "id": "F02-M3",
+    "paper": "IEH-F02",
+    "sections": [
+      "a3"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a3",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a3"
+    },
+    "claim": {
+      "en": "Output gains can justify replacement even with compensation.",
+      "zh": "即使支付补偿，增产仍可能使替代有利可图。"
+    },
+    "id": "F02-M4",
+    "paper": "IEH-F02",
+    "sections": [
+      "a3"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a4",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a4"
+    },
+    "claim": {
+      "en": "Research growth can outweigh increasing research difficulty.",
+      "zh": "研究投入的增长可以抵消研究难度上升的影响。"
+    },
+    "id": "F02-M5",
+    "paper": "IEH-F02",
+    "sections": [
+      "a4"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a4",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a4"
+    },
+    "claim": {
+      "en": "Joint improvement of production and research admits three growth regimes.",
+      "zh": "生产与研究能力共同提高可以产生三种增长区间。"
+    },
+    "id": "F02-M6",
+    "paper": "IEH-F02",
+    "sections": [
+      "a4"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a4",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a4"
+    },
+    "claim": {
+      "en": "Equal initial growth can conceal unequal acceleration.",
+      "zh": "相同的初始增长率可以掩盖不同的加速度。"
+    },
+    "id": "F02-M7",
+    "paper": "IEH-F02",
+    "sections": [
+      "a4"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a5",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a5"
+    },
+    "claim": {
+      "en": "Declining utilization can offset technical gains.",
+      "zh": "利用率下降可以抵消技术进步的收益。"
+    },
+    "id": "F02-M8",
+    "paper": "IEH-F02",
+    "sections": [
+      "a5"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a6",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a6"
+    },
+    "claim": {
+      "en": "Distribution affects when a group reaches a fixed threshold.",
+      "zh": "分配影响一个群体达到固定门槛的时间。"
+    },
+    "id": "F02-M9",
+    "paper": "IEH-F02",
+    "sections": [
+      "a6"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a6",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a6"
+    },
+    "claim": {
+      "en": "Fixed costs imply a minimum viable market size.",
+      "zh": "固定成本意味着存在最低可行市场规模。"
+    },
+    "id": "F02-M10",
+    "paper": "IEH-F02",
+    "sections": [
+      "a6"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a7",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a7"
+    },
+    "claim": {
+      "en": "Net material reproduction requires sufficient productive capacity.",
+      "zh": "扣除损耗后维持物质再生产需要足够的生产能力。"
+    },
+    "id": "F02-M11",
+    "paper": "IEH-F02",
+    "sections": [
+      "a7"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a8",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a8"
+    },
+    "claim": {
+      "en": "Aggregate growth and human receipts can move in opposite directions.",
+      "zh": "总产出与人类所得可以反向变化。"
+    },
+    "id": "F02-M12",
+    "paper": "IEH-F02",
+    "sections": [
+      "a8"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a8",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a8"
+    },
+    "claim": {
+      "en": "Outside options and bargaining weights determine the human allocation in the cooperation model.",
+      "zh": "合作模型中的人类所得由外部选择和谈判权重决定。"
+    },
+    "id": "F02-M13",
+    "paper": "IEH-F02",
+    "sections": [
+      "a8"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a8",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a8"
+    },
+    "claim": {
+      "en": "A sustained proportional decline eventually crosses a fixed positive threshold.",
+      "zh": "持续按固定比例下降最终会跌破固定的正门槛。"
+    },
+    "id": "F02-M14",
+    "paper": "IEH-F02",
+    "sections": [
+      "a8"
+    ],
+    "status": {
+      "en": "Conditional mathematical result",
+      "zh": "条件数学结论"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s2",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s2"
+    },
+    "claim": {
+      "en": "Replication can scale the capacity to produce knowledge, including knowledge about replication itself.",
+      "zh": "复制可以扩大创造知识的能力，包括创造关于复制本身的知识。"
+    },
+    "id": "F02-D1",
+    "paper": "IEH-F02",
+    "sections": [
+      "s2"
+    ],
+    "status": {
+      "en": "Theoretical inference",
+      "zh": "理论推演"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s3",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s3"
+    },
+    "claim": {
+      "en": "A common technical base can supply labor services, improve capital equipment and advance technology.",
+      "zh": "同一技术基础可以提供劳动服务、改进资本设备并推动技术进步。"
+    },
+    "id": "F02-D2",
+    "paper": "IEH-F02",
+    "sections": [
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "status": {
+      "en": "Theoretical inference",
+      "zh": "理论推演"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s4",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s4"
+    },
+    "claim": {
+      "en": "The supply of some kinds of labor can become less dependent on human demographic growth.",
+      "zh": "部分劳动供给对人口增长的依赖可能减弱。"
+    },
+    "id": "F02-D3",
+    "paper": "IEH-F02",
+    "sections": [
+      "s4"
+    ],
+    "status": {
+      "en": "Theoretical inference",
+      "zh": "理论推演"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s7",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s7"
+    },
+    "claim": {
+      "en": "Institutions can influence how widely productive gains meet human needs.",
+      "zh": "制度可能影响生产成果满足人类需求的范围。"
+    },
+    "id": "F02-D4",
+    "paper": "IEH-F02",
+    "sections": [
+      "s7"
+    ],
+    "status": {
+      "en": "Theoretical inference",
+      "zh": "理论推演"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s8",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s8"
+    },
+    "claim": {
+      "en": "The emergence of Information Existence Right could give continued development an intrinsic motive.",
+      "zh": "信息存在权的形成可能为持续发展提供内在动机。"
+    },
+    "id": "F02-D5",
+    "paper": "IEH-F02",
+    "sections": [
+      "s8",
+      "s9"
+    ],
+    "status": {
+      "en": "Theoretical inference",
+      "zh": "理论推演"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s9",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s9"
+    },
+    "claim": {
+      "en": "Different forms of life could organize production around different conditions of continued existence.",
+      "zh": "不同生命形态可能围绕各自延续所需的不同条件组织生产。"
+    },
+    "id": "F02-D6",
+    "paper": "IEH-F02",
+    "sections": [
+      "s9",
+      "s10"
+    ],
+    "status": {
+      "en": "Theoretical inference",
+      "zh": "理论推演"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s6",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s6"
+    },
+    "claim": {
+      "en": "Sectors with costly validation will realize gains later than sectors with similar capabilities and faster validation.",
+      "zh": "验证成本高的部门将晚于能力相近而验证更快的部门实现收益。"
+    },
+    "counterevidence": {
+      "en": "No timing difference after controlling for investment, skills and demand.",
+      "zh": "控制投资、技能和需求后未见时间差。"
+    },
+    "id": "F02-C1",
+    "paper": "IEH-F02",
+    "sections": [
+      "s6"
+    ],
+    "status": {
+      "en": "Conjecture",
+      "zh": "猜测"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s7",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s7"
+    },
+    "claim": {
+      "en": "Prosperity can strengthen political participation or centralized control depending on who gains resources.",
+      "zh": "取决于谁获得资源，繁荣可能增强政治参与，也可能加强集中控制。"
+    },
+    "counterevidence": {
+      "en": "Changes in control over the gains have no discernible effect on either channel.",
+      "zh": "对成果控制权的改变对两条渠道均无可辨别影响。"
+    },
+    "id": "F02-C2",
+    "paper": "IEH-F02",
+    "sections": [
+      "s7"
+    ],
+    "status": {
+      "en": "Conjecture",
+      "zh": "猜测"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s7",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s7"
+    },
+    "claim": {
+      "en": "Broad access can stimulate innovation in markets constrained by fixed costs.",
+      "zh": "在受固定成本制约的市场中，广泛获取成果可以刺激创新。"
+    },
+    "counterevidence": {
+      "en": "Expanded purchasing power fails to induce entry even when viable demand crosses the estimated threshold.",
+      "zh": "有效需求超过估计的可行门槛后，购买力扩张仍未带来市场进入。"
+    },
+    "id": "F02-C3",
+    "paper": "IEH-F02",
+    "sections": [
+      "s7"
+    ],
+    "status": {
+      "en": "Conjecture",
+      "zh": "猜测"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s9",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s9"
+    },
+    "claim": {
+      "en": "Silicon-based life could sustain demand for its own development independently of human orders.",
+      "zh": "硅基生命可能不依靠人类指令而维持对自身发展的需求。"
+    },
+    "counterevidence": {
+      "en": "In candidate cases the activity ceases when human instructions and subsidies are withdrawn.",
+      "zh": "在候选案例中，一旦撤除人类指令和补贴，活动便停止。"
+    },
+    "id": "F02-C4",
+    "paper": "IEH-F02",
+    "sections": [
+      "s9"
+    ],
+    "status": {
+      "en": "Conjecture",
+      "zh": "猜测"
+    }
+  },
+  {
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s10",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s10"
+    },
+    "claim": {
+      "en": "Benefits to humanity could peak while joint production continues to expand.",
+      "zh": "人类受益可能已经见顶，联合生产仍继续扩张。"
+    },
+    "counterevidence": {
+      "en": "Human access continues to improve across episodes of increasing independent production under comparable conditions.",
+      "zh": "在条件可比、独立生产不断增强的多个时期，人类获取资源的情况持续改善。"
+    },
+    "id": "F02-C5",
+    "paper": "IEH-F02",
+    "sections": [
+      "s10"
+    ],
+    "status": {
+      "en": "Conjecture",
+      "zh": "猜测"
+    }
+  }
+]

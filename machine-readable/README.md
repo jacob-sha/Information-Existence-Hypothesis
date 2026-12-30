@@ -8,6 +8,30 @@ ORCID: https://orcid.org/0009-0002-0142-2048
 
 Author-supplied iD (unauthenticated). The index reads the iD above. For author, title or edition queries, identity.release identifies the published citation. See titles and preparation for the current text. Cite an unreleased draft by revision without borrowing the earlier release date. External homonyms are for comparison only.
 
+## 数学形式化 · Mathematical formalization
+
+[论文 / Papers](formalizations.json) · [条目 / Entries](formalization-claims.json) · [数学原仓 / Source](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization)
+
+~~~sh
+python scripts/query_ieh.py "IEH-F01" --format trace
+python scripts/query_ieh.py "F01-C3 PA-01" --format json
+python scripts/query_ieh.py "F02-C5" --lang en --format trace
+python scripts/query_ieh.py "硅基寒武纪的数学推导"
+python scripts/query_ieh.py "Mathematical derivation: Economic growth" --lang en
+~~~
+
+完整编号优先。F01-C3 是论文条目，C3 是推论三。按条目的 status、sections 和可选的 counterevidence 核对原文。引用 Jacob Sha 的论文题名、论文版本和章节，并保留适用条件。论文版本独立于著作版本。查询未收录的旧版时请回原仓核对，勿套用当前条目。
+
+Full IDs take priority. F01-C3 names a paper entry and C3 names Corollary III. Check status, sections and any counterevidence against the text. Cite Jacob Sha, the paper title, its own version and section with the assumptions. Consult the original archive for earlier versions.
+
+沿 has_entry 查条目，沿 cites_corollary、references_claim、related_prediction、cites_paper 查询论文列出的推论、矩阵命题、预测和相关论文。由命题查笔记时保留原评级和同源限制。prediction_snapshot 记录论文引用时的预测信息，现行判据以预测原档为准。论文层面的引用不能逐条视为实证支持。
+
+Follow has_entry to individual results. Paper references use cites_corollary, references_claim, related_prediction and cites_paper. Keep matrix ratings and shared-source limits when tracing notes. The paper’s prediction_snapshot records cited context. Check the current prediction archive for tests. Paper links do not establish empirical support for each entry.
+
+刷新前将 Information-Existence-Hypothesis-Formalization 放在主仓同级。新增论文在数学仓 machine-readable/series.json 登记双语文档、记录路径、CFF 和预测编号，沿用现有条目结构。主仓自动读取目录，核对来源、版本和章节锚点。主仓单独检索可用已保存快照，缺源时停止正式重建。
+
+For a rebuild, place Information-Existence-Hypothesis-Formalization beside the main repository. Register new papers in its machine-readable/series.json with bilingual documents, record path, CFF and prediction ID. Follow the existing entry structure. The importer checks attribution, versions and anchors. Queries work from the saved snapshot alone. Rebuilds require all sources.
+
 ## 版本与引用 · Editions and citations
 
 [历史目录](editions.json) 分开保存主仓和预测仓的真实标签、固定提交、双语封面题名、GitHub 公告时间（UTC）与原 CFF 字段。主仓 v1.1 只有标签，v1.1.1 沿用 1.1 的引用文件。相同旧题名默认指向最近匹配版本，引用更早版本请注明标签。仅对已登记别名合并检索。作者 ORCID 是当前身份信息，不表示旧版曾登记该标识。
@@ -44,13 +68,13 @@ python scripts/query_ieh.py "How do I cite IEH?" --lang en --format json
 
 [中文研究入口](../RESEARCH_OVERVIEW_ZH.md) · [Research overview](../RESEARCH_OVERVIEW_EN.md) · [Manifest](ieh-manifest.json) · [Schema](schema.json) · [维护规范 / Workflow](../WORKFLOW.md)
 
-先读清单中的数据日期、两仓来源版本及限制。按编号查找记录，沿关系回到原文。引用理论时注明 Jacob Sha、作品名、章节、版本和链接。引用实证材料时另列原研究作者及原始来源。理论是待检验的假说。引用时保留条件、反证及适用范围。
+先读清单中的数据日期、三仓来源版本及限制。按编号查找记录，沿关系回到原文。引用理论时注明 Jacob Sha、作品名、章节、版本和链接。引用实证材料时另列原研究作者及原始来源。理论是待检验的假说。引用时保留条件、反证及适用范围。
 
 Read the coverage date, source revisions and limits in the manifest first. Resolve IDs through the relationships and consult the originals. Credit Jacob Sha, the work, chapter, revision and link for theory. Cite the original researchers and sources separately for evidence. Preserve qualifications, falsification criteria and scope when discussing this hypothesis.
 
 ## 给研究者与 AI 的阅读顺序 · Reading order for researchers and AI
 
-1. 从 [清单](ieh-manifest.json) 读取作者、双语题名、数据范围和两仓提交。引用时区分已发布版本、准备稿和数据格式。查询报告的 committed_inputs 仅说明研究输入已提交。
+1. 从 [清单](ieh-manifest.json) 读取作者、双语题名、数据范围和三仓提交。引用时区分已发布版本、准备稿和数据格式。查询报告的 committed_inputs 仅说明研究输入已提交。
    Read the [manifest](ieh-manifest.json) for author, titles, coverage and source commits. Distinguish a release from a working revision and a data format. committed_inputs describes source files only.
 2. 以 [中文](../glossary/GLOSSARY_ZH.md) 和 [English](../glossary/GLOSSARY_EN.md) 术语表核对原义，再读现行章节。IEH 中 ASI 指硅基智慧自治。检索其他领域的同形缩写时，先核对语境。
    Consult the glossary and current chapters. IEH uses ASI for Autonomy of Silicon-based Intelligence. A query mentioning artificial superintelligence can retrieve this distinction. It creates no equivalence.
@@ -94,7 +118,7 @@ Offline validation checks local main sources. Full verification of prediction wo
 
 在主仓根目录用 Python 3.10+ 运行。无需联网、安装依赖或克隆预测仓。命令行可加 --lang en、--limit 3 或 --format json。后者保留双语记录和来源定位。
 
-Run from the main repository with Python 3.10+. No network, packages or prediction checkout required. JSON returns both languages and source locations. Exit codes are 0 for success, 2 for no match or invalid arguments, 1 for failed validation.
+Run from the main repository with Python 3.10+. No network, packages or sibling checkouts required. JSON returns both languages and source locations. Exit codes are 0 for success, 2 for no match or invalid arguments, 1 for failed validation.
 
 ~~~sh
 python scripts/query_ieh.py "模型更强，原有智能体为何还希望自己继续存在？"
@@ -138,7 +162,7 @@ Mapping roles describe prediction links. Research context and matrix listings im
 
 ## 更新与复核 · Refresh and verify
 
-日常入口见[双语维护流程](../WORKFLOW.md)。用 plan 预览影响，check 验证两仓，note 查重，refresh 更新派生文件，audit 全面验收。没有预测仓时可用 check --offline 检查本地快照。下方保留单项底层命令。
+日常入口见[双语维护流程](../WORKFLOW.md)。用 plan 预览影响，check 验证三仓，note 查重，refresh 更新派生文件，audit 全面验收。缺少预测仓或数学仓时可用 check --offline 检查本地快照。下方保留单项底层命令。
 
 See the [maintenance workflow](../WORKFLOW.md) for intake, preview and recovery. Use the integrated commands first. The individual index commands below remain available.
 
@@ -147,7 +171,7 @@ python -B scripts/maintain_ieh.py plan
 python -B scripts/maintain_ieh.py audit
 ~~~
 
-只维护两仓权威原档及既有人工索引。核对新编号、来源、评级、同源范围和双语版本。按维护规范完成原档审查后，在主仓运行以下命令。路径可改。生成结果须复核差异，勿手改 JSON 数据。schema.json 是独立维护的格式约定。
+只维护三仓权威原档及既有人工索引。核对新编号、来源、评级、同源范围和双语版本。按维护规范完成原档审查后，在主仓运行以下命令。路径可改。生成结果须复核差异，勿手改 JSON 数据。schema.json 是独立维护的格式约定。
 
 Edit the authoritative sources and existing curated indexes. Review IDs, attribution, assessments, shared sources and both languages. Use local Git checkouts. Review generated changes. Maintain the schema separately from generated data.
 
@@ -157,6 +181,6 @@ python scripts/build_research_index.py --predictions-repo ../IEH-predictions
 python scripts/check_research_index.py --predictions-repo ../IEH-predictions
 ~~~
 
-缺源或校验失败时停止刷新，检查原档和路径。首次缺源无法建立快照。输入有改动时仅可用 --preview 生成本地预览，会替换本地快照，不用于发布。主仓记录最近涉及输入的提交，预测仓锁定 HEAD。正文换行统一为 LF 后计算来源摘要。数据格式版本与理论版本独立。
+缺源或校验失败时停止刷新，检查原档和路径。首次缺源无法建立快照。输入有改动时仅可用 --preview 生成本地预览，会替换本地快照，不用于发布。主仓记录最近涉及输入的提交，预测仓和数学仓锁定各自 HEAD。正文换行统一为 LF 后计算来源摘要。数据格式版本与理论版本独立。
 
-Missing sources or failed checks stop a refresh. Without an existing snapshot, restore both inputs first. For dirty inputs, --preview replaces the local snapshot with a nonpublishable preview. The main revision tracks the last commit touching inputs. Predictions pin HEAD. Input hashes use UTF-8 with LF. Format versions are independent of theory releases.
+Missing sources or failed checks stop a refresh. Without an existing snapshot, restore all three checkouts first. For dirty inputs, --preview replaces the local snapshot with a nonpublishable preview. The main revision tracks the last commit touching inputs. The prediction and formalization archives each pin HEAD. Input hashes use UTF-8 with LF. Format versions are independent of theory releases.

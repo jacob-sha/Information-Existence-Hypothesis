@@ -2,6 +2,7 @@
 import sys
 sys.dont_write_bytecode = True
 
+import research_formal as formal
 import argparse
 import json
 import os
@@ -20,7 +21,7 @@ from evidence_intake import inspect_notes, intake, inventory, matches
 BOOKS = dict(zip(LANG, ("README.md", "README_EN.md")))
 DATA = "machine-readable/"
 MANIFEST = DATA+"ieh-manifest.json"
-OUTPUTS = [*BOOKS.values(), *reading_views.VIEWS.values(), *(DATA+k+".json" for k in TYPES), MANIFEST]
+OUTPUTS = [*BOOKS.values(), *reading_views.VIEWS.values(), *(DATA+k+".json" for k in TYPES + formal.KINDS), MANIFEST]
 
 
 def inputs(root, pred):
@@ -29,6 +30,12 @@ def inputs(root, pred):
     archive = build.files(pred, True)
     other = {q:digest((root/q).read_bytes()) for q in
              [*BOOKS.values(), "CITATION.cff", DATA+"schema.json", DATA+"editions.json", DATA+"README.md", "scripts/build_fulltext.py"]}
+    formal_root = root.parent/formal.REPO
+    other["formalization_commit"] = build.git(formal_root, "rev-parse", "HEAD")
+    for name in ["machine-readable/series.json", *[
+            q for a in json.loads(build.read_public(formal_root, "machine-readable/series.json"))["articles"]
+            for q in [a["record"], a["cff"], *a["documents"].values()]]]:
+        other["formalization/"+name] = digest(build.read_public(formal_root,name).encode())
     return docs,archive,other
 
 

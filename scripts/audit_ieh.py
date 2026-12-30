@@ -243,7 +243,20 @@ def audit(root,pred):
     audit_editions(root, pred, manifest, data)
     from audit_trace import audit_trace
     search_suite(manifest,data,docs,pa)
+    aliases = 0
+    for prediction in data["predictions"]:
+        for label in (prediction.get("original_labels") or "").split("; "):
+            if not label.startswith("Title: "):
+                continue
+            ids, _, mode, _ = query.resolve(label[7:], data, manifest)
+            if mode == "glossary":
+                ids = ids[1:]
+            require(ids and ids[0] == prediction["id"], "Historical title drift " + label)
+            aliases += 1
+    print("OK registered prediction title aliases", aliases)
     audit_trace(manifest, data, docs, pa)
+    from audit_formal import audit_formal
+    audit_formal(root, manifest, data)
     drills(docs,pa,data,manifest)
     for _ in range(2):
         generated=b.package(root,pred,root/"machine-readable")

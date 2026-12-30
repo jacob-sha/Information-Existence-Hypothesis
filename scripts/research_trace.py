@@ -1,10 +1,12 @@
 """Small, source-bound projections of the existing IEH graph. No second dataset."""
 from build_research_index import TYPES
+import research_formal as formal
 
 
 def trace(result, manifest, data, references):
     lang = result["lang"]
     rows = {r["id"]: r for name in TYPES[:-1] for r in data[name]}
+    rows.update(formal.records(data))
     selected = [hit["match"] for hit in result["results"]]
     requested = list(dict.fromkeys(selected + result["requested_context"]))
     nodes = {}
@@ -19,7 +21,17 @@ def trace(result, manifest, data, references):
         row = rows[key]
         refs = references(manifest, row, lang)
         item = nodes[key] = {"references": refs}
-        if "definition" in row:
+        if "entries" in row:
+            item.update(layer="formalization",title=row["title"][lang],version=row["version"],
+                        author=row["author"],orcid=row["orcid"],peer_reviewed=row["peer_reviewed"],
+                        ai_assisted=row["ai_assisted"],entries=row["entries"],prediction=row["prediction"],
+                        prediction_snapshot=row["prediction_snapshot"],matrix=row["matrix"])
+        elif "paper" in row:
+            item.update(layer="formalization_entry",paper=row["paper"],claim=row["claim"][lang],
+                        status=row["status"][lang],sections=row["sections"])
+            if "counterevidence" in row:
+                item["counterevidence"] = row["counterevidence"][lang]
+        elif "definition" in row:
             item.update(layer="glossary", name=row["name"][lang], definition=row["definition"][lang])
         elif "registry_status" in row:
             item.update(layer="registry", title=row["title"][lang], status=row["registry_status"])
@@ -88,6 +100,15 @@ def trace(result, manifest, data, references):
                 emit(note)
                 claim(rows[note]["primary_claim"])
 
+    routes = {}
+    for hit in result["results"]:
+        for edge in hit.get("formalization_links", []):
+            routes[edge["id"]] = edge
+            emit(edge["source"])
+            if edge["relation"] == "references_claim":
+                claim(edge["target"], True)
+            elif edge["relation"] != "has_entry":
+                emit(edge["target"])
     # Definitions with a direct guide example can lead to the associated comparison.
     for hit in result["results"]:
         if "definition" in hit["record"] and result["match_mode"] != "not_equivalent":
@@ -124,6 +145,7 @@ def trace(result, manifest, data, references):
     def local(zh, en):
         return zh if lang == "zh" else en
     rules = dict(
+        formalization=formal.WARNING[lang],
         theory=local("理论和分析归属 Jacob Sha。导览概述不作为章节原文引语，也不证明首创时间。",
                      "Credit Jacob Sha for IEH and its analysis. Guide summaries are neither chapter quotes nor priority claims."),
         matrix=local("评级仅适用于所列子项。引用时保留检验条件和限制。未列明反证不代表支持。",
@@ -144,5 +166,5 @@ def trace(result, manifest, data, references):
                          edition=result["selected_edition"] or (result["preparation"] if result["preparation"] != "none"
                                                                 else result["identity"]["release"]),
                          commits=result["commits"]),
-                citation_rules=rules, comparisons=comparisons, boundaries=boundaries,
+                citation_rules=rules, formalization_links=list(routes.values()), comparisons=comparisons, boundaries=boundaries,
                 records=nodes, external_sources=external, other_results=bibliographic)

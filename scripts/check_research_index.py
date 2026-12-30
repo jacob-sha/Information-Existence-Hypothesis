@@ -1,5 +1,6 @@
 """Verify a complete IEH snapshot without a network. Optional PA checkout for replay."""
 import argparse
+import research_formal as formal
 import build_research_index as source
 import json
 import re
@@ -8,7 +9,7 @@ from pathlib import Path
 from build_research_index import (ROOT, DATA, PA, MAIN, TYPES, FORMAT, LANG, INDEX, GUIDE,
     require, files, digest, encode, git, CID, SUB, read_public)
 
-RELATIONS = set(("analysis_of theory_link mentions_term listed_for primary_claim original_corollary "
+RELATIONS = set(formal.REL) | set(("analysis_of theory_link mentions_term listed_for primary_claim original_corollary "
                  "primary_mapping supporting_mapping related_mapping research_context reference "
                  "audit_source shares_scope reports_event does_not_establish supports weakens "
                  "counterevidence_to prerequisite_for tests").split())
@@ -30,6 +31,8 @@ def verify_sources(data, coverage, docs, pa):
     require(source.datasets(graph, docs, cross)==coverage,"Coverage or codebook drift")
     for kind in TYPES:
         actual = {v["id"]:v for v in data[kind]}
+        if kind=="relationships":
+            actual = {k:v for k,v in actual.items() if v["relation"] not in formal.REL}
         if kind=="relationships" and pa is None:
             actual = {k:v for k,v in actual.items() if not v["relation"].endswith("_mapping")}
         expected = graph.data[kind]
@@ -39,7 +42,8 @@ def verify_sources(data, coverage, docs, pa):
 
 def validate(data, coverage, docs=None, pa=None):
     by_id={}
-    for kind in TYPES:
+    formal.validate_graph(data)
+    for kind in data:
         require(data[kind], "Empty dataset "+kind)
         for row in data[kind]:
             key=row["id"]
@@ -143,9 +147,11 @@ def contract(folder,manifest,data):
     require(valid_orcid(info["orcid"]), "Invalid ORCID")
     require(info["given"] + " " + info["family"] == manifest["author"], "Author mismatch")
     require(info["release"]["version"] == manifest["released_version"], "Release mismatch")
-    for key,repo in [("main",MAIN),("predictions",PA)]:
+    for key,repo in [("main",MAIN),("predictions",PA),("formalization",formal.REPO)]:
         origin=manifest["origins"][key]
         require(origin["repository"]==repo and re.fullmatch("[a-f0-9]{40}",origin["commit"]),"Invalid origin")
+    for paper in data["formalizations"]:
+        require(paper["author"] == manifest["author"] and paper["orcid"] == info["orcid"], "Paper attribution")
     dirty=any(origin["dirty"] for origin in manifest["origins"].values())
     require(manifest["status"]==("local_preview" if dirty else "committed_inputs"),"Preview status mismatch")
 
@@ -158,7 +164,7 @@ def load(folder=DATA):
     require(manifest["format_version"]==FORMAT,"Unsupported format")
     require(obj("schema.json")[1]==manifest["schema_sha256"],"Schema changed")
     data={}
-    for k in TYPES:
+    for k in TYPES + formal.KINDS:
         spec=manifest["datasets"][k]
         require(spec["path"]==k+".json","Unexpected file path")
         data[k],sha=obj(spec["path"])
@@ -184,6 +190,7 @@ def check(root,folder,pred=None):
     pa=fresh(pred,manifest,True) if pred else None
     validate(data,manifest["coverage"],docs,pa)
     if pa:
+        formal.replay(root.parent/formal.REPO, manifest, data)
         require(git(pred,"rev-parse","HEAD")==manifest["origins"]["predictions"]["commit"],"Prediction SHA changed")
 
     for l,name in zip(LANG,("README.md","README_EN.md")):
@@ -192,7 +199,7 @@ def check(root,folder,pred=None):
             if c["registry_status"]=="Active":
                 require('id="'+c["id"].lower()+'"' in text,"Missing chapter anchor "+c["id"])
     print("OK",manifest["status"],manifest["coverage"]["current"],
-          "PA replay" if pa else "offline PA snapshot; upstream freshness unknown",
+          "PA + formalization replay" if pa else "offline PA + formalization snapshots; upstream freshness unknown",
           manifest["origins"]["predictions"]["commit"])
 
 

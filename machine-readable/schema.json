@@ -295,6 +295,165 @@
       "minItems": 1,
       "type": "array"
     },
+    "formalization-claims": {
+      "items": {
+        "properties": {
+          "basis": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "claim": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "counterevidence": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "paper": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "sections": {
+            "type": "array"
+          },
+          "status": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "id",
+          "paper",
+          "sections",
+          "basis",
+          "claim",
+          "status"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "formalizations": {
+      "items": {
+        "properties": {
+          "ai_assisted": {
+            "type": "boolean"
+          },
+          "author": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "basis": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "cff": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "cited_papers": {
+            "type": "array"
+          },
+          "corollaries": {
+            "type": "array"
+          },
+          "entries": {
+            "type": "array"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "keywords": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "manuscript_type": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "matrix": {
+            "type": "array"
+          },
+          "orcid": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "peer_reviewed": {
+            "type": "boolean"
+          },
+          "prediction": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "prediction_snapshot": {
+            "type": "object"
+          },
+          "record": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
+          "version": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "version",
+          "title",
+          "basis",
+          "keywords",
+          "record",
+          "cff",
+          "peer_reviewed",
+          "ai_assisted",
+          "manuscript_type",
+          "prediction",
+          "prediction_snapshot",
+          "matrix",
+          "corollaries",
+          "cited_papers",
+          "entries",
+          "author",
+          "orcid"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
     "manifest": {
       "properties": {
         "author": {
@@ -445,32 +604,33 @@
             "minLength": 1,
             "type": "string"
           },
+          "keywords": {
+            "items": {
+              "properties": {
+                "en": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "zh": {
+                  "minLength": 1,
+                  "type": "string"
+                }
+              },
+              "required": [
+                "zh",
+                "en"
+              ],
+              "type": "object"
+            },
+            "maxItems": 6,
+            "minItems": 4,
+            "type": "array"
+          },
           "legacy_phase": {
             "type": [
               "null",
               "string"
             ]
-          },
-          "keywords": {
-            "type": "array",
-            "minItems": 4,
-            "maxItems": 6,
-            "items": {
-              "type": "object",
-              "required": ["zh", "en"],
-              "properties": {
-                "zh": {"type": "string", "minLength": 1},
-                "en": {"type": "string", "minLength": 1}
-              }
-            }
-          },
-          "reader_question": {
-            "type": "object",
-            "required": ["zh", "en"],
-            "properties": {
-              "zh": {"type": "string", "minLength": 1},
-              "en": {"type": "string", "minLength": 1}
-            }
           },
           "original_labels": {
             "type": "string"
@@ -480,6 +640,23 @@
               "null",
               "string"
             ]
+          },
+          "reader_question": {
+            "properties": {
+              "en": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "zh": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
           },
           "review": {
             "type": "array"
@@ -595,7 +772,12 @@
               "supports",
               "tests",
               "theory_link",
-              "weakens"
+              "weakens",
+              "has_entry",
+              "cites_corollary",
+              "references_claim",
+              "related_prediction",
+              "cites_paper"
             ],
             "type": "string"
           },
@@ -695,6 +877,12 @@
     },
     {
       "$ref": "#/$defs/relationships"
+    },
+    {
+      "$ref": "#/$defs/formalizations"
+    },
+    {
+      "$ref": "#/$defs/formalization-claims"
     }
   ],
   "title": "IEH file contracts 1.2.0"

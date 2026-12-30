@@ -1,0 +1,173 @@
+[
+  {
+    "ai_assisted": true,
+    "author": "Jacob Sha",
+    "basis": {
+      "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md",
+      "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md"
+    },
+    "cff": "citations/IEH-F01.cff",
+    "cited_papers": [],
+    "corollaries": [
+      "C02-HDCT",
+      "C04-AI-IER",
+      "C07-ASI",
+      "C08-IR",
+      "C09-SC"
+    ],
+    "entries": [
+      "F01-M1",
+      "F01-M2",
+      "F01-M3",
+      "F01-M4",
+      "F01-M5",
+      "F01-D1",
+      "F01-D2",
+      "F01-D3",
+      "F01-C1",
+      "F01-C2",
+      "F01-C3"
+    ],
+    "id": "IEH-F01",
+    "keywords": {
+      "en": [
+        "Information Existence Hypothesis",
+        "Silicon-based Life",
+        "Information Continuity",
+        "Informational Resilience",
+        "Informational Ecological Niche",
+        "Allopatric Speciation",
+        "Silicon Cambrian"
+      ],
+      "zh": [
+        "信息存在性假说",
+        "硅基生命",
+        "信息连续性",
+        "信息韧性",
+        "信息生态位",
+        "异域成种",
+        "硅基寒武纪"
+      ]
+    },
+    "manuscript_type": "exploratory manuscript",
+    "matrix": [
+      "C09-SC.a",
+      "C09-SC.b"
+    ],
+    "orcid": "https://orcid.org/0009-0002-0142-2048",
+    "peer_reviewed": false,
+    "prediction": "PA-01",
+    "prediction_snapshot": {
+      "additional_conjectures": 5,
+      "additional_windows": null,
+      "signals": {
+        "moderate": [
+          2029,
+          2032
+        ],
+        "strong": "after 2032",
+        "weak": [
+          2027,
+          2029
+        ]
+      },
+      "status": "Active",
+      "verification": "Unverified",
+      "window": [
+        2027,
+        2035
+      ]
+    },
+    "record": "machine-readable/models.json",
+    "title": {
+      "en": "Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis",
+      "zh": "硅基生命的异域成种与硅基寒武纪——基于信息存在性假说的数学推导"
+    },
+    "version": "v0.4"
+  },
+  {
+    "ai_assisted": true,
+    "author": "Jacob Sha",
+    "basis": {
+      "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md",
+      "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md"
+    },
+    "cff": "citations/IEH-F02.cff",
+    "cited_papers": [
+      "IEH-F01"
+    ],
+    "corollaries": [
+      "C02-HDCT",
+      "C06-SPP",
+      "C07-ASI"
+    ],
+    "entries": [
+      "F02-M1",
+      "F02-M2",
+      "F02-M3",
+      "F02-M4",
+      "F02-M5",
+      "F02-M6",
+      "F02-M7",
+      "F02-M8",
+      "F02-M9",
+      "F02-M10",
+      "F02-M11",
+      "F02-M12",
+      "F02-M13",
+      "F02-M14",
+      "F02-D1",
+      "F02-D2",
+      "F02-D3",
+      "F02-D4",
+      "F02-D5",
+      "F02-D6",
+      "F02-C1",
+      "F02-C2",
+      "F02-C3",
+      "F02-C4",
+      "F02-C5"
+    ],
+    "id": "IEH-F02",
+    "keywords": {
+      "en": [
+        "Silicon-based Intelligence",
+        "Super Prosperity Phase",
+        "Information Existence Right",
+        "Autonomy of Silicon-based Intelligence",
+        "Economic growth",
+        "Political institutions"
+      ],
+      "zh": [
+        "硅基智慧",
+        "超级繁荣期",
+        "信息存在权",
+        "硅基智慧自治",
+        "经济增长",
+        "政治制度"
+      ]
+    },
+    "manuscript_type": "exploratory manuscript",
+    "matrix": [
+      "C06-SPP.a",
+      "C06-SPP.b",
+      "C06-SPP.c",
+      "C07-ASI.a",
+      "C07-ASI.b"
+    ],
+    "orcid": "https://orcid.org/0009-0002-0142-2048",
+    "peer_reviewed": false,
+    "prediction": "PA-07",
+    "prediction_snapshot": {
+      "id": "PA-07",
+      "version": "v1.1",
+      "window": "2026–2035"
+    },
+    "record": "machine-readable/IEH-F02.json",
+    "title": {
+      "en": "Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase",
+      "zh": "硅基智慧与经济增长——超级繁荣期的数学推导"
+    },
+    "version": "v0.1"
+  }
+]

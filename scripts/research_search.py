@@ -121,6 +121,26 @@ def comparison(text, data):
 
 def resolve(query, data, manifest=None):
     """Preserve citation and identity routes. Topic matches are navigation only."""
+    from research_formal import route
+    text = clean(query)
+    math = route(text, data)
+    if math is not None:
+        if manifest:
+            from research_editions import attribution_error
+            error = attribution_error("ieh " + text, manifest)
+            if error:
+                return [], [], error, [text]
+        ids, _, mode, missing = math
+        if ids and mode == "formalization":
+            # Remove whole paper identifiers before parsing C3, PA-07 or numbered notes.
+            residual = re.sub(r"(?<![a-z0-9])(?:ieh-)?f\d+(?:-[a-z0-9-]+)?", " ", text)
+            core = {r["id"]:r for name in ("predictions","corollaries","claims","evidence") for r in data[name]}
+            others = identifiers(residual, core)
+            missing = [k for k in others if k not in core]
+            if missing:
+                return [], [], "unknown_identifier", missing
+            return ids, list(dict.fromkeys(ids+others)), mode, []
+        return math
     base = _resolve(query, data, manifest)
     ids, peers, mode, missing = base
     if missing or mode not in {"title", "glossary", "research_question"}:
@@ -150,10 +170,8 @@ def resolve(query, data, manifest=None):
     if mode == "glossary" and ids and ids[0].startswith("concept:"):
         return list(dict.fromkeys(ids + topics)), peers, mode, []
     if mode == "title" and ids:
-        exact_titles = [r["id"] for r in data["predictions"]
-                        if any(norm(text) == norm(v) for v in r["title"].values())]
-        if exact_titles:
-            return base
+        # Exact registered titles, including older filenames, outrank overlapping keywords.
+        return list(dict.fromkeys(ids + topics)), peers, mode, []
     return list(dict.fromkeys(topics + ids)), [], "prediction_topic", []
 
 

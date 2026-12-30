@@ -34,6 +34,12 @@ def audit_trace(manifest, data, docs, pa):
     def locate(link):
         if link in checked:
             return
+        math = manifest["origins"]["formalization"]
+        prefix = "" if math["dirty"] else "https://github.com/jacob-sha/{}/blob/{}/".format(
+            math["repository"],math["commit"])
+        if link.startswith(prefix) and unquote(link[len(prefix):]).split("#")[0] in math["files"]:
+            # Section anchors are also replayed against the source checkout in audit_formal.
+            return
         base, sep, loc = link.partition("/blob/")
         sha, _, tail = loc.partition("/")
         path, _, number = unquote(tail if sep else link).partition("#L")

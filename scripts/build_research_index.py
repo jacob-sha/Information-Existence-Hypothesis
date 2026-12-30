@@ -24,7 +24,7 @@ TYPES = ("concepts", "corollaries", "claims", "predictions", "evidence", "source
 CID = r"C\d{2}-[A-Z0-9-]+"
 SUB = rf"(?:IEH|{CID})\.[a-z]"
 ROLE = ("primary", "supporting", "related")
-FORMAT = "1.2.0"
+FORMAT = "1.3.0"
 
 
 def require(test, message):
@@ -606,10 +606,14 @@ def package(main, pred, contract):
     archive=provenance(pred,pa,PA)
     data,info=compile_data(docs,pa)
     from check_research_index import validate
-    validate(data,info,docs,pa)
-    output={k+".json":encode(v) for k,v in data.items()}
+    import research_formal as formal
     from research_identity import metadata
     labels = metadata(main, docs)
+    maths, extra = formal.extract(main.parent/formal.REPO, data, labels["identity"])
+    data.update(extra)
+    data["relationships"].extend(formal.edges(data))
+    validate(data,info,docs,pa)
+    output={k+".json":encode(v) for k,v in data.items()}
     # Pin the book and citation to the same revision as the theory sources.
     # The author-supplied iD is local metadata, not a claim about earlier commits.
     paths = ["CITATION.cff", "README.md", "README_EN.md"]
@@ -618,11 +622,11 @@ def package(main, pred, contract):
         primary["dirty"] = True
     manifest=dict(format_version=FORMAT, languages=list(LANG), **labels,
                   theory_status="hypothesis",
-                  status="local_preview" if primary["dirty"] or archive["dirty"] else "committed_inputs",
-                  origins={"main":primary,"predictions":archive}, coverage=info,
+                  status="local_preview" if primary["dirty"] or archive["dirty"] or maths["dirty"] else "committed_inputs",
+                  origins={"main":primary,"predictions":archive,"formalization":maths}, coverage=info,
                   build="python scripts/build_research_index.py", schema="schema.json",
                   schema_sha256=digest((contract/"schema.json").read_bytes()),
-                  datasets={k:dict(path=k+".json",sha256=digest(output[k+".json"]),records=len(data[k])) for k in TYPES},
+                  datasets={k:dict(path=k+".json",sha256=digest(output[k+".json"]),records=len(data[k])) for k in data},
                   null_policy="Unknown or unspecified. See original record. No imputation.",
                   limits="Active is an administrative status. Associations do not establish support. Do not count notes or URLs as independent studies.")
     from check_research_index import contract as validate_contract
