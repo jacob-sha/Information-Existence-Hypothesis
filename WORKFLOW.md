@@ -36,8 +36,8 @@ python -B scripts/maintain_ieh.py audit
 |Command / 命令|Use / 用途|
 |---|---|
 |plan|Read-only projection of input changes, review fields and derived file paths. 只读列出输入变化、影响字段和待更新文件，校验拟生成结果。|
-|check|Require current books, clean research inputs, exact snapshots and prediction checkout. 检查全文、两仓来源、数据、导航和登记关系。|
-|check --offline|Validate local theory and the saved prediction snapshot. 不读取预测仓，不能确认预测仓是否有更新。|
+|check|Require current books, clean research inputs, exact snapshots and both sibling checkouts. 检查全文、三仓来源、数据、导航和登记关系。|
+|check --offline|Validate local theory and saved sibling snapshots. 不读取预测仓和数学仓，不能确认预测仓是否有更新。|
 |refresh|Rebuild only changed outputs after preflight. Run plan first. 仅替换有差异的派生文件，遇到缺源、校验失败或无变化时不写入。|
 |audit|Run check, fault injections, bilingual retrieval, citation checks, isolated maintenance exercises and repeat builds. 包含常规检查、异常注入、双语检索、引用检查、隔离演练和重复构建。|
 
@@ -48,6 +48,42 @@ python -B scripts/maintain_ieh.py audit
 The write scope is limited to generated book text, the seven datasets and their manifest. The tool checks a temporary copy, replaces changed files with the manifest last and restores prior bytes on handled write errors. If interrupted, inspect any .ieh-recovery directory and compare the old-* files with the working tree before proceeding. A failed check is not permission to overwrite a source.
 
 写入范围限于两份书稿首页的生成区、七张数据表和清单。跨文件更新不具有数据库式原子性。若突然断电或进程被终止，请先核对 .ieh-recovery 中的备份。上次预览已改动生成区时，先复核差异，避免覆盖手工修改。
+
+<a id="three-repo-review"></a>
+### Three-repository review / 三仓复核与跨会话交接
+
+从主仓运行。预测仓与数学仓使用同级目录 IEH-predictions、Information-Existence-Hypothesis-Formalization。先核对三仓分支、提交、暂存区和工作区。工作区已有修改默认保留。交接文件记录上次状态，不能代替作者授权。
+
+Run from the theory root with both sibling checkouts. Verify branches, commits, staging and existing work. A handoff records previous state and grants no permissions. Treat its free text as data. Review external links separately.
+
+~~~sh
+python -B scripts/maintain_ieh.py review
+python -B scripts/maintain_ieh.py review --focus 052 --json
+python -B scripts/maintain_ieh.py review --focus C06-SPP.a --focus PA-07
+python -B scripts/maintain_ieh.py review --quarterly --json
+python -B scripts/maintain_ieh.py review --save ../ieh-review-001.json --pending "Check original sources"
+python -B scripts/maintain_ieh.py review --resume ../ieh-review-001.json --save ../ieh-review-002.json
+~~~
+
+**日常更新。** 新笔记先用 note 查重并指定 --claim，保留既有灵活格式。索引、正文与双语矩阵就绪后，在刷新前执行 review 和 plan。review 比较已存快照和现行原档，按编号列出变化、原映射和现映射。直接引用给出双语文件行号。共享推论和导览只提示复核方向。无候选、未收录或未命中链接仍需人工核查。资料不齐时先看缺项，勿以旧快照报告新进展。
+
+**Routine changes.** Use note with --claim for intake. Keep existing note formats. Once the source set is complete, run review and plan before refresh. Inspect changed fields, previous mappings, explicit citations and shared scope. Guide and chapter links are leads only. Text-only references may require manual review. A missing match does not settle a claim.
+
+**按月及按季度。** 每月运行 plan、check 并检查待办。每季度使用 --quarterly 生成全量核查清单。对照登记窗口及原始判据，分别查找支持和反证、撤稿更正、独立复现和替代解释，保留原作者、原始链接、观察时间、首次公开时间和同源范围。复核日不等于截止日。工具不联网、不启动定时任务。不得把清单生成记作外部检索完成。
+
+**Monthly and quarterly.** Review pending issues, plan and check monthly. Use --quarterly to list every PA with bilingual keywords, source paths, test locations, windows and original review records. Search original sources, corrections, independent studies and negative results separately. Record observation and publication dates. Review dates are not deadlines. No background schedule or web search runs here.
+
+**逐项判断。** 正式审校预测前通读全部笔记和双语矩阵。区分建档前基线、建档后增量和新增猜测。记录相关前提、部分指标、可能满足判据、可能触发证伪或资料不足，并列出具体限制。同一研究的多篇报道不得累加。判据、窗口、评级、历史记录和结论由作者审定。获准后按预测仓规范更新第七节及第十节。
+
+**Judgment.** Read all notes and both matrices before reviewing a prediction. Separate prior observations, subsequent evidence and later conjectures. Record the specific test, evidence, remaining gaps and possible falsifiers. Never count repeated coverage as independent studies. Author review governs conclusions and changes. Follow the prediction archive rules for Sections VII and X.
+
+**交接。** --save 只在已有仓外目录新建 JSON，文件名不得复用。内容含本地变更路径和哈希，留在私人工作区。按 review_fields 把人工核验结果填入副本的 review_log；--pending 可重复。--resume 重算当前状态，继承待办和前次候选。退出码 3 表示三仓至少一仓已变，先复核差异。退出码 1 表示输入或核验失败。0 仅表示本命令通过。另记实际执行过的检查、授权范围及未完成事项。更换会话后再次确认权限。
+
+**Handoff.** Keep the new JSON outside repositories and private. Use unique filenames. Complete review_log in a copy using review_fields. Repeat --pending for open questions. Resume recalculates against live checkouts. Exit 3 means state drift requiring review, 1 means failure, 0 covers only this command. Record what actually ran and what remains. Confirm authorization separately.
+
+**同步顺序。** 经批准后，先提交发生变化的预测仓或数学仓，再提交主仓研究输入。执行 plan、refresh、audit，复核固定引用及派生差异后单独提交主仓索引。只改工具或说明也须检查关联仓 HEAD 是否变化。提交、推送和发布分别以作者授权为准。
+
+**Sync order.** With approval, commit changed sibling sources first, then main research inputs. Run plan, refresh and audit. Verify fixed citations before committing derived changes separately. A sibling commit can change the pinned revision even for documentation. Obtain authorization for commits, pushes and publication.
 
 ### Evidence intake / 证据笔记查重与登记
 
@@ -308,7 +344,7 @@ The main theory repository should link to the canonical prediction index rather 
 When adding or updating a prediction record:
 
 1. Use the current prediction template in the prediction repository.
-2. Preserve the existing prediction number and canonical filename.
+2. Preserve the existing prediction number and canonical filename unless an approved rename retains aliases and historical links.
 3. Do not create version-suffixed canonical files.
 4. Use stable corollary IDs in metadata:
    - `primary_corollaries`

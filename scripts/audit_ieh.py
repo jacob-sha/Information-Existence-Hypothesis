@@ -213,6 +213,8 @@ def drills(docs,pa,data,manifest):
     require(sum("TEST-DEFINITION" in r["definition"]["zh"] and
                 "TEST-DEFINITION" in r["definition"]["en"] for r in records["concepts"])==1,"Definition update")
     require(coverage["historical"]==manifest["coverage"]["historical"],"Historical review drift")
+    from audit_maintenance import exercise
+    exercise(docs,pa,data,manifest,new,revision)
     print("OK isolated additions, supplements, prediction status and bilingual glossary")
 
 

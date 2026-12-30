@@ -1,0 +1,280 @@
+"""Read-only impact reports and optional exclusive, outside-repository handoffs."""
+from datetime import datetime, timezone
+import json
+from pathlib import Path
+import re
+
+import build_research_index as b
+import research_formal as formal
+from build_research_index import require, digest, encode, git
+
+FORMAT = "ieh-maintenance/1"
+BUCKETS = ("claims", "evidence", "predictions", "formalizations", "formalization-claims")
+RULE = ("Review candidates only. Shared context is not evidence. Check original tests, dates, "
+        "shared sources and falsifiers. Author approval required. No network or release authority. "
+        "仅列复核候选，不调整评级。核对原始判据、日期、同源材料与反证。交接不授予操作权限。")
+
+
+def tables(data):
+    return {k:{r["id"]:r for r in data[k]} for k in BUCKETS}
+
+
+def row_changes(old, new):
+    # Adding a row can move every line locator without changing its research content.
+    def clean(x):
+        return re.sub(r"#L\d+", "#L", json.dumps(x, ensure_ascii=False, sort_keys=True))
+    changes = {}
+    for kind in BUCKETS:
+        left, right = old[kind], new[kind]
+        for key in sorted(left.keys() | right.keys()):
+            if key not in left or key not in right:
+                changes[key] = ["added" if key in right else "removed"]
+            else:
+                fields = [k for k in sorted(left[key].keys() | right[key].keys())
+                          if clean(left[key].get(k)) != clean(right[key].get(k))]
+                if fields:
+                    changes[key] = fields
+    return changes
+
+
+def links(data, archive):
+    # Read both languages. A pinned historical URL still needs its original context.
+    result = {}
+    for pa in data["predictions"]:
+        for lang, name in pa["files"].items():
+            for i, line in enumerate(archive.get(name, "").splitlines(), 1):
+                for note in set(re.findall(r"evidence-notes/(\d{3})-[^)\s]+\.md",line)):
+                    result.setdefault(note, {}).setdefault(pa["id"], []).append(f"{name}#L{i}")
+    return result
+
+
+def impact(data, archive, focus, quarterly=False):
+    t = tables(data)
+    notes, claims, predictions = set(), set(), set()
+    papers, roles, context = set(), {}, {}
+    refs = links(data,archive)
+    for key in focus:
+        if key in t["evidence"]:
+            notes.add(key)
+        if key in t["claims"]:
+            claims.add(key)
+        if key in t["predictions"]:
+            predictions.add(key)
+        if key in t["formalizations"]:
+            papers.add(key)
+        if key in t["formalization-claims"]:
+            papers.add(t["formalization-claims"][key]["paper"])
+    for key in list(papers):
+        paper = t["formalizations"][key]
+        predictions.add(paper["prediction"])
+        claims.update(paper["matrix"])
+    # A PA review must still scan the full library. This is its citation shortlist.
+    for n, pa in refs.items():
+        if predictions.intersection(pa):
+            notes.add(n)
+    for note in list(notes):
+        claims.update(t["evidence"].get(note,{}).get("claims",[]))
+    guides = [e for e in data["relationships"] if e["relation"] == "research_context"]
+    claims.update(e["source"] for e in guides if e["target"] in predictions)
+    for e in guides:
+        if e["source"] in claims:
+            context.setdefault(e["source"],[]).append(e["target"])
+    direct_notes = notes.copy()
+    parents = {t["claims"][k]["parent"] for k in claims}
+    for k in claims:
+        notes.update(t["claims"][k]["notes"])
+    for pa, r in t["predictions"].items():
+        shared = {role:sorted(parents.intersection(ids)) for role,ids in r["roles"].items()}
+        if any(shared.values()):
+            roles[pa] = {role:ids for role,ids in shared.items() if ids}
+    citations = {n:refs[n] for n in sorted(direct_notes) if n in refs}
+    prediction_ids = predictions.copy()
+    prediction_ids.update(k for v in context.values() for k in v)
+    prediction_ids.update(k for v in citations.values() for k in v)
+    primary = sorted(k for k, v in roles.items() if "primary" in v and k not in prediction_ids)
+    prediction_ids.update(primary)
+    roles = {k:v for k,v in roles.items() if k not in prediction_ids}
+    if quarterly:
+        prediction_ids.update(t["predictions"])
+    for r in data["formalizations"]:
+        if r["prediction"] in predictions or claims.intersection(r["matrix"]):
+            papers.add(r["id"])
+    return dict(focus=sorted(focus), notes=sorted(direct_notes), related_notes=sorted(notes-direct_notes),
+                matrix=sorted(claims), primary_corollary=primary,
+                shared_scope={n:t["evidence"][n]["groups"] for n in sorted(notes)
+                              if n in t["evidence"] and t["evidence"][n]["groups"]},
+                cited_in=citations, guide_context=context, shared_corollary_only=roles,
+                papers=sorted(papers), predictions=sorted(prediction_ids))
+
+
+def changes(before, after):
+    return {repo:[q for q in sorted(origin["files"].keys() | after[repo]["files"].keys())
+                  if origin["files"].get(q) != after[repo]["files"].get(q)]
+            for repo,origin in before.items()}
+
+
+def report(manifest, old, current, data, archive, focus=(), quarterly=False):
+    before, after = tables(old), tables(data)
+    fields = row_changes(before, after)
+    paths = changes(manifest["origins"],current["origins"])
+    keys = set(focus) | set(fields)
+    known = {k for t in (before,after) for rows in t.values() for k in rows}
+    require(set(focus) <= known, "Unknown focus / 未知编号 "+str(sorted(set(focus)-known)))
+    for path in paths["main"]:
+        match = re.match(r"evidence-notes/(\d{3})-",path)
+        if match:
+            keys.add(match[1])
+    for path in paths["predictions"]:
+        match = re.match(r"(?:metadata/)?(PA-\d+)",path)
+        if match:
+            keys.add(match[1])
+    for r in old["formalizations"] + data["formalizations"]:
+        if set(paths["formalization"]) & {r["record"],r["cff"],*r["basis"].values()}:
+            keys.add(r["id"])
+    prior = impact(old, {}, keys)
+    mapped = impact(data,archive,keys,quarterly)
+    # Keep old roles and lost mappings visible. Do not silently transfer a rating.
+    ids = sorted(set(prior["predictions"]) | set(mapped["predictions"]))
+    queue = {}
+    for key in ids:
+        row = after["predictions"].get(key) or before["predictions"][key]
+        queue[key] = {k:row[k] for k in ("created","window","version","files","review","title","keywords") if k in row}
+        queue[key]["tests"] = {lang:dict(statement=row["statement"][lang]["basis"],
+                                   falsifiers=[x["basis"] for x in row["falsification"][lang]]) for lang in b.LANG}
+        queue[key]["current_record"] = key in after["predictions"]
+    return dict(changed_files=paths, changed_fields=fields, current=mapped,
+                previous_mapping=prior if fields or any(paths.values()) else None,
+                review_queue=queue, scan="quarterly" if quarterly else "impact",
+                coverage=current["coverage"]["current"], through=current["coverage"]["coverage_through"],
+                snapshot=current["status"], rules=RULE)
+
+
+def summary(r):
+    a = r["current"]
+    for name,title in (("focus","Review / 复核"),("matrix","Matrix / 命题"),
+                       ("papers","Formalizations / 数学论文"),("notes","Notes / 笔记")):
+        if a[name]:
+            print(title,*a[name])
+    for n, matches in a["cited_in"].items():
+        print("Direct references / 直接引用",n,*matches)
+    if a["guide_context"]:
+        print("Guide / 导览",a["guide_context"])
+    if a["primary_corollary"]:
+        print("Primary mapping only / 仅主推论映射",*a["primary_corollary"])
+    if a["shared_corollary_only"]:
+        print("Shared corollary only / 仅共享推论",*a["shared_corollary_only"])
+    if r["review_queue"]:
+        print("Candidates / 候选",*r["review_queue"])
+    print(RULE)
+
+
+def state(root):
+    # Include staged/unstaged and untracked content, even when filenames are unchanged.
+    def paths(*args):
+        raw = git(root,*args)
+        return sorted(filter(None,raw.split("\0")))
+    work = paths("diff","--name-only","-z","HEAD") + paths("ls-files","--others","--exclude-standard","-z")
+    hashes = {}
+    for path in set(work):
+        item = root/path
+        require(not item.is_symlink() and item.resolve().is_relative_to(root.resolve()),"Linked worktree path")
+        hashes[path] = digest(item.read_bytes()) if item.is_file() else "absent"
+    return dict(head=git(root,"rev-parse","HEAD"),branch=git(root,"rev-parse","--abbrev-ref","HEAD"),
+                staged=paths("diff","--cached","--name-only","-z"),
+                index_digest=digest(git(root,"ls-files","--stage","-z").encode()),work=hashes)
+
+
+def save(path, roots, result):
+    dest=Path(path).resolve()
+    require(dest.suffix.lower()==".json" and not any(dest.is_relative_to(q.resolve()) for q in roots)
+            and not any((a/".git").exists() for a in dest.parents),"Choose a JSON path outside Git repositories")
+    with dest.open("xb") as out:
+        out.write(encode(result))
+
+
+def review(root, pred, args):
+    import check_research_index as check
+    folder=root/"machine-readable"
+    repos={"main":root,"predictions":pred,"formalization":root.parent/formal.REPO}
+    def snapshot():
+        return {k:state(d) for k,d in repos.items()}
+    start=snapshot()
+    manifest,old=check.load(folder)
+    prior=None
+    if args.resume:
+        prior=json.loads(Path(args.resume).read_bytes())
+        require(prior["format"]==FORMAT and set(prior["repos"])==set(repos),"Wrong handoff format")
+    output=b.package(root,pred,folder)
+    current=json.loads(output["ieh-manifest.json"])
+    data={k:json.loads(output[k+".json"]) for k in current["datasets"]}
+    focus=list(args.focus)
+    if prior:
+        available={x["id"] for source in (data,old) for kind in BUCKETS for x in source[kind]}
+        focus.extend(key for key in prior["current"]["focus"] if key in available)
+    quarterly=args.quarterly or bool(prior and prior["scan"]=="quarterly")
+    since={}
+    if prior and "source_files" in prior:
+        since=changes(prior["source_files"],current["origins"])
+        # An intervening refresh may have cleared the normal snapshot diff.
+        for path in since["main"]:
+            match=re.match(r"evidence-notes/(\d{3})-",path)
+            if match and match[1] in available:
+                focus.append(match[1])
+        for path in since["predictions"]:
+            match=re.match(r"(?:metadata/)?(PA-\d+)",path)
+            if match and match[1] in available:
+                focus.append(match[1])
+        for paper in data["formalizations"]:
+            if set(since["formalization"]) & {paper["record"],paper["cff"],*paper["basis"].values()}:
+                focus.append(paper["id"])
+    result=report(manifest,old,current,data,b.files(pred,True),focus,quarterly)
+    result["source_files"]={k:{"files":v["files"]} for k,v in current["origins"].items()}
+    result["changed_since_handoff"]=since
+    result.update(format=FORMAT,created_utc=datetime.now(timezone.utc).isoformat(),repos=start,
+                  origins={k:v["commit"] for k,v in current["origins"].items()},
+                  pending=args.pending, external_search="not performed", author=manifest["author"],
+                  orcid=manifest["identity"]["orcid"],
+                  derived_changes=[q for q,v in output.items() if not (folder/q).exists() or (folder/q).read_bytes()!=v])
+    drift=[]
+    if prior:
+        drift=[k for k in start if start[k]!=prior["repos"][k] or since.get(k)]
+        result["drift"]=drift
+        result["pending"]=list(dict.fromkeys(prior["pending"]+args.pending))
+        result["previous_candidates"]=sorted(set(prior["review_queue"])|set(prior.get("previous_candidates",[])))
+    result["review_log"] = prior.get("review_log",[]) if prior else []
+    result["steps"] = [
+        "Verify repository state and scope / 复核三仓与授权边界",
+        "Read all notes and both matrices before a PA review / 预测初审须通读全部证据笔记与双语矩阵",
+        "Separate baseline, new evidence, contrary evidence and later conjectures / 分列基线、新证、反证和新增猜测",
+        "Record gaps and obtain author decisions / 记录缺口，等待作者裁定",
+        "After authorization, synchronize sources then rebuild and audit / 获准后先同步原仓，再重建验收"]
+    result["verification"] = {"projection":"built","full_audit":"not run by review",
+                              "network":"offline","release_authority":False}
+    result["quarterly_sources"] = ["original publication or data","correction or retraction",
+                                   "independent replication","negative results or alternative mechanisms"]
+    result["review_fields"] = ["PA", "original_or_later", "test_id", "observation_date", "first_public_date",
+                               "original_author", "source_url", "shared_scope", "support_or_counterevidence",
+                               "alternative_explanation", "remaining_gaps", "author_decision"]
+    require(snapshot()==start,"Repository changed during review")
+    if args.save:
+        save(args.save,repos.values(),result)
+    if args.json:
+        print(encode(result).decode())
+    else:
+        summary(result)
+        print("Coverage / 覆盖",result["coverage"],result["through"])
+        for name,paths in (since or result["changed_files"]).items():
+            if paths:
+                print("Source changes / 原档变化",name,*paths)
+        for key,r in result["review_queue"].items():
+            print(key,r["version"],r["window"] or "see original / 见原档",r["title"]["zh"],r["title"]["en"])
+        print("Prior candidates / 前次候选",*result.get("previous_candidates",[]))
+        print("Pending / 待办",*result["pending"])
+        print("Derived changes / 索引变化",*result["derived_changes"])
+        for repo,info in start.items():
+            print(repo,info["branch"],info["head"][:10],"staged",len(info["staged"]),"working",len(info["work"]))
+        print("External search not performed / 未联网，外部研究待人工复核")
+        if prior:
+            print("Recheck changed repositories / 重新核对变化仓库",*drift)
+    if drift:
+        raise SystemExit(3)

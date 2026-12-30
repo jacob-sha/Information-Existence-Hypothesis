@@ -123,6 +123,11 @@ def prepare(root,pred):
         rendered=full.render_fulltext(name,lang)
         new[name]=original[name] if rendered==existing else rendered.encode()
     subset_diff(old,new)
+    projected=json.loads(new[MANIFEST])
+    if projected["origins"] != manifest["origins"]:
+        from research_review import report,summary
+        summary(report(manifest,old,projected,
+                       {k:json.loads(new[DATA+k+".json"]) for k in projected["datasets"]},archive))
     changes={k:new[k] for k in OUTPUTS if new[k]!=original[k]}
     print("Derived changes / 派生文件",len(changes),*changes)
     require(state==inputs(root,pred),"Sources changed during generation")
@@ -218,6 +223,14 @@ def refresh(root,pred,preview):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     commands=parser.add_subparsers(dest="action",required=True)
+    review=commands.add_parser("review",help="Read-only impact review / 复核及交接")
+    review.add_argument("--predictions-repo",type=Path,default=ROOT.parent/PA)
+    review.add_argument("--focus",action="append",default=[],help="Note, claim, PA or paper ID (repeatable)")
+    review.add_argument("--quarterly",action="store_true",help="Queue all predictions, no external search")
+    review.add_argument("--json",action="store_true")
+    review.add_argument("--save",type=Path,help="Create a new handoff JSON outside repositories")
+    review.add_argument("--resume",type=Path,help="Compare an earlier handoff with live worktrees")
+    review.add_argument("--pending",action="append",default=[],help="Carry a human review reminder")
     note=commands.add_parser("note",help="Suggest the next ID and check local source overlaps")
     note.add_argument("--draft",type=Path)
     note.add_argument("--source",action="append",default=[])
@@ -230,11 +243,20 @@ def main():
         if action=="check":
             p.add_argument("--offline",action="store_true",help="Verify the saved prediction snapshot only")
     args=parser.parse_args()
+    if args.action=="review":
+        from research_review import review
+        review(ROOT,args.predictions_repo.resolve(),args)
+        return
     if args.action=="note":
         manifest,old=verify.load()
         if manifest["origins"]["main"]["files"]!={q:digest(s.encode()) for q,s in build.files(ROOT).items()}:
             print("Inputs changed. Check current files alongside saved mappings. / 原档已变，映射取自上次快照。")
         intake(ROOT,old,args.draft,args.source,args.claim)
+        if args.claim:
+            from research_review import impact
+            candidates=impact(old,{},[args.claim])
+            print("Saved matrix candidates / 已存矩阵候选",*candidates["predictions"],*candidates["papers"])
+            print("Full review required / 仍需全库复核")
         return
     pred=args.predictions_repo.resolve()
     if args.action=="refresh":
@@ -263,6 +285,12 @@ def main():
         verify.self_test(pred)
         from audit_ieh import audit
         audit(ROOT,pred)
+        # Run only the documented read-only checks. Do not call prediction --write.
+        maths=ROOT.parent/formal.REPO
+        for repo,script in [(pred,"maintain_predictions.py"),(maths,"check_repository.py"),
+                            (maths,"verify.py"),(maths,"verify_f02.py")]:
+            subprocess.run([sys.executable,"-I","-S","-B","-X","utf8","-X","faulthandler",
+                            "scripts/"+script],cwd=repo,check=True)
     print("OK",args.action,manifest["status"])
 
 

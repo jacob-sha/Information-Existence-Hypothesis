@@ -16,7 +16,7 @@ def pair(v):
     return {k:v[k.upper()] for k in LANG}
 
 
-def extract(root, data, identity):
+def project(root, data, identity):
     files = {}
 
     def get(path):
@@ -65,7 +65,12 @@ def extract(root, data, identity):
             entries.append(dict(id=code, paper=key, sections=sections,
                                 basis={l:q+"#"+sections[0] for l,q in papers[-1]["basis"].items()},
                                 **{k:pair(v) for k,v in row.items() if k != "sections"}))
-    return provenance(root, files, REPO), dict(zip(KINDS, (papers, entries)))
+    return files, dict(zip(KINDS, (papers, entries)))
+
+
+def extract(root, data, identity):
+    files, records = project(root, data, identity)
+    return provenance(root, files, REPO), records
 
 
 def edges(data):

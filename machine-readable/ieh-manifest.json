@@ -208,7 +208,7 @@
   "null_policy": "Unknown or unspecified. See original record. No imputation.",
   "origins": {
     "formalization": {
-      "commit": "d98e492f18da0af86f01fdafc45e9031e87cbef3",
+      "commit": "a9f7a280734dbee239a39f0b50a95e93c1389114",
       "dirty": false,
       "files": {
         "citations/IEH-F01.cff": "5bf3736894e63bd2b29fa0ce303f17d7c49785e72c0e4aab16a0757096a9d35f",
@@ -325,7 +325,7 @@
       "repository": "Information-Existence-Hypothesis"
     },
     "predictions": {
-      "commit": "52e444e6544cf95b31c796336ddfce332f790842",
+      "commit": "31cea2bd218c6490c46538c3c09e4a9dd5b8934a",
       "dirty": false,
       "files": {
         "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md": "055bdde5d4089e18320d977897c83393b61da371cfaf07b667777220e6985708",
