@@ -96,6 +96,8 @@ Only notes coded N are listed. Other notes can contain adverse findings. A bound
 
 ## Prediction archives
 
+Section VII contains 150 archive–URL pairs and 110 distinct literal URLs across archives. Only external inline links outside the author’s GitHub repositories count. These may overlap with notes. Do not sum them as independent observations.
+
 49 notes form 156 direct pairs. Repeated and bilingual citations count once per pair. Archives without note links can still document external cases.
 
 | Measure | Count |

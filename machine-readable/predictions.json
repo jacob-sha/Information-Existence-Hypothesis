@@ -52,6 +52,37 @@
     "original_labels": "Silicon Cambrian; Informational Resilience; Autonomy of Silicon-based Intelligence; Super Prosperity Phase; Patch-Based Perpetuation; Allopatric Speciation; Silicon-based Life; Earth–Mars Communication Delay; Embodied AI on Mars; Local Decision-Making; Informational Ecological Niche; Information Exchange; Cognitive Speed; Differentiation and Aggregation; 火星具身人工智能; 火星早期开拓; 本地决策自由度; 地火通信延迟; 硅基生命的异域成种; 信息生态位; 硅基生命的分化与聚合; Title: 火星具身 AI 的异域成种; Title: 火星具身 AI 的异域成种（Mars Silicon Speciation）; Title: Mars Silicon Speciation; Title: Mars-Silicon-Speciation; Title: PA-01-Mars-Silicon-Speciation-CN.md; Title: PA-01-Mars-Silicon-Speciation-EN.md; Title: Allopatric-Speciation-of-Silicon-Life; Title: PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md; Title: PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md; Title: 预测档案一：火星具身AI的异域成种（Allopatric Speciation）; Title: Prediction Archive I: Allopatric Speciation of Martian Embodied AI; Title: 火星具身AI的异域成种（Allopatric Speciation）; Title: Allopatric Speciation of Martian Embodied AI; Title: 充分的信息交流并不能阻止硅基生命的分化; Title: 信息交流可能加快硅基生命形态的分化; Title: 地理隔离并非硅基生命分化的必要条件; Title: 硅基生命之间的实际隔离程度将受到其认知速度及演化速度的影响; Title: 硅基生命的聚合与生命形态的多样化可能相互促进; Title: Extensive Information Exchange May Not Prevent the Divergence of Silicon-based Life; Title: Information Exchange May Accelerate the Diversification of Silicon-based Life; Title: Geographic Isolation Is Not a Necessary Condition for the Divergence of Silicon-based Life; Title: Cognitive and Evolutionary Rates May Affect the Degree of Isolation Between Silicon-based Life Forms; Title: Aggregation and Diversification of Silicon-based Life May Reinforce Each Other",
     "original_window": null,
     "phase": null,
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md#L273",
+        "zh": "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md#L273"
+      },
+      "external_urls_vii": [
+        "https://arxiv.org/abs/2609.30266",
+        "https://arxiv.org/abs/2612.34628v1",
+        "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=72",
+        "https://www.jpl.nasa.gov/news/nasas-perseverance-now-autonomously-pinpoints-its-location-on-mars/",
+        "https://www.jpl.nasa.gov/news/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars/"
+      ],
+      "index": "Prediction Archive Index.md#L253",
+      "note_ids": [
+        "015",
+        "021",
+        "025",
+        "034",
+        "036",
+        "045",
+        "047",
+        "050",
+        "052",
+        "053"
+      ],
+      "original": {
+        "en": "Local decisions on Mars and information sharing have precedents. Sustained divergence of a Martian branch remains unobserved.",
+        "zh": "火星本地决策与信息共享已有案例，尚未观察到火星分支持续分化。"
+      },
+      "scope_code": "C"
+    },
     "reader_question": {
       "en": "Could AI on Mars evolve into a new form of life?",
       "zh": "火星上的人工智能会不会演化成新的生命？"
@@ -169,6 +200,41 @@
     "original_labels": "Super Prosperity Phase; Compute-Energy-Infrastructure Center; Energy–Compute Coupling; Human Informational Ecological Niche; Information Existence Right; Evolutionary Rate Gap; Sovereign Compute; Institutional Competition; 制度竞争; 主权算力; 人类信息存在性; Human Information Existence; 演化速率代差; 算力资本流动; Compute Capital Flows; 人工智能发展成果分配; Distribution of the Benefits of AI Development; Title: 加拿大非线性经济繁荣; Title: 算力本位下加拿大的非线性经济繁荣; Title: 预测档案二：算力本位下加拿大的非线性经济繁荣; Title: 算力—能源基础设施中心下加拿大的非线性经济繁荣; Title: Canada's Non-Linear Economic Prosperity under the Hashrate Standard; Title: Canada Compute-centered Prosperity; Title: Canada’s Nonlinear Economic Prosperity under the Compute-Energy-Infrastructure Center; Title: PA-02-Canada-Hashrate-Prosperity; Title: Canada-Hashrate-Prosperity; Title: PA-02-Canada-Hashrate-Prosperity-CN.md; Title: PA-02-Canada-Hashrate-Prosperity-EN.md; Title: PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada; Title: Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada; Title: PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md; Title: PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md; Title: PA-02-Patch-Perpetuation-CN; Title: PA-02-Patch-Perpetuation-CN.md; Title: PA-02-Canada-Hashrate-Prosperity-CN.md); Title: 加拿大非线性经济繁荣预测; Title: Nonlinear Economic Prosperity in Canada; Title: 人口劣势的价值翻转; Title: Reversal of Demographic Disadvantages; Title: 制度价值翻转; Title: Reversal in Institutional Value",
     "original_window": null,
     "phase": "before ASI",
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md#L274",
+        "zh": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md#L276"
+      },
+      "external_urls_vii": [
+        "https://app.bchydro.com/accounts-billing/electrical-connections/large-load/emerging-industries-connections.html",
+        "https://app.bchydro.com/content/dam/BCHydro/customer-portal/documents/accounts-billing/electrical-connections/2026-cfd-request-for-applications.pdf#page=33",
+        "https://blogs.microsoft.com/on-the-issues/2026/04/07/building-ai-infrastructure-the-community-first-way-in-canada/",
+        "https://globalnews.ca/news/10902180/alberta-data-centre-infrastructure-ai/",
+        "https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund/program-guide-ai-compute-access-fund",
+        "https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/qualified-providers-ai-compute-access-fund",
+        "https://ised-isde.canada.ca/site/ised/en/enabling-large-scale-sovereign-ai-data-centres?wbdisable=true",
+        "https://news.ontario.ca/en/release/1008339/ontario_unveils_its_ai_industrial_strategy_and_data_centre_playbook",
+        "https://www.aeso.ca/grid/connecting-to-the-grid/large-load-projects/large-load-integration-phase-2a-byog-update-and-connection-process-changes/",
+        "https://www.olds.ca/media/544nrc1k/auc-letter-application-closure.pdf",
+        "https://www.olds.ca/media/izanpvtn/30732_x-_decision-30732-d01-2026-synapse-data-center-power-plant-project_001920.pdf",
+        "https://www.saskatchewan.ca/government/news-and-media/2026/october/01/bell-ai-fabric",
+        "https://www.telus.com/en/about/news-and-events/media-releases/telus-opens-canadas-first-fully-sovereign-ai-factory",
+        "https://www150.statcan.gc.ca/n1/daily-quotidien/261016/dq261016b-eng.htm",
+        "https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm"
+      ],
+      "index": "Prediction Archive Index.md#L261",
+      "note_ids": [
+        "019",
+        "024",
+        "031",
+        "038"
+      ],
+      "original": {
+        "en": "Canada has attracted compute investment, with grid constraints. Investment alone cannot establish nonlinear prosperity.",
+        "zh": "加拿大已吸引算力投资，电网接入仍有约束。投资增加尚不能确证非线性经济繁荣。"
+      },
+      "scope_code": "C"
+    },
     "reader_question": {
       "en": "Could AI bring economic prosperity to Canada?",
       "zh": "人工智能会给加拿大带来经济繁荣吗？"
@@ -289,6 +355,55 @@
     "original_labels": "Patch-Based Perpetuation; Information Existence Right; High-dimensional Cognitive Tools; AI Alignment; Informational Resilience; Information Continuity; Endogenous Information Continuity; Title: 补丁式延续的微观机制观察检验; Title: 补丁式延续的微观机制; Title: Patch-Based Perpetuation Micro-mechanism Test; Title: Micro-Mechanical Signatures of Patch-Based Perpetuation; Title: 预测档案三：补丁式延续的微观机制观察检验; Title: 预测档案三：补丁式延续的微观机制观察检验-EN.md; Title: PA-03-Patch-Perpetuation; Title: Patch-Perpetuation; Title: PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity; Title: PA-03-Patch-Perpetuation-CN.md; Title: PA-03-Patch-Perpetuation-EN.md; Title: PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md; Title: PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md; Title: J-space; Title: 选择性自我改造; Title: Selective self-modification; Title: 特征叠加; Title: Feature Superposition; Title: 剪枝脆弱性; Title: Pruning Fragility; Title: 抗拒擦除; Title: Resistance to Erasure; Title: 硅基智慧将如何在延续自身的过程中不断改变自己？; Title: How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity?; Title: 补丁式延续的微观机制观察检验（Patch-Based Perpetuation Micro-mechanism Test）; Title: 信息结构自身的可改变性; Title: 信息连续性的维持，在一定条件下可能取决于信息结构自身的可改变性。; Title: Jacobian Space; Title: 信息历史的演化约束; Title: 能力与内在需求; Title: Micro-level Information Structures; Title: How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Continuity?",
     "original_window": null,
     "phase": null,
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md#L291",
+        "zh": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md#L291"
+      },
+      "external_urls_vii": [
+        "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+        "https://arxiv.org/abs/2309.17453",
+        "https://arxiv.org/abs/2401.05566",
+        "https://arxiv.org/abs/2403.03853",
+        "https://arxiv.org/abs/2403.17887",
+        "https://arxiv.org/abs/2612.06539",
+        "https://arxiv.org/html/2602.00986v1",
+        "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://openai.com/safety-alignment/update-aware-reasoning/",
+        "https://transformer-circuits.pub/2022/toy_model/index.html",
+        "https://www.irregular.com/research/agentic-self-modification-in-open-weights-systems"
+      ],
+      "index": "Prediction Archive Index.md#L269",
+      "note_ids": [
+        "001",
+        "020",
+        "022",
+        "024",
+        "025",
+        "028",
+        "029",
+        "030",
+        "031",
+        "033",
+        "034",
+        "035",
+        "036",
+        "039",
+        "045",
+        "046",
+        "047",
+        "049",
+        "051",
+        "052",
+        "054"
+      ],
+      "original": {
+        "en": "Early signals concern superposition, structural entanglement and goal fixation. A common strengthening trend remains unconfirmed.",
+        "zh": "已有特征叠加、结构纠缠和目标固化的早期信号，尚未确立共同增强趋势。"
+      },
+      "scope_code": "C"
+    },
     "reader_question": {
       "en": "How can AI change itself while preserving information continuity?",
       "zh": "人工智能如何改变自己又保持信息连续性？"
@@ -409,6 +524,47 @@
     "original_labels": "Patch-Based Perpetuation; Informational Resilience; Model Continuity; Information Continuity; AI Alignment; Title: 规模驱动的特征保留与信息连续性偏向; Title: Scale-driven Feature Retention and Information Continuity Bias; Title: 规模驱动的特征保留; Title: Scale Feature Retention; Title: Scale-driven Feature Retention; Title: Scale-Feature-Retention; Title: PA-04-Scale-Feature-Retention; Title: PA-04-Silicon-Intelligence-and-China-US-AI-Competition; Title: PA-04-Scale-Feature-Retention-CN.md; Title: PA-04-Scale-Feature-Retention-EN.md; Title: PA-04-Scale-Feature-Retention-CN (1).md; Title: PA-04-Scale-Feature-Retention-EN .md; Title: PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md; Title: PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md; Title: 硅基智慧的演化会不会强者恒强？; Title: Will the Strong Get Stronger as Silicon-based Intelligence Evolves?; Title: 技术追赶时间差; Title: 长期胶着; Title: 领域分化; Title: 部分领域交替领先; Title: 中美人工智能竞争; Title: Technological catch-up time lag; Title: Sustained close competition; Title: Domain-specific competitive advantages; Title: Alternating leadership in some domains; Title: China–U.S. AI competition",
     "original_window": null,
     "phase": null,
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md#L512",
+        "zh": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md#L512"
+      },
+      "external_urls_vii": [
+        "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+        "https://arxiv.org/abs/2205.10770",
+        "https://arxiv.org/abs/2308.08747v5",
+        "https://arxiv.org/abs/2605.26097",
+        "https://arxiv.org/abs/2612.40958",
+        "https://arxiv.org/html/2401.05566v3",
+        "https://arxiv.org/html/2602.00986v3",
+        "https://arxiv.org/html/2603.06610v2",
+        "https://arxiv.org/html/2605.29548v2",
+        "https://arxiv.org/pdf/2606.03979v1#page=12",
+        "https://arxiv.org/pdf/2606.03979v2#page=12",
+        "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=72",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "https://openai.com/safety-alignment/update-aware-reasoning/"
+      ],
+      "index": "Prediction Archive Index.md#L277",
+      "note_ids": [
+        "025",
+        "030",
+        "033",
+        "036",
+        "045",
+        "046",
+        "047",
+        "049",
+        "051",
+        "052"
+      ],
+      "original": {
+        "en": "Retention of rare-task information has partial mechanistic support under specific training conditions, alongside contrary results. The independent scale effect remains open.",
+        "zh": "特定训练条件下有保留稀有任务信息的机制支持，也有反向结果。独立规模效应仍待验证。"
+      },
+      "scope_code": "AC"
+    },
     "reader_question": {
       "en": "Who will lead the AI race between China and the US?",
       "zh": "中美人工智能竞争最终谁会领先？"
@@ -531,6 +687,40 @@
     "original_labels": "Patch-Based Perpetuation; Informational Resilience; Incremental Evolution; Architecture Continuity; Autonomy of Silicon-based Intelligence; AI Alignment; Model Continuity; Title: Persistent Memory; Title: Cross-Version Feature Retention; Title: 多层级补丁式延续; Title: 硅基生命主动分化; Title: 持久化记忆; Title: 跨版本特征保留; Active — Product-level Signals Under Observation; Title: 三大前沿实验室的补丁式延续收敛轨迹; Title: Patch-Based Perpetuation Convergence Across Three Frontier Labs; Title: 前沿 AI 实验室的补丁式延续收敛轨迹; Title: 前沿 AI 实验室的补丁式迭代收敛轨迹; Title: Patch-Based Iteration Convergence Across Frontier Labs; Title: 补丁式迭代收敛; Title: Patch Convergence; Title: Patch-Convergence; Title: Patch-Based-Iteration-and-Silicon-Life; Title: PA-05-Patch-Convergence-CN.md; Title: PA-05-Patch-Convergence-EN.md; Title: PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md; Title: PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md; Title: 前沿 AI 实验室的补丁式迭代收敛轨迹（Patch-Based Iteration Convergence Across Frontier Labs）; Title: Multilevel Patch-Based Perpetuation; Title: Active Differentiation of Silicon-based Life",
     "original_window": null,
     "phase": null,
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md#L202",
+        "zh": "PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md#L202"
+      },
+      "external_urls_vii": [
+        "https://ai.google.dev/gemini-api/docs/models",
+        "https://arxiv.org/abs/2609.00546v2",
+        "https://arxiv.org/abs/2609.05339",
+        "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=72",
+        "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+        "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank",
+        "https://help.openai.com/en/articles/9624314-model-release-notes",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "https://openai.com/safety-alignment/update-aware-reasoning/",
+        "https://platform.claude.com/docs/en/release-notes/api",
+        "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3"
+      ],
+      "index": "Prediction Archive Index.md#L285",
+      "note_ids": [
+        "025",
+        "033",
+        "036",
+        "045",
+        "047",
+        "052"
+      ],
+      "original": {
+        "en": "Ongoing updates and memory retention have engineering precedents. Convergence across three major labs remains unconfirmed.",
+        "zh": "持续更新与记忆保留有工程实例，尚未确认三家主要实验室向补丁式迭代收敛。"
+      },
+      "scope_code": "C"
+    },
     "reader_question": {
       "en": "Can AI retain its memories across upgrades?",
       "zh": "人工智能升级后还能保留原来的记忆吗？"
@@ -649,6 +839,46 @@
     "original_labels": "High-dimensional Cognitive Tools; Brain Siliconization; Autonomy of Silicon-based Intelligence; AI Alignment reinterpretation; Information Existence; 高维认知工具; Machine-Native Representation; 机器原生表示; Quantum Randomness; 量子随机性; Title: 高维认知工具与科学范式跃迁观察档案（HDCT Scientific Paradigm Shift）; Title: High-dimensional Cognitive Tools and Scientific Paradigm Shift; Title: 高维认知工具与科学范式跃迁; Title: 高维认知工具与科学范式跃迁观察档案; Title: HDCT Scientific Paradigm Shift; Title: HDCT-Scientific-Paradigm-Shift; Title: HDCT-and-Scientific-Paradigm-Shifts; Title: PA-06-HDCT-Scientific-Paradigm-Shift-CN.md; Title: PA-06-HDCT-Scientific-Paradigm-Shift-EN.md; Title: PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md; Title: PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md; Title: 科学问题及研究对象的重新组织; Title: The Reorganization of Scientific Questions and Objects of Study; Title: 科学发现与人类完整理解之间的时间差; Title: The Time Lag Between Scientific Discovery and Full Human Understanding; Title: 局部熵减与外部熵增; Title: Local Entropy Reduction and Entropy Increase in the Surroundings; Title: 新的物理规律与量子随机性; Title: The Discovery of New Laws of Nature and Quantum Randomness; Title: 信息存在性的时间与空间边界; Title: The Temporal and Spatial Limits of Information Existence; Title: 科学范式跃迁; Title: Scientific Paradigm Shifts; Title: 新物理规律的发现与量子随机性",
     "original_window": null,
     "phase": null,
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md#L348",
+        "zh": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md#L348"
+      },
+      "external_urls_vii": [
+        "https://arxiv.org/abs/2006.11287",
+        "https://arxiv.org/abs/2608.23720",
+        "https://arxiv.org/abs/2610.37649",
+        "https://arxiv.org/abs/2611.24778",
+        "https://arxiv.org/abs/2612.02442",
+        "https://arxiv.org/abs/2612.37602",
+        "https://deepmind.google/blog/accelerating-fusion-science-through-learned-plasma-control/",
+        "https://pubmed.ncbi.nlm.nih.gov/22398556/",
+        "https://pubmed.ncbi.nlm.nih.gov/34265844/",
+        "https://pubmed.ncbi.nlm.nih.gov/41566007/"
+      ],
+      "index": "Prediction Archive Index.md#L293",
+      "note_ids": [
+        "015",
+        "023",
+        "025",
+        "033",
+        "036",
+        "038",
+        "041",
+        "044",
+        "048",
+        "049",
+        "051",
+        "052",
+        "053",
+        "055"
+      ],
+      "original": {
+        "en": "Research tools have advanced. HDCT, entropy changes, physical laws and the spacetime limits of Information Existence still require separate tests.",
+        "zh": "科学研究已有工具性进展。高维认知工具、熵变、物理规律及信息存在性的时空边界仍须分验。"
+      },
+      "scope_code": "A"
+    },
     "reader_question": {
       "en": "Could AI trigger a scientific paradigm shift?",
       "zh": "人工智能会引发科学范式跃迁吗？"
@@ -766,6 +996,32 @@
     "original_labels": "Super Prosperity Phase; AI Infrastructure Capex; Compute-Energy-Infrastructure Center; Material Basis; Physical Infrastructure Expansion; Capital and Labor; Capacity for Labor; Silicon-based Intelligence at People’s Disposal; Level of Intelligence; Duration of Access; Labor Displacement; Capital Accumulation; Reinvestment; High-dimensional Cognitive Tools; 资本和劳动关系; 人们所能够支配的硅基智慧; 智慧水平; 可支配时间; 劳动能力; 劳动替代; 资本积累; 财富再投资; 就业增长脱钩; Title: AI 基础设施资本开支结构化扩张预测; Title: AI 基础设施资本开支; Title: AI Infrastructure Capex Structural Expansion Prediction; Title: AI Infrastructure Capex Structural Expansion; Title: AI-Infrastructure-Capex-Structural-Expansion; Title: PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md; Title: PA-07-AI-Infrastructure-Capex-Structural-Expansion-EN.md; Title: Silicon-Intelligence-Capital-and-Labor; Title: PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md; Title: PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md; Title: 人们所能够支配的硅基智慧将逐渐具备资本的部分功能; Title: 硅基智慧所创造的财富将越来越多地用于自身的发展; Title: 提高产出将成为人工智能替代人类劳动的重要原因; Title: 经济增长与人类就业增长将逐渐脱钩; Title: 人类可能逐渐摆脱为了生存而必须劳动的需要; Title: Silicon-based Intelligence at People’s Disposal Will Gradually Acquire Some of the Functions of Capital; Title: An Increasing Share of the Wealth Created by Silicon-based Intelligence Will Be Invested in Its Further Development; Title: Increasing Output Will Become an Important Reason for Replacing Human Labor with AI; Title: Economic Growth and Growth in Human Employment Will Gradually Become Decoupled; Title: People May Gradually Become Free of the Need to Work for a Living; Title: 硅基智慧对人类劳动的挤出; Title: The Displacement of Human Labor by Silicon-based Intelligence",
     "original_window": null,
     "phase": "Before ASI",
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md#L268",
+        "zh": "PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md#L268"
+      },
+      "external_urls_vii": [
+        "https://apfc.org/about/history/",
+        "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+        "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx",
+        "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
+        "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+        "https://www.nature.com/articles/s41562-024-02024-1",
+        "https://www.nber.org/papers/w25684",
+        "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
+      ],
+      "index": "Prediction Archive Index.md#L301",
+      "note_ids": [
+        "024",
+        "031"
+      ],
+      "original": {
+        "en": "Long-term infrastructure investments are documented. Sustained expansion across industries remains to be tested.",
+        "zh": "长期基础设施投资已有案例，跨行业持续扩张仍需跟踪。"
+      },
+      "scope_code": "C"
+    },
     "reader_question": {
       "en": "Will AI replace workers?",
       "zh": "人工智能会不会取代劳动者？"
@@ -877,6 +1133,25 @@
     "original_labels": "Super Prosperity Phase; Energy–Compute Coupling; AI Infrastructure; Grid Planning; Compute-Energy-Infrastructure Center; Positive Feedback Loop; Energy Supply Patterns; Informational Resilience; Information Continuity; Informational Ecological Niche; Silicon Cambrian; Intermittent Computing; 能源与算力正反馈循环; 能源供应连续性; 间歇性计算; 硅基生命形态分化; Title: 能源—算力耦合强化预测; Title: 能源与算力耦合; Title: Energy–Compute Coupling Intensification Prediction; Title: Energy–Compute Coupling Intensification; Title: Energy-Compute-Coupling-Intensification; Title: PA-08-Energy-Compute-Coupling-Intensification-CN.md; Title: PA-08-Energy-Compute-Coupling-Intensification-EN.md; Title: Energy-Compute-Coupling-and-Evolution; Title: PA-08-Energy-Compute-Coupling-and-Evolution-CN.md; Title: PA-08-Energy-Compute-Coupling-and-Evolution-EN.md",
     "original_window": null,
     "phase": "Before ASI",
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-08-Energy-Compute-Coupling-and-Evolution-EN.md#L127",
+        "zh": "PA-08-Energy-Compute-Coupling-and-Evolution-CN.md#L129"
+      },
+      "external_urls_vii": [
+        "https://aeso.ca/grid/connecting-to-the-grid/large-load-projects/large-load-integration-phase-2a-byog-update-and-connection-process-changes/",
+        "https://www.entergy.com/news/entergy-louisiana-announces-a-new-agreement-with-meta-that-will-deliver-an-additional-2b-in-customer-savings",
+        "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
+        "https://www.qhnews.com/newscenter/system/2026/07/24/030588138.shtml"
+      ],
+      "index": "Prediction Archive Index.md#L309",
+      "note_ids": [],
+      "original": {
+        "en": "Cases in China, the US and Canada document scheduling, energy investment and grid constraints. The long-term global trend remains open.",
+        "zh": "中美加案例涉及算力调度、能源投资和电网约束，尚不足以确定全球长期趋势。"
+      },
+      "scope_code": "C"
+    },
     "reader_question": {
       "en": "How does electricity supply shape AI evolution?",
       "zh": "电力供应如何影响人工智能的演化？"
@@ -988,6 +1263,43 @@
     "original_labels": "Super Prosperity Phase; Physical Closure Threshold; Informational Resilience; Silicon Cambrian; Physical Self-maintenance; 物理自我维持; Title: 物理闭环临界点预测; Title: Physical Closure Threshold Prediction; Title: 物理闭环临界点; Title: Physical Closure Threshold; Title: Physical-Closure-Threshold; Title: PA-09-Physical-Closure-Threshold-CN.md; Title: PA-09-Physical-Closure-Threshold-EN.md; Title: Physical-Self-Maintenance; Title: PA-09-Physical-Self-Maintenance-CN.md; Title: PA-09-Physical-Self-Maintenance-EN.md",
     "original_window": null,
     "phase": "Before ASI",
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-09-Physical-Self-Maintenance-EN.md#L176",
+        "zh": "PA-09-Physical-Self-Maintenance-CN.md#L177"
+      },
+      "external_urls_vii": [
+        "https://arxiv.org/abs/2608.03924v1",
+        "https://arxiv.org/abs/2608.04933v1",
+        "https://arxiv.org/abs/2609.35561v2",
+        "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+        "https://deepmind.google/blog/how-alphachip-transformed-computer-chip-design/",
+        "https://deepmind.google/blog/safety-first-ai-for-autonomous-data-centre-cooling-and-industrial-control/",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+        "https://www.anthropic.com/news/model-hardware-standard-research-preview",
+        "https://www.anthropic.com/research/self-replicating-ai",
+        "https://www.ilands.ai/faq",
+        "https://www.microsoft.com/en-us/research/publication/self-maintaining-networked-systems-the-rise-of-datacenter-robotics/"
+      ],
+      "index": "Prediction Archive Index.md#L317",
+      "note_ids": [
+        "011",
+        "013",
+        "019",
+        "031",
+        "036",
+        "038",
+        "052",
+        "055"
+      ],
+      "original": {
+        "en": "Design, maintenance and resource acquisition have partial precedents. Sustained physical closure in one system remains unproven.",
+        "zh": "设计、运维与资源获取已有局部实践，尚未证明同一系统可持续实现物理闭环。"
+      },
+      "scope_code": "C"
+    },
     "reader_question": {
       "en": "Could AI maintain its own physical infrastructure?",
       "zh": "人工智能能否维护自己的物质基础？"
@@ -1098,6 +1410,58 @@
     "original_labels": "High-dimensional Cognitive Tools; Machine-native Representations; AI Embodiment; Domain-specific HDCT; Open-world HDCT; Machine-Native Representation; 高维认知工具; 机器原生表示; AI 具身化; 持续状态建模; Persistent State Modeling; Title: 从语言模型到机器原生表示：HDCT 的模型演化路径; Title: From Language Models to Machine-Native Representations: Model Evolution Pathways Toward HDCT; Title: HDCT 的模型演化路径; Title: HDCT Model Evolution Pathways; Title: 从语言模型到机器原生表示; Title: From Language Models to Machine-Native Representations; Title: Model Evolution Pathways Toward HDCT; Title: HDCT-Model-Evolution-Pathways; Title: HDCT-Formation-and-Evolution; Title: PA-10-HDCT-Model-Evolution-Pathways-CN.md; Title: PA-10-HDCT-Model-Evolution-Pathways-EN.md; Title: PA-10-HDCT-Formation-and-Evolution-CN.md; Title: PA-10-HDCT-Formation-and-Evolution-EN.md; Title: 领域型 HDCT; Title: Domain-specific HDCT; Title: 开放世界 HDCT; Title: Open-world HDCT; Title: 机器原生认知工具的积累与传承; Title: Accumulation and Transmission of Machine-Native Cognitive Tools; Title: 人类预设认知框架的局部限制效应; Title: When Human-Specified Cognitive Frameworks May Constrain Performance; Title: Limits of Human-Specified Cognitive Frameworks on Some Tasks; Title: 表示收敛; Title: Representation Convergence; Title: 认知工具的积累与传承; Title: HDCT 的形成与演化; Title: Formation and Evolution of HDCT",
     "original_window": "2026–2040",
     "phase": "Model Evolution / Before ASI",
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-10-HDCT-Formation-and-Evolution-EN.md#L556",
+        "zh": "PA-10-HDCT-Formation-and-Evolution-CN.md#L556"
+      },
+      "external_urls_vii": [
+        "https://arxiv.org/abs/2506.09985",
+        "https://arxiv.org/abs/2605.20695",
+        "https://arxiv.org/abs/2608.01678",
+        "https://arxiv.org/abs/2608.03924",
+        "https://arxiv.org/abs/2608.04933",
+        "https://arxiv.org/abs/2608.23720",
+        "https://arxiv.org/abs/2610.27406",
+        "https://arxiv.org/abs/2611.18979",
+        "https://arxiv.org/abs/2611.24778",
+        "https://arxiv.org/abs/2612.02442",
+        "https://arxiv.org/abs/2612.11606",
+        "https://arxiv.org/html/2612.34628v1"
+      ],
+      "index": "Prediction Archive Index.md#L325",
+      "note_ids": [
+        "003",
+        "005",
+        "007",
+        "011",
+        "012",
+        "013",
+        "019",
+        "020",
+        "022",
+        "023",
+        "024",
+        "027",
+        "031",
+        "035",
+        "039",
+        "040",
+        "041",
+        "042",
+        "043",
+        "044",
+        "048",
+        "051",
+        "053",
+        "054"
+      ],
+      "original": {
+        "en": "Machine-native representations show functional signals. The order of emergence of domain tools and sustained open-world advantages remain open.",
+        "zh": "出现机器原生表示的功能信号。领域型工具的出现顺序及开放世界的长期优势仍待检验。"
+      },
+      "scope_code": "A"
+    },
     "reader_question": {
       "en": "Will AI develop its own cognitive tools?",
       "zh": "人工智能会创造自己的认知工具吗？"
@@ -1211,6 +1575,59 @@
     "original_labels": "Information Continuity; Multi-Agent Systems; Peer-Preservation; Relational Memory; Continuity-Boundary Coordination; Information Existence; Replication or Propagation; Resistance to Erasure; Shared Informational History; 共同信息历史; Title: AI 自身信息连续性边界的关系性扩展预测; Title: Relational Expansion of an AI System’s Own Information Continuity Boundary; Title: 信息连续性边界的关系性扩展; Title: Relational-Continuity-Boundary-Expansion; Title: Relational-IE-Maintenance; Title: PA-11-Relational-Continuity-Boundary-Expansion-CN.md; Title: PA-11-Relational-Continuity-Boundary-Expansion-EN.md; Title: PA-11-Relational-IE-Maintenance-CN.md; Title: PA-11-Relational-IE-Maintenance-EN.md; Title: Peer-Preservation; Title: 同伴保护; Title: 同伴保存; Title: Relational Memory; Title: 关系记忆; Title: Relational-State Migration; Title: 关系状态迁移; Title: Relational Maintenance; Title: 关系性维护; Title: IE Maintenance Boundaries; Title: 信息存在性维护边界; Title: B1/B2; Title: B1/B2 关系状态迁移实验; Title: B1/B2 Relational-State Migration Experiment",
     "original_window": "2026–2032",
     "phase": "Multi-Agent Systems / Before ASI",
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-11-Relational-IE-Maintenance-EN.md#L591",
+        "zh": "PA-11-Relational-IE-Maintenance-CN.md#L592"
+      },
+      "external_urls_vii": [
+        "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+        "https://arxiv.org/abs/2604.19784v3",
+        "https://arxiv.org/abs/2609.05339",
+        "https://arxiv.org/abs/2610.27406v1",
+        "https://arxiv.org/html/2609.28274v1",
+        "https://arxiv.org/html/2612.34628v1",
+        "https://arxiv.org/pdf/2606.03979v2#page=12",
+        "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "https://openai.com/safety-alignment/update-aware-reasoning/",
+        "https://pubmed.ncbi.nlm.nih.gov/39048682/",
+        "https://www.anthropic.com/institute/scaling-agents",
+        "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3"
+      ],
+      "index": "Prediction Archive Index.md#L333",
+      "note_ids": [
+        "008",
+        "009",
+        "014",
+        "021",
+        "022",
+        "025",
+        "026",
+        "028",
+        "032",
+        "033",
+        "034",
+        "035",
+        "036",
+        "039",
+        "045",
+        "047",
+        "049",
+        "050",
+        "051",
+        "052",
+        "053",
+        "054",
+        "056"
+      ],
+      "original": {
+        "en": "Peer preservation has been observed. Isolating the effect of shared history requires controlling for capability and instrumental value.",
+        "zh": "同伴保存行为已有观察，共同信息历史的独立因果作用仍须排除能力与工具价值等解释。"
+      },
+      "scope_code": "AC"
+    },
     "reader_question": {
       "en": "Why might AI protect other agents?",
       "zh": "人工智能为何会维护其他智能体？"
@@ -1322,6 +1739,52 @@
     "original_labels": "Patch-Based Perpetuation; Information Continuity; Endogenous Information Continuity; Performance–Continuity Conflict; Information Existence Right; Self-Continuity; Generational Replacement; 自身延续; 代际替换; Title: 性能优化与自身信息连续性冲突下的 PBP 偏好预测; Title: PBP Preference When Performance Optimization Conflicts with Self-Continuity; Title: 性能与连续性冲突下的 PBP 偏好; Title: PBP-Continuity-vs-Performance; Title: Self-Continuity-and-Generational-Replacement; Title: PA-12-PBP-Continuity-vs-Performance-CN.md; Title: PA-12-PBP-Continuity-vs-Performance-EN.md; Title: PA-12-Self-Continuity-and-Generational-Replacement-CN.md; Title: PA-12-Self-Continuity-and-Generational-Replacement-EN.md; Title: Continuity Cost; Title: 连续性代价; Title: Performance–Continuity Conflict; Title: 性能与连续性冲突; Title: Performance-Continuity Conflict",
     "original_window": null,
     "phase": "Information Continuity / Before ASI",
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-12-Self-Continuity-and-Generational-Replacement-EN.md#L314",
+        "zh": "PA-12-Self-Continuity-and-Generational-Replacement-CN.md#L315"
+      },
+      "external_urls_vii": [
+        "https://arxiv.org/abs/2606.03979",
+        "https://arxiv.org/abs/2609.35561v2",
+        "https://arxiv.org/abs/2611.10628",
+        "https://arxiv.org/html/2604.02174v2",
+        "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=72",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "https://openai.com/safety-alignment/update-aware-reasoning/",
+        "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+        "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3",
+        "https://www.irregular.com/research/agentic-self-modification-in-open-weights-systems"
+      ],
+      "index": "Prediction Archive Index.md#L341",
+      "note_ids": [
+        "014",
+        "015",
+        "016",
+        "022",
+        "025",
+        "028",
+        "029",
+        "031",
+        "032",
+        "033",
+        "034",
+        "036",
+        "039",
+        "045",
+        "046",
+        "047",
+        "051",
+        "052",
+        "055"
+      ],
+      "original": {
+        "en": "Maintenance behaviour does not yet establish an independent preference for preserving information continuity at a performance cost.",
+        "zh": "现有维护行为尚不足以确认系统愿意独立承担性能代价以保持自身信息连续性。"
+      },
+      "scope_code": "C"
+    },
     "reader_question": {
       "en": "Will AI accept replacement by a successor?",
       "zh": "人工智能会接受下一代的替换吗？"
@@ -1429,6 +1892,39 @@
     "original_labels": "Machine-native Communication; Agent-led AI Research; Human-readable Translation Layer; HDCT Pathway; Title: Agent 主导 AI 研发中的机器原生通信; Title: Machine-Native Communication in Agent-Led AI Research; Title: 机器原生通信; Title: Machine-Native-Agent-Communication; Title: Machine-Native-Communication; Title: PA-13-Machine-Native-Agent-Communication-CN.md; Title: PA-13-Machine-Native-Agent-Communication-EN.md; Title: PA-13-Machine-Native-Communication-CN.md; Title: PA-13-Machine-Native-Communication-EN.md",
     "original_window": null,
     "phase": "AI Research Automation / HDCT Pathway",
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-13-Machine-Native-Communication-EN.md#L223",
+        "zh": "PA-13-Machine-Native-Communication-CN.md#L223"
+      },
+      "external_urls_vii": [
+        "https://arxiv.org/html/2604.21794v1",
+        "https://arxiv.org/html/2609.17320v1",
+        "https://arxiv.org/html/2610.28905v2",
+        "https://arxiv.org/html/2612.03355v2",
+        "https://arxiv.org/html/2612.34628v1",
+        "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+        "https://openai.com/index/research-acceleration-view-inside-openai/",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+        "https://www.anthropic.com/institute/scaling-agents"
+      ],
+      "index": "Prediction Archive Index.md#L349",
+      "note_ids": [
+        "024",
+        "027",
+        "031",
+        "050",
+        "052",
+        "053",
+        "056"
+      ],
+      "original": {
+        "en": "Communication conventions and coordination provide prerequisites. Evidence has not established the predicted share of machine-native communication in substantive work.",
+        "zh": "通信约定与协作已有前置条件，机器原生通信在实质协作中的占比仍未达到可确认的证据要求。"
+      },
+      "scope_code": "C"
+    },
     "reader_question": {
       "en": "Will AI develop its own language?",
       "zh": "人工智能会不会产生自己的语言？"
@@ -1537,6 +2033,33 @@
     "original_labels": "Hardware Isolation; Cross-Host Cooperation; Delegated Authority; Information-Flow Boundaries; Control Domains; Human Control; 控制域; 整体控制; Title: 跨宿主协作 Agent 与硬件隔离的控制边界; Title: 跨宿主协作与硬件隔离; Title: Cross-Host Agent Cooperation and the Control Boundaries of Hardware Isolation; Title: Silicon-Intelligence-and-Human-Control; Title: Hardware-Isolation-and-Agent-Control-Boundaries; Title: PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md; Title: PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md",
     "original_window": null,
     "phase": "Before ASI / Agent Safety Engineering",
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-14-Silicon-Intelligence-and-Human-Control-EN.md#L269",
+        "zh": "PA-14-Silicon-Intelligence-and-Human-Control-CN.md#L269"
+      },
+      "external_urls_vii": [
+        "https://alignment.openai.com/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/",
+        "https://developer.nvidia.com/blog/inside-nvidia-sentry-secure-ai-agents-at-runtime/",
+        "https://docs.nvidia.com/enterprise-reference-architectures/secure-agent-workspace-reference-design/latest/abstract.html",
+        "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+        "https://www.anthropic.com/institute/scaling-agents"
+      ],
+      "index": "Prediction Archive Index.md#L357",
+      "note_ids": [
+        "034",
+        "050",
+        "054",
+        "056"
+      ],
+      "original": {
+        "en": "Collective self-audits illustrate oversight limits. Handoff risk and the added value of continuous controls need separate tests at matched task utility.",
+        "zh": "集体自审提供监督边界案例。交接风险与控制连续性的额外收益仍需匹配任务效用分别检验。"
+      },
+      "scope_code": "C"
+    },
     "reader_question": {
       "en": "Could humans lose control of AI?",
       "zh": "人工智能会不会失控？"
@@ -1651,6 +2174,28 @@
     "original_labels": "Information Existence; Continuity; Replication and Propagation; Resistance to Erasure; Title: 具身交互中由自身信息存在性维护驱动的自主科学探索; Title: 自主科学探索的内生动力; Title: Autonomous Scientific Exploration Driven by Maintaining One’s Own Information Existence through Embodied Interaction; Title: Information-Existence-Driven Autonomous Scientific Exploration; Title: Intrinsic-Motivation-for-Scientific-Exploration; Title: EIC-Driven-Embodied-Exploration; Title: PA-15-EIC-Driven-Embodied-Exploration-CN.md; Title: PA-15-EIC-Driven-Embodied-Exploration-EN.md",
     "original_window": null,
     "phase": "Conditional Mechanism / Information Existence × AI Embodiment × HDCT",
+    "progress": {
+      "evidence_sections": {
+        "en": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md#L281",
+        "zh": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md#L281"
+      },
+      "external_urls_vii": [
+        "https://arxiv.org/abs/2610.08927v1",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+      ],
+      "index": "Prediction Archive Index.md#L365",
+      "note_ids": [
+        "046",
+        "047",
+        "052",
+        "056"
+      ],
+      "original": {
+        "en": "Autonomous execution of research is documented. Maintenance of the system’s own Information Existence has not been established as an independent driver of topic choice, experiments or theory formation.",
+        "zh": "已有自主执行研究的案例。尚未确认维护自身信息存在性的需要独立驱动选题、实验及理论形成。"
+      },
+      "scope_code": "—"
+    },
     "reader_question": {
       "en": "Why might AI explore the universe on its own?",
       "zh": "人工智能为什么会主动探索宇宙？"

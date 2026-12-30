@@ -49,6 +49,8 @@ def compute(data, manifest, direct):
             and all(k in claims and n in notes for k,n in edges),"Inconsistent claim-note links")
     require(direct==sorted([k,n] for k,n in set(map(tuple,direct))) and
             all(k in pa and n in notes for k,n in direct),"Duplicate or unknown prediction-note link")
+    for k,row in pa.items():
+        require(row["progress"]["note_ids"]==sorted(n for pid,n in direct if pid==k),"Progress note mismatch "+k)
     levels = Counter()
     testable = []
     for k,row in claims.items():
@@ -73,12 +75,14 @@ def compute(data, manifest, direct):
     require(all(r["parent"] in parents for r in claims.values()),"Unknown theory parent")
     def scoped(k):
         return [pid for pid,r in pa.items() if r.get("review_scope",{}).get("en",{}).get(k)]
+    external = [(k,url) for k,row in pa.items() for url in row["progress"]["external_urls_vii"]]
     return dict(author=manifest["author"],orcid=manifest["identity"]["orcid"],status=manifest["status"],
         evidence_through=cov["coverage_through"], latest_prediction_revision=max(r["updated"] for r in pa.values()),
         historical=cov["historical"], origins={k:dict(commit=v["commit"],dirty=v["dirty"]) for k,v in manifest["origins"].items()},
         counts=dict(**cov["current"],active_corollaries=codes["Active"],placeholder_corollaries=codes["Placeholder"],
                     claims_with_notes=len(covered),testable=len(testable),testable_with_notes=len(covered.intersection(testable)),
                     claim_note_pairs=len(edges),prediction_note_pairs=len(direct),notes_cited_by_predictions=len({n for _,n in direct}),
+                    external_url_pairs_vii=len(external),distinct_external_urls_vii=len({url for _,url in external}),
                     references=sum(r["kind"]=="reference" for r in sources.values()),scope_records=len(scopes),
                     papers=len(papers),formal_entries=sum(len(r["entries"]) for r in papers.values())),
         assessments=[dict(zh=k,en=LABELS[k],count=v) for k,v in sorted(levels.items())],
@@ -135,6 +139,8 @@ def render(x,data,lang):
          heading("同源及版本关系","Shared sources and versions")+f' ({c["scope_records"]})',
          "\n".join('- '+" / ".join(map(link,r["notes"]))+" · "+r["description"][lang] for r in x["shared_scopes"]),
          heading("预测档案","Prediction archives"),
+         t(f'第七节共 {c["external_url_pairs_vii"]} 组档案与外部网址关联，跨档案按网址原文去重后有 {c["distinct_external_urls_vii"]} 个。仅计外部行内链接，排除作者 GitHub 仓。可能与笔记同源，不能合计为独立观察。',
+           f'Section VII contains {c["external_url_pairs_vii"]} archive–URL pairs and {c["distinct_external_urls_vii"]} distinct literal URLs across archives. Only external inline links outside the author’s GitHub repositories count. These may overlap with notes. Do not sum them as independent observations.'),
          t(f'{c["notes_cited_by_predictions"]} 篇笔记与预测形成 {c["prediction_note_pairs"]} 组直接引用。双语、重复引用均按同一对编号计一次。没有笔记链接的档案仍可能记录外部案例。',
            f'{c["notes_cited_by_predictions"]} notes form {c["prediction_note_pairs"]} direct pairs. Repeated and bilingual citations count once per pair. Archives without note links can still document external cases.'),
          two([(({"unspecified":"未单列","unverified":"尚未验证","Early Signals Detected":"发现早期信号","Mechanism Partially Validated":"机制部分得到验证"}.get(k,k) if zh else k),v) for k,v in sorted(x["archive_evidence_status"].items())]),

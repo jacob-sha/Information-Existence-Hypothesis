@@ -192,3 +192,11 @@ Missing sources or failed checks stop a refresh. Without an existing snapshot, r
 使用 `python -B scripts/query_ieh.py 研究统计` 或 `python -B scripts/query_ieh.py metrics --lang en --format json`。清单 metrics 字段校验汇总文件。counts 记录总量，prediction_note_pairs 按档案和笔记编号去重。shared_scopes 保留局部重叠和版本说明，boundary_notes 仅列主角色 N。附加预测与猜测按含该分类的档案计数，允许重叠。统计不评价单项预测是否成立。
 
 Run the commands above from the theory root. The manifest metrics field pins the summary checksum. counts gives totals. prediction_note_pairs deduplicates by archive and note ID. shared_scopes preserves partial overlap and revisions. boundary_notes lists primary role N only. Addition and conjecture counts cover archives and can overlap. Use the underlying records for evidence and verdicts. Refresh with maintain_ieh.py as documented in [WORKFLOW](../WORKFLOW.md).
+
+## 预测验证进展 · Prediction progress
+
+[双语进展 / Progress](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#progress) · `python -B scripts/query_ieh.py PA-08 --format json`
+
+predictions.json 的 progress.original 是原始预测的双语进展摘要，不替代原档评级。review_scope 分列原始预测、追加预测和理论猜测。进展表 A 为追加、C 为猜测、AC 为二者兼有、— 表示未单列。note_ids 按全文编号去重，external_urls_vii 仅列第七节作者 GitHub 仓以外的 HTTP(S) 行内链接。相同网址按原文去重，同一事件可能跨渠道重复。index 和 evidence_sections 定位摘要与双语原文。季度复核见 [WORKFLOW](../WORKFLOW.md)。
+
+progress.original summarizes original tests without changing ratings. See review_scope for original, additional (A) and conjectural (C) tracks. AC means both, — no separate track. note_ids covers the entire record. external_urls_vii lists distinct literal inline HTTP(S) links outside the author's GitHub repositories in Section VII. One event may appear in both channels. Use index and evidence_sections to locate the summary and source texts.

@@ -138,6 +138,16 @@ def changes(before, after):
             for repo,origin in before.items()}
 
 
+def channel_changes(previous, current):
+    """Changes in source inventories are leads, never automatic support or refutation."""
+    delta={}
+    for name in ("note_ids","external_urls_vii"):
+        old=set(previous.get(name,[]))
+        new=set(current.get(name,[]))
+        delta[name]=dict(added=sorted(new-old),removed=sorted(old-new))
+    return delta
+
+
 def report(manifest, old, current, data, archive, focus=(), quarterly=False):
     before, after = tables(old), tables(data)
     fields = row_changes(before, after)
@@ -163,10 +173,19 @@ def report(manifest, old, current, data, archive, focus=(), quarterly=False):
     queue = {}
     for key in ids:
         row = after["predictions"].get(key) or before["predictions"][key]
-        queue[key] = {k:row[k] for k in ("created","window","stage","window_type","original_window","subwindows","review_scope","archive_state","evidence_status","version","files","review","title","keywords") if k in row}
+        queue[key] = {k:row[k] for k in ("created","window","stage","window_type","original_window","subwindows","review_scope","progress","updated","archive_state","evidence_status","version","files","review","title","keywords") if k in row}
         queue[key]["tests"] = {lang:dict(statement=row["statement"][lang]["basis"],
                                    falsifiers=[x["basis"] for x in row["falsification"][lang]]) for lang in b.LANG}
         queue[key]["current_record"] = key in after["predictions"]
+        scope=row.get("review_scope",{}).get("en",{})
+        queue[key]["review_tracks"]=[k for k in ("original","additional","conjecture") if k=="original" or scope.get(k)]
+        queue[key]["scope_review_pending"]=not bool(scope)
+        progress=row.get("progress",{})
+        notes=set(progress.get("note_ids",[]))
+        queue[key]["shared_scopes"]=[g["id"] for g in data["sources"] if notes.intersection(g.get("notes",[]))]
+        queue[key]["boundary_notes"]=[r["id"] for r in data["evidence"] if r["id"] in notes and r["evidence_role"]=="N"]
+        queue[key]["source_changes"]=channel_changes(before["predictions"].get(key,{}).get("progress",{}),
+                                                    after["predictions"].get(key,{}).get("progress",{}))
     return dict(changed_files=paths, changed_fields=fields, current=mapped,
                 previous_mapping=prior if fields or any(paths.values()) else None,
                 review_queue=queue, possible_unlinked_notes=unlinked_notes(data,archive), scan="quarterly" if quarterly else "impact",
@@ -266,6 +285,10 @@ def review(root, pred, args):
     if prior:
         drift=[k for k in start if start[k]!=prior["repos"][k] or since.get(k)]
         result["drift"]=drift
+        for key, row in result["review_queue"].items():
+            baseline=prior["review_queue"].get(key,{}).get("progress")
+            row["since_handoff"] = (channel_changes(baseline,row.get("progress",{}))
+                                    if baseline is not None and row["current_record"] else None)
         result["pending"]=list(dict.fromkeys(prior["pending"]+args.pending))
         result["previous_candidates"]=sorted(set(prior["review_queue"])|set(prior.get("previous_candidates",[])))
     result["review_log"] = prior.get("review_log",[]) if prior else []
@@ -279,7 +302,7 @@ def review(root, pred, args):
                               "network":"offline","release_authority":False}
     result["quarterly_sources"] = ["original publication or data","correction or retraction",
                                    "independent replication","negative results or alternative mechanisms"]
-    result["review_fields"] = ["PA", "original_or_later", "test_id", "observation_date", "first_public_date",
+    result["review_fields"] = ["PA", "original_or_later", "test_id", "review_date", "effective_criteria_date", "source_channel", "note_id", "observation_date", "first_public_date",
                                "original_author", "source_url", "shared_scope", "support_or_counterevidence",
                                "alternative_explanation", "remaining_gaps", "author_decision"]
     require(snapshot()==start,"Repository changed during review")
@@ -295,6 +318,8 @@ def review(root, pred, args):
                 print("Source changes / 原档变化",name,*paths)
         for key,r in result["review_queue"].items():
             print(key,r["version"],r["window"] or r.get("stage") or "see original / 见原档",r["title"]["zh"],r["title"]["en"])
+            print("Tracks / 分项",*r["review_tracks"],"Notes / 笔记",len(r.get("progress",{}).get("note_ids",[])),
+                  "External URLs VII / 第七节外链",len(r.get("progress",{}).get("external_urls_vii",[])))
         print("Prior candidates / 前次候选",*result.get("previous_candidates",[]))
         print("Pending / 待办",*result["pending"])
         print("Derived changes / 索引变化",*result["derived_changes"])

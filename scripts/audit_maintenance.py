@@ -39,7 +39,8 @@ def register(docs, pa, data):
         lines.append(line)
         if line.startswith(('| <a id="'+old.lower()+'"', '| ['+old+'](')):
             lines.append(rename(line))
-    archive[b.INDEX]="\n".join(lines)+"\n"
+    tail=pa[b.INDEX].split('<a id="progress-'+old.lower()+'"></a>')[-1]
+    archive[b.INDEX]="\n".join(lines)+"\n\n"+'<a id="progress-'+key.lower()+'"></a>'+rename(tail)
     updated = docs.copy()
     size = len(data["predictions"])
     for lang in b.LANG:
@@ -110,6 +111,17 @@ def exercise(docs,pa,data,manifest,added,revision):
     after=metrics.compute(rows,dict(manifest,coverage=coverage),metrics.pairs(rows,pa))
     require(after["counts"]["evidence"]==before["counts"]["evidence"]+1 and
             after["prediction_note_pairs"]==direct,"Note intake changed direct citations")
+    delta_sources=review.channel_changes({"note_ids":["001"],"external_urls_vii":["old"]},
+                                        {"note_ids":["001","002"],"external_urls_vii":["new"]})
+    require(delta_sources["note_ids"]==dict(added=["002"],removed=[]) and
+            delta_sources["external_urls_vii"]==dict(added=["new"],removed=["old"]),"Channel drift")
+    bad=dict(pa)
+    bad[b.INDEX]=bad[b.INDEX].replace("**Original** ","**Dropped** ",1)
+    rejected("missing English progress",lambda:b.compile_data(docs,bad))
+    bad=dict(pa)
+    path=data["predictions"][0]["files"]["en"]
+    bad[path]=bad[path].replace("## VII. ","## VII. [test](https://example.org/test) ",1)
+    rejected("external reference mismatch",lambda:b.compile_data(docs,bad))
     print("OK metrics intake",after["counts"]["evidence"])
     rejected("duplicate prediction-note pair",lambda:metrics.compute(data,manifest,direct+direct[:1]))
     for case,collection,field,value in [

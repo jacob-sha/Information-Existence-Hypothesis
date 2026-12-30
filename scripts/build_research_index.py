@@ -313,6 +313,42 @@ def prediction_fields(s, q, key, record=None):
     return meta,roles,snippet(start),tests
 
 
+def progress_index(text, records, pa):
+    """Keep editorial observations separate from status and derive source inventories."""
+    marker = '<a id="progress"></a>'
+    require(text.count(marker)==1,"Missing progress index")
+    parts = re.split(r'(?m)^<a id="progress-(pa-\d+)"></a>$',text.split(marker)[1])
+    require([k.upper() for k in parts[1::2]]==sorted(records),"Progress IDs differ")
+    for raw, block in zip(parts[1::2],parts[2::2]):
+        key=raw.upper()
+        row=records[key]
+        match=re.fullmatch(r'\n### \[(PA-\d+)\]\(#(pa-\d+)\) · (AC|A|C|—)\n([^\n]+)\n\n'
+                           r'\*\*原始预测\*\* ([^\n]+)\n\n\*\*Original\*\* ([^\n]+)\n+',block)
+        require(match and match[1]==key and match[2]==raw and match[4].startswith(row["updated"]+" · ")
+                and re.search("[一-龥]",match[5]) and not re.search("[一-龥]",match[6]),"Progress pair "+key)
+        original=pair(match[5],match[6])
+        notes=set()
+        external=None
+        basis={}
+        for lang,name in row["files"].items():
+            require(name+"#a3-evidence" in match[4],"Progress target "+key)
+            doc=pa[name]
+            notes.update(re.findall(r"evidence-notes/(\d{3})-[^)\s]+\.md",doc))
+            anchor='<a id="a3-evidence"></a>'
+            require(doc.count(anchor)==1,"Section VII anchor "+name)
+            head,tail=doc.split(anchor)
+            section=re.split(r"(?m)^## ",tail)
+            require(len(section)>=3 and section[1].startswith(("七、","VII. ","7. ")),"Section VII "+name)
+            basis[lang]=at(name,head.count("\n")+1)
+            urls=sorted(set(re.findall(r'\]\((https?://(?!github\.com/jacob-sha/)[^\s)]+)',section[1])))
+            require(external is None or external==urls,"Bilingual external links "+key)
+            external=urls
+        require(match[4].endswith(f"笔记 / Notes {len(notes)} · 外链 / URLs {len(external)}"),"Progress counts "+key)
+        row["progress"]=dict(original=original,scope_code=match[3],note_ids=sorted(notes),
+                             external_urls_vii=external,evidence_sections=basis,
+                             index=at(INDEX,text[:text.index('<a id="progress-'+raw+'"></a>')].count("\n")+1))
+
+
 def predictions(g,pa):
     text=pa[INDEX]
     shared = {}
@@ -412,6 +448,7 @@ def predictions(g,pa):
     auxiliary = {"metadata/" + k + ".json" for k in shared} | {"identity.json"}
     require(files_seen==set(pa)-auxiliary-{INDEX,"PREDICTION_MAPPING_POLICY.md"},"Unindexed PA file")
     require(set(maps)==set(g.data["predictions"]),"PA index mismatch")
+    progress_index(text,g.data["predictions"],pa)
     for key in g.data["corollaries"]:
         for i,role in enumerate(ROLE):
             expected={p for p,(a,b) in maps.items() if key in a[role]}
@@ -593,7 +630,10 @@ def review_scopes(graph, docs):
     for key, pair in seen.items():
         require(set(pair)==set(LANG) and all(bool(v)==bool(pair["en"][k]) for k,v in pair["zh"].items()),
                 "Review language mismatch "+key)
-        graph.data["predictions"][key]["review_scope"] = pair
+        row=graph.data["predictions"][key]
+        code=("A" if pair["zh"]["additional"] else "")+("C" if pair["zh"]["conjecture"] else "")
+        require(row["progress"]["scope_code"]==(code or "—"),"Review class mismatch "+key)
+        row["review_scope"] = pair
 
 
 def compile_data(main,pa):

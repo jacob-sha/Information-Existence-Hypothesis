@@ -655,6 +655,17 @@
               "string"
             ]
           },
+          "progress": {
+            "required": [
+              "original",
+              "scope_code",
+              "note_ids",
+              "external_urls_vii",
+              "index",
+              "evidence_sections"
+            ],
+            "type": "object"
+          },
           "reader_question": {
             "properties": {
               "en": {
@@ -757,7 +768,8 @@
           "window_type",
           "original_window",
           "stage",
-          "subwindows"
+          "subwindows",
+          "progress"
         ],
         "type": "object"
       },

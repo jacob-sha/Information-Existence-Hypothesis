@@ -79,7 +79,7 @@
     "predictions": {
       "path": "predictions.json",
       "records": 15,
-      "sha256": "4d659f5175ec45b7bf3d35608edaefa999733d3eb416388bb3787ced512fbc86"
+      "sha256": "3d62f1c18bd3a429537bbfda647d2a26573ed0db26b9aebac0c3c797d9825444"
     },
     "relationships": {
       "path": "relationships.json",
@@ -207,7 +207,7 @@
   "matrix_version": "1.0",
   "metrics": {
     "path": "metrics.json",
-    "sha256": "c5f70107cc1390968df53b9bf4aa3c4890b6e8713d4fad83699d3ab26baccae0"
+    "sha256": "2aa9a0eedb955fc25ff40e5440f327f2f1613beb5a7b7bfc6c301b1097bcb627"
   },
   "null_policy": "Unknown or unspecified. See original record. No imputation.",
   "origins": {
@@ -329,7 +329,7 @@
       "repository": "Information-Existence-Hypothesis"
     },
     "predictions": {
-      "commit": "ee5022143528060809ec00fea042ec64a99c9fe4",
+      "commit": "08942ed80805d35b4f253504fbe4dad289c297b3",
       "dirty": false,
       "files": {
         "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md": "055bdde5d4089e18320d977897c83393b61da371cfaf07b667777220e6985708",
@@ -362,8 +362,8 @@
         "PA-14-Silicon-Intelligence-and-Human-Control-EN.md": "565fb51b25545b29bbab0d1016633c858b06144c8ce34e4ee4e269ff32553c87",
         "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md": "38fb6968a9369772980b2295bd00f4fab490d82588044e354d07d9146c1fe5a9",
         "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md": "9acb253a4bc9d3b94ff75cf26f41155a3c1b549624d6113e9dd523d229ef25f4",
-        "PREDICTION_MAPPING_POLICY.md": "496fe19d0ce1d115fbd0f4d0fb2371a962e9a276683e0341755c54ca262cd134",
-        "Prediction Archive Index.md": "e54f2bad5dec7f1e445b5eac5a8c75fb3d8d325b9b251c27aa07667d53b0ad9f",
+        "PREDICTION_MAPPING_POLICY.md": "9b721c04c292d8a2814fa8c4c1d123c397396f2b3166421dd2b0030b65cacedc",
+        "Prediction Archive Index.md": "ff37b2e046a2ad16918ad2262244b89d502dc3067b6f465818f34fa29fd5af46",
         "identity.json": "bd6db9ddf586339469fb69abdab6f90b56c6379c9734646f2b2e172929aedb43",
         "metadata/PA-01.json": "a45ec79fcdc131257fdfa771698895593a9ec5d14658ac7fe3fae3dfde560901",
         "metadata/PA-02.json": "dacff7843c4e637626808b27d32fb6a1dc80d79ce51ca1aa319e3459f1440625",
@@ -387,7 +387,7 @@
   "preparation": "2.0 (unreleased)",
   "released_version": "1.2",
   "schema": "schema.json",
-  "schema_sha256": "2de872b8c307ffdf6dbfcfaabe1a0f715d68430170d6cb2ab250c07381cda627",
+  "schema_sha256": "1a7cdf6c23d8f1d5eb01e557f9e68a59c125e3ee169ad0465040c1edefb853cd",
   "status": "committed_inputs",
   "theory": "Information Existence Hypothesis",
   "theory_status": "hypothesis",

@@ -49,6 +49,8 @@ def references(manifest, row, lang):
         for i,review in enumerate(row["review"],1):
             paths["review_"+str(i)] = review["basis"]
         paths["archive"] = basis
+        paths["progress"] = row["progress"]["index"]
+        paths["observations"] = row["progress"]["evidence_sections"][lang]
     elif "primary_claim" in row:
         paths["note"] = row["file"]
         paths["index"] = basis[lang]
@@ -338,6 +340,11 @@ def render(result):
                 if v.get("original_window") and v["original_window"] != v["window"]:
                     print(t("原始窗口","Original window"),v["original_window"])
                 if k == key:
+                    prog=v["progress"]
+                    print(t("原始预测进展","Original progress"),prog["original"][l],hit["citation_details"][k]["progress"])
+                    print(t("笔记编号","Note IDs"),", ".join(prog["note_ids"]) or "—",
+                          t("第七节外链数","Section VII external URLs"),len(prog["external_urls_vii"]),
+                          hit["citation_details"][k]["observations"])
                     scope = v.get("review_scope",{}).get(l,{})
                     for field,label in zip(("original","additional","conjecture","source"),
                                            t(("原始预测","新增预测","理论猜测","核对表"),("Original","Additional","Conjecture","Review"))):

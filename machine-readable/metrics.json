@@ -81,7 +81,9 @@
     "claim_note_pairs": 100,
     "claims": 37,
     "claims_with_notes": 19,
+    "distinct_external_urls_vii": 110,
     "evidence": 56,
+    "external_url_pairs_vii": 150,
     "formal_entries": 36,
     "notes_cited_by_predictions": 49,
     "papers": 2,
@@ -186,7 +188,7 @@
       "dirty": false
     },
     "predictions": {
-      "commit": "ee5022143528060809ec00fea042ec64a99c9fe4",
+      "commit": "08942ed80805d35b4f253504fbe4dad289c297b3",
       "dirty": false
     }
   },
