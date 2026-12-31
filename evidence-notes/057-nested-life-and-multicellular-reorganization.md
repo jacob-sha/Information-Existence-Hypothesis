@@ -8,9 +8,9 @@
 
 ## 1. Metadata / 基本信息
 
-- [Jacob Sha](https://orcid.org/0009-0002-0142-2048) · 2027-01-01 · v0.3 · Research note / 研究笔记
+- Jacob Sha · ORCID 0009-0002-0142-2048 · 2027-01-01 · v0.3 · Research note / 研究笔记
 - Evidence note / 证据笔记 · Anthrobots · Xenobots · 生命的多层级嵌套 / Nested levels of life · IEH.a · I
-- Jacob Sha · [《硅基智慧未来简史》 / A Brief Future History of Silicon-based Intelligence · IEH 2.0](https://doi.org/10.5281/zenodo.25715447) · [推论一](../zh/02-Information-Existence-Right.md) / [Corollary I](../en/02-Information-Existence-Right.md) · [实证支持矩阵](../IEH_EVIDENCE_MATRIX_ZH.md#ieh-a) / [Evidence matrix](../IEH_EVIDENCE_MATRIX_EN.md#ieh-a)
+- Jacob Sha · [《硅基智慧未来简史》 / A Brief Future History of Silicon-based Intelligence · IEH 2.0](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/d5abf875753ad0f3f429ffb7a157af67c243f1a5/README.md) · [推论一](../zh/02-Information-Existence-Right.md) / [Corollary I](../en/02-Information-Existence-Right.md) · [实证支持矩阵](../IEH_EVIDENCE_MATRIX_ZH.md#ieh-a) / [Evidence matrix](../IEH_EVIDENCE_MATRIX_EN.md#ieh-a)
 - 初稿参考 / Original draft reference · [main @ 95e6c70](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/95e6c70301ffe4eebeedcbcc2a6de0b235b9a124/README.md)
 - AI 辅助整理与双语起草。主映射为间接证据。 / AI-assisted synthesis and bilingual drafting. The primary mapping is indirect.
 
