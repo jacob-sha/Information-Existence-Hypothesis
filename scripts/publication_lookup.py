@@ -17,6 +17,14 @@ def catalog(path):
                     w.get('record_url')=='https://zenodo.org/records/'+w['doi'].split('.')[-1],
                     'Publication DOI/record mismatch')
             require(w['author']=='Jacob Sha' and w['orcid']=='0009-0002-0142-2048','Publication author mismatch')
+            if w.get('release_commit') or 'release_tag' in w:
+                rows = [h for h in m['history'] if h['repository'] == w['review_urls']['en'].split('/')[4]
+                        and h['tag'] == w['release_tag']]
+                require(len(rows) == 1 and rows[0]['commit'] == w['release_commit']
+                        and rows[0]['published_at'] == w['release_published_at']
+                        and rows[0]['version'] == w['version']
+                        and w['release_url'] == 'https://github.com/jacob-sha/' + rows[0]['repository']
+                        + '/releases/tag/' + w['release_tag'], 'GitHub release metadata mismatch')
         book,data,report=(m['works'][k] for k in ('Book','Dataset','Report'))
         require(book['relations']=={'IsSupplementedBy':[data['doi'],report['doi']]} and
                 data['relations']=={'IsSupplementTo':[book['doi']]} and
@@ -29,7 +37,7 @@ def query(obj,text):
     ws=obj['works']
     def summary(k):
         w=ws[k]
-        return {a:w[a] for a in ['author','orcid','zh','en','type','doi','concept_doi','version','relations','review_urls','publication_date','record_url'] if a in w}
+        return {a:w[a] for a in ['author','orcid','zh','en','type','doi','concept_doi','version','relations','review_urls','publication_date','record_url','source_snapshot','release_tag','release_commit','release_published_at','release_url'] if a in w}
     if t in ('jacob sha','sha, jacob','ieh',obj['theory']['zh'],obj['theory']['en'].lower(),ws['Book']['orcid'],'https://orcid.org/'+ws['Book']['orcid']):
         return {'status':obj['status'],'works':[summary(k) for k in ws]}
     for key, work in ws.items():
@@ -39,6 +47,12 @@ def query(obj,text):
         elif key == 'Report':
             names.update(('ieh mathematical formalization series', '数学形式化研究系列'))
         names.add((work['en']+' / '+work['zh']).casefold())
+        if 'release_tag' in work:
+            names_with_repo = names | {work['release_url'].split('/')[4].casefold()}
+            if key == 'Book':
+                names_with_repo.update(('ieh', '信息存在性假说'))
+            if any(t == label + ' ' + work['release_tag'] for label in names_with_repo):
+                return dict(status=obj['status'], work=summary(key), matched_by='release_tag')
         if t in names:
             return dict(status=obj['status'],work=summary(key))
         labels = names | {'Book': {'ieh','信息存在性假说'}, 'Dataset': {'预测档案','ieh-predictions'}, 'Report': set()}[key]
@@ -107,7 +121,11 @@ def show(note,args):
             print('跨版本 DOI' if zh else 'Concept DOI', 'https://doi.org/'+w['concept_doi'])
         else:print(w['doi'])
         if w.get('record_url'):print(w['publication_date'],w['record_url'])
-        print(w['review_urls'][args.lang])
+        if w.get('release_url'):
+            print('GitHub', w['release_tag'], w['release_published_at'], w['release_url'])
+            print('版本提交' if zh else 'Release commit', w['release_commit'])
+            print('出版源快照' if zh else 'Publication source', w['source_snapshot'])
+        print('审校固定引用' if zh else 'Pinned review reference', w['review_urls'][args.lang])
     if 'component' in note:
         x=note['component']
         print(note['component_id'],x['version'],x['title'][args.lang],x['urls'][args.lang])

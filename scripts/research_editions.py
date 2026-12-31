@@ -62,7 +62,7 @@ def attribution_error(text, manifest):
 # individual prediction IDs must continue through the ordinary resolver.
 ARCHIVE = (r"(?:ieh predictions archive(?:\s*/\s*信息存在性假说预测档案)?"
            r"|信息存在性假说预测档案|ieh-predictions|(?:ieh\s*)?预测(?:档案|仓))")
-LATEST = r"(?:最新公告|最近公告|最近发布|最新发布记录|latest (?:announcement|release)|most recent release)"
+LATEST = r"(?:最新公告|最近公告|最近发布|最新发布(?:记录)?|latest (?:announcement|release)|most recent release)"
 DEFAULT = r"(?:最新版|最新版本|正式版|最高正式版本|latest version|released version)"
 
 
@@ -88,8 +88,8 @@ def select(text, manifest):
         if hit:
             entry = next((r for r in rows if hit[1] in (r["version"], r["tag"][1:])), None)
             return ("release", entry) if entry else ("unknown_version", None)
-        if re.fullmatch(formal + r"\s*" + LATEST, text):
-            entry = published(rows, True)
+        if re.fullmatch(formal + r"\s*(?:" + LATEST + "|" + DEFAULT + ")", text):
+            entry = published(rows, bool(re.search(LATEST, text)))
             return ("release", entry) if entry else ("unknown_version", None)
         return ("unknown_version", None) if re.search(r"\d+\.\d+", text) else (None,None)
     repo = PA if archive else MAIN

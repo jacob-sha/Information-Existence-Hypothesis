@@ -172,6 +172,54 @@
           "zh": "IEH Predictions Archive"
         },
         "version": "1.2"
+      },
+      {
+        "cff": {
+          "date": "2026-12-31",
+          "title": "A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis",
+          "version": "2.0"
+        },
+        "commit": "d5abf875753ad0f3f429ffb7a157af67c243f1a5",
+        "published_at": "2026-12-31T14:46:29Z",
+        "repository": "Information-Existence-Hypothesis",
+        "tag": "v2.0.0",
+        "titles": {
+          "en": "A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis",
+          "zh": "硅基智慧未来简史——基于信息存在性假说的人类生存路径推演"
+        },
+        "version": "2.0"
+      },
+      {
+        "cff": {
+          "date": "2026-12-31",
+          "title": "IEH Predictions Archive / 信息存在性假说预测档案",
+          "version": "2.0"
+        },
+        "commit": "a5fe2ab232768a2de535303de37d8ad56d9751ff",
+        "published_at": "2026-12-31T14:45:47Z",
+        "repository": "IEH-predictions",
+        "tag": "v2.0.0",
+        "titles": {
+          "en": "IEH Predictions Archive / 信息存在性假说预测档案",
+          "zh": "信息存在性假说预测档案"
+        },
+        "version": "2.0"
+      },
+      {
+        "cff": {
+          "date": "2026-12-31",
+          "title": "Information Existence Hypothesis — Mathematical Formalization Series",
+          "version": "1.0"
+        },
+        "commit": "943478c20254791cc300fd3274629de46b524d41",
+        "published_at": "2026-12-31T14:44:45Z",
+        "repository": "Information-Existence-Hypothesis-Formalization",
+        "tag": "v1.0.0",
+        "titles": {
+          "en": "Information Existence Hypothesis — Mathematical Formalization Series",
+          "zh": "信息存在性假说 · 数学形式化研究"
+        },
+        "version": "1.0"
       }
     ],
     "family": "Sha",
@@ -192,7 +240,7 @@
       "README.md": "7f6fa0b832f244653dd0f7cd037831d5b268dd4089ab98cbfd37ca68f5908ec1",
       "README_EN.md": "c0484d073f14611b993bd1cc1f5be7544869964e2db7f354594c42b9fb226d02",
       "machine-readable/README.md": "9f6b20d86c056d957c62fe897ce1a430788fe9d7d425f55e40a9a4eb08780c25",
-      "machine-readable/editions.json": "8b3fcc8202a64393a63576ec4f35233aba76e5e6752fdcb4e1db6b70b9664e3e"
+      "machine-readable/editions.json": "a689ccef40e1292bbdddc306218afddb2504fc7fa10c390e0404019af1dfbc57"
     },
     "theory_names": {
       "en": "Information Existence Hypothesis",

@@ -83,6 +83,54 @@
         "zh": "IEH Predictions Archive"
       },
       "version": "1.2"
+    },
+    {
+      "cff": {
+        "date": "2026-12-31",
+        "title": "A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis",
+        "version": "2.0"
+      },
+      "commit": "d5abf875753ad0f3f429ffb7a157af67c243f1a5",
+      "published_at": "2026-12-31T14:46:29Z",
+      "repository": "Information-Existence-Hypothesis",
+      "tag": "v2.0.0",
+      "titles": {
+        "en": "A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis",
+        "zh": "硅基智慧未来简史——基于信息存在性假说的人类生存路径推演"
+      },
+      "version": "2.0"
+    },
+    {
+      "cff": {
+        "date": "2026-12-31",
+        "title": "IEH Predictions Archive / 信息存在性假说预测档案",
+        "version": "2.0"
+      },
+      "commit": "a5fe2ab232768a2de535303de37d8ad56d9751ff",
+      "published_at": "2026-12-31T14:45:47Z",
+      "repository": "IEH-predictions",
+      "tag": "v2.0.0",
+      "titles": {
+        "en": "IEH Predictions Archive / 信息存在性假说预测档案",
+        "zh": "信息存在性假说预测档案"
+      },
+      "version": "2.0"
+    },
+    {
+      "cff": {
+        "date": "2026-12-31",
+        "title": "Information Existence Hypothesis — Mathematical Formalization Series",
+        "version": "1.0"
+      },
+      "commit": "943478c20254791cc300fd3274629de46b524d41",
+      "published_at": "2026-12-31T14:44:45Z",
+      "repository": "Information-Existence-Hypothesis-Formalization",
+      "tag": "v1.0.0",
+      "titles": {
+        "en": "Information Existence Hypothesis — Mathematical Formalization Series",
+        "zh": "信息存在性假说 · 数学形式化研究"
+      },
+      "version": "1.0"
     }
   ],
   "components": {
@@ -385,9 +433,8 @@
         "en",
         "zh"
       ],
-      "planned_tag": "v2.0.0",
       "publication_date": "2026-12-31",
-      "release_commit": null,
+      "release_commit": "d5abf875753ad0f3f429ffb7a157af67c243f1a5",
       "review_urls": {
         "en": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/fa45b8852c3ec622c07040acd73ee0ca103540c5/README_EN.md",
         "zh": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/fa45b8852c3ec622c07040acd73ee0ca103540c5/README.md"
@@ -398,7 +445,10 @@
         "IEH-v2.0-ZH.pdf",
         "IEH-v2.0-EN.pdf",
         "IEH-v2.0-companion.zip"
-      ]
+      ],
+      "release_tag": "v2.0.0",
+      "release_published_at": "2026-12-31T14:46:29Z",
+      "release_url": "https://github.com/jacob-sha/Information-Existence-Hypothesis/releases/tag/v2.0.0"
     },
     "Dataset": {
       "doi": "10.5281/zenodo.25716336",
@@ -419,9 +469,8 @@
         "en",
         "zh"
       ],
-      "planned_tag": "v2.0.0",
       "publication_date": "2026-12-31",
-      "release_commit": null,
+      "release_commit": "a5fe2ab232768a2de535303de37d8ad56d9751ff",
       "review_urls": {
         "en": "https://github.com/jacob-sha/IEH-predictions/blob/b08bda4fe0948f583d8120eda62b3daf14dbcce7/README.md",
         "zh": "https://github.com/jacob-sha/IEH-predictions/blob/b08bda4fe0948f583d8120eda62b3daf14dbcce7/README.md"
@@ -430,7 +479,10 @@
       "record_url": "https://zenodo.org/records/25716336",
       "published_files": [
         "IEH-v2.0-dataset.zip"
-      ]
+      ],
+      "release_tag": "v2.0.0",
+      "release_published_at": "2026-12-31T14:45:47Z",
+      "release_url": "https://github.com/jacob-sha/IEH-predictions/releases/tag/v2.0.0"
     },
     "Report": {
       "doi": "10.5281/zenodo.25786503",
@@ -454,9 +506,8 @@
         "en",
         "zh"
       ],
-      "planned_tag": "v1.0.0",
       "publication_date": "2026-12-31",
-      "release_commit": null,
+      "release_commit": "943478c20254791cc300fd3274629de46b524d41",
       "review_urls": {
         "en": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/e8a546f3488031b70cd60ae359662cc6e8ff1e3b/README.md",
         "zh": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/e8a546f3488031b70cd60ae359662cc6e8ff1e3b/README.md"
@@ -470,7 +521,10 @@
         "IEH-F02-v1.0-ZH.pdf",
         "IEH-F02-v1.0-EN.pdf",
         "IEH-Formalization-v1.0-companion.zip"
-      ]
+      ],
+      "release_tag": "v1.0.0",
+      "release_published_at": "2026-12-31T14:44:45Z",
+      "release_url": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/releases/tag/v1.0.0"
     }
   },
   "attribution": {

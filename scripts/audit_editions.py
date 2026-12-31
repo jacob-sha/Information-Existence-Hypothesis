@@ -9,6 +9,7 @@ import query_ieh as q
 def audit_publications(root, manifest, data):
     from publication_lookup import catalog, query
     catalog_data = catalog(root / "machine-readable/publications.json")
+    require(catalog_data["history"] == manifest["identity"]["editions"], "Publication history drift")
     works = catalog_data["works"]
     book = works["Book"]
     for lang, name in (("zh", "README.md"), ("en", "README_EN.md")):
@@ -18,6 +19,17 @@ def audit_publications(root, manifest, data):
             require(all(x in text for x in (book["author"], book["orcid"], book["doi"],
                                             "v" + book["version"], "ANNOUNCEMENT.md")), "Stale front matter " + name)
         for work in works.values():
+            if work.get("release_tag"):
+                repo = work["release_url"].split("/")[4]
+                tag_hit = query(catalog_data, repo + " " + work["release_tag"])
+                require(tag_hit["work"]["doi"] == work["doi"], "Current tag returned as historical")
+                label = work[lang] if lang == "zh" else {"Book": "IEH", "Dataset": "IEH Predictions Archive",
+                                                        "Report": "IEH Mathematical Formalization Series"}[work["type"]]
+                if lang == "zh" and work["type"] == "Book":
+                    label = "信息存在性假说"
+                term = label + ("最新发布" if lang == "zh" else " latest release")
+                row = q.lookup(term, manifest, data, lang)["selected_edition"]
+                require(row and row["commit"] == work["release_commit"], "Latest edition drift " + term)
             for field in ("doi", "concept_doi"):
                 result = query(catalog_data, "https://doi.org/" + work[field].upper())
                 require(result["work"]["doi"] == work["doi"] and
