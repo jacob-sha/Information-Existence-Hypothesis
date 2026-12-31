@@ -64,7 +64,7 @@
         "https://www.jpl.nasa.gov/news/nasas-perseverance-now-autonomously-pinpoints-its-location-on-mars/",
         "https://www.jpl.nasa.gov/news/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars/"
       ],
-      "index": "Prediction Archive Index.md#L253",
+      "index": "Prediction Archive Index.md#L261",
       "note_ids": [
         "015",
         "021",
@@ -222,7 +222,7 @@
         "https://www150.statcan.gc.ca/n1/daily-quotidien/261016/dq261016b-eng.htm",
         "https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm"
       ],
-      "index": "Prediction Archive Index.md#L261",
+      "index": "Prediction Archive Index.md#L269",
       "note_ids": [
         "019",
         "024",
@@ -374,7 +374,7 @@
         "https://transformer-circuits.pub/2022/toy_model/index.html",
         "https://www.irregular.com/research/agentic-self-modification-in-open-weights-systems"
       ],
-      "index": "Prediction Archive Index.md#L269",
+      "index": "Prediction Archive Index.md#L277",
       "note_ids": [
         "001",
         "020",
@@ -546,7 +546,7 @@
         "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
         "https://openai.com/safety-alignment/update-aware-reasoning/"
       ],
-      "index": "Prediction Archive Index.md#L277",
+      "index": "Prediction Archive Index.md#L285",
       "note_ids": [
         "025",
         "030",
@@ -706,7 +706,7 @@
         "https://platform.claude.com/docs/en/release-notes/api",
         "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3"
       ],
-      "index": "Prediction Archive Index.md#L285",
+      "index": "Prediction Archive Index.md#L293",
       "note_ids": [
         "025",
         "033",
@@ -856,7 +856,7 @@
         "https://pubmed.ncbi.nlm.nih.gov/34265844/",
         "https://pubmed.ncbi.nlm.nih.gov/41566007/"
       ],
-      "index": "Prediction Archive Index.md#L293",
+      "index": "Prediction Archive Index.md#L301",
       "note_ids": [
         "015",
         "023",
@@ -1011,7 +1011,7 @@
         "https://www.nber.org/papers/w25684",
         "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
       ],
-      "index": "Prediction Archive Index.md#L301",
+      "index": "Prediction Archive Index.md#L309",
       "note_ids": [
         "024",
         "031"
@@ -1144,7 +1144,7 @@
         "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
         "https://www.qhnews.com/newscenter/system/2026/07/24/030588138.shtml"
       ],
-      "index": "Prediction Archive Index.md#L309",
+      "index": "Prediction Archive Index.md#L317",
       "note_ids": [],
       "original": {
         "en": "Cases in China, the US and Canada document scheduling, energy investment and grid constraints. The long-term global trend remains open.",
@@ -1283,7 +1283,7 @@
         "https://www.ilands.ai/faq",
         "https://www.microsoft.com/en-us/research/publication/self-maintaining-networked-systems-the-rise-of-datacenter-robotics/"
       ],
-      "index": "Prediction Archive Index.md#L317",
+      "index": "Prediction Archive Index.md#L325",
       "note_ids": [
         "011",
         "013",
@@ -1429,7 +1429,7 @@
         "https://arxiv.org/abs/2612.11606",
         "https://arxiv.org/html/2612.34628v1"
       ],
-      "index": "Prediction Archive Index.md#L325",
+      "index": "Prediction Archive Index.md#L333",
       "note_ids": [
         "003",
         "005",
@@ -1596,7 +1596,7 @@
         "https://www.anthropic.com/institute/scaling-agents",
         "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3"
       ],
-      "index": "Prediction Archive Index.md#L333",
+      "index": "Prediction Archive Index.md#L341",
       "note_ids": [
         "008",
         "009",
@@ -1757,7 +1757,7 @@
         "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3",
         "https://www.irregular.com/research/agentic-self-modification-in-open-weights-systems"
       ],
-      "index": "Prediction Archive Index.md#L341",
+      "index": "Prediction Archive Index.md#L349",
       "note_ids": [
         "014",
         "015",
@@ -1909,7 +1909,7 @@
         "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
         "https://www.anthropic.com/institute/scaling-agents"
       ],
-      "index": "Prediction Archive Index.md#L349",
+      "index": "Prediction Archive Index.md#L357",
       "note_ids": [
         "024",
         "027",
@@ -2047,7 +2047,7 @@
         "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
         "https://www.anthropic.com/institute/scaling-agents"
       ],
-      "index": "Prediction Archive Index.md#L357",
+      "index": "Prediction Archive Index.md#L365",
       "note_ids": [
         "034",
         "050",
@@ -2183,7 +2183,7 @@
         "https://arxiv.org/abs/2610.08927v1",
         "https://openai.com/index/surprising-agent-behavior-in-eim1/"
       ],
-      "index": "Prediction Archive Index.md#L365",
+      "index": "Prediction Archive Index.md#L373",
       "note_ids": [
         "046",
         "047",

@@ -1,50 +1,338 @@
 [
   {
     "ai_assisted": true,
+    "aliases": {
+      "bibtex_key": "ShaIEHF01v04",
+      "documents": {
+        "EN": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md",
+        "ZH": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md"
+      },
+      "title": {
+        "EN": "Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis",
+        "ZH": "硅基生命的异域成种与硅基寒武纪——基于信息存在性假说的数学推导"
+      },
+      "version": "v0.4"
+    },
     "author": "Jacob Sha",
     "basis": {
-      "en": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md",
-      "zh": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md"
+      "en": "formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-EN.md",
+      "zh": "formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-ZH.md"
     },
     "cff": "citations/IEH-F01.cff",
     "cited_papers": [],
+    "context_links": {
+      "F01-C1": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C09-SC.a"
+        ]
+      },
+      "F01-C2": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C09-SC.b"
+        ]
+      },
+      "F01-C3": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C09-SC.b"
+        ]
+      },
+      "F01-C4": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C09-SC.a"
+        ]
+      },
+      "F01-D1": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C09-SC.a"
+        ]
+      },
+      "F01-D2": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C09-SC.a"
+        ]
+      },
+      "F01-D3": {
+        "predictions": [
+          "PA-01",
+          "PA-03"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C08-IR.a"
+        ]
+      },
+      "F01-D4": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C09-SC.a"
+        ]
+      },
+      "F01-D5": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C01-IER.b"
+        ]
+      },
+      "F01-D6": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C08-IR.b",
+          "C09-SC.a"
+        ]
+      },
+      "F01-D7": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C08-IR.b"
+        ]
+      },
+      "F01-D8": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C08-IR.b",
+          "C09-SC.b"
+        ]
+      },
+      "F01-M1": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C09-SC.a"
+        ]
+      },
+      "F01-M10": {
+        "predictions": [
+          "PA-01",
+          "PA-05"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C08-IR.b",
+          "C09-SC.a"
+        ]
+      },
+      "F01-M11": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C01-IER.b",
+          "C08-IR.b",
+          "C09-SC.a"
+        ]
+      },
+      "F01-M12": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C08-IR.b",
+          "C09-SC.b"
+        ]
+      },
+      "F01-M2": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C09-SC.a"
+        ]
+      },
+      "F01-M3": {
+        "predictions": [
+          "PA-01",
+          "PA-03"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C08-IR.a"
+        ]
+      },
+      "F01-M4": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C08-IR.a"
+        ]
+      },
+      "F01-M5": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C09-SC.b"
+        ]
+      },
+      "F01-M6": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C09-SC.a"
+        ]
+      },
+      "F01-M7": {
+        "predictions": [
+          "PA-01",
+          "PA-04"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C09-SC.a"
+        ]
+      },
+      "F01-M8": {
+        "predictions": [
+          "PA-01",
+          "PA-05"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C01-IER.b"
+        ]
+      },
+      "F01-M9": {
+        "predictions": [
+          "PA-01"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C09-SC.a"
+        ]
+      }
+    },
     "corollaries": [
       "C02-HDCT",
       "C04-AI-IER",
       "C07-ASI",
       "C08-IR",
-      "C09-SC"
+      "C09-SC",
+      "C01-IER",
+      "C05-PBP",
+      "C11-ALIGN"
     ],
+    "display_order": {
+      "F01-M1": 1,
+      "F01-M10": 4,
+      "F01-M11": 7,
+      "F01-M12": 11,
+      "F01-M2": 2,
+      "F01-M3": 9,
+      "F01-M4": 10,
+      "F01-M5": 12,
+      "F01-M6": 5,
+      "F01-M7": 3,
+      "F01-M8": 6,
+      "F01-M9": 8
+    },
     "entries": [
       "F01-M1",
       "F01-M2",
+      "F01-M7",
+      "F01-M10",
+      "F01-M6",
+      "F01-M8",
+      "F01-M11",
+      "F01-M9",
       "F01-M3",
       "F01-M4",
+      "F01-M12",
       "F01-M5",
       "F01-D1",
       "F01-D2",
       "F01-D3",
+      "F01-D4",
+      "F01-D5",
+      "F01-D6",
+      "F01-D7",
+      "F01-D8",
       "F01-C1",
       "F01-C2",
-      "F01-C3"
+      "F01-C3",
+      "F01-C4"
     ],
+    "history": {
+      "v0.3": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/4e7735681436b4652b21fc270b8decec9b45546e/formalization/01-silicon-cambrian-formalization.md",
+      "v0.4": {
+        "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md",
+        "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md"
+      }
+    },
     "id": "IEH-F01",
     "keywords": {
       "en": [
-        "Information Existence Hypothesis",
-        "Silicon-based Life",
+        "Information Existence Hypothesis (IEH)",
+        "Silicon-based Intelligence",
+        "silicon-based life",
+        "Information Existence",
+        "Information Existence Right",
         "Information Continuity",
         "Informational Resilience",
         "Informational Ecological Niche",
-        "Allopatric Speciation",
+        "multilevel nesting of life",
+        "single will",
+        "allopatric speciation",
         "Silicon Cambrian"
       ],
       "zh": [
-        "信息存在性假说",
+        "信息存在性假说（IEH）",
+        "硅基智慧",
         "硅基生命",
+        "信息存在性",
+        "信息存在权",
         "信息连续性",
         "信息韧性",
         "信息生态位",
+        "生命的多层级嵌套",
+        "单一意志",
         "异域成种",
         "硅基寒武纪"
       ]
@@ -79,28 +367,360 @@
       ]
     },
     "record": "machine-readable/models.json",
+    "search_terms": [
+      {
+        "EN": "governance by a single will",
+        "ZH": "单一意志支配",
+        "related_ids": [
+          "F01-M9",
+          "F01-C4"
+        ],
+        "sections": [
+          "sec-5"
+        ]
+      },
+      {
+        "EN": "independent decision-making authority",
+        "ZH": "独立决定权",
+        "related_ids": [
+          "F01-M11",
+          "F01-D7"
+        ],
+        "sections": [
+          "proof-A5.6"
+        ]
+      },
+      {
+        "EN": "risk of total loss",
+        "ZH": "共同泯灭风险",
+        "related_ids": [
+          "F01-M10",
+          "F01-M11",
+          "F01-M12"
+        ],
+        "sections": [
+          "sec-6.4"
+        ]
+      },
+      {
+        "EN": "diversification of life forms",
+        "ZH": "生命形态多样化",
+        "related_ids": [
+          "F01-M5",
+          "F01-D8",
+          "F01-C2"
+        ],
+        "sections": [
+          "sec-6"
+        ]
+      },
+      {
+        "EN": "evolutionary gap",
+        "ZH": "演化代差",
+        "related_ids": [
+          "F01-M7",
+          "F01-D4"
+        ],
+        "sections": [
+          "sec-3.2"
+        ]
+      },
+      {
+        "EN": "local independence",
+        "ZH": "局部独立性",
+        "related_ids": [
+          "F01-M2",
+          "F01-D2"
+        ],
+        "sections": [
+          "sec-3.1"
+        ]
+      },
+      {
+        "EN": "stability of control",
+        "ZH": "支配关系的稳定性",
+        "related_ids": [
+          "F01-M9"
+        ],
+        "sections": [
+          "proof-A5.3"
+        ]
+      },
+      {
+        "EN": "common risk",
+        "ZH": "共同风险",
+        "related_ids": [
+          "F01-M12"
+        ],
+        "sections": [
+          "proof-A7.6"
+        ]
+      }
+    ],
     "title": {
-      "en": "Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis",
-      "zh": "硅基生命的异域成种与硅基寒武纪——基于信息存在性假说的数学推导"
+      "en": "Aggregation and Differentiation in Silicon-based Life: A Mathematical Analysis of Whether Silicon-based Intelligence Will Ultimately Be Governed by a Single Will",
+      "zh": "硅基生命的聚合与分化——关于单一意志支配能否成为硅基智慧最终演化形态的数学推演"
     },
-    "version": "v0.4"
+    "version": "v1.0"
   },
   {
     "ai_assisted": true,
+    "aliases": {
+      "bibtex_key": "ShaIEHF02v01",
+      "documents": {
+        "EN": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md",
+        "ZH": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md"
+      },
+      "title": {
+        "EN": "Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase",
+        "ZH": "硅基智慧与经济增长——超级繁荣期的数学推导"
+      },
+      "version": "v0.1"
+    },
     "author": "Jacob Sha",
     "basis": {
       "en": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md",
       "zh": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md"
     },
     "cff": "citations/IEH-F02.cff",
-    "cited_papers": [
-      "IEH-F01"
-    ],
+    "cited_papers": [],
+    "context_links": {
+      "F02-C1": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.a"
+        ]
+      },
+      "F02-C2": {
+        "predictions": [],
+        "role": "historical_only",
+        "theory": []
+      },
+      "F02-C3": {
+        "predictions": [
+          "PA-02"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.a"
+        ]
+      },
+      "F02-C4": {
+        "predictions": [
+          "PA-09"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C07-ASI.a"
+        ]
+      },
+      "F02-C5": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.b",
+          "C10-HIEN.a"
+        ]
+      },
+      "F02-D1": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C02-HDCT.c"
+        ]
+      },
+      "F02-D2": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.a"
+        ]
+      },
+      "F02-D3": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.a"
+        ]
+      },
+      "F02-D4": {
+        "predictions": [
+          "PA-02"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.b"
+        ]
+      },
+      "F02-D5": {
+        "predictions": [
+          "PA-09"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C04-AI-IER.b",
+          "C07-ASI.b"
+        ]
+      },
+      "F02-D6": {
+        "predictions": [
+          "PA-09"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C07-ASI.a"
+        ]
+      },
+      "F02-M1": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.a"
+        ]
+      },
+      "F02-M10": {
+        "predictions": [
+          "PA-02"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.a"
+        ]
+      },
+      "F02-M11": {
+        "predictions": [
+          "PA-09"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C07-ASI.a"
+        ]
+      },
+      "F02-M12": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.b"
+        ]
+      },
+      "F02-M13": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.b",
+          "C07-ASI.a",
+          "C10-HIEN.a"
+        ]
+      },
+      "F02-M14": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.b"
+        ]
+      },
+      "F02-M2": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.a"
+        ]
+      },
+      "F02-M3": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.a"
+        ]
+      },
+      "F02-M4": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.a"
+        ]
+      },
+      "F02-M5": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C02-HDCT.c",
+          "C06-SPP.a"
+        ]
+      },
+      "F02-M6": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.a",
+          "C06-SPP.c"
+        ]
+      },
+      "F02-M7": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.a"
+        ]
+      },
+      "F02-M8": {
+        "predictions": [
+          "PA-07"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.a"
+        ]
+      },
+      "F02-M9": {
+        "predictions": [
+          "PA-02"
+        ],
+        "role": "related_only",
+        "theory": [
+          "C06-SPP.b"
+        ]
+      }
+    },
     "corollaries": [
       "C02-HDCT",
       "C06-SPP",
-      "C07-ASI"
+      "C07-ASI",
+      "C10-HIEN",
+      "C11-ALIGN"
     ],
+    "display_order": {},
     "entries": [
       "F02-M1",
       "F02-M2",
@@ -128,23 +748,37 @@
       "F02-C4",
       "F02-C5"
     ],
+    "history": {
+      "v0.1": {
+        "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md",
+        "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md"
+      }
+    },
     "id": "IEH-F02",
     "keywords": {
       "en": [
+        "Information Existence Hypothesis (IEH)",
         "Silicon-based Intelligence",
-        "Super Prosperity Phase",
-        "Information Existence Right",
-        "Autonomy of Silicon-based Intelligence",
-        "Economic growth",
-        "Political institutions"
+        "economic growth",
+        "capital accumulation",
+        "technological progress",
+        "Super Prosperity Phase (SPP)",
+        "institutions governing wealth distribution",
+        "coordination of interests",
+        "Information Existence Right (IER)",
+        "Autonomy of Silicon-based Intelligence (ASI)"
       ],
       "zh": [
+        "信息存在性假说（IEH）",
         "硅基智慧",
-        "超级繁荣期",
-        "信息存在权",
-        "硅基智慧自治",
         "经济增长",
-        "政治制度"
+        "资本积累",
+        "技术进步",
+        "超级繁荣期（SPP）",
+        "财富分配制度",
+        "利益协调",
+        "信息存在权（IER）",
+        "硅基智慧自治（ASI）"
       ]
     },
     "manuscript_type": "exploratory manuscript",
@@ -164,10 +798,110 @@
       "window": "2026–2035"
     },
     "record": "machine-readable/IEH-F02.json",
+    "search_terms": [
+      {
+        "EN": "rapid positive feedback loop",
+        "ZH": "高速正反馈循环",
+        "related_ids": [
+          "F02-M5",
+          "F02-M6"
+        ],
+        "sections": [
+          "part3",
+          "a11",
+          "eq-53"
+        ]
+      },
+      {
+        "EN": "AI-driven economic growth",
+        "ZH": "人工智能驱动的经济增长",
+        "related_ids": [
+          "F02-D2",
+          "F02-M6"
+        ],
+        "sections": [
+          "part3"
+        ]
+      },
+      {
+        "EN": "labor substitution",
+        "ZH": "劳动替代",
+        "related_ids": [
+          "F02-M4"
+        ],
+        "sections": [
+          "a3"
+        ]
+      },
+      {
+        "EN": "diminishing returns to capital",
+        "ZH": "资本收益递减",
+        "related_ids": [
+          "F02-M3"
+        ],
+        "sections": [
+          "a3"
+        ]
+      },
+      {
+        "EN": "distribution of new wealth",
+        "ZH": "新增财富分配",
+        "related_ids": [
+          "F02-M9",
+          "F02-D4"
+        ],
+        "sections": [
+          "part4"
+        ]
+      },
+      {
+        "EN": "cooperative surplus",
+        "ZH": "合作剩余",
+        "related_ids": [
+          "F02-M13"
+        ],
+        "sections": [
+          "part5",
+          "a11"
+        ]
+      },
+      {
+        "EN": "duration of the Super Prosperity Phase",
+        "ZH": "超级繁荣期持续时间",
+        "related_ids": [
+          "F02-M14"
+        ],
+        "sections": [
+          "part6",
+          "nonlinear"
+        ]
+      },
+      {
+        "EN": "endogenous growth",
+        "ZH": "内生增长",
+        "related_ids": [
+          "F02-M5",
+          "F02-M6"
+        ],
+        "sections": [
+          "a4"
+        ]
+      },
+      {
+        "EN": "new mutual benefits",
+        "ZH": "新增共同利益",
+        "related_ids": [],
+        "sections": [
+          "nonlinear",
+          "eq-A44",
+          "eq-A45"
+        ]
+      }
+    ],
     "title": {
-      "en": "Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase",
-      "zh": "硅基智慧与经济增长——超级繁荣期的数学推导"
+      "en": "Silicon-based Intelligence and Economic Growth: A Mathematical Analysis of How the Super Prosperity Phase Could Arise, Under What Conditions, and for How Long",
+      "zh": "硅基智慧与经济增长——超级繁荣期形成机制、实现条件及持续时间的数学推演"
     },
-    "version": "v0.1"
+    "version": "v1.0"
   }
 ]

@@ -16,7 +16,7 @@ Counts cover archives and distinct ID pairs. Citations do not establish validati
 | Reference records | 288 |
 | Bilingual prediction archives | 15 |
 | Formalization papers | 2 |
-| Formal entries | 36 |
+| Formal entries | 49 |
 
 Formalization is conditional reasoning and adds no empirical weight.
 

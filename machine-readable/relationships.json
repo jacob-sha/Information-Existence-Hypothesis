@@ -9161,6 +9161,60 @@
   },
   {
     "basis": "machine-readable/models.json",
+    "id": "IEH-F01/has_entry/F01-M7",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "has_entry",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "F01-M7"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "IEH-F01/has_entry/F01-M10",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "has_entry",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "F01-M10"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "IEH-F01/has_entry/F01-M6",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "has_entry",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "F01-M6"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "IEH-F01/has_entry/F01-M8",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "has_entry",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "F01-M8"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "IEH-F01/has_entry/F01-M11",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "has_entry",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "F01-M11"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "IEH-F01/has_entry/F01-M9",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "has_entry",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "F01-M9"
+  },
+  {
+    "basis": "machine-readable/models.json",
     "id": "IEH-F01/has_entry/F01-M3",
     "limit": "paper_context_only_no_empirical_support",
     "relation": "has_entry",
@@ -9176,6 +9230,15 @@
     "scope": "paper",
     "source": "IEH-F01",
     "target": "F01-M4"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "IEH-F01/has_entry/F01-M12",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "has_entry",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "F01-M12"
   },
   {
     "basis": "machine-readable/models.json",
@@ -9215,6 +9278,51 @@
   },
   {
     "basis": "machine-readable/models.json",
+    "id": "IEH-F01/has_entry/F01-D4",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "has_entry",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "F01-D4"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "IEH-F01/has_entry/F01-D5",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "has_entry",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "F01-D5"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "IEH-F01/has_entry/F01-D6",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "has_entry",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "F01-D6"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "IEH-F01/has_entry/F01-D7",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "has_entry",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "F01-D7"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "IEH-F01/has_entry/F01-D8",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "has_entry",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "F01-D8"
+  },
+  {
+    "basis": "machine-readable/models.json",
     "id": "IEH-F01/has_entry/F01-C1",
     "limit": "paper_context_only_no_empirical_support",
     "relation": "has_entry",
@@ -9239,6 +9347,15 @@
     "scope": "paper",
     "source": "IEH-F01",
     "target": "F01-C3"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "IEH-F01/has_entry/F01-C4",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "has_entry",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "F01-C4"
   },
   {
     "basis": "machine-readable/models.json",
@@ -9287,6 +9404,33 @@
   },
   {
     "basis": "machine-readable/models.json",
+    "id": "IEH-F01/cites_corollary/C01-IER",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "cites_corollary",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "C01-IER"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "IEH-F01/cites_corollary/C05-PBP",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "cites_corollary",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "C05-PBP"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "IEH-F01/cites_corollary/C11-ALIGN",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "cites_corollary",
+    "scope": "paper",
+    "source": "IEH-F01",
+    "target": "C11-ALIGN"
+  },
+  {
+    "basis": "machine-readable/models.json",
     "id": "IEH-F01/references_claim/C09-SC.a",
     "limit": "paper_context_only_no_empirical_support",
     "relation": "references_claim",
@@ -9310,6 +9454,537 @@
     "relation": "related_prediction",
     "scope": "paper",
     "source": "IEH-F01",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-C1/references_claim/C09-SC.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-C1",
+    "target": "C09-SC.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-C1/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-C1",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-C2/references_claim/C09-SC.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-C2",
+    "target": "C09-SC.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-C2/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-C2",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-C3/references_claim/C09-SC.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-C3",
+    "target": "C09-SC.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-C3/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-C3",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-C4/references_claim/C09-SC.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-C4",
+    "target": "C09-SC.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-C4/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-C4",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D1/references_claim/C09-SC.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-D1",
+    "target": "C09-SC.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D1/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-D1",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D2/references_claim/C09-SC.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-D2",
+    "target": "C09-SC.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D2/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-D2",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D3/references_claim/C08-IR.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-D3",
+    "target": "C08-IR.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D3/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-D3",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D3/related_prediction/PA-03",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-D3",
+    "target": "PA-03"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D4/references_claim/C09-SC.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-D4",
+    "target": "C09-SC.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D4/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-D4",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D5/references_claim/C01-IER.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-D5",
+    "target": "C01-IER.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D5/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-D5",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D6/references_claim/C08-IR.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-D6",
+    "target": "C08-IR.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D6/references_claim/C09-SC.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-D6",
+    "target": "C09-SC.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D6/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-D6",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D7/references_claim/C08-IR.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-D7",
+    "target": "C08-IR.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D7/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-D7",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D8/references_claim/C08-IR.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-D8",
+    "target": "C08-IR.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D8/references_claim/C09-SC.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-D8",
+    "target": "C09-SC.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-D8/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-D8",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M1/references_claim/C09-SC.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M1",
+    "target": "C09-SC.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M1/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M1",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M10/references_claim/C08-IR.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M10",
+    "target": "C08-IR.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M10/references_claim/C09-SC.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M10",
+    "target": "C09-SC.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M10/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M10",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M10/related_prediction/PA-05",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M10",
+    "target": "PA-05"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M11/references_claim/C01-IER.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M11",
+    "target": "C01-IER.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M11/references_claim/C08-IR.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M11",
+    "target": "C08-IR.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M11/references_claim/C09-SC.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M11",
+    "target": "C09-SC.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M11/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M11",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M12/references_claim/C08-IR.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M12",
+    "target": "C08-IR.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M12/references_claim/C09-SC.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M12",
+    "target": "C09-SC.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M12/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M12",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M2/references_claim/C09-SC.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M2",
+    "target": "C09-SC.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M2/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M2",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M3/references_claim/C08-IR.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M3",
+    "target": "C08-IR.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M3/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M3",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M3/related_prediction/PA-03",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M3",
+    "target": "PA-03"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M4/references_claim/C08-IR.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M4",
+    "target": "C08-IR.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M4/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M4",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M5/references_claim/C09-SC.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M5",
+    "target": "C09-SC.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M5/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M5",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M6/references_claim/C09-SC.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M6",
+    "target": "C09-SC.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M6/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M6",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M7/references_claim/C09-SC.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M7",
+    "target": "C09-SC.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M7/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M7",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M7/related_prediction/PA-04",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M7",
+    "target": "PA-04"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M8/references_claim/C01-IER.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M8",
+    "target": "C01-IER.b"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M8/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M8",
+    "target": "PA-01"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M8/related_prediction/PA-05",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M8",
+    "target": "PA-05"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M9/references_claim/C09-SC.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F01-M9",
+    "target": "C09-SC.a"
+  },
+  {
+    "basis": "machine-readable/models.json",
+    "id": "F01-M9/related_prediction/PA-01",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F01-M9",
     "target": "PA-01"
   },
   {
@@ -9566,6 +10241,24 @@
   },
   {
     "basis": "machine-readable/IEH-F02.json",
+    "id": "IEH-F02/cites_corollary/C10-HIEN",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "cites_corollary",
+    "scope": "paper",
+    "source": "IEH-F02",
+    "target": "C10-HIEN"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "IEH-F02/cites_corollary/C11-ALIGN",
+    "limit": "paper_context_only_no_empirical_support",
+    "relation": "cites_corollary",
+    "scope": "paper",
+    "source": "IEH-F02",
+    "target": "C11-ALIGN"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
     "id": "IEH-F02/references_claim/C06-SPP.a",
     "limit": "paper_context_only_no_empirical_support",
     "relation": "references_claim",
@@ -9620,11 +10313,488 @@
   },
   {
     "basis": "machine-readable/IEH-F02.json",
-    "id": "IEH-F02/cites_paper/IEH-F01",
-    "limit": "paper_context_only_no_empirical_support",
-    "relation": "cites_paper",
-    "scope": "paper",
-    "source": "IEH-F02",
-    "target": "IEH-F01"
+    "id": "F02-C1/references_claim/C06-SPP.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-C1",
+    "target": "C06-SPP.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-C1/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-C1",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-C3/references_claim/C06-SPP.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-C3",
+    "target": "C06-SPP.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-C3/related_prediction/PA-02",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-C3",
+    "target": "PA-02"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-C4/references_claim/C07-ASI.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-C4",
+    "target": "C07-ASI.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-C4/related_prediction/PA-09",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-C4",
+    "target": "PA-09"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-C5/references_claim/C06-SPP.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-C5",
+    "target": "C06-SPP.b"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-C5/references_claim/C10-HIEN.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-C5",
+    "target": "C10-HIEN.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-C5/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-C5",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-D1/references_claim/C02-HDCT.c",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-D1",
+    "target": "C02-HDCT.c"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-D1/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-D1",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-D2/references_claim/C06-SPP.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-D2",
+    "target": "C06-SPP.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-D2/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-D2",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-D3/references_claim/C06-SPP.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-D3",
+    "target": "C06-SPP.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-D3/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-D3",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-D4/references_claim/C06-SPP.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-D4",
+    "target": "C06-SPP.b"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-D4/related_prediction/PA-02",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-D4",
+    "target": "PA-02"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-D5/references_claim/C04-AI-IER.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-D5",
+    "target": "C04-AI-IER.b"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-D5/references_claim/C07-ASI.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-D5",
+    "target": "C07-ASI.b"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-D5/related_prediction/PA-09",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-D5",
+    "target": "PA-09"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-D6/references_claim/C07-ASI.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-D6",
+    "target": "C07-ASI.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-D6/related_prediction/PA-09",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-D6",
+    "target": "PA-09"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M1/references_claim/C06-SPP.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M1",
+    "target": "C06-SPP.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M1/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M1",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M10/references_claim/C06-SPP.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M10",
+    "target": "C06-SPP.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M10/related_prediction/PA-02",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M10",
+    "target": "PA-02"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M11/references_claim/C07-ASI.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M11",
+    "target": "C07-ASI.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M11/related_prediction/PA-09",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M11",
+    "target": "PA-09"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M12/references_claim/C06-SPP.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M12",
+    "target": "C06-SPP.b"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M12/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M12",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M13/references_claim/C06-SPP.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M13",
+    "target": "C06-SPP.b"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M13/references_claim/C07-ASI.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M13",
+    "target": "C07-ASI.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M13/references_claim/C10-HIEN.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M13",
+    "target": "C10-HIEN.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M13/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M13",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M14/references_claim/C06-SPP.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M14",
+    "target": "C06-SPP.b"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M14/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M14",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M2/references_claim/C06-SPP.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M2",
+    "target": "C06-SPP.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M2/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M2",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M3/references_claim/C06-SPP.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M3",
+    "target": "C06-SPP.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M3/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M3",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M4/references_claim/C06-SPP.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M4",
+    "target": "C06-SPP.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M4/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M4",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M5/references_claim/C02-HDCT.c",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M5",
+    "target": "C02-HDCT.c"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M5/references_claim/C06-SPP.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M5",
+    "target": "C06-SPP.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M5/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M5",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M6/references_claim/C06-SPP.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M6",
+    "target": "C06-SPP.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M6/references_claim/C06-SPP.c",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M6",
+    "target": "C06-SPP.c"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M6/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M6",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M7/references_claim/C06-SPP.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M7",
+    "target": "C06-SPP.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M7/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M7",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M8/references_claim/C06-SPP.a",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M8",
+    "target": "C06-SPP.a"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M8/related_prediction/PA-07",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M8",
+    "target": "PA-07"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M9/references_claim/C06-SPP.b",
+    "limit": "related_only_no_empirical_support",
+    "relation": "references_claim",
+    "scope": "entry",
+    "source": "F02-M9",
+    "target": "C06-SPP.b"
+  },
+  {
+    "basis": "machine-readable/IEH-F02.json",
+    "id": "F02-M9/related_prediction/PA-02",
+    "limit": "related_only_no_empirical_support",
+    "relation": "related_prediction",
+    "scope": "entry",
+    "source": "F02-M9",
+    "target": "PA-02"
   }
 ]

@@ -68,23 +68,23 @@
     },
     "formalization-claims": {
       "path": "formalization-claims.json",
-      "records": 36,
-      "sha256": "78cefaea5774009ca6d966917e60eaa8f2e26ee1108a1376fa88f6783391e649"
+      "records": 49,
+      "sha256": "bd6084bb78557753ebfd1c211f7effb5d9a3aa73be2b625c4eabf420dfe007cd"
     },
     "formalizations": {
       "path": "formalizations.json",
       "records": 2,
-      "sha256": "039c76061ac435d0dd302920f534176f2ddbab794c51566b05595cbc5c2a0a5b"
+      "sha256": "2314c5d67acef86c5e21ad1f106da40e4528f6c177ee6780088ed16f532aa62e"
     },
     "predictions": {
       "path": "predictions.json",
       "records": 15,
-      "sha256": "3d62f1c18bd3a429537bbfda647d2a26573ed0db26b9aebac0c3c797d9825444"
+      "sha256": "5083f724a588e9498ccef6f6f61e1c23cf06497267814f86f2f4d919210da4da"
     },
     "relationships": {
       "path": "relationships.json",
-      "records": 933,
-      "sha256": "3575b7cf938aafd243197e70540dd9cf97bb720d7fd0799fd2b6ca3e9e573b74"
+      "records": 1063,
+      "sha256": "8d2483ca6d6c153a20a5500897de32398a14f7fee3ba503cca746c362bac5b54"
     },
     "sources": {
       "path": "sources.json",
@@ -207,35 +207,35 @@
   "matrix_version": "1.0",
   "metrics": {
     "path": "metrics.json",
-    "sha256": "c055c3219d3eb39279225fee8b7b8bca17774fe28894b386beb2430afbbb69bf"
+    "sha256": "381eb095a5c24d8d4dcf19ec572dc59beacf3e9167beb4eab3d66efd66d557b2"
   },
   "null_policy": "Unknown or unspecified. See original record. No imputation.",
   "origins": {
     "formalization": {
-      "commit": "d0008ab6c200cda5cef7d852b64eacbfcc3bd1c3",
+      "commit": "e8a546f3488031b70cd60ae359662cc6e8ff1e3b",
       "dirty": false,
       "files": {
-        "citations/IEH-F01.cff": "5bf3736894e63bd2b29fa0ce303f17d7c49785e72c0e4aab16a0757096a9d35f",
-        "citations/IEH-F02.cff": "ab1f60fc9dfe22698cd64d8942b08818e9a4d7cb85e27849f01912d5ed6cb5f3",
-        "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md": "277a3e813e1a56108a28707957012bc8b30118b96287a98fd597a2076618d191",
-        "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md": "181cd8fd067094a5792d0979f1f49313d88cd6d8f892e36b12a5de9d1394e7ed",
-        "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md": "ba8439d5c9167b7d588dfc35c1cda3ae315865728dfd3ebe600154dce8412589",
-        "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md": "e7a71b599fcdaabb273ac64cb9e95967f12669bda083b71fa73d24bce8ad50cd",
-        "machine-readable/IEH-F02.json": "cd29b7bb0f9c8bedcc30f1ed7282bd90dc65454240b844fdc9e02c26c91cbb8e",
-        "machine-readable/models.json": "190e5490b6392ded4e54958747d904a7d535a5f825df9da3b33c155da0e97d29",
-        "machine-readable/series.json": "c3081689116b42c50eb2c7b014599e1ac7b0e71d31073f32248ebb21a948f499"
+        "citations/IEH-F01.cff": "d93ee1ad64035d7d183227b8374eff6a27ea7c1fc607a95b42c7be363b155570",
+        "citations/IEH-F02.cff": "0377d5d548f22e7a934d118e0baf0a3ef1000dda616bd7a8e3cf5f53b1b9a181",
+        "formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-EN.md": "9554f5f31c9cf1efced9d927510b8017fa2eec85ca112bac4aba5cf6c0d8f931",
+        "formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-ZH.md": "f62b3d28b5c693207706431b755ec629e260df754673bbbae9cdb417a4af6177",
+        "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md": "a756875e92c0f1e4f59369ebe334caaa8dec2651137a27a35022423c87b3925e",
+        "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md": "7178bf632b714e6fd7d4130fcd25b22a66255be0dfcb4645f49a5f0bf868f688",
+        "machine-readable/IEH-F02.json": "b1ee5d2645665d8682b24d487e6a8918b982ca8a10b2fe6cb46b4668d6683b3f",
+        "machine-readable/models.json": "9cb66862f94c250e7ad0d553f5a0da8417716ec0639ff8505635bc46e16f3f0b",
+        "machine-readable/series.json": "0179646069669f7076a406dd75299607b0b228a11a2fbe76bd18337b04e2b41e"
       },
       "repository": "Information-Existence-Hypothesis-Formalization"
     },
     "main": {
-      "commit": "9019c76e69c60b94059fae9f2d9e2fb41f33942c",
+      "commit": "02999843bf019550aa6fcfab66713f689cea7135",
       "dirty": false,
       "files": {
         "COROLLARY_REGISTRY.md": "6ec320240be9c32e07259fc8cc461a4927a989c12b8735bb06734a299117d4be",
-        "IEH_EVIDENCE_MATRIX_EN.md": "88d430f1cd86d9f94bb11a148c3c0204fd6dc036321198d3d1022a4438e08571",
-        "IEH_EVIDENCE_MATRIX_ZH.md": "100681b0459d7a8d56c403287084fbfeeeedb52e295edd3cec1c0a3ecb604a26",
-        "RESEARCH_OVERVIEW_EN.md": "93c7e0169aaf9306db391760adea43d2165a8498c621341a6cadf02201e9bc59",
-        "RESEARCH_OVERVIEW_ZH.md": "2b6c910d1eb8210fae5bce822f7d297f0d0ec2e17c82c929441361f2f435fd03",
+        "IEH_EVIDENCE_MATRIX_EN.md": "443c1b25f6e86d3216d559e20de1819c1bb1dbc6408fed885869d11184c1ded0",
+        "IEH_EVIDENCE_MATRIX_ZH.md": "349b4771d30b0ccd2c9eed0e706bef83b89c18d539687a009624a70e34c622f1",
+        "RESEARCH_OVERVIEW_EN.md": "4662a50f7d86617e7d1722b9b3ad6b9a2b40fb05bc69f94807612667f0fbc3bd",
+        "RESEARCH_OVERVIEW_ZH.md": "ef536be36153f7d054b11b3939920b61a007d54a0fa611578ea4d80abfb7b604",
         "THEORY_MAP.md": "a38fa988e6bd54e6b96747f8b35a4336e01d824eab06550be10cbfc829481284",
         "en/00-Preface.md": "b9a17aacf59aca00cea2fa47399713dbf4909a36f876e2933cad9eca0fe77133",
         "en/01-Information-Existence-Hypothesis.md": "626f151601a8df74354b74bf79cfb37855149f7c1afd8f54ecd71799283dc53d",
@@ -329,7 +329,7 @@
       "repository": "Information-Existence-Hypothesis"
     },
     "predictions": {
-      "commit": "e9432d1702a5310fcada34a1fae6fc2a9f33e5c5",
+      "commit": "b08bda4fe0948f583d8120eda62b3daf14dbcce7",
       "dirty": false,
       "files": {
         "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md": "055bdde5d4089e18320d977897c83393b61da371cfaf07b667777220e6985708",
@@ -363,7 +363,7 @@
         "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md": "38fb6968a9369772980b2295bd00f4fab490d82588044e354d07d9146c1fe5a9",
         "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md": "9acb253a4bc9d3b94ff75cf26f41155a3c1b549624d6113e9dd523d229ef25f4",
         "PREDICTION_MAPPING_POLICY.md": "9b721c04c292d8a2814fa8c4c1d123c397396f2b3166421dd2b0030b65cacedc",
-        "Prediction Archive Index.md": "ff37b2e046a2ad16918ad2262244b89d502dc3067b6f465818f34fa29fd5af46",
+        "Prediction Archive Index.md": "dea9ea5f637bcd8ad0e043ed734c2f4ca86690790a9ac1f88a974b5870f9c3e1",
         "identity.json": "f58ffb30891981e0136bbe1760382d0a0ba2975c60fc1cbc0fa916597ae2430e",
         "metadata/PA-01.json": "a45ec79fcdc131257fdfa771698895593a9ec5d14658ac7fe3fae3dfde560901",
         "metadata/PA-02.json": "dacff7843c4e637626808b27d32fb6a1dc80d79ce51ca1aa319e3459f1440625",
@@ -387,7 +387,7 @@
   "preparation": "none",
   "released_version": "2.0",
   "schema": "schema.json",
-  "schema_sha256": "1a7cdf6c23d8f1d5eb01e557f9e68a59c125e3ee169ad0465040c1edefb853cd",
+  "schema_sha256": "882b3fd7535926abc570f3bb6768de2f24127582d38cba2cdb4351fe557fc527",
   "status": "committed_inputs",
   "theory": "Information Existence Hypothesis",
   "theory_status": "hypothesis",

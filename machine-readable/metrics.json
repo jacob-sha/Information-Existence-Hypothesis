@@ -84,7 +84,7 @@
     "distinct_external_urls_vii": 110,
     "evidence": 56,
     "external_url_pairs_vii": 150,
-    "formal_entries": 36,
+    "formal_entries": 49,
     "notes_cited_by_predictions": 49,
     "papers": 2,
     "placeholder_corollaries": 3,
@@ -180,15 +180,15 @@
   "orcid": "https://orcid.org/0009-0002-0142-2048",
   "origins": {
     "formalization": {
-      "commit": "d0008ab6c200cda5cef7d852b64eacbfcc3bd1c3",
+      "commit": "e8a546f3488031b70cd60ae359662cc6e8ff1e3b",
       "dirty": false
     },
     "main": {
-      "commit": "9019c76e69c60b94059fae9f2d9e2fb41f33942c",
+      "commit": "02999843bf019550aa6fcfab66713f689cea7135",
       "dirty": false
     },
     "predictions": {
-      "commit": "e9432d1702a5310fcada34a1fae6fc2a9f33e5c5",
+      "commit": "b08bda4fe0948f583d8120eda62b3daf14dbcce7",
       "dirty": false
     }
   },
