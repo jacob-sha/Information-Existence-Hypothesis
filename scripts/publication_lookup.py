@@ -8,6 +8,17 @@ def catalog(path):
     require(hashlib.sha256(raw).hexdigest()==path.with_suffix('.sha256').read_text().strip(),'Publication checksum failed')
     m=json.loads(raw)
     require(m['status'] in ('reserved-unpublished','published') and len(set(x['doi'] for x in m['works'].values()))==3,'Invalid identity')
+    if m['status']=='published':
+        for kind,w in m['works'].items():
+            require(w['type']==kind and re.fullmatch(r'10\.5281/zenodo\.\d+',w['doi']) and
+                    w.get('record_url')=='https://zenodo.org/records/'+w['doi'].split('.')[-1],
+                    'Publication DOI/record mismatch')
+            require(w['author']=='Jacob Sha' and w['orcid']=='0009-0002-0142-2048','Publication author mismatch')
+        book,data,report=(m['works'][k] for k in ('Book','Dataset','Report'))
+        require(book['relations']=={'IsSupplementedBy':[data['doi'],report['doi']]} and
+                data['relations']=={'IsSupplementTo':[book['doi']]} and
+                report['relations']=={'IsSupplementTo':[book['doi']],'References':[data['doi']]},
+                'Publication relationships mismatch')
     return m
 
 def query(obj,text):
@@ -15,7 +26,7 @@ def query(obj,text):
     ws=obj['works']
     def summary(k):
         w=ws[k]
-        return {a:w[a] for a in ['author','orcid','zh','en','type','doi','version','relations','review_urls']}
+        return {a:w[a] for a in ['author','orcid','zh','en','type','doi','version','relations','review_urls','publication_date','record_url'] if a in w}
     if t in ('jacob sha','sha, jacob','ieh',obj['theory']['zh'],obj['theory']['en'].lower(),ws['Book']['orcid'],'https://orcid.org/'+ws['Book']['orcid']):
         return {'status':obj['status'],'works':[summary(k) for k in ws]}
     for h in obj['history']:
@@ -71,6 +82,7 @@ def show(note,args):
     print(note['source'])
     for w in note.get('works') or [note['work']]:
         print(w['author'],w['orcid'],w[args.lang],'v'+w['version'],w['doi'],note['status'])
+        if w.get('record_url'):print(w['publication_date'],w['record_url'])
         print(w['review_urls'][args.lang])
     if 'component' in note:
         x=note['component']

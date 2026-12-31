@@ -8,12 +8,12 @@ Jacob Sha proposed the Information Existence Hypothesis (IEH). The book examines
 
 **硅基智慧未来简史——基于信息存在性假说的人类生存路径推演**
 
-A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis · v2.0 · DOI 10.5281/zenodo.25715447
+A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis · v2.0 · DOI [10.5281/zenodo.25715447](https://doi.org/10.5281/zenodo.25715447)
 
 **信息存在性假说预测档案**
 
-IEH Predictions Archive · v2.0 · DOI 10.5281/zenodo.25716336
+IEH Predictions Archive · v2.0 · DOI [10.5281/zenodo.25716336](https://doi.org/10.5281/zenodo.25716336)
 
 **信息存在性假说数学形式化研究系列**
 
-Information Existence Hypothesis — Mathematical Formalization Series · v1.0 · DOI 10.5281/zenodo.25786503
+Information Existence Hypothesis — Mathematical Formalization Series · v1.0 · DOI [10.5281/zenodo.25786503](https://doi.org/10.5281/zenodo.25786503)

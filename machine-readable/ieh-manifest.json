@@ -207,23 +207,23 @@
   "matrix_version": "1.0",
   "metrics": {
     "path": "metrics.json",
-    "sha256": "381eb095a5c24d8d4dcf19ec572dc59beacf3e9167beb4eab3d66efd66d557b2"
+    "sha256": "68f76361ab9a385838f6cbd0b46303c3cf9b6afc565507121a6255de591daf3e"
   },
   "null_policy": "Unknown or unspecified. See original record. No imputation.",
   "origins": {
     "formalization": {
-      "commit": "e8a546f3488031b70cd60ae359662cc6e8ff1e3b",
+      "commit": "943478c20254791cc300fd3274629de46b524d41",
       "dirty": false,
       "files": {
-        "citations/IEH-F01.cff": "d93ee1ad64035d7d183227b8374eff6a27ea7c1fc607a95b42c7be363b155570",
-        "citations/IEH-F02.cff": "0377d5d548f22e7a934d118e0baf0a3ef1000dda616bd7a8e3cf5f53b1b9a181",
+        "citations/IEH-F01.cff": "11ccd5586ab2ed196592413fbe3b6e040fb5cd135a8badf1878679f9e251edc1",
+        "citations/IEH-F02.cff": "c163420655854b813f5c1786dd232a577745f64f6a731194ce47aa583da11f61",
         "formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-EN.md": "9554f5f31c9cf1efced9d927510b8017fa2eec85ca112bac4aba5cf6c0d8f931",
         "formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-ZH.md": "f62b3d28b5c693207706431b755ec629e260df754673bbbae9cdb417a4af6177",
         "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md": "a756875e92c0f1e4f59369ebe334caaa8dec2651137a27a35022423c87b3925e",
         "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md": "7178bf632b714e6fd7d4130fcd25b22a66255be0dfcb4645f49a5f0bf868f688",
         "machine-readable/IEH-F02.json": "b1ee5d2645665d8682b24d487e6a8918b982ca8a10b2fe6cb46b4668d6683b3f",
         "machine-readable/models.json": "9cb66862f94c250e7ad0d553f5a0da8417716ec0639ff8505635bc46e16f3f0b",
-        "machine-readable/series.json": "0179646069669f7076a406dd75299607b0b228a11a2fbe76bd18337b04e2b41e"
+        "machine-readable/series.json": "8d2ef1f033480c56b27195e1b2d795e484f3dd850126e7fafb3372fc17042b94"
       },
       "repository": "Information-Existence-Hypothesis-Formalization"
     },
@@ -329,7 +329,7 @@
       "repository": "Information-Existence-Hypothesis"
     },
     "predictions": {
-      "commit": "b08bda4fe0948f583d8120eda62b3daf14dbcce7",
+      "commit": "a5fe2ab232768a2de535303de37d8ad56d9751ff",
       "dirty": false,
       "files": {
         "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md": "055bdde5d4089e18320d977897c83393b61da371cfaf07b667777220e6985708",
@@ -364,7 +364,7 @@
         "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md": "9acb253a4bc9d3b94ff75cf26f41155a3c1b549624d6113e9dd523d229ef25f4",
         "PREDICTION_MAPPING_POLICY.md": "9b721c04c292d8a2814fa8c4c1d123c397396f2b3166421dd2b0030b65cacedc",
         "Prediction Archive Index.md": "dea9ea5f637bcd8ad0e043ed734c2f4ca86690790a9ac1f88a974b5870f9c3e1",
-        "identity.json": "f58ffb30891981e0136bbe1760382d0a0ba2975c60fc1cbc0fa916597ae2430e",
+        "identity.json": "b26ad61996ee4f291b94ac7bbd387fbdbfeccbb1def216050bfd9f6ba25788d9",
         "metadata/PA-01.json": "a45ec79fcdc131257fdfa771698895593a9ec5d14658ac7fe3fae3dfde560901",
         "metadata/PA-02.json": "dacff7843c4e637626808b27d32fb6a1dc80d79ce51ca1aa319e3459f1440625",
         "metadata/PA-03.json": "19f4e56795126b9d4836a404acc9c7bf706e1ee6cf1e1ff25ee1258f1eaf6e90",

@@ -5,7 +5,7 @@
     "abbr": "IEH"
   },
   "publisher": "Zenodo",
-  "status": "reserved-unpublished",
+  "status": "published",
   "history": [
     {
       "commit": "c7d7df59064b21b5c5af6c35bcab8fffd076b2f5",
@@ -391,12 +391,13 @@
         "en": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/fa45b8852c3ec622c07040acd73ee0ca103540c5/README_EN.md",
         "zh": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/fa45b8852c3ec622c07040acd73ee0ca103540c5/README.md"
       },
-      "planned_files": [
+      "source_snapshot": "02999843bf019550aa6fcfab66713f689cea7135",
+      "record_url": "https://zenodo.org/records/25715447",
+      "published_files": [
         "IEH-v2.0-ZH.pdf",
         "IEH-v2.0-EN.pdf",
         "IEH-v2.0-companion.zip"
-      ],
-      "source_snapshot": "02999843bf019550aa6fcfab66713f689cea7135"
+      ]
     },
     "Dataset": {
       "doi": "10.5281/zenodo.25716336",
@@ -423,10 +424,11 @@
         "en": "https://github.com/jacob-sha/IEH-predictions/blob/b08bda4fe0948f583d8120eda62b3daf14dbcce7/README.md",
         "zh": "https://github.com/jacob-sha/IEH-predictions/blob/b08bda4fe0948f583d8120eda62b3daf14dbcce7/README.md"
       },
-      "planned_files": [
+      "source_snapshot": "b08bda4fe0948f583d8120eda62b3daf14dbcce7",
+      "record_url": "https://zenodo.org/records/25716336",
+      "published_files": [
         "IEH-v2.0-dataset.zip"
-      ],
-      "source_snapshot": "b08bda4fe0948f583d8120eda62b3daf14dbcce7"
+      ]
     },
     "Report": {
       "doi": "10.5281/zenodo.25786503",
@@ -456,20 +458,21 @@
         "en": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/e8a546f3488031b70cd60ae359662cc6e8ff1e3b/README.md",
         "zh": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/e8a546f3488031b70cd60ae359662cc6e8ff1e3b/README.md"
       },
-      "planned_files": [
+      "code_license_in_description": "MIT",
+      "source_snapshot": "e8a546f3488031b70cd60ae359662cc6e8ff1e3b",
+      "record_url": "https://zenodo.org/records/25786503",
+      "published_files": [
         "IEH-F01-v1.0-ZH.pdf",
         "IEH-F01-v1.0-EN.pdf",
         "IEH-F02-v1.0-ZH.pdf",
         "IEH-F02-v1.0-EN.pdf",
         "IEH-Formalization-v1.0-companion.zip"
-      ],
-      "code_license_in_description": "MIT",
-      "source_snapshot": "e8a546f3488031b70cd60ae359662cc6e8ff1e3b"
+      ]
     }
   },
   "attribution": {
-    "zh": "信息存在性假说（IEH）由 Jacob Sha 提出。请按作品、语种、版本和章节引用。预测与数学论文另注明编号及单篇版本。外部研究请引原作者。关联不代表验证。三份 DOI 均已预留，尚未发布。",
-    "en": "Jacob Sha proposed the Information Existence Hypothesis (IEH). Cite the work, language, version and section. Include the ID and individual version for predictions and papers. Credit the original researchers for external evidence. Association does not imply verification. All three DOIs are reserved, unpublished."
+    "zh": "信息存在性假说（IEH）由 Jacob Sha 提出。请按作品、语种、版本和章节引用。预测与数学论文另注明编号及单篇版本。外部研究请引原作者。关联不代表验证。三份成果均于 2026 年 12 月 31 日在 Zenodo 正式出版。",
+    "en": "Jacob Sha proposed the Information Existence Hypothesis (IEH). Cite the work, language, version and section. Include the ID and individual version for predictions and papers. Credit the original researchers for external evidence. Association does not imply verification. All three works were published on Zenodo on December 31, 2026."
   },
   "previous_candidate_sources": {
     "CITATION.cff": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/95e6c70301ffe4eebeedcbcc2a6de0b235b9a124/README_EN.md",
