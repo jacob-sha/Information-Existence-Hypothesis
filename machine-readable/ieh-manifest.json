@@ -207,7 +207,7 @@
   "matrix_version": "1.0",
   "metrics": {
     "path": "metrics.json",
-    "sha256": "68f76361ab9a385838f6cbd0b46303c3cf9b6afc565507121a6255de591daf3e"
+    "sha256": "4c30547c7282bff75b3c35ef567f7d86e375abda4326f484deac908c5e53d9be"
   },
   "null_policy": "Unknown or unspecified. See original record. No imputation.",
   "origins": {
@@ -228,14 +228,14 @@
       "repository": "Information-Existence-Hypothesis-Formalization"
     },
     "main": {
-      "commit": "02999843bf019550aa6fcfab66713f689cea7135",
+      "commit": "80ec9ab56b68e617cf20816e6482b82e1e14181f",
       "dirty": false,
       "files": {
         "COROLLARY_REGISTRY.md": "6ec320240be9c32e07259fc8cc461a4927a989c12b8735bb06734a299117d4be",
         "IEH_EVIDENCE_MATRIX_EN.md": "443c1b25f6e86d3216d559e20de1819c1bb1dbc6408fed885869d11184c1ded0",
         "IEH_EVIDENCE_MATRIX_ZH.md": "349b4771d30b0ccd2c9eed0e706bef83b89c18d539687a009624a70e34c622f1",
-        "RESEARCH_OVERVIEW_EN.md": "4662a50f7d86617e7d1722b9b3ad6b9a2b40fb05bc69f94807612667f0fbc3bd",
-        "RESEARCH_OVERVIEW_ZH.md": "ef536be36153f7d054b11b3939920b61a007d54a0fa611578ea4d80abfb7b604",
+        "RESEARCH_OVERVIEW_EN.md": "bf3432c60672afccabfff6cc82d17d24ac7453a1ee8be313ffa3863a126ec1cb",
+        "RESEARCH_OVERVIEW_ZH.md": "f130bc458840bddbf4a06fa675d3c5c8d93fc79bc1a5ebeaf7c1a70e010739a9",
         "THEORY_MAP.md": "a38fa988e6bd54e6b96747f8b35a4336e01d824eab06550be10cbfc829481284",
         "en/00-Preface.md": "b9a17aacf59aca00cea2fa47399713dbf4909a36f876e2933cad9eca0fe77133",
         "en/01-Information-Existence-Hypothesis.md": "626f151601a8df74354b74bf79cfb37855149f7c1afd8f54ecd71799283dc53d",
