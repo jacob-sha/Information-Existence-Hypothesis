@@ -283,7 +283,7 @@ def render(result):
                     print(role, link)
             if key == "author":
                 print(t("作者", "Author"), result["author"], "·", row["account"])
-            print("ORCID", row["orcid"], t("（作者提供，未认证）", "(author supplied, unauthenticated)"))
+            print("ORCID", row["orcid"], t("（作者提供，可与公开出版记录交叉核验）", "(author supplied, cross-check against public publication records)"))
             print(row["theory_names"][l], "(IEH)")
             continue
         context={key:row,**hit["related"]}

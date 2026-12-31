@@ -1,21 +1,62 @@
-"""Test both repositories, including aliases and historical exceptions."""
+"""Test three repositories, including aliases and historical exceptions."""
 import copy
 import re
 from build_research_index import MAIN, LANG, git, require
-from research_editions import validate_editions
+from research_editions import validate_editions, FORMAL, PA
 import query_ieh as q
 
 
+def audit_publications(root, manifest, data):
+    from publication_lookup import catalog, query
+    catalog_data = catalog(root / "machine-readable/publications.json")
+    works = catalog_data["works"]
+    book = works["Book"]
+    for lang, name in (("zh", "README.md"), ("en", "README_EN.md")):
+        overview = root / ("RESEARCH_OVERVIEW_" + lang.upper() + ".md")
+        for page in (root / name, overview):
+            text = page.read_text(encoding="utf-8")
+            require(all(x in text for x in (book["author"], book["orcid"], book["doi"],
+                                            "v" + book["version"], "ANNOUNCEMENT.md")), "Stale front matter " + name)
+        for work in works.values():
+            for field in ("doi", "concept_doi"):
+                result = query(catalog_data, "https://doi.org/" + work[field].upper())
+                require(result["work"]["doi"] == work["doi"] and
+                        result["matched_by"] == ("concept_doi" if field == "concept_doi" else "version_doi"),
+                        "Wrong DOI scope")
+            require(query(catalog_data, work[lang])["work"]["doi"] == work["doi"], "Title drift")
+    for code, item in catalog_data["components"].items():
+        for work in works.values():
+            for field in ("doi", "concept_doi"):
+                try:
+                    hit = query(catalog_data, work[field] + " " + code)
+                except ValueError as error:
+                    require(item["owner"] != work["type"] and str(error) == "wrong collection", "Lost component")
+                else:
+                    require(item["owner"] == work["type"] and hit["component_id"] == code, "Misattributed component")
+    # Use an in-memory fixture only. Never invent tags in the publication catalog.
+    test = copy.deepcopy(manifest)
+    entries = test["identity"]["editions"]
+    entries.append(dict(repository=FORMAL, tag="v9999.0.0", version="9999.0", commit="a"*40,
+                        published_at=None, titles=dict(zh="模拟版本", en="Test edition")))
+    validate_editions(entries)
+    for lang, title in (("zh","数学形式化研究系列"), ("en","IEH Mathematical Formalization Series")):
+        for version in ("v9999.0", "v9999.0.0"):
+            row = q.lookup(title + " " + version, test, data, lang)["selected_edition"]
+            require(row and row["repository"] == FORMAL and row["commit"] == "a"*40, "Formal edition mismatch")
+    print("OK publication identifiers, component ownership and simulated formal edition")
+
+
 def audit_editions(root, pred, manifest, data):
+    audit_publications(root, manifest, data)
     entries = manifest["identity"]["editions"]
     checked = 0
-    for repo, directory in ((MAIN, root), ("predictions", pred)):
+    for repo, directory in ((MAIN, root), (PA, pred), (FORMAL, root.parent / FORMAL)):
         # Check tags present in the checkout. Offline exports can omit Git metadata.
         if not (directory / ".git").exists():
             continue
         refs = set(git(directory, "tag", "--list").splitlines())
         for entry in entries:
-            if (entry["repository"] == MAIN) != (repo == MAIN) or entry["tag"] not in refs:
+            if entry["repository"] != repo or entry["tag"] not in refs:
                 continue
             tag = entry["tag"]
             sha = git(directory, "rev-parse", tag + "^{}")
@@ -37,7 +78,7 @@ def audit_editions(root, pred, manifest, data):
             checked += 1
 
     for entry in entries:
-        prefix = "IEH " if entry["repository"] == MAIN else "IEH Predictions Archive "
+        prefix = {MAIN:"IEH ", PA:"IEH Predictions Archive ", FORMAL:"IEH Mathematical Formalization Series "}[entry["repository"]]
         for lang in LANG:
             for label in (entry["tag"], "v" + entry["version"]):
                 result = q.lookup(prefix + label, manifest, data, lang)

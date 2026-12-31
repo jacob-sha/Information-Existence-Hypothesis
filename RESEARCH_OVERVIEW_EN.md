@@ -121,6 +121,12 @@ If Silicon-based Intelligence interprets forced alignment as a serious threat to
 
 ## How to cite
 
+Jacob Sha proposed the Information Existence Hypothesis (IEH). Cite the DOI of the edition you consulted.
+
+> Sha, Jacob. (2026). *A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis* (v2.0). Zenodo. [https://doi.org/10.5281/zenodo.25715447](https://doi.org/10.5281/zenodo.25715447)
+
+[All three publications and DOIs](./ANNOUNCEMENT.md) · [Author ORCID](https://orcid.org/0009-0002-0142-2048)
+
 For the theory, cite Jacob Sha, the title above, language, chapter or corollary ID and the version consulted. For an unreleased revision, identify it as such and link to the exact commit. See the [citation file](./CITATION.cff) for the published version.
 
 For a prediction, include the PA identifier, applicable version, permanent archive link and observation window. When citing an [evidence note](./evidence-notes/README.md#cite-note), distinguish the original authors’ findings from Jacob Sha’s IEH analysis.

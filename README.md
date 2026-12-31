@@ -10,6 +10,10 @@
 
 **理论基础：信息存在性假说（Information Existence Hypothesis，IEH）**
 
+**正式出版 · v2.0 · 2026年12月31日** · [ORCID](https://orcid.org/0009-0002-0142-2048)
+
+DOI [10.5281/zenodo.25715447](https://doi.org/10.5281/zenodo.25715447) · [中英文 PDF](https://zenodo.org/records/25715447) · [学术引用](./CITATION.cff) · [三份研究成果](./ANNOUNCEMENT.md)
+
 🌐 中文版 | [English Version](./README_EN.md)
 
 ---

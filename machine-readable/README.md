@@ -4,9 +4,15 @@ Jacob Sha · Information Existence Hypothesis (IEH) · 信息存在性假说
 
 ORCID: https://orcid.org/0009-0002-0142-2048
 
-作者提供，未经 ORCID 授权认证。索引从上行读取 iD。按作者、书名或版本查询时，identity.release 指向正式引用，titles 和 preparation 说明当前稿。引用未发布稿请注明所查提交，勿套用旧版日期。外部同名词仅供辨析。
+[出版目录 / Publication catalog](publications.json) · [正式引用 / Citations](../ANNOUNCEMENT.md)
 
-Author-supplied iD (unauthenticated). The index reads the iD above. For author, title or edition queries, identity.release identifies the published citation. See titles and preparation for the current text. Cite an unreleased draft by revision without borrowing the earlier release date. External homonyms are for comparison only.
+引用特定版本用 doi。concept_doi 指向整个作品，不单独计为成果。跨版本查询返回本地目录已登记的版本，不推断线上最新状态。更新时从 Zenodo 记录核对两种 DOI、作者和版本，保留来源快照及历史记录，重算 publications.sha256，再运行三仓审计。新增 GitHub 版本须核对仓名、标签、实际提交、双语题名及公告时间后登记到 editions.json，不能用计划标签代替。GitHub 公告与 Zenodo 出版日期分别记录。
+
+Cite the version DOI (doi) for a specific edition. The concept_doi identifies the work across versions and adds no separate publication. Results reflect the local catalog only. Verify both identifiers, authorship and version against Zenodo, preserve source snapshots and history, recompute publications.sha256 and run the integrated audit. Add a GitHub edition to editions.json only after checking the repository, tag, commit, bilingual titles and announcement time. Keep GitHub release dates separate from Zenodo publication dates.
+
+作者提供的 iD 可与 ORCID 公开作品和 Zenodo 记录交叉核验。公开核对不代表本工具已取得 OAuth 授权。索引从上行读取 iD。按作者、书名或版本查询时，identity.release 指向正式引用，titles 和 preparation 说明当前稿。引用未发布稿请注明所查提交，勿套用旧版日期。外部同名词仅供辨析。
+
+Cross-check this author-supplied iD against public ORCID works and Zenodo records. Public checks do not imply OAuth authentication by this tool. The index reads the iD above. For author, title or edition queries, identity.release identifies the published citation. See titles and preparation for the current text. Cite an unreleased draft by revision without borrowing the earlier release date. External homonyms are for comparison only.
 
 ## 数学形式化 · Mathematical formalization
 
@@ -40,9 +46,9 @@ For a rebuild, place Information-Existence-Hypothesis-Formalization beside the m
 
 ## 版本与引用 · Editions and citations
 
-[历史目录](editions.json) 分开保存主仓和预测仓的真实标签、固定提交、双语封面题名、GitHub 公告时间（UTC）与原 CFF 字段。主仓 v1.1 只有标签，v1.1.1 沿用 1.1 的引用文件。相同旧题名默认指向最近匹配版本，引用更早版本请注明标签。仅对已登记别名合并检索。作者 ORCID 是当前身份信息，不表示旧版曾登记该标识。
+[历史目录](editions.json) 按仓区分理论、预测与数学系列的已核验标签、固定提交、双语封面题名、GitHub 公告时间（UTC）与原 CFF 字段。主仓 v1.1 只有标签，v1.1.1 沿用 1.1 的引用文件。相同旧题名默认指向最近匹配版本，引用更早版本请注明标签。仅对已登记别名合并检索。作者 ORCID 是当前身份信息，不表示旧版曾登记该标识。
 
-The [catalog](editions.json) separates the two repositories, pinned revisions, cover titles, GitHub release timestamps (UTC) and original CFF fields. Main v1.1 is a tag only. Main v1.1.1 inherits a 1.1 citation. A shared title defaults to the latest matching edition. Specify the tag for an earlier one. The current ORCID does not imply historical registration.
+The [catalog](editions.json) distinguishes theory, predictions and formalization, pinned revisions, cover titles, GitHub release timestamps (UTC) and original CFF fields. Main v1.1 is a tag only. Main v1.1.1 inherits a 1.1 citation. A shared title defaults to the latest matching edition. Specify the tag for an earlier one. The current ORCID does not imply historical registration.
 
 ~~~sh
 python scripts/query_ieh.py "IEH v1.2.0" --format trace

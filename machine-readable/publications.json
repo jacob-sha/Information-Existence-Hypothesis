@@ -367,6 +367,7 @@
   "works": {
     "Book": {
       "doi": "10.5281/zenodo.25715447",
+      "concept_doi": "10.5281/zenodo.25715446",
       "type": "Book",
       "version": "2.0",
       "zh": "硅基智慧未来简史——基于信息存在性假说的人类生存路径推演",
@@ -401,6 +402,7 @@
     },
     "Dataset": {
       "doi": "10.5281/zenodo.25716336",
+      "concept_doi": "10.5281/zenodo.25716335",
       "type": "Dataset",
       "version": "2.0",
       "zh": "信息存在性假说预测档案",
@@ -432,6 +434,7 @@
     },
     "Report": {
       "doi": "10.5281/zenodo.25786503",
+      "concept_doi": "10.5281/zenodo.25786502",
       "type": "Report",
       "version": "1.0",
       "zh": "信息存在性假说数学形式化研究系列",

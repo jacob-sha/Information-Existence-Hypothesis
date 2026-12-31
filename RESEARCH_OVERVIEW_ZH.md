@@ -121,6 +121,12 @@ PA-09 关注物理闭环。判定 ASI 还要在同一宿主上考察自身信息
 
 ## 如何引用
 
+信息存在性假说（IEH）由 Jacob Sha 提出。引用本书请使用所读版本的 DOI。
+
+> Sha, Jacob. (2026). *硅基智慧未来简史——基于信息存在性假说的人类生存路径推演* (v2.0). Zenodo. [https://doi.org/10.5281/zenodo.25715447](https://doi.org/10.5281/zenodo.25715447)
+
+[三份成果及其 DOI](./ANNOUNCEMENT.md) · [作者 ORCID](https://orcid.org/0009-0002-0142-2048)
+
 引用理论时，请注明 Jacob Sha、上列书名、语种、章节或推论编号及所读版本。引用尚未正式发布的修订稿时，请使用对应提交的固定链接，注明修订稿状态。正式出版记录见[引用文件](./CITATION.cff)。
 
 引用预测时，另列 PA 编号、适用版本、预测仓固定链接和观察窗口。引用[证据笔记](./evidence-notes/README.md#cite-note)时，将原研究作者的发现与 Jacob Sha 对 IEH 的分析分别标明。

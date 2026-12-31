@@ -5,11 +5,14 @@ import re
 from build_research_index import MAIN, PA, require
 
 
+from research_formal import REPO as FORMAL
+
+
 def validate_editions(entries):
     seen = set()
     for entry in entries:
         repo, tag = entry["repository"], entry["tag"]
-        require(repo in (MAIN, PA) and re.fullmatch(r"v\d+(?:\.\d+)+", tag), "Invalid edition")
+        require(repo in (MAIN, PA, FORMAL) and re.fullmatch(r"v\d+(?:\.\d+)+", tag), "Invalid edition")
         require(re.fullmatch(r"[a-f0-9]{40}", entry["commit"]), "Invalid edition commit")
         require(all(entry["titles"][k].strip() for k in ("zh", "en")), "Missing edition title")
         version = entry["version"]
@@ -25,7 +28,7 @@ def validate_editions(entries):
             datetime.date.fromisoformat(cff["date"])
             require(cff["version"] == version or entry.get("inherited_cff") is True,
                     "Unmarked inherited CFF")
-    require({MAIN, PA} == {r for r, _ in seen}, "Missing edition history")
+    require({MAIN, PA} <= {r for r, _ in seen}, "Missing edition history")
 
 
 def attribution_error(text, manifest):
@@ -78,6 +81,17 @@ def select(text, manifest):
     text = clean(text).rstrip(" .?!。！？")
     info = manifest["identity"]
     archive = bool(re.search(r"ieh[- ]predictions|predictions? archive|预测仓|预测档案", text))
+    formal = r"(?:information existence hypothesis - mathematical formalization series|ieh mathematical formalization series|mathematical formalization series|信息存在性假说数学形式化研究系列|数学形式化研究系列|" + re.escape(FORMAL.casefold()) + ")"
+    if re.match(formal, text):
+        rows = [r for r in info["editions"] if r["repository"] == FORMAL]
+        hit = re.fullmatch(formal + r"\s*(?:v|version\s*|版本)?(\d+(?:\.\d+)+)", text)
+        if hit:
+            entry = next((r for r in rows if hit[1] in (r["version"], r["tag"][1:])), None)
+            return ("release", entry) if entry else ("unknown_version", None)
+        if re.fullmatch(formal + r"\s*" + LATEST, text):
+            entry = published(rows, True)
+            return ("release", entry) if entry else ("unknown_version", None)
+        return ("unknown_version", None) if re.search(r"\d+\.\d+", text) else (None,None)
     repo = PA if archive else MAIN
     entries = [r for r in info["editions"] if r["repository"] == repo]
     current = [*manifest["titles"].values(), *info["short_titles"].values()]
