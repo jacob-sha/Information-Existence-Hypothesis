@@ -78,11 +78,11 @@
   ],
   "counts": {
     "active_corollaries": 11,
-    "claim_note_pairs": 100,
+    "claim_note_pairs": 101,
     "claims": 37,
     "claims_with_notes": 19,
     "distinct_external_urls_vii": 110,
-    "evidence": 56,
+    "evidence": 57,
     "external_url_pairs_vii": 150,
     "formal_entries": 49,
     "notes_cited_by_predictions": 49,
@@ -90,7 +90,7 @@
     "placeholder_corollaries": 3,
     "prediction_note_pairs": 156,
     "predictions": 15,
-    "references": 288,
+    "references": 294,
     "scope_records": 6,
     "testable": 31,
     "testable_with_notes": 16
@@ -160,11 +160,11 @@
   "evidence_roles": {
     "B": 17,
     "F": 6,
-    "I": 11,
+    "I": 12,
     "M": 16,
     "N": 6
   },
-  "evidence_through": "2026-12-25",
+  "evidence_through": "2027-01-01",
   "historical": {
     "claims": 36,
     "date": "2026-12-16",
@@ -184,7 +184,7 @@
       "dirty": false
     },
     "main": {
-      "commit": "80ec9ab56b68e617cf20816e6482b82e1e14181f",
+      "commit": "ee5967dbf7c52b05ddd8876a415dd7c4aff375ff",
       "dirty": false
     },
     "predictions": {
@@ -820,7 +820,7 @@
   ],
   "shared_scopes": [
     {
-      "basis": "evidence-notes/README.md#L90",
+      "basis": "evidence-notes/README.md#L91",
       "description": {
         "en": "One incident. The external investigation adds a second perspective.",
         "zh": "同一事件，外部调查增加解释依据。"
@@ -833,7 +833,7 @@
       ]
     },
     {
-      "basis": "evidence-notes/README.md#L91",
+      "basis": "evidence-notes/README.md#L92",
       "description": {
         "en": "Mimir v1 and DIME v2 share one study record. Retain the version used.",
         "zh": "同一研究更名修订，保留原用版本。"
@@ -845,7 +845,7 @@
       ]
     },
     {
-      "basis": "evidence-notes/README.md#L92",
+      "basis": "evidence-notes/README.md#L93",
       "description": {
         "en": "Only S11 in 048 shares the manuscript in 041. Assess the other studies separately.",
         "zh": "仅 S11 与 041 同稿，其他研究各自核查。"
@@ -858,7 +858,7 @@
       ]
     },
     {
-      "basis": "evidence-notes/README.md#L93",
+      "basis": "evidence-notes/README.md#L94",
       "description": {
         "en": "Report costs by version. A revision is not an independent replication.",
         "zh": "v1 与 v2 成本数字分列，修订不计独立复现。"
@@ -870,7 +870,7 @@
       ]
     },
     {
-      "basis": "evidence-notes/README.md#L94",
+      "basis": "evidence-notes/README.md#L95",
       "description": {
         "en": "EIM-1 S1 and S2 cover one incident. Version 0.3 remains under review.",
         "zh": "初报与完整调查合并记录，v0.3 仍待审阅。"
@@ -887,7 +887,7 @@
       ]
     },
     {
-      "basis": "evidence-notes/README.md#L95",
+      "basis": "evidence-notes/README.md#L96",
       "description": {
         "en": "Shared S1. The 861 monitoring trials in 054 come from S2.",
         "zh": "共用 S1。054 的 861 条监控测试轨迹来自 S2。"
@@ -901,7 +901,7 @@
     }
   ],
   "source_types": {
-    "A": 4,
+    "A": 5,
     "P": 23,
     "P + A": 1,
     "R": 25,

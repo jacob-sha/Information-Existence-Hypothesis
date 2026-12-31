@@ -2,10 +2,10 @@
   "author": "Jacob Sha",
   "build": "python scripts/build_research_index.py",
   "coverage": {
-    "coverage_through": "2026-12-25",
+    "coverage_through": "2027-01-01",
     "current": {
       "claims": 37,
-      "evidence": 56,
+      "evidence": 57,
       "predictions": 15
     },
     "historical": {
@@ -19,37 +19,37 @@
     "legends": {
       "en": {
         "evidence_role": {
-          "basis": "IEH_EVIDENCE_MATRIX_EN.md#L273",
+          "basis": "IEH_EVIDENCE_MATRIX_EN.md#L275",
           "text": "Dates mark first Git addition by path. M mechanism, I indirect, B behavior, N counterpressure or limit, F framework or theoretical reference. See the source audit below for versions and checks."
         },
         "source_type": {
-          "basis": "IEH_EVIDENCE_MATRIX_EN.md#L365",
+          "basis": "IEH_EVIDENCE_MATRIX_EN.md#L368",
           "text": "A journal or conference abstract, P manuscript or formal interface, R first-party account or archive, X external investigation of the same event, T theory or synthesis. Codes describe sources without ranking quality. Select the number to open the checked source."
         }
       },
       "zh": {
         "evidence_role": {
-          "basis": "IEH_EVIDENCE_MATRIX_ZH.md#L273",
+          "basis": "IEH_EVIDENCE_MATRIX_ZH.md#L275",
           "text": "日期为路径首次新增的 Git 日期。M 机制、I 间接、B 行为、N 反向或边界、F 框架或理论参照。原始入口与版本见下方来源审计。"
         },
         "source_type": {
-          "basis": "IEH_EVIDENCE_MATRIX_ZH.md#L365",
+          "basis": "IEH_EVIDENCE_MATRIX_ZH.md#L368",
           "text": "A 期刊或会议摘要，P 作者稿或形式接口，R 一手报告、声明或档案，X 同一事件的外部调查，T 理论参照或综合。字母指材料类型，不是质量等级。点击编号访问核对入口。"
         }
       }
     },
-    "note_links": 100,
+    "note_links": 101,
     "original_mapping_differences": 17,
     "source_statements": {
-      "en": "Coverage through 2026-12-25　37 analytical items, 56 bilingual notes (001–056) and 15 predictions. The fifth review covered 36 items, 48 notes and 15 predictions. Note counts do not measure independent studies.",
-      "zh": "当前覆盖（截至 2026-12-25）　37 个分析子项，56 篇双语笔记（001–056），15 项预测。第五轮基线为 36 项、48 篇、15 项预测。笔记数不等于独立研究数。"
+      "en": "Coverage through 2027-01-01　37 analytical items, 57 bilingual notes (001–057) and 15 predictions. The fifth review covered 36 items, 48 notes and 15 predictions. Note counts do not measure independent studies.",
+      "zh": "当前覆盖（截至 2027-01-01）　37 个分析子项，57 篇双语笔记（001–057），15 项预测。第五轮基线为 36 项、48 篇、15 项预测。笔记数不等于独立研究数。"
     }
   },
   "datasets": {
     "claims": {
       "path": "claims.json",
       "records": 37,
-      "sha256": "863e27c439af921d3898cf91db57cb4724ce8bb18065754ad3ee03a29c7deca4"
+      "sha256": "86500dbdbd76bdc42e92b2be999b14a85e599a605d6b9d8bcc1923ef1eb2c28b"
     },
     "concepts": {
       "path": "concepts.json",
@@ -63,8 +63,8 @@
     },
     "evidence": {
       "path": "evidence.json",
-      "records": 56,
-      "sha256": "b5f826c8bab4205e60ad989e73a20f51e27b306b738eac6a1270e3d04a19ff34"
+      "records": 57,
+      "sha256": "a24c7c0992167028500c055d8bf168596a95816d2a8130bef657d92c17a240a5"
     },
     "formalization-claims": {
       "path": "formalization-claims.json",
@@ -83,13 +83,13 @@
     },
     "relationships": {
       "path": "relationships.json",
-      "records": 1063,
-      "sha256": "8d2483ca6d6c153a20a5500897de32398a14f7fee3ba503cca746c362bac5b54"
+      "records": 1071,
+      "sha256": "3b1a42c8b35bf5771e61737ecd3f6d9bb736b6cfbdba46e5e2414f28c496b90b"
     },
     "sources": {
       "path": "sources.json",
-      "records": 294,
-      "sha256": "970fc9c5d9d465ee99e650f544e7dc8590c93f7f64ab66f9713d7dd22e83d534"
+      "records": 300,
+      "sha256": "038d9d8822ab78224f61a7f3ec98badec7f2fc3738246ac917141e813e78eca4"
     }
   },
   "format_version": "1.4.0",
@@ -255,7 +255,7 @@
   "matrix_version": "1.0",
   "metrics": {
     "path": "metrics.json",
-    "sha256": "1bfa13dc709bda675680344a2cc85f04c162e84943c80e1e041fe824acb2ed50"
+    "sha256": "99ffa0dc042f293db2f8431e72f9e297a00941e7d8b4deee33a5a012d66d7cb0"
   },
   "null_policy": "Unknown or unspecified. See original record. No imputation.",
   "origins": {
@@ -276,12 +276,12 @@
       "repository": "Information-Existence-Hypothesis-Formalization"
     },
     "main": {
-      "commit": "80ec9ab56b68e617cf20816e6482b82e1e14181f",
+      "commit": "ee5967dbf7c52b05ddd8876a415dd7c4aff375ff",
       "dirty": false,
       "files": {
         "COROLLARY_REGISTRY.md": "6ec320240be9c32e07259fc8cc461a4927a989c12b8735bb06734a299117d4be",
-        "IEH_EVIDENCE_MATRIX_EN.md": "443c1b25f6e86d3216d559e20de1819c1bb1dbc6408fed885869d11184c1ded0",
-        "IEH_EVIDENCE_MATRIX_ZH.md": "349b4771d30b0ccd2c9eed0e706bef83b89c18d539687a009624a70e34c622f1",
+        "IEH_EVIDENCE_MATRIX_EN.md": "cc770724cd471025ef37181a5fa5f40cffeeb56a54cdf36be217e7721ee765cf",
+        "IEH_EVIDENCE_MATRIX_ZH.md": "91384d8a6b69bcd57299bb0361dc62613fe3b9e944e6940510d1b291005b83c6",
         "RESEARCH_OVERVIEW_EN.md": "bf3432c60672afccabfff6cc82d17d24ac7453a1ee8be313ffa3863a126ec1cb",
         "RESEARCH_OVERVIEW_ZH.md": "f130bc458840bddbf4a06fa675d3c5c8d93fc79bc1a5ebeaf7c1a70e010739a9",
         "THEORY_MAP.md": "a38fa988e6bd54e6b96747f8b35a4336e01d824eab06550be10cbfc829481284",
@@ -355,7 +355,8 @@
         "evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md": "5d3091156135bcb50316ce63b709332bf470f1c4b7c3d73f019ae7b13c11e39c",
         "evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md": "ef3b90841797402d52e1c095606a3c5d1420d86159032d0f361f8caa047c444a",
         "evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md": "4583cd731d64dfa663d155a97307072365219b2ed4adc6028c8c6578bb5f6489",
-        "evidence-notes/README.md": "81c30b5aed78fdc5445d28445842453535d9b211767892a3a5095d7997fe0c60",
+        "evidence-notes/057-nested-life-and-multicellular-reorganization.md": "744156e192aa8f979ef484b32f49ecf9687b795e9e0383986ba77e2e2675fb96",
+        "evidence-notes/README.md": "765192c1868452d5439cd125da2c4ed5402f6be8d02bf79f33986e838ba037ad",
         "glossary/ABBREVIATIONS.md": "3bca359452148dc71bf829051106d418d865b9daa9474b278a932d39ca480719",
         "glossary/GLOSSARY_EN.md": "47dca60cfa0ae39e01a1fe775c9389f0873143092042b772a6ff3cc83cbe9a8d",
         "glossary/GLOSSARY_ZH.md": "5b1c9fa2769c33b8ef3c42fec5425b9f516f39969a523ab9b5bce6adc40f1154",

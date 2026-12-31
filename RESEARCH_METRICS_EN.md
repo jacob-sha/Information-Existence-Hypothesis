@@ -2,7 +2,7 @@
 
 Jacob Sha · [ORCID](https://orcid.org/0009-0002-0142-2048) · [中文](RESEARCH_METRICS_ZH.md) · [Matrix](IEH_EVIDENCE_MATRIX_EN.md) · [JSON](machine-readable/metrics.json)
 
-Evidence through 2026-12-25 · Latest prediction revision 2026-12-30 · Fifth review 2026-12-16
+Evidence through 2027-01-01 · Latest prediction revision 2026-12-30 · Fifth review 2026-12-16
 
 Counts cover archives and distinct ID pairs. Citations do not establish validation. Do not subtract scope records. Direct external observations, independent study totals and hit rates are not counted.
 
@@ -12,8 +12,8 @@ Counts cover archives and distinct ID pairs. Citations do not establish validati
 | --- | --- |
 | Active corollaries | 11 |
 | Analytical items including placeholders | 37 |
-| Bilingual notes | 56 |
-| Reference records | 288 |
+| Bilingual notes | 57 |
+| Reference records | 294 |
 | Bilingual prediction archives | 15 |
 | Formalization papers | 2 |
 | Formal entries | 49 |
@@ -33,7 +33,7 @@ Formalization is conditional reasoning and adds no empirical weight.
 | Normative · ungraded | 1 |
 | Prediction · insufficient | 17 |
 
-19 of 37 items link to notes. Excluding definitions, normative items and placeholders leaves 16 linked items out of 31. There are 100 item–note pairs.
+19 of 37 items link to notes. Excluding definitions, normative items and placeholders leaves 16 linked items out of 31. There are 101 item–note pairs.
 
 | Parent | Items | Items with notes |
 | --- | --- | --- |
@@ -61,13 +61,13 @@ Each breakdown counts each note once, including combined source types. Codes do 
 | --- | --- |
 | B Behaviour | 17 |
 | F Framework or theory | 6 |
-| I Indirect | 11 |
+| I Indirect | 12 |
 | M Mechanism | 16 |
 | N Counterevidence or boundary | 6 |
 
 | Measure | Count |
 | --- | --- |
-| A Journal or conference abstract | 4 |
+| A Journal or conference abstract | 5 |
 | P Author manuscript or formal interface | 23 |
 | P Author manuscript or formal interface + A Journal or conference abstract | 1 |
 | R Primary report, statement or archive | 25 |

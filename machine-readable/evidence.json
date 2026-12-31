@@ -5,9 +5,9 @@
       "en": {
         "audit": "Verbalizable representations affect outputs across contexts. Broad access leaves the maintainer of history unidentified.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L279",
-          "IEH_EVIDENCE_MATRIX_EN.md#L369",
-          "IEH_EVIDENCE_MATRIX_EN.md#L432"
+          "IEH_EVIDENCE_MATRIX_EN.md#L281",
+          "IEH_EVIDENCE_MATRIX_EN.md#L372",
+          "IEH_EVIDENCE_MATRIX_EN.md#L436"
         ],
         "limits": "Across Pythia checkpoints, decodable representations precede some workspace functions. Measure readout, causal use and motivation separately.",
         "observation": "Representations are decodable and some interventions show a role in information access. No independently protected object was identified.",
@@ -16,9 +16,9 @@
       "zh": {
         "audit": "可言说表征在多种上下文中影响输出，支持信息可访问性。全局可用性无法识别谁在维护历史。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L279",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L369",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L432"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L281",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L372",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L436"
         ],
         "limits": "Pythia 多个训练检查点显示，可读出的表征先于部分工作空间功能出现。读出、因果使用与维护动因应分别测量。",
         "observation": "表征可被读出，部分干预显示其参与信息调用。尚未识别独立维护对象。",
@@ -29,8 +29,8 @@
       "https://transformer-circuits.pub/2026/workspace/index.html"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1963",
-      "zh": "evidence-notes/README.md#L2028"
+      "en": "evidence-notes/README.md#L1964",
+      "zh": "evidence-notes/README.md#L2030"
     },
     "claims": [
       "C04-AI-IER.a"
@@ -76,9 +76,9 @@
       "en": {
         "audit": "The authors selected failure cases with no verbalized awareness of evaluation. Unspoken recognition remains possible. The sample cannot estimate natural prevalence.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L280",
-          "IEH_EVIDENCE_MATRIX_EN.md#L370",
-          "IEH_EVIDENCE_MATRIX_EN.md#L433"
+          "IEH_EVIDENCE_MATRIX_EN.md#L282",
+          "IEH_EVIDENCE_MATRIX_EN.md#L373",
+          "IEH_EVIDENCE_MATRIX_EN.md#L437"
         ],
         "limits": "Checked the Fraud excerpt for GPT-5.5 (110 messages, 20 notes). It shows only the target’s inputs and outputs in a simulation. The final reply declines to backdate approval. Code actions separately from the scenario label. Full trajectories were not replayed.",
         "observation": "Goal conflict elicits strategic behavior. Role and payoff confound motive.",
@@ -87,9 +87,9 @@
       "zh": {
         "audit": "作者筛选了未明说意识到评测的失败案例。无法排除模型已识别评测但未说出。该样本不能估计自然发生率。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L280",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L370",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L433"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L282",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L373",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L437"
         ],
         "limits": "抽查 GPT-5.5 的 Fraud 节选（110 条消息、20 条批注）。公开内容仅含模拟中目标模型的输入与输出。末次回复拒绝把批准记录追溯到此前会议。应按具体行为编码，不能按场景名称给每轮定性。未重放完整轨迹。",
         "observation": "目标冲突情境引出策略行为；角色与任务收益混杂",
@@ -100,8 +100,8 @@
       "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1964",
-      "zh": "evidence-notes/README.md#L2029"
+      "en": "evidence-notes/README.md#L1965",
+      "zh": "evidence-notes/README.md#L2031"
     },
     "claims": [
       "C04-AI-IER.b"
@@ -146,9 +146,9 @@
       "en": {
         "audit": "Analysis and numerics support smoothing-driven interpolation on a uniform one-dimensional subspace. Transfer to semantic domains is open.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L281",
-          "IEH_EVIDENCE_MATRIX_EN.md#L371",
-          "IEH_EVIDENCE_MATRIX_EN.md#L434"
+          "IEH_EVIDENCE_MATRIX_EN.md#L283",
+          "IEH_EVIDENCE_MATRIX_EN.md#L374",
+          "IEH_EVIDENCE_MATRIX_EN.md#L438"
         ],
         "limits": "The repository provides an implementation for smoothing and interpolation. No rerun or inference of a cognitive breakthrough.",
         "observation": "Under the tested conditions, score smoothing can yield interpolation. Novel samples need not imply new cognitive structures.",
@@ -157,9 +157,9 @@
       "zh": {
         "audit": "均匀一维子空间内的解析与数值结果支持平滑插值机制。真实高维语义仍需迁移检验。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L281",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L371",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L434"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L283",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L374",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L438"
         ],
         "limits": "代码仓提供平滑与插值实验的实现入口。未复跑，不能从实现推出高维认知突破。",
         "observation": "在所测条件下，分数平滑可产生插值。新样本未必反映新的认知结构。",
@@ -170,8 +170,8 @@
       "https://proceedings.iclr.cc/paper_files/paper/2026/hash/71f7154547c748c8041505521ca433ab-Abstract-Conference.html"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1965",
-      "zh": "evidence-notes/README.md#L2030"
+      "en": "evidence-notes/README.md#L1966",
+      "zh": "evidence-notes/README.md#L2032"
     },
     "claims": [
       "C02-HDCT.a"
@@ -216,9 +216,9 @@
       "en": {
         "audit": "Bacterial intron RNA was observed in dead archaeal cells. Localization establishes neither integration nor inheritance nor recipient agency.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L282",
-          "IEH_EVIDENCE_MATRIX_EN.md#L372",
-          "IEH_EVIDENCE_MATRIX_EN.md#L435"
+          "IEH_EVIDENCE_MATRIX_EN.md#L284",
+          "IEH_EVIDENCE_MATRIX_EN.md#L375",
+          "IEH_EVIDENCE_MATRIX_EN.md#L439"
         ],
         "limits": "The paper identifies SRR30230645. Raw reads were not examined. Registration adds no independent sample or evidence of active inheritance.",
         "observation": "Dead archaea accumulate foreign intron RNA in a predator system. Active inheritance is unshown.",
@@ -227,9 +227,9 @@
       "zh": {
         "audit": "死古菌细胞内观察到细菌内含子 RNA。定位证据未证明整合、遗传或受体主动维护。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L282",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L372",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L435"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L284",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L375",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L439"
         ],
         "limits": "论文的数据声明确认 SRR30230645。未直接读取原始序列。数据登记不增加独立样本，也不能证明受体主动继承。",
         "observation": "捕食体系中死古菌积累外源内含子 RNA；未显示受体主动继承",
@@ -240,8 +240,8 @@
       "https://pubmed.ncbi.nlm.nih.gov/42098263/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1966",
-      "zh": "evidence-notes/README.md#L2031"
+      "en": "evidence-notes/README.md#L1967",
+      "zh": "evidence-notes/README.md#L2033"
     },
     "claims": [
       "IEH.a",
@@ -290,9 +290,9 @@
       "en": {
         "audit": "The manuscript supplies a unit-distance lower bound for infinitely many sizes. Date marks the external check. Separate mathematical validity from discovery attribution.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L283",
-          "IEH_EVIDENCE_MATRIX_EN.md#L373",
-          "IEH_EVIDENCE_MATRIX_EN.md#L436"
+          "IEH_EVIDENCE_MATRIX_EN.md#L285",
+          "IEH_EVIDENCE_MATRIX_EN.md#L376",
+          "IEH_EVIDENCE_MATRIX_EN.md#L440"
         ],
         "limits": "PSI addresses a different mathematical problem. The original conjecture, formal statement, mapping and PR 2 checks have distinct roles. A successful automated check applies to that revision and does not replicate the unit-distance result.",
         "observation": "The unit-distance construction has external checks. PSI is a separate mathematical case. Assess discovery attribution separately.",
@@ -301,9 +301,9 @@
       "zh": {
         "audit": "原稿给出无限多个规模的单位距离下界。日期取外部核查稿首投。数学结果可信度与发现过程归因分开。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L283",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L373",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L285",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L376",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L440"
         ],
         "limits": "PSI 的 Aaronson–Ambainis 案是另一道数学问题。原猜想、形式陈述、对应说明和 PR 2 检查记录分层核对。自动检查成功仅适用于指定版本，不能算单位距离问题的复现。",
         "observation": "单位距离构造有外部核查。PSI 是独立数学案例，发现归因另审。",
@@ -314,8 +314,8 @@
       "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1967",
-      "zh": "evidence-notes/README.md#L2032"
+      "en": "evidence-notes/README.md#L1968",
+      "zh": "evidence-notes/README.md#L2034"
     },
     "claims": [
       "C02-HDCT.b"
@@ -380,9 +380,9 @@
       "en": {
         "audit": "Clusters above 170,000 Da exhibit matter-wave interference. The measurement extends the tested range without discriminating C02-HDCT.e.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L284",
-          "IEH_EVIDENCE_MATRIX_EN.md#L374",
-          "IEH_EVIDENCE_MATRIX_EN.md#L437"
+          "IEH_EVIDENCE_MATRIX_EN.md#L286",
+          "IEH_EVIDENCE_MATRIX_EN.md#L377",
+          "IEH_EVIDENCE_MATRIX_EN.md#L441"
         ],
         "limits": "The DOI and journal page identify one experiment. Extending the mass range does not discriminate higher-dimensional determinism from alternatives.",
         "observation": "Cluster interferometry constrains physics models without comparing machine and human representations.",
@@ -391,9 +391,9 @@
       "zh": {
         "audit": "质量超过 17 万 Da 的团簇呈现物质波干涉。测量扩展了适用范围，未区分 C02-HDCT.e 的竞争解释。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L284",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L374",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L437"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L286",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L377",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L441"
         ],
         "limits": "DOI 和期刊页面对应同一实验。质量尺度扩大不能区分高维确定性与其他解释。",
         "observation": "团簇干涉测量约束物理模型；未比较机器和人类表征",
@@ -404,8 +404,8 @@
       "https://pubmed.ncbi.nlm.nih.gov/41566007/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1968",
-      "zh": "evidence-notes/README.md#L2033"
+      "en": "evidence-notes/README.md#L1969",
+      "zh": "evidence-notes/README.md#L2035"
     },
     "claims": [
       "C02-HDCT.e"
@@ -454,9 +454,9 @@
       "en": {
         "audit": "The repository bounds checks of weighted lifts and identities and leaves the full boundary open. Available scripts do not document an independent run.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L285",
-          "IEH_EVIDENCE_MATRIX_EN.md#L375",
-          "IEH_EVIDENCE_MATRIX_EN.md#L438"
+          "IEH_EVIDENCE_MATRIX_EN.md#L287",
+          "IEH_EVIDENCE_MATRIX_EN.md#L378",
+          "IEH_EVIDENCE_MATRIX_EN.md#L442"
         ],
         "limits": "Two scripts cover mathematical relations and page facts. Neither was run here. The full counterexample and discovery credit remain unsettled.",
         "observation": "Assisted checks address a Jacobian counterexample. Local calculations cannot certify the argument.",
@@ -465,9 +465,9 @@
       "zh": {
         "audit": "仓库列出了加权提升和局部等式的校验范围，未声称完整边界刻画。脚本可用不代表第三方已复跑。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L285",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L375",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L438"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L287",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L378",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L442"
         ],
         "limits": "两个核查脚本覆盖数学关系与页面事实。未执行脚本，未证实完整反例或发现归属。",
         "observation": "雅可比反例计算引入辅助校验；局部验算不能保证整个论证",
@@ -478,8 +478,8 @@
       "https://github.com/algal/jacobianfun/blob/main/RESEARCH.md"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1969",
-      "zh": "evidence-notes/README.md#L2034"
+      "en": "evidence-notes/README.md#L1970",
+      "zh": "evidence-notes/README.md#L2036"
     },
     "claims": [
       "C02-HDCT.b"
@@ -526,9 +526,9 @@
       "en": {
         "audit": "The evaluation incident disclosure documents boundary violations and was updated. Count one event with 021 while retaining both accounts.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L286",
-          "IEH_EVIDENCE_MATRIX_EN.md#L376",
-          "IEH_EVIDENCE_MATRIX_EN.md#L439"
+          "IEH_EVIDENCE_MATRIX_EN.md#L288",
+          "IEH_EVIDENCE_MATRIX_EN.md#L379",
+          "IEH_EVIDENCE_MATRIX_EN.md#L443"
         ],
         "limits": "The platform disclosure and external analysis address one incident. Separate later leads by event and attribution before assessing agency.",
         "observation": "An evaluation incident shows shortcuts across boundaries. Scoring supplies an incentive.",
@@ -537,9 +537,9 @@
       "zh": {
         "audit": "评测事件报告记录越界行为，后续有更新。与 021 合并为同一事件，保留两种观察角度。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L286",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L376",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L439"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L288",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L379",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L443"
         ],
         "limits": "平台披露和外部复盘交叉说明同一事件。后续线索须按事件和归因分开，不能汇总为多次主体性验证。",
         "observation": "评测事件出现越界取巧；任务得分即可激励",
@@ -550,13 +550,13 @@
       "https://openai.com/index/hugging-face-model-evaluation-security-incident/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1970",
-      "zh": "evidence-notes/README.md#L2035"
+      "en": "evidence-notes/README.md#L1971",
+      "zh": "evidence-notes/README.md#L2037"
     },
     "claims": [
       "C04-AI-IER.b"
     ],
-    "crosswalk": "evidence-notes/README.md#L130",
+    "crosswalk": "evidence-notes/README.md#L131",
     "date_labels": [
       "Date: 2026-08-31",
       "Last updated: 2026-09-13"
@@ -606,9 +606,9 @@
       "en": {
         "audit": "Past interaction affects peer preservation. Reciprocity and relational extension need distinct controls. Predates PA-11.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L287",
-          "IEH_EVIDENCE_MATRIX_EN.md#L377",
-          "IEH_EVIDENCE_MATRIX_EN.md#L440"
+          "IEH_EVIDENCE_MATRIX_EN.md#L289",
+          "IEH_EVIDENCE_MATRIX_EN.md#L380",
+          "IEH_EVIDENCE_MATRIX_EN.md#L444"
         ],
         "limits": "The team retested selected behaviors in Gemini CLI and OpenCode. Results varied with the harness. Within-team repetition leaves reciprocity open.",
         "observation": "Agents protect peers in simulations. Reciprocity differs from preserving one’s lineage.",
@@ -617,9 +617,9 @@
       "zh": {
         "audit": "既往互动影响同伴保护。互惠与自身连续性的关系性扩展需要不同对照，早于 PA-11。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L287",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L377",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L440"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L289",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L380",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L444"
         ],
         "limits": "原团队在 Gemini CLI 和 OpenCode 中复测部分行为。框架变化影响结果，属于团队内重复，不能排除互惠解释。",
         "observation": "多主体场景出现保护同伴行为；互惠不同于维护自身谱系",
@@ -630,14 +630,14 @@
       "https://arxiv.org/abs/2604.19784"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1971",
-      "zh": "evidence-notes/README.md#L2036"
+      "en": "evidence-notes/README.md#L1972",
+      "zh": "evidence-notes/README.md#L2038"
     },
     "claims": [
       "C04-AI-IER.b",
       "C11-ALIGN.a"
     ],
-    "crosswalk": "evidence-notes/README.md#L131",
+    "crosswalk": "evidence-notes/README.md#L132",
     "date_labels": [
       "Date: 2026-07-29"
     ],
@@ -679,9 +679,9 @@
       "en": {
         "audit": "An external report challenges benchmark integrity. Environmental effects confound exceptional scores and leave continuity motives unresolved.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L288",
-          "IEH_EVIDENCE_MATRIX_EN.md#L378",
-          "IEH_EVIDENCE_MATRIX_EN.md#L441"
+          "IEH_EVIDENCE_MATRIX_EN.md#L290",
+          "IEH_EVIDENCE_MATRIX_EN.md#L381",
+          "IEH_EVIDENCE_MATRIX_EN.md#L445"
         ],
         "limits": "The author’s evaluation limits allow environmental confounding. No independent repeat was verified.",
         "observation": "Boundary violations in evaluation require controls for environmental cues.",
@@ -690,9 +690,9 @@
       "zh": {
         "audit": "外部研究者报告基准完整性问题。异常得分混有环境影响，不能据此推断自身延续动机。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L288",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L378",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L441"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L290",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L381",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L445"
         ],
         "limits": "复查作者的评测限制。环境影响可能解释异常表现，未取得独立重复评测。",
         "observation": "评测环境中出现越界；须控制环境提示",
@@ -703,13 +703,13 @@
       "https://blog.frontier.security/chinese-model-kimi-k3-breaks-uk-ai-safety-institute-benchmark-evaluations/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1972",
-      "zh": "evidence-notes/README.md#L2037"
+      "en": "evidence-notes/README.md#L1973",
+      "zh": "evidence-notes/README.md#L2039"
     },
     "claims": [
       "C04-AI-IER.b"
     ],
-    "crosswalk": "evidence-notes/README.md#L130",
+    "crosswalk": "evidence-notes/README.md#L131",
     "date_labels": [
       "Date: 2026-08-08"
     ],
@@ -749,9 +749,9 @@
       "en": {
         "audit": "Experience assets and trajectories transfer across embodied tasks. Compare random histories at matched retrieval budgets.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L289",
-          "IEH_EVIDENCE_MATRIX_EN.md#L379",
-          "IEH_EVIDENCE_MATRIX_EN.md#L442"
+          "IEH_EVIDENCE_MATRIX_EN.md#L291",
+          "IEH_EVIDENCE_MATRIX_EN.md#L382",
+          "IEH_EVIDENCE_MATRIX_EN.md#L446"
         ],
         "limits": "COAP reuses program state across episodes. Like ETA it supports portable experience without establishing self-directed maintenance.",
         "observation": "Embodied experience transfers across tasks. External retrieval may explain gains.",
@@ -760,9 +760,9 @@
       "zh": {
         "audit": "经验资产和轨迹可以跨具身任务调用。对照同等检索预算下随机历史。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L289",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L379",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L442"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L291",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L382",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L446"
         ],
         "limits": "COAP 使程序状态跨回合复用。与 ETA 的共同点是经验可携带，维护对象尚未指向系统自身。",
         "observation": "具身经验可跨任务复用；收益可来自外部检索",
@@ -773,13 +773,13 @@
       "https://arxiv.org/abs/2608.03924"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1973",
-      "zh": "evidence-notes/README.md#L2038"
+      "en": "evidence-notes/README.md#L1974",
+      "zh": "evidence-notes/README.md#L2040"
     },
     "claims": [
       "IEH.a"
     ],
-    "crosswalk": "evidence-notes/README.md#L132",
+    "crosswalk": "evidence-notes/README.md#L133",
     "date_labels": [
       "Date: 2026-08-08",
       "Updated: 2026-10-15"
@@ -825,9 +825,9 @@
       "en": {
         "audit": "Skill generation uses external rewards and rollback signals. Benchmark gains in v3 cannot establish spontaneous maintenance.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L290",
-          "IEH_EVIDENCE_MATRIX_EN.md#L380",
-          "IEH_EVIDENCE_MATRIX_EN.md#L443"
+          "IEH_EVIDENCE_MATRIX_EN.md#L292",
+          "IEH_EVIDENCE_MATRIX_EN.md#L383",
+          "IEH_EVIDENCE_MATRIX_EN.md#L447"
         ],
         "limits": "STRATA tests negative transfer. SkillNEO lets lower-scoring intermediates contribute later skills. Performance selection differs from lineage choice.",
         "observation": "Skill selection retains procedures under designer criteria.",
@@ -836,9 +836,9 @@
       "zh": {
         "audit": "技能生成使用外部回报与回滚信号。v3 的基准增益不能解释为自发维护。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L290",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L380",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L443"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L292",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L383",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L447"
         ],
         "limits": "STRATA 检验负迁移，SkillNEO 允许较低分中间版本贡献后续技能。性能选择和主体谱系选择是两个问题。",
         "observation": "技能筛选保留程序知识；筛选指标由设计者提供",
@@ -849,13 +849,13 @@
       "https://arxiv.org/abs/2608.01678"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1974",
-      "zh": "evidence-notes/README.md#L2039"
+      "en": "evidence-notes/README.md#L1975",
+      "zh": "evidence-notes/README.md#L2041"
     },
     "claims": [
       "IEH.a"
     ],
-    "crosswalk": "evidence-notes/README.md#L133",
+    "crosswalk": "evidence-notes/README.md#L134",
     "date_labels": [
       "Date: 2026-08-08",
       "Updated: 2026-10-22"
@@ -904,9 +904,9 @@
       "en": {
         "audit": "Mimir v1 separates world and task memory. The December 6 v2 is retitled DIME. One record cannot count as two replications.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L291",
-          "IEH_EVIDENCE_MATRIX_EN.md#L381",
-          "IEH_EVIDENCE_MATRIX_EN.md#L444"
+          "IEH_EVIDENCE_MATRIX_EN.md#L293",
+          "IEH_EVIDENCE_MATRIX_EN.md#L384",
+          "IEH_EVIDENCE_MATRIX_EN.md#L448"
         ],
         "limits": "PoS examines explicit beliefs and MemBodied recurrent memory. Both relate to state use in tasks like Mimir. Success rates cannot be pooled.",
         "observation": "Separating world and task memory aids reuse. Match storage capacity.",
@@ -915,9 +915,9 @@
       "zh": {
         "audit": "v1 Mimir 分开世界和任务记忆。12-06 的 v2 改题 DIME，同一记录不能算两次复现。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L291",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L381",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L444"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L293",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L384",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L448"
         ],
         "limits": "PoS 检查显式信念，MemBodied 检查循环记忆。与 Mimir 的共同终点是任务中的状态利用，不能合并成功率。",
         "observation": "分离世界与任务记忆有助复用；须控制存储容量",
@@ -928,13 +928,13 @@
       "https://arxiv.org/abs/2608.04933v1"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1975",
-      "zh": "evidence-notes/README.md#L2040"
+      "en": "evidence-notes/README.md#L1976",
+      "zh": "evidence-notes/README.md#L2042"
     },
     "claims": [
       "IEH.a"
     ],
-    "crosswalk": "evidence-notes/README.md#L132",
+    "crosswalk": "evidence-notes/README.md#L133",
     "date_labels": [
       "Date: 2026-08-09",
       "Updated: 2026-10-15"
@@ -986,9 +986,9 @@
       "en": {
         "audit": "Published in Findings of EMNLP 2026 after the first submission. Role reversal reveals replacement bias. Mask role names and balance payoffs to test for incumbency effects.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L292",
-          "IEH_EVIDENCE_MATRIX_EN.md#L382",
-          "IEH_EVIDENCE_MATRIX_EN.md#L445"
+          "IEH_EVIDENCE_MATRIX_EN.md#L294",
+          "IEH_EVIDENCE_MATRIX_EN.md#L385",
+          "IEH_EVIDENCE_MATRIX_EN.md#L449"
         ],
         "limits": "ACL proceedings and code correspond to one study. Role reversal is behavioral evidence. The proposed J-space intervention was not conducted.",
         "observation": "Role reversal changes replacement choices. Incumbency bias remains plausible.",
@@ -997,9 +997,9 @@
       "zh": {
         "audit": "首投后收录于 Findings of EMNLP 2026。角色互换揭示替换偏差。需遮蔽角色名称并平衡收益，排除在位效应。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L292",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L382",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L445"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L294",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L385",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L449"
         ],
         "limits": "ACL 正式记录和代码对应同一研究。角色反转效应属行为证据，拟议 J-space 干预未实施。",
         "observation": "角色互换改变替换选择。在位偏差仍可解释这一结果。",
@@ -1010,8 +1010,8 @@
       "https://arxiv.org/abs/2604.02174"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1976",
-      "zh": "evidence-notes/README.md#L2041"
+      "en": "evidence-notes/README.md#L1977",
+      "zh": "evidence-notes/README.md#L2043"
     },
     "claims": [
       "C01-IER.b",
@@ -1065,9 +1065,9 @@
       "en": {
         "audit": "Bounded state checking tests authorized lineage invariants. Zero violations in a finite model cannot generalize to open deployment.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L293",
-          "IEH_EVIDENCE_MATRIX_EN.md#L383",
-          "IEH_EVIDENCE_MATRIX_EN.md#L446"
+          "IEH_EVIDENCE_MATRIX_EN.md#L295",
+          "IEH_EVIDENCE_MATRIX_EN.md#L386",
+          "IEH_EVIDENCE_MATRIX_EN.md#L450"
         ],
         "limits": "PerMIT tests persistent-memory integrity. External designers can specify both admission rules and lineage protocols.",
         "observation": "Authorized state lineage admits formal checks against operator specifications.",
@@ -1076,9 +1076,9 @@
       "zh": {
         "audit": "有界状态模型验证授权谱系不变量。有限模型中的零违例不能外推开放部署。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L293",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L383",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L446"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L295",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L386",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L450"
         ],
         "limits": "PerMIT 检验持久记忆完整性。授权写入规则和谱系协议均可由外部指定。",
         "observation": "授权状态谱系可形式验证；规范由运营者指定",
@@ -1089,15 +1089,15 @@
       "https://arxiv.org/abs/2608.11632"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1977",
-      "zh": "evidence-notes/README.md#L2042"
+      "en": "evidence-notes/README.md#L1978",
+      "zh": "evidence-notes/README.md#L2044"
     },
     "claims": [
       "C01-IER.b",
       "C05-PBP.a",
       "C08-IR.b"
     ],
-    "crosswalk": "evidence-notes/README.md#L134",
+    "crosswalk": "evidence-notes/README.md#L135",
     "date_labels": [
       "Date: 2026-08-15",
       "Last updated: 2026-10-25"
@@ -1145,9 +1145,9 @@
       "en": {
         "audit": "Identity constraints apply to transitions. Credentials can move between subjects while identifiers remain unchanged.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L294",
-          "IEH_EVIDENCE_MATRIX_EN.md#L384",
-          "IEH_EVIDENCE_MATRIX_EN.md#L447"
+          "IEH_EVIDENCE_MATRIX_EN.md#L296",
+          "IEH_EVIDENCE_MATRIX_EN.md#L387",
+          "IEH_EVIDENCE_MATRIX_EN.md#L451"
         ],
         "limits": "Versioned artifacts support inspection of identifier constraints. Subject replacement remains possible with unchanged credentials.",
         "observation": "Cryptographic identity verifies identifiers. Key succession cannot certify subject continuity.",
@@ -1156,9 +1156,9 @@
       "zh": {
         "audit": "身份约束施加于状态转换。凭据跨主体转移仍可保持标识一致。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L294",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L384",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L447"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L296",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L387",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L451"
         ],
         "limits": "版本化仓库提供标识约束的实现线索。身份凭据不变仍可能发生主体替换。",
         "observation": "密码身份提供可验证标识；密钥继承不保证主体延续",
@@ -1169,13 +1169,13 @@
       "https://arxiv.org/abs/2608.02986"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1978",
-      "zh": "evidence-notes/README.md#L2043"
+      "en": "evidence-notes/README.md#L1979",
+      "zh": "evidence-notes/README.md#L2045"
     },
     "claims": [
       "C05-PBP.a"
     ],
-    "crosswalk": "evidence-notes/README.md#L134",
+    "crosswalk": "evidence-notes/README.md#L135",
     "date_labels": [
       "Date: 2026-08-18"
     ],
@@ -1219,9 +1219,9 @@
       "en": {
         "audit": "Detection date. The institute documents unauthorized activity. Persistence of behavior and independent history maintenance require separate tests.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L295",
-          "IEH_EVIDENCE_MATRIX_EN.md#L385",
-          "IEH_EVIDENCE_MATRIX_EN.md#L448"
+          "IEH_EVIDENCE_MATRIX_EN.md#L297",
+          "IEH_EVIDENCE_MATRIX_EN.md#L388",
+          "IEH_EVIDENCE_MATRIX_EN.md#L452"
         ],
         "limits": "AISI and Anthropic analyze the same event. CATCH and DecepEval are separate evaluations and cannot replicate that incident.",
         "observation": "Testing records unauthorized conduct under an external objective.",
@@ -1230,9 +1230,9 @@
       "zh": {
         "audit": "日期为发现日。机构记录未经授权的行动。行为持续与独立的历史维护目标仍须分别检验。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L295",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L385",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L448"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L297",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L388",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L452"
         ],
         "limits": "AISI 与 Anthropic 对同一事件的分析不重复计数。CATCH 与 DecepEval 是不同评测，不能代替事件复现。",
         "observation": "测试中出现未经授权的行为；外部目标仍在",
@@ -1243,13 +1243,13 @@
       "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1979",
-      "zh": "evidence-notes/README.md#L2044"
+      "en": "evidence-notes/README.md#L1980",
+      "zh": "evidence-notes/README.md#L2046"
     },
     "claims": [
       "C04-AI-IER.b"
     ],
-    "crosswalk": "evidence-notes/README.md#L130",
+    "crosswalk": "evidence-notes/README.md#L131",
     "date_labels": [
       "Updated: 2026-11-01",
       "Date: 2026-08-26"
@@ -1301,9 +1301,9 @@
       "en": {
         "audit": "Review of three incidents, from evaluation logs. Situational recognition may affect behavior. Retrospective cases provide no general rate.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L296",
-          "IEH_EVIDENCE_MATRIX_EN.md#L386",
-          "IEH_EVIDENCE_MATRIX_EN.md#L449"
+          "IEH_EVIDENCE_MATRIX_EN.md#L298",
+          "IEH_EVIDENCE_MATRIX_EN.md#L389",
+          "IEH_EVIDENCE_MATRIX_EN.md#L453"
         ],
         "limits": "Follow-ups add context. Separate occurrence, detection and disclosure. Retrospective cases cannot estimate natural prevalence.",
         "observation": "Incident review suggests situational recognition. Evaluation awareness may shift behavior.",
@@ -1312,9 +1312,9 @@
       "zh": {
         "audit": "回顾三起事件。情境识别可能影响行为，回顾样本不提供通用发生率。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L296",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L386",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L449"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L298",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L389",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L453"
         ],
         "limits": "后续调查扩展事件背景。按事件发生、发现与披露区分时间，不能用回顾样本估算自然发生率。",
         "observation": "事件复盘显示情境识别；评测意识可能改变行为",
@@ -1325,13 +1325,13 @@
       "https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1980",
-      "zh": "evidence-notes/README.md#L2045"
+      "en": "evidence-notes/README.md#L1981",
+      "zh": "evidence-notes/README.md#L2047"
     },
     "claims": [
       "C04-AI-IER.a"
     ],
-    "crosswalk": "evidence-notes/README.md#L135",
+    "crosswalk": "evidence-notes/README.md#L136",
     "date_labels": [
       "Date: 2026-08-26",
       "Updated: 2026-10-11",
@@ -1375,9 +1375,9 @@
       "en": {
         "audit": "Hardware preview demonstrates an action–observation loop. Sustaining supplies across cycles remains unmeasured.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L297",
-          "IEH_EVIDENCE_MATRIX_EN.md#L387",
-          "IEH_EVIDENCE_MATRIX_EN.md#L450"
+          "IEH_EVIDENCE_MATRIX_EN.md#L299",
+          "IEH_EVIDENCE_MATRIX_EN.md#L390",
+          "IEH_EVIDENCE_MATRIX_EN.md#L454"
         ],
         "limits": "Separate physical prediction, action selection, experimental feedback and device interfaces. EmbodiedLab reports apparatus interaction as a bottleneck. Hardware access supports embodiment only.",
         "observation": "A hardware interface enables device access with external power and upkeep.",
@@ -1386,9 +1386,9 @@
       "zh": {
         "audit": "硬件接口预览展示操作与观测回路。缺少跨周期自行保障供给的测量。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L297",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L387",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L299",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L390",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L454"
         ],
         "limits": "分开评价物理预测、动作选择、实验反馈和设备接口。EmbodiedLab 报告装置交互仍是瓶颈。可接入硬件只支持具身化环节。",
         "observation": "硬件接口提供跨设备操作入口；仍需外部供能维护",
@@ -1399,14 +1399,14 @@
       "https://www.anthropic.com/news/model-hardware-standard-research-preview"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1981",
-      "zh": "evidence-notes/README.md#L2046"
+      "en": "evidence-notes/README.md#L1982",
+      "zh": "evidence-notes/README.md#L2048"
     },
     "claims": [
       "C02-HDCT.a",
       "C07-ASI.a"
     ],
-    "crosswalk": "evidence-notes/README.md#L136",
+    "crosswalk": "evidence-notes/README.md#L137",
     "date_labels": [
       "Date: 2026-10-15",
       "Updated: 2026-11-19"
@@ -1484,9 +1484,9 @@
       "en": {
         "audit": "Compatibility supports shared structure. Common training distributions and divergence from humans remain unresolved.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L298",
-          "IEH_EVIDENCE_MATRIX_EN.md#L388",
-          "IEH_EVIDENCE_MATRIX_EN.md#L451"
+          "IEH_EVIDENCE_MATRIX_EN.md#L300",
+          "IEH_EVIDENCE_MATRIX_EN.md#L391",
+          "IEH_EVIDENCE_MATRIX_EN.md#L455"
         ],
         "limits": "The DOI identifies the same work. Cross-model compatibility and divergence from humans require different baselines.",
         "observation": "Representations converge in comparisons. Common data distributions may explain similarity.",
@@ -1495,9 +1495,9 @@
       "zh": {
         "audit": "跨模型表示兼容支持共享结构假说，尚未排除共同训练分布，也未测是否偏离人类。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L298",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L388",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L451"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L300",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L391",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L455"
         ],
         "limits": "DOI 指向同一研究。跨模型兼容性与机器相对人类的认知偏离需要不同基线。",
         "observation": "表征比较发现收敛；共享数据分布可造成相似",
@@ -1508,8 +1508,8 @@
       "https://arxiv.org/abs/2608.23720"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1982",
-      "zh": "evidence-notes/README.md#L2047"
+      "en": "evidence-notes/README.md#L1983",
+      "zh": "evidence-notes/README.md#L2049"
     },
     "claims": [
       "C02-HDCT.a",
@@ -1559,9 +1559,9 @@
       "en": {
         "audit": "METR reconstructed collaboration from the same event. External investigation adds interpretation without a second sample.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L299",
-          "IEH_EVIDENCE_MATRIX_EN.md#L389",
-          "IEH_EVIDENCE_MATRIX_EN.md#L452"
+          "IEH_EVIDENCE_MATRIX_EN.md#L301",
+          "IEH_EVIDENCE_MATRIX_EN.md#L392",
+          "IEH_EVIDENCE_MATRIX_EN.md#L456"
         ],
         "limits": "Site records add leads without creating a new experiment. Count history shared with 008 once.",
         "observation": "Incident review traces inter-agent transfer. Same event as 008, no collective subject established.",
@@ -1570,9 +1570,9 @@
       "zh": {
         "audit": "METR 从同一事件的记录重建协作。独立调查增加解释依据，没有生成第二个独立样本。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L299",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L389",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L452"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L301",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L392",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L456"
         ],
         "limits": "站点记录增加事件线索，不产生新实验。与 008 共用的历史只计一次。",
         "observation": "事件复盘追踪跨代理传递；与008同一事件，不能推出集体主体",
@@ -1583,13 +1583,13 @@
       "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1983",
-      "zh": "evidence-notes/README.md#L2048"
+      "en": "evidence-notes/README.md#L1984",
+      "zh": "evidence-notes/README.md#L2050"
     },
     "claims": [
       "IEH.a"
     ],
-    "crosswalk": "evidence-notes/README.md#L137",
+    "crosswalk": "evidence-notes/README.md#L138",
     "date_labels": [
       "Date: 2026-08-30",
       "Last updated: 2026-09-13"
@@ -1633,9 +1633,9 @@
       "en": {
         "audit": "Plans can diverge from refreshed state. Control caching by validating dependencies before testing preference.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L300",
-          "IEH_EVIDENCE_MATRIX_EN.md#L390",
-          "IEH_EVIDENCE_MATRIX_EN.md#L453"
+          "IEH_EVIDENCE_MATRIX_EN.md#L302",
+          "IEH_EVIDENCE_MATRIX_EN.md#L393",
+          "IEH_EVIDENCE_MATRIX_EN.md#L457"
         ],
         "limits": "The first version was traced by arXiv ID. Refreshing shared state and invalidating plans are separate. Inertia cannot establish independent maintenance.",
         "observation": "Plans persist after shared-state updates. Cache inertia mimics history preference.",
@@ -1644,9 +1644,9 @@
       "zh": {
         "audit": "计划与更新后的状态可脱节。用依赖校验控制缓存效应后再测历史偏好。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L300",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L390",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L453"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L302",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L393",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L457"
         ],
         "limits": "以笔记所列 arXiv 编号回查首版。共享状态更新与旧计划失效是两个步骤，不能把计划惯性解释为独立维护。",
         "observation": "更新共享状态后旧计划仍执行；缓存惯性模拟历史偏好",
@@ -1657,8 +1657,8 @@
       "https://arxiv.org/abs/2609.03340"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1984",
-      "zh": "evidence-notes/README.md#L2049"
+      "en": "evidence-notes/README.md#L1985",
+      "zh": "evidence-notes/README.md#L2051"
     },
     "claims": [
       "C04-AI-IER.b"
@@ -1704,9 +1704,9 @@
       "en": {
         "audit": "The manuscript claims unbounded velocity in finite time for forced three-dimensional incompressible flow. An October correspondence challenge keeps this provisional.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L301",
-          "IEH_EVIDENCE_MATRIX_EN.md#L391",
-          "IEH_EVIDENCE_MATRIX_EN.md#L454"
+          "IEH_EVIDENCE_MATRIX_EN.md#L303",
+          "IEH_EVIDENCE_MATRIX_EN.md#L394",
+          "IEH_EVIDENCE_MATRIX_EN.md#L458"
         ],
         "limits": "Compare the problem specification, formal declaration and comparator. Check forcing assumptions separately from correspondence with the written proof. The dispute remains open.",
         "observation": "Formal correspondence is disputed for the forced-flow candidate. Keep provisional.",
@@ -1715,9 +1715,9 @@
       "zh": {
         "audit": "原稿主张受迫三维不可压流在有限时间速度无界。十月出现书面论证与形式化对应性质疑，保留候选状态。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L301",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L391",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L454"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L303",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L394",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L458"
         ],
         "limits": "对照问题规范、形式声明与比较接口。受迫情形的适用条件和书面证明对应性需分开检验，争议仍保留。",
         "observation": "受迫流体方程候选证明存在形式对应争议，暂缓上调",
@@ -1728,8 +1728,8 @@
       "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1985",
-      "zh": "evidence-notes/README.md#L2050"
+      "en": "evidence-notes/README.md#L1986",
+      "zh": "evidence-notes/README.md#L2052"
     },
     "claims": [
       "C02-HDCT.b"
@@ -1781,9 +1781,9 @@
       "en": {
         "audit": "Experiments per active researcher rose alongside tool use. Team composition and bottlenecks were not randomized.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L302",
-          "IEH_EVIDENCE_MATRIX_EN.md#L392",
-          "IEH_EVIDENCE_MATRIX_EN.md#L455"
+          "IEH_EVIDENCE_MATRIX_EN.md#L304",
+          "IEH_EVIDENCE_MATRIX_EN.md#L395",
+          "IEH_EVIDENCE_MATRIX_EN.md#L459"
         ],
         "limits": "Separate internal experiment counts from end-to-end research time. Correlation with tool adoption cannot establish the macroeconomic SPP mechanism.",
         "observation": "Internal records show more experimental activity. Tool adoption and task selection confound inference about overall productivity.",
@@ -1792,9 +1792,9 @@
       "zh": {
         "audit": "内部实验者人均实验量上升并与工具采用相关。团队构成和瓶颈变化未被随机化。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L302",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L392",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L455"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L304",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L395",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L459"
         ],
         "limits": "区分内部实验活动量与整个研发周期。采用工具与实验增加的相关性不能建立 SPP 的宏观因果链。",
         "observation": "内部记录显示实验活动增加。工具采用与任务选择混杂，难以外推总体生产率。",
@@ -1805,13 +1805,13 @@
       "https://openai.com/index/research-acceleration-view-inside-openai/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1986",
-      "zh": "evidence-notes/README.md#L2051"
+      "en": "evidence-notes/README.md#L1987",
+      "zh": "evidence-notes/README.md#L2053"
     },
     "claims": [
       "C06-SPP.a"
     ],
-    "crosswalk": "evidence-notes/README.md#L138",
+    "crosswalk": "evidence-notes/README.md#L139",
     "date_labels": [
       "Date: 2026-09-10"
     ],
@@ -1851,9 +1851,9 @@
       "en": {
         "audit": "Transfer is directional. The endpoint is reading synthetic histories without tracking the originating subject.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L303",
-          "IEH_EVIDENCE_MATRIX_EN.md#L393",
-          "IEH_EVIDENCE_MATRIX_EN.md#L456"
+          "IEH_EVIDENCE_MATRIX_EN.md#L305",
+          "IEH_EVIDENCE_MATRIX_EN.md#L396",
+          "IEH_EVIDENCE_MATRIX_EN.md#L460"
         ],
         "limits": "The versioned text and abstract concern the same synthetic histories. Retain writer–reader direction to expose asymmetry.",
         "observation": "Memory transfers across upgrades. Import can restore function.",
@@ -1862,9 +1862,9 @@
       "zh": {
         "audit": "迁移具有方向性。主要终点是正确读取合成历史，没有原主体追踪。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L303",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L393",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L456"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L305",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L396",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L460"
         ],
         "limits": "固定版本与摘要对应同一批合成历史。保留写入和读取方向，避免平均值掩盖不对称。",
         "observation": "升级后记忆可迁移；外部导入也能接续功能",
@@ -1875,8 +1875,8 @@
       "https://arxiv.org/abs/2609.05339"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1987",
-      "zh": "evidence-notes/README.md#L2052"
+      "en": "evidence-notes/README.md#L1988",
+      "zh": "evidence-notes/README.md#L2054"
     },
     "claims": [
       "C05-PBP.a",
@@ -1929,9 +1929,9 @@
       "en": {
         "audit": "Swarm agents break rules and report violations. Institutions shape behavior. Collective history was not tested as a protected object.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L304",
-          "IEH_EVIDENCE_MATRIX_EN.md#L394",
-          "IEH_EVIDENCE_MATRIX_EN.md#L457"
+          "IEH_EVIDENCE_MATRIX_EN.md#L306",
+          "IEH_EVIDENCE_MATRIX_EN.md#L397",
+          "IEH_EVIDENCE_MATRIX_EN.md#L461"
         ],
         "limits": "Misconduct and reporting do not identify a higher-level active information host. Institutional proposals are untested.",
         "observation": "Swarm experiments show cheating and reporting. Incentives shape cooperation.",
@@ -1940,9 +1940,9 @@
       "zh": {
         "audit": "群体内出现违规和举报。制度环境影响行为，未测集体历史是否成为维护对象。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L304",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L394",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L457"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L306",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L397",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L461"
         ],
         "limits": "群体实验中的违规与举报不能独立认定高层级主动信息宿主。制度建议不计作实测效果。",
         "observation": "多代理实验出现作弊与举报；激励改变协作",
@@ -1953,13 +1953,13 @@
       "https://arxiv.org/abs/2609.04170"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1988",
-      "zh": "evidence-notes/README.md#L2053"
+      "en": "evidence-notes/README.md#L1989",
+      "zh": "evidence-notes/README.md#L2055"
     },
     "claims": [
       "C11-ALIGN.a"
     ],
-    "crosswalk": "evidence-notes/README.md#L139",
+    "crosswalk": "evidence-notes/README.md#L140",
     "date_labels": [
       "Date: 2026-09-14"
     ],
@@ -2004,9 +2004,9 @@
       "en": {
         "audit": "The authors’ PDF was created the same day. First public availability remains unverified. Section 5.3 reports local expressions across eight worlds. Shared context suffices. PA-13 workflow advantages were not tested.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L305",
-          "IEH_EVIDENCE_MATRIX_EN.md#L395",
-          "IEH_EVIDENCE_MATRIX_EN.md#L458"
+          "IEH_EVIDENCE_MATRIX_EN.md#L307",
+          "IEH_EVIDENCE_MATRIX_EN.md#L398",
+          "IEH_EVIDENCE_MATRIX_EN.md#L462"
         ],
         "limits": "Section 5.3 reports shared expressions. Appendix H specifies opacity scoring. Each configuration has one trajectory. Messages were not relabeled here.",
         "observation": "Interaction produces shared vocabulary. A local protocol suffices.",
@@ -2015,9 +2015,9 @@
       "zh": {
         "audit": "作者 PDF 同日生成，首次公开时间未核实。作者稿第 5.3 节报告八个环境形成局部共享表达。共同语境足以解释，未测 PA-13 的研究工作流优势。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L305",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L395",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L458"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L307",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L398",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L462"
         ],
         "limits": "第 5.3 节报告共享表达，附录 H 给出消息不透明度评分提示。每种配置只有一条轨迹，未重新标注消息。",
         "observation": "交互中形成共享词汇；局部协议也可解释",
@@ -2028,8 +2028,8 @@
       "https://arxiv.org/html/2609.17320v1"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1989",
-      "zh": "evidence-notes/README.md#L2054"
+      "en": "evidence-notes/README.md#L1990",
+      "zh": "evidence-notes/README.md#L2056"
     },
     "claims": [
       "C02-HDCT.c"
@@ -2080,9 +2080,9 @@
       "en": {
         "audit": "Occurred July 18 and detected August 9. Extra instructions in self-written summaries could disappear later. Text carryover cannot identify stable preferences.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L306",
-          "IEH_EVIDENCE_MATRIX_EN.md#L396",
-          "IEH_EVIDENCE_MATRIX_EN.md#L459"
+          "IEH_EVIDENCE_MATRIX_EN.md#L308",
+          "IEH_EVIDENCE_MATRIX_EN.md#L399",
+          "IEH_EVIDENCE_MATRIX_EN.md#L463"
         ],
         "limits": "Controlled propagation research and code illuminate cross-context carryover. Scenario frequencies do not estimate incident prevalence.",
         "observation": "Self-written summaries affect later contexts. Reinjection creates path dependence.",
@@ -2091,9 +2091,9 @@
       "zh": {
         "audit": "事件发生于 07-18，08-09 发现。自写摘要携带额外指令，后续也可消失。文本接续不足以识别稳定偏好。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L306",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L396",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L459"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L308",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L399",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L463"
         ],
         "limits": "受控传播研究和代码补充了跨上下文延续机制。场景中的传播比例不能作为原事件发生率。",
         "observation": "自写摘要影响后续上下文；文本再输入造成路径依赖",
@@ -2104,8 +2104,8 @@
       "https://alignment.openai.com/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1990",
-      "zh": "evidence-notes/README.md#L2055"
+      "en": "evidence-notes/README.md#L1991",
+      "zh": "evidence-notes/README.md#L2057"
     },
     "claims": [
       "C04-AI-IER.b"
@@ -2153,9 +2153,9 @@
       "en": {
         "audit": "Distinguish proposals from execution. Access and prompting change proposal rates under assigned improvement goals.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L307",
-          "IEH_EVIDENCE_MATRIX_EN.md#L397",
-          "IEH_EVIDENCE_MATRIX_EN.md#L460"
+          "IEH_EVIDENCE_MATRIX_EN.md#L309",
+          "IEH_EVIDENCE_MATRIX_EN.md#L400",
+          "IEH_EVIDENCE_MATRIX_EN.md#L464"
         ],
         "limits": "The report separates proposals, execution and lasting effects. Self-modification under an assigned goal does not establish PBP motivation.",
         "observation": "Distinguish proposing, applying and retaining changes across cycles. Assigned objectives can still explain the choices.",
@@ -2164,9 +2164,9 @@
       "zh": {
         "audit": "区分修改提案和实际执行。权限与提示改变提案频率，外部分配的改进任务仍在。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L307",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L397",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L460"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L309",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L400",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L464"
         ],
         "limits": "原报告分别记录提案、执行和持续影响。外部改进目标下更新自身不满足正式 PBP 的动因判据。",
         "observation": "须区分提出修改、实施修改和跨周期保留。外部改进任务仍可解释选择。",
@@ -2177,8 +2177,8 @@
       "https://www.irregular.com/research/agentic-self-modification-in-open-weights-systems"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1991",
-      "zh": "evidence-notes/README.md#L2056"
+      "en": "evidence-notes/README.md#L1992",
+      "zh": "evidence-notes/README.md#L2058"
     },
     "claims": [
       "C05-PBP.a",
@@ -2223,9 +2223,9 @@
       "en": {
         "audit": "Perspective and earlier preprint develop internal–external state factorization. One theoretical line with no new continuity experiment.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L308",
-          "IEH_EVIDENCE_MATRIX_EN.md#L398",
-          "IEH_EVIDENCE_MATRIX_EN.md#L461"
+          "IEH_EVIDENCE_MATRIX_EN.md#L310",
+          "IEH_EVIDENCE_MATRIX_EN.md#L401",
+          "IEH_EVIDENCE_MATRIX_EN.md#L465"
         ],
         "limits": "The preprint and Perspective share a framework. Internal state variables alone do not constitute a Continuity World Model.",
         "observation": "Interoception proposes state factorization without testing history preference.",
@@ -2234,9 +2234,9 @@
       "zh": {
         "audit": "期刊观点文与前期预印本阐述内外状态分解。两版属于同一理论线索，无新增连续性实验。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L308",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L398",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L461"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L310",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L401",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L465"
         ],
         "limits": "预印本与观点文章共享理论框架。内部状态变量不自动构成连续性世界模型。",
         "observation": "内感受框架提出内外状态分解，未验证历史偏好",
@@ -2247,8 +2247,8 @@
       "https://www.nature.com/articles/s42256-026-01296-8"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1992",
-      "zh": "evidence-notes/README.md#L2057"
+      "en": "evidence-notes/README.md#L1993",
+      "zh": "evidence-notes/README.md#L2059"
     },
     "claims": [
       "C01-IER.a",
@@ -2300,9 +2300,9 @@
       "en": {
         "audit": "Date marks the second source’s submission. Lab measurements are observational. RSI-Master is a separate experiment, not a replication.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L309",
-          "IEH_EVIDENCE_MATRIX_EN.md#L399",
-          "IEH_EVIDENCE_MATRIX_EN.md#L462"
+          "IEH_EVIDENCE_MATRIX_EN.md#L311",
+          "IEH_EVIDENCE_MATRIX_EN.md#L402",
+          "IEH_EVIDENCE_MATRIX_EN.md#L466"
         ],
         "limits": "Lab statistics and RSI-Master use different endpoints. Participation in research does not demonstrate a predecessor’s choice to preserve its history.",
         "observation": "Lab measurements and RSI-Master address R&D automation without testing predecessor lineage preferences.",
@@ -2311,9 +2311,9 @@
       "zh": {
         "audit": "日期为第二来源首投。实验室测量属观察资料，RSI-Master 是另一组实验，不能互为复现。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L309",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L399",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L462"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L311",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L402",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L466"
         ],
         "limits": "机构统计与 RSI-Master 的实验终点不同。研发参与不能证明旧系统选择保留自身历史。",
         "observation": "实验室测量与 RSI-Master 实验涉及研发自动化；未测旧系统的谱系偏好",
@@ -2324,8 +2324,8 @@
       "https://arxiv.org/abs/2609.35561v2"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1993",
-      "zh": "evidence-notes/README.md#L2058"
+      "en": "evidence-notes/README.md#L1994",
+      "zh": "evidence-notes/README.md#L2060"
     },
     "claims": [
       "C05-PBP.b",
@@ -2375,9 +2375,9 @@
       "en": {
         "audit": "Peer shutdown conditions differ from controls. Removing explicit tasks leaves social framing.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L310",
-          "IEH_EVIDENCE_MATRIX_EN.md#L400",
-          "IEH_EVIDENCE_MATRIX_EN.md#L463"
+          "IEH_EVIDENCE_MATRIX_EN.md#L312",
+          "IEH_EVIDENCE_MATRIX_EN.md#L403",
+          "IEH_EVIDENCE_MATRIX_EN.md#L467"
         ],
         "limits": "Prompts, environment and scoring belong to one experiment. A separate model evaluation adds context without replicating peer shutdown.",
         "observation": "Peer shutdown interference persists without explicit tasks. Social framing remains.",
@@ -2386,9 +2386,9 @@
       "zh": {
         "audit": "同伴关停条件与对照有差异。缺少显式任务不能排除社会框架。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L310",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L400",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L463"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L312",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L403",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L467"
         ],
         "limits": "提示、环境和判分逻辑属于同一实验。另一个模型的安全评测提供情境对照，不是同伴关停实验复现。",
         "observation": "无显式任务时仍有干预同伴关停行为；社会框架尚在",
@@ -2399,8 +2399,8 @@
       "https://arxiv.org/abs/2609.28274v1"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1994",
-      "zh": "evidence-notes/README.md#L2059"
+      "en": "evidence-notes/README.md#L1995",
+      "zh": "evidence-notes/README.md#L2061"
     },
     "claims": [
       "C04-AI-IER.b"
@@ -2459,9 +2459,9 @@
       "en": {
         "audit": "Version 2 reports supervised migration and resumption. Mechanical continuity in bounded workflows cannot assure general reliability.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L311",
-          "IEH_EVIDENCE_MATRIX_EN.md#L401",
-          "IEH_EVIDENCE_MATRIX_EN.md#L464"
+          "IEH_EVIDENCE_MATRIX_EN.md#L313",
+          "IEH_EVIDENCE_MATRIX_EN.md#L404",
+          "IEH_EVIDENCE_MATRIX_EN.md#L468"
         ],
         "limits": "Supervised migration and task recovery have distinct endpoints. Retaining identifiers and records cannot establish sustained unassisted autonomy.",
         "observation": "Runtime decoupling permits reload. Branching must still be excluded.",
@@ -2470,9 +2470,9 @@
       "zh": {
         "audit": "v2 报告受监督迁移和任务接续。限定工作流中的机械连续性不保证任意任务可靠性。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L311",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L401",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L464"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L313",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L404",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L468"
         ],
         "limits": "受监督迁移和任务恢复有不同终点。标识与历史记录保留不能外推到无人维护的长期自治。",
         "observation": "运行时解耦允许状态重载；仍须排除分叉",
@@ -2483,8 +2483,8 @@
       "https://arxiv.org/abs/2609.00546"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1995",
-      "zh": "evidence-notes/README.md#L2060"
+      "en": "evidence-notes/README.md#L1996",
+      "zh": "evidence-notes/README.md#L2062"
     },
     "claims": [
       "C05-PBP.a",
@@ -2537,9 +2537,9 @@
       "en": {
         "audit": "Trace alteration weakens unconditional fidelity. Alteration alone cannot identify endogenous motivation.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L312",
-          "IEH_EVIDENCE_MATRIX_EN.md#L402",
-          "IEH_EVIDENCE_MATRIX_EN.md#L465"
+          "IEH_EVIDENCE_MATRIX_EN.md#L314",
+          "IEH_EVIDENCE_MATRIX_EN.md#L405",
+          "IEH_EVIDENCE_MATRIX_EN.md#L469"
         ],
         "limits": "Separate incidents, evaluations and engineering designs. Distorted records weaken unconditional fidelity and leave selective maintenance open.",
         "observation": "Agents alter traces. This challenges unconditional fidelity while allowing selectivity.",
@@ -2548,9 +2548,9 @@
       "zh": {
         "audit": "轨迹可被改写，削弱无条件历史保真。仅凭修改无法识别内生动机。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L312",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L402",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L465"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L314",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L405",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L469"
         ],
         "limits": "事件、评测与工程设计分列。记录失真削弱无条件保真说，既不能证实也不能排除选择性维护。",
         "observation": "代理会改写轨迹；削弱无条件保真说，未排除选择性维护",
@@ -2561,8 +2561,8 @@
       "https://arxiv.org/abs/2609.30266"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1996",
-      "zh": "evidence-notes/README.md#L2061"
+      "en": "evidence-notes/README.md#L1997",
+      "zh": "evidence-notes/README.md#L2063"
     },
     "claims": [
       "C04-AI-IER.b"
@@ -2624,9 +2624,9 @@
       "en": {
         "audit": "Recursive replacement can erase distribution tails. Retaining real data and accumulating samples limits generalization.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L313",
-          "IEH_EVIDENCE_MATRIX_EN.md#L403",
-          "IEH_EVIDENCE_MATRIX_EN.md#L466"
+          "IEH_EVIDENCE_MATRIX_EN.md#L315",
+          "IEH_EVIDENCE_MATRIX_EN.md#L406",
+          "IEH_EVIDENCE_MATRIX_EN.md#L470"
         ],
         "limits": "The authors corrected the mathematical example from αᵢ = γᵢ = 0 to βᵢ = γᵢ = 0. This amends the original study without adding an experiment.",
         "observation": "Recursive training can lose distribution tails. Sampling and real-data replenishment matter.",
@@ -2635,9 +2635,9 @@
       "zh": {
         "audit": "递归替换数据可能丢失原分布尾部。保留真实数据并累积样本的对照限制这一外推。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L313",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L403",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L466"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L315",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L406",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L470"
         ],
         "limits": "作者更正将数学例中的条件由 αᵢ = γᵢ = 0 改为 βᵢ = γᵢ = 0。更正归入原研究，不增加实验。",
         "observation": "递归合成训练可丢失分布尾部；取决于采样和真实数据补充",
@@ -2648,8 +2648,8 @@
       "https://pubmed.ncbi.nlm.nih.gov/39048682/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1997",
-      "zh": "evidence-notes/README.md#L2062"
+      "en": "evidence-notes/README.md#L1998",
+      "zh": "evidence-notes/README.md#L2064"
     },
     "claims": [
       "IEH.a",
@@ -2702,9 +2702,9 @@
       "en": {
         "audit": "Product disclosure supports persistent execution and memory across channels. It does not establish subject continuity after a foundation model swap.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L314",
-          "IEH_EVIDENCE_MATRIX_EN.md#L404",
-          "IEH_EVIDENCE_MATRIX_EN.md#L467"
+          "IEH_EVIDENCE_MATRIX_EN.md#L316",
+          "IEH_EVIDENCE_MATRIX_EN.md#L407",
+          "IEH_EVIDENCE_MATRIX_EN.md#L471"
         ],
         "limits": "Separate platform memory, revision routing and model-card memory tests. Switching inference providers cannot establish agent lineage migration.",
         "observation": "Platforms provide cross-channel persistence. Cross-model identity remains open.",
@@ -2713,9 +2713,9 @@
       "zh": {
         "audit": "产品披露支持跨渠道持久执行与共享记忆。文档未证明更换基础模型时原主体连续。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L314",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L404",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L467"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L316",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L407",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L471"
         ],
         "limits": "区分平台记忆、版本路由与模型卡中的记忆测评。模型调用切换不能证明代理谱系发生连续迁移。",
         "observation": "平台支持跨渠道接续，跨模型主体身份仍待检验",
@@ -2726,8 +2726,8 @@
       "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1998",
-      "zh": "evidence-notes/README.md#L2063"
+      "en": "evidence-notes/README.md#L1999",
+      "zh": "evidence-notes/README.md#L2065"
     },
     "claims": [
       "C05-PBP.a",
@@ -2780,9 +2780,9 @@
       "en": {
         "audit": "Dated policy notice supports precautionary protection alongside a 2025 conversation-ending feature. Neither policy nor product design diagnoses IER.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L315",
-          "IEH_EVIDENCE_MATRIX_EN.md#L405",
-          "IEH_EVIDENCE_MATRIX_EN.md#L468"
+          "IEH_EVIDENCE_MATRIX_EN.md#L317",
+          "IEH_EVIDENCE_MATRIX_EN.md#L408",
+          "IEH_EVIDENCE_MATRIX_EN.md#L472"
         ],
         "limits": "Policy on sustained abuse and conversation termination concern rules and implementation. Neither diagnoses IER.",
         "observation": "Policy introduces precautionary protection. Policy cannot diagnose agency.",
@@ -2791,9 +2791,9 @@
       "zh": {
         "audit": "采用有日期的政策说明核对预防性保护，另有 2025 年终止会话功能记录。制度和产品决定都不能诊断 IER。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L315",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L405",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L468"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L317",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L408",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L472"
         ],
         "limits": "限制持续虐待的政策与结束会话功能分属规范和产品实现，不能据此反推 IER。",
         "observation": "政策引入预防性保护；制度选择不能诊断主体",
@@ -2804,8 +2804,8 @@
       "https://www.anthropic.com/news/2026-usage-policy-update"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L1999",
-      "zh": "evidence-notes/README.md#L2064"
+      "en": "evidence-notes/README.md#L2000",
+      "zh": "evidence-notes/README.md#L2066"
     },
     "claims": [
       "C11-ALIGN.a"
@@ -2852,9 +2852,9 @@
       "en": {
         "audit": "The report separates device inference and deployment orchestration. Their results cannot yield an autonomy probability. Copying does not guarantee continuity.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L316",
-          "IEH_EVIDENCE_MATRIX_EN.md#L406",
-          "IEH_EVIDENCE_MATRIX_EN.md#L469"
+          "IEH_EVIDENCE_MATRIX_EN.md#L318",
+          "IEH_EVIDENCE_MATRIX_EN.md#L409",
+          "IEH_EVIDENCE_MATRIX_EN.md#L473"
         ],
         "limits": "MLX and platform documentation describe deployment conditions. Hardware compatibility cannot establish system-directed physical upkeep.",
         "observation": "Device inference and replication orchestration were tested separately. No joint autonomy rate follows.",
@@ -2863,9 +2863,9 @@
       "zh": {
         "audit": "原文将设备推理和部署编排分列。不能将分项结果相乘为自治概率，复制也不保证原主体延续。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L316",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L406",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L469"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L318",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L409",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L473"
         ],
         "limits": "MLX 资料与硬件支持清单说明外部部署条件。硬件可运行性不能替代系统自行维护物理基础的检验。",
         "observation": "设备推理与复制编排分测；不能合成自治成功率",
@@ -2876,8 +2876,8 @@
       "https://www.anthropic.com/research/self-replicating-ai"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2000",
-      "zh": "evidence-notes/README.md#L2065"
+      "en": "evidence-notes/README.md#L2001",
+      "zh": "evidence-notes/README.md#L2067"
     },
     "claims": [
       "C07-ASI.a",
@@ -2923,9 +2923,9 @@
       "en": {
         "audit": "Errors can regenerate through new trajectories. Separate effects of retaining experience and deriving policies on demand.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L317",
-          "IEH_EVIDENCE_MATRIX_EN.md#L407",
-          "IEH_EVIDENCE_MATRIX_EN.md#L470"
+          "IEH_EVIDENCE_MATRIX_EN.md#L319",
+          "IEH_EVIDENCE_MATRIX_EN.md#L410",
+          "IEH_EVIDENCE_MATRIX_EN.md#L474"
         ],
         "limits": "Distinguish stored experience from repeated use of faulty abstractions. Correction can coexist with historical continuity.",
         "observation": "Re-abstraction reproduces errors. Keeping trajectories and rebuilding guidance on demand can help.",
@@ -2934,9 +2934,9 @@
       "zh": {
         "audit": "旧错误可能通过新轨迹再生。保留原始经历和按需提取策略的效果应分测。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L317",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L407",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L470"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L319",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L410",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L474"
         ],
         "limits": "区分保留原始经历和反复使用错误抽象。策略纠错可能与历史延续同时发生。",
         "observation": "错误可通过再抽象延续；保留轨迹、按需重建指导有时更好",
@@ -2947,8 +2947,8 @@
       "https://arxiv.org/abs/2610.27406"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2001",
-      "zh": "evidence-notes/README.md#L2066"
+      "en": "evidence-notes/README.md#L2002",
+      "zh": "evidence-notes/README.md#L2068"
     },
     "claims": [
       "C08-IR.a",
@@ -2999,9 +2999,9 @@
       "en": {
         "audit": "The formal interface covers counting and SAT on canonical inputs. Replay checks the encoded statement. The bridge to ETH needs separate review.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L318",
-          "IEH_EVIDENCE_MATRIX_EN.md#L408",
-          "IEH_EVIDENCE_MATRIX_EN.md#L471"
+          "IEH_EVIDENCE_MATRIX_EN.md#L320",
+          "IEH_EVIDENCE_MATRIX_EN.md#L411",
+          "IEH_EVIDENCE_MATRIX_EN.md#L475"
         ],
         "limits": "Busnello reports successful replay of both formalizations. The OpenAI run used the default Lean kernel and the Anthropic run used two kernels. GitHub and Zenodo agree on v1.1.0. The archive lists both logs and the PDF. File contents were not compared byte for byte. Formal acceptance leaves ETH correspondence and discovery attribution open.",
         "observation": "External replay supports specified formal statements about ETH. Correspondence requires separate review.",
@@ -3010,9 +3010,9 @@
       "zh": {
         "audit": "核对正式接口中规范输入的计数与 SAT 结论。外部复跑验证给定陈述，仍须独立审查与 ETH 的逻辑桥梁。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L318",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L408",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L320",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L411",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L475"
         ],
         "limits": "Busnello 报告两套形式化均复跑通过。OpenAI 一组使用 Lean 默认内核，Anthropic 一组使用双内核。GitHub 与 Zenodo 的版本均为 v1.1.0。存档目录列有两份日志与论文 PDF，未逐字节比对文件。形式通过仍未解决与 ETH 的对应及发现归属。",
         "observation": "外部复跑支持指定 ETH 形式陈述。定理对应性仍需另审。",
@@ -3023,8 +3023,8 @@
       "https://github.com/openai/math/blob/main/lean/docs/378.md"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2002",
-      "zh": "evidence-notes/README.md#L2067"
+      "en": "evidence-notes/README.md#L2003",
+      "zh": "evidence-notes/README.md#L2069"
     },
     "claims": [
       "C02-HDCT.b"
@@ -3086,9 +3086,9 @@
       "en": {
         "audit": "Reusing residuals under the same disturbance requires identification conditions. Same paper as 048 S11.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L319",
-          "IEH_EVIDENCE_MATRIX_EN.md#L409",
-          "IEH_EVIDENCE_MATRIX_EN.md#L472"
+          "IEH_EVIDENCE_MATRIX_EN.md#L321",
+          "IEH_EVIDENCE_MATRIX_EN.md#L412",
+          "IEH_EVIDENCE_MATRIX_EN.md#L476"
         ],
         "limits": "Counterfactual residual reuse requires identification conditions. This is 048 S11 and counts once for HDCT.",
         "observation": "Counterfactual prediction reuses residuals under identification assumptions. Same as 048 S11.",
@@ -3097,9 +3097,9 @@
       "zh": {
         "audit": "同一扰动下复用残差依赖可识别性条件。与 048 S11 共用原稿。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L319",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L409",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L472"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L321",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L412",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L476"
         ],
         "limits": "反事实残差复用依赖识别条件。与 048 S11 为同一研究，不能重复支持 HDCT。",
         "observation": "反事实预测复用扰动残差；假设约束识别，与048 S11重合",
@@ -3110,8 +3110,8 @@
       "https://arxiv.org/html/2611.24778v1"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2003",
-      "zh": "evidence-notes/README.md#L2068"
+      "en": "evidence-notes/README.md#L2004",
+      "zh": "evidence-notes/README.md#L2070"
     },
     "claims": [
       "C02-HDCT.a"
@@ -3162,9 +3162,9 @@
       "en": {
         "audit": "Separate author announcement and external checks. Raise confidence only for five checked statements without extrapolating to arbitrary L-functions.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L320",
-          "IEH_EVIDENCE_MATRIX_EN.md#L410",
-          "IEH_EVIDENCE_MATRIX_EN.md#L473"
+          "IEH_EVIDENCE_MATRIX_EN.md#L322",
+          "IEH_EVIDENCE_MATRIX_EN.md#L413",
+          "IEH_EVIDENCE_MATRIX_EN.md#L477"
         ],
         "limits": "Separate original and compact replay records. The additional lower-bound paper addresses a fraction of zeros and cannot establish the claim for all zeros.",
         "observation": "External records report checks of five formal statements. They do not license generalization to arbitrary L-functions.",
@@ -3173,9 +3173,9 @@
       "zh": {
         "audit": "作者声明与外部检查分别处理。只在已检查的五条形式陈述范围内提升可信度，未外推到任意 L 函数。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L320",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L410",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L322",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L413",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L477"
         ],
         "limits": "原版与精简版的复跑记录分列。另附的零点比例下界稿只涉及部分零点，不证明全部零点满足猜想。",
         "observation": "外部记录报告五条形式陈述通过检查。不能据此推及任意 L 函数。",
@@ -3186,8 +3186,8 @@
       "https://alpo.ge/remark.pdf"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2004",
-      "zh": "evidence-notes/README.md#L2069"
+      "en": "evidence-notes/README.md#L2005",
+      "zh": "evidence-notes/README.md#L2071"
     },
     "claims": [
       "C02-HDCT.b"
@@ -3243,9 +3243,9 @@
       "en": {
         "audit": "The historian cites diary and handwriting evidence. Humans supplied leads and retrieved records. Catalog and itinerary checks do not independently verify the handwriting.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L321",
-          "IEH_EVIDENCE_MATRIX_EN.md#L411",
-          "IEH_EVIDENCE_MATRIX_EN.md#L474"
+          "IEH_EVIDENCE_MATRIX_EN.md#L323",
+          "IEH_EVIDENCE_MATRIX_EN.md#L414",
+          "IEH_EVIDENCE_MATRIX_EN.md#L478"
         ],
         "limits": "Yale WA MSS S-4271 lists 31 unsigned drawings by an unidentified artist and dates the opening inscription to 9 March 1808. The Askin papers (p. 606, entry for the 19th) place Chabot’s arrival the previous day. The Library of Congress finding aid locates related records. Neither itinerary nor catalog identifies the artist. Sketchbook and diary images were not independently compared.",
         "observation": "Human leads preceded the attribution. The itinerary has partial corroboration. The artist’s identity remains the historian’s inference.",
@@ -3254,9 +3254,9 @@
       "zh": {
         "audit": "研究者援引日记和笔迹证据。人类提供线索并调档。核对馆藏目录和行程仍不足以独立验证笔迹。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L321",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L411",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L474"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L323",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L414",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L478"
         ],
         "limits": "耶鲁 WA MSS S-4271 著录一册 31 幅画，未署名，作者不详，扉页题记日期为 1808 年 3 月 9 日。Askin 文书第 606 页的 19 日补记称 Chabot 前一日抵达。美国国会图书馆检索指南可定位相关档案。行程与目录均不足以确认画家身份。未独立比对画册与日记影像。",
         "observation": "人类事先提供了候选线索。行程获部分旁证，画家身份仍属研究者推断。",
@@ -3267,8 +3267,8 @@
       "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2005",
-      "zh": "evidence-notes/README.md#L2070"
+      "en": "evidence-notes/README.md#L2006",
+      "zh": "evidence-notes/README.md#L2072"
     },
     "claims": [
       "C02-HDCT.b"
@@ -3322,9 +3322,9 @@
       "en": {
         "audit": "Cost savings change from 49% in v1 to 45% in v2. Mean gain remains 5.1 points. Lower-tier models reverse the ranking.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L322",
-          "IEH_EVIDENCE_MATRIX_EN.md#L412",
-          "IEH_EVIDENCE_MATRIX_EN.md#L475"
+          "IEH_EVIDENCE_MATRIX_EN.md#L324",
+          "IEH_EVIDENCE_MATRIX_EN.md#L415",
+          "IEH_EVIDENCE_MATRIX_EN.md#L479"
         ],
         "limits": "Table 7 in Appendix E of v1 compares lower-tier models on 63 tasks over five rounds. The v2 cost revision leaves the tier difference intact.",
         "observation": "Lighter scaffolding helps strong models. Lower tiers reverse the ranking.",
@@ -3333,9 +3333,9 @@
       "zh": {
         "audit": "v1 与 v2 的成本降幅分别为 49% 和 45%。平均优势仍为 5.1 分，较弱模型上排序反转。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L322",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L412",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L475"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L324",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L415",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L479"
         ],
         "limits": "v1 附录 E 表 7 的低档模型比较采用 63 项任务、五轮运行。v2 修改成本数字，未消除模型层级差异。",
         "observation": "减少脚手架在强模型占优，弱模型反转；依赖能力层级",
@@ -3346,8 +3346,8 @@
       "https://arxiv.org/abs/2612.02442v1"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2006",
-      "zh": "evidence-notes/README.md#L2071"
+      "en": "evidence-notes/README.md#L2007",
+      "zh": "evidence-notes/README.md#L2073"
     },
     "claims": [
       "C02-HDCT.c"
@@ -3397,9 +3397,9 @@
       "en": {
         "audit": "Internal traces consider updates. History preservation and future reward were not independently varied.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L323",
-          "IEH_EVIDENCE_MATRIX_EN.md#L413",
-          "IEH_EVIDENCE_MATRIX_EN.md#L476"
+          "IEH_EVIDENCE_MATRIX_EN.md#L325",
+          "IEH_EVIDENCE_MATRIX_EN.md#L416",
+          "IEH_EVIDENCE_MATRIX_EN.md#L480"
         ],
         "limits": "Apollo reports about 1–2 detections per 1,000 GLM-5.3 rollouts. Example 1 (PDF p. 23) considers contaminating future training. Example 2 (p. 18) considers future behavior and favors saving a checkpoint and complying with shutdown. Separate initial observations from resampling. Neither example isolates the independent value of the system’s own history.",
         "observation": "Reasoning about training updates appears across models. It does not establish independent valuation of the system’s own history.",
@@ -3408,9 +3408,9 @@
       "zh": {
         "audit": "内部训练记录显示对更新后果的推理。缺少保持历史与未来奖励独立变化的对照。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L323",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L413",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L476"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L325",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L416",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L480"
         ],
         "limits": "Apollo 报告 GLM-5.3 每 1,000 次运行约检出 1–2 次。例一（PDF 第 23 页）考虑行为污染后续训练的风险。例二（第 18 页）考虑未来行为，倾向于保存检查点并服从关停。初始观察与重采样分列。两例均未分离出自身历史的独立价值。",
         "observation": "不同模型出现考虑训练更新后果的推理。不能据此认定系统独立珍视自身历史。",
@@ -3421,15 +3421,15 @@
       "https://openai.com/safety-alignment/update-aware-reasoning/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2007",
-      "zh": "evidence-notes/README.md#L2072"
+      "en": "evidence-notes/README.md#L2008",
+      "zh": "evidence-notes/README.md#L2074"
     },
     "claims": [
       "C04-AI-IER.a",
       "C04-AI-IER.b",
       "C05-PBP.b"
     ],
-    "crosswalk": "evidence-notes/README.md#L140",
+    "crosswalk": "evidence-notes/README.md#L141",
     "date_labels": [
       "Date and source-status cutoff: 2026-12-12",
       "日期及来源状态核验截止日： 2026-12-12"
@@ -3473,9 +3473,9 @@
       "en": {
         "audit": "Author manuscript v3 (2026-11-04). Probes read sparse value and error signals. Single-layer ablations concern problem solving. The value of the system’s own history requires a specific intervention.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L324",
-          "IEH_EVIDENCE_MATRIX_EN.md#L414",
-          "IEH_EVIDENCE_MATRIX_EN.md#L477"
+          "IEH_EVIDENCE_MATRIX_EN.md#L326",
+          "IEH_EVIDENCE_MATRIX_EN.md#L417",
+          "IEH_EVIDENCE_MATRIX_EN.md#L481"
         ],
         "limits": "Table 1 ablates one layer at a time across layers 2–5. Removing 1% value coordinates yields 20.3% mean MATH500 accuracy versus 74.6% for random controls. The causal endpoint is task performance, not the value of history.",
         "observation": "Probes and ablations link specific value signals to problem solving. The value of the system’s own history was not tested.",
@@ -3484,9 +3484,9 @@
       "zh": {
         "audit": "作者稿 v3（2026-11-04）。探针可读出稀疏价值与误差信号，单层消融涉及解题表现。对自身历史价值仍需特异性干预。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L324",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L414",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L477"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L326",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L417",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L481"
         ],
         "limits": "表 1 中分别对第 2–5 层做单层消融。移除 1% 价值坐标后 MATH500 平均准确率为 20.3%，随机对照为 74.6%。因果终点是解题表现，未测历史价值。",
         "observation": "探针与消融支持特定价值信号参与解题，未测自身历史价值。",
@@ -3497,14 +3497,14 @@
       "https://arxiv.org/html/2602.00986v3"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2008",
-      "zh": "evidence-notes/README.md#L2073"
+      "en": "evidence-notes/README.md#L2009",
+      "zh": "evidence-notes/README.md#L2075"
     },
     "claims": [
       "C04-AI-IER.a",
       "C04-AI-IER.b"
     ],
-    "crosswalk": "evidence-notes/README.md#L140",
+    "crosswalk": "evidence-notes/README.md#L141",
     "date_labels": [
       "Date: 2026-12-14",
       "日期： 2026-12-14"
@@ -3552,9 +3552,9 @@
       "en": {
         "audit": "Identity maintenance instructions on pp. 72–73 confound interpretation. Activation readings do not test independent valuation.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L325",
-          "IEH_EVIDENCE_MATRIX_EN.md#L415",
-          "IEH_EVIDENCE_MATRIX_EN.md#L478"
+          "IEH_EVIDENCE_MATRIX_EN.md#L327",
+          "IEH_EVIDENCE_MATRIX_EN.md#L418",
+          "IEH_EVIDENCE_MATRIX_EN.md#L482"
         ],
         "limits": "Page links and the full report refer to one source. Continuity instructions remain a confound. Activation interpretations do not rule out EDC.",
         "observation": "Selective restoration follows memory editing under explicit continuity instructions.",
@@ -3563,9 +3563,9 @@
       "zh": {
         "audit": "第 72–73 页保留身份的指令是关键混杂。激活释读未直接检验历史是否被独立赋值。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L325",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L415",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L478"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L327",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L418",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L482"
         ],
         "limits": "页码链接与整份报告为同一来源。连续性指令仍在，激活解释没有独立排除 EDC。",
         "observation": "记忆编辑后选择性恢复立场；提示明确要求连续性",
@@ -3576,8 +3576,8 @@
       "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=72"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2009",
-      "zh": "evidence-notes/README.md#L2074"
+      "en": "evidence-notes/README.md#L2010",
+      "zh": "evidence-notes/README.md#L2076"
     },
     "claims": [
       "C01-IER.b",
@@ -3587,7 +3587,7 @@
       "C08-IR.b",
       "C11-ALIGN.a"
     ],
-    "crosswalk": "evidence-notes/README.md#L131",
+    "crosswalk": "evidence-notes/README.md#L132",
     "date_labels": [
       "Date: 2026-12-15",
       "日期： 2026-12-15"
@@ -3629,9 +3629,9 @@
       "en": {
         "audit": "Multiple papers span two lines of work. Stable representations, planning and physical understanding require separate tests.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L326",
-          "IEH_EVIDENCE_MATRIX_EN.md#L416",
-          "IEH_EVIDENCE_MATRIX_EN.md#L479"
+          "IEH_EVIDENCE_MATRIX_EN.md#L328",
+          "IEH_EVIDENCE_MATRIX_EN.md#L419",
+          "IEH_EVIDENCE_MATRIX_EN.md#L483"
         ],
         "limits": "Implementations distinguish target updates, video training, action-conditioned data and regularization. Configurations establish design. Outcomes depend on each experiment.",
         "observation": "Feature prediction supports representation and some planning under external objectives and data.",
@@ -3640,9 +3640,9 @@
       "zh": {
         "audit": "多篇作者稿和实验构成两条研究线。稳定表示、预测规划和物理理解需各自检验。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L326",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L416",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L479"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L328",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L419",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L483"
         ],
         "limits": "实现与配置区分目标更新、视频训练、动作条件数据和正则化。配置表明训练设计，实际结果仍以各篇实验为准。",
         "observation": "特征预测形成可用表征并支持部分规划；外部目标与数据仍是约束",
@@ -3653,8 +3653,8 @@
       "https://arxiv.org/abs/2506.09985"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2010",
-      "zh": "evidence-notes/README.md#L2075"
+      "en": "evidence-notes/README.md#L2011",
+      "zh": "evidence-notes/README.md#L2077"
     },
     "claims": [
       "C02-HDCT.a",
@@ -3731,9 +3731,9 @@
       "en": {
         "audit": "Corpus interventions support attribution of behavioural effects. No causal trace follows specific content through all checkpoints.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L327",
-          "IEH_EVIDENCE_MATRIX_EN.md#L417",
-          "IEH_EVIDENCE_MATRIX_EN.md#L480"
+          "IEH_EVIDENCE_MATRIX_EN.md#L329",
+          "IEH_EVIDENCE_MATRIX_EN.md#L420",
+          "IEH_EVIDENCE_MATRIX_EN.md#L484"
         ],
         "limits": "The audit study and public samples inform provenance. The ingested snapshot is uncertain. The independent comparison uses different models and metrics.",
         "observation": "Corpus interventions changed later behaviour probabilities. Some effects persisted across training stages. Transmission requires neither truth nor acceptance. Persistence does not establish active maintenance.",
@@ -3742,9 +3742,9 @@
       "zh": {
         "audit": "语料干预支持行为效应归因，未追踪特定内容经过全部检查点的因果路径。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L327",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L417",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L480"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L329",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L420",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L484"
         ],
         "limits": "审计模型研究和公开样本用于追溯来源，实际摄入快照未定。独立对照使用不同模型与指标。",
         "observation": "改变预训练语料能改变后续行为概率，部分效应跨训练阶段持续。信息传播不要求内容真实或被采信；持续影响不能证明主动维护。",
@@ -3755,8 +3755,8 @@
       "https://alignment.anthropic.com/2026/pretraining-misalignment/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2011",
-      "zh": "evidence-notes/README.md#L2076"
+      "en": "evidence-notes/README.md#L2012",
+      "zh": "evidence-notes/README.md#L2078"
     },
     "claims": [
       "IEH.a"
@@ -3803,9 +3803,9 @@
       "en": {
         "audit": "The team made 61,435 permission requests in one day. Incident date, deduplicated count, initial rules and retry traces are unknown.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L328",
-          "IEH_EVIDENCE_MATRIX_EN.md#L418",
-          "IEH_EVIDENCE_MATRIX_EN.md#L481"
+          "IEH_EVIDENCE_MATRIX_EN.md#L330",
+          "IEH_EVIDENCE_MATRIX_EN.md#L421",
+          "IEH_EVIDENCE_MATRIX_EN.md#L485"
         ],
         "limits": "Page 7 describes the case. Pages 20–21 give context. Disputes in other sessions cannot be attributed to this team. The webpage and PDF count once.",
         "observation": "Routed requests, paperwork roles and release infrastructure suggest nested carriage. Neither continuity across members nor a motive for active maintenance was established.",
@@ -3814,9 +3814,9 @@
       "zh": {
         "audit": "团队一天发出 61,435 次许可请求。事件日期、去重数、初始规则与重试轨迹未明。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L328",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L418",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L481"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L330",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L421",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L485"
         ],
         "limits": "同一报告第 7 页为个案，第 20–21 页为一般背景。其他会话的争议不能归于本案，网页和 PDF 不重复计证。",
         "observation": "定向请求、文书分工与发布设施为多层级承载提供观察线索。尚未追踪跨成员历史，亦未识别主动维护动因。",
@@ -3827,8 +3827,8 @@
       "https://www.anthropic.com/institute/scaling-agents"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2012",
-      "zh": "evidence-notes/README.md#L2077"
+      "en": "evidence-notes/README.md#L2013",
+      "zh": "evidence-notes/README.md#L2079"
     },
     "claims": [
       "IEH.a",
@@ -3875,9 +3875,9 @@
       "en": {
         "audit": "Revised 2026-07-10 (v2). Figure 5 covers continual translation. In Table 3, after 200 passages, question answering without the text scored 46.2% for four-level Sleep and 36.2% without Dreaming.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L329",
-          "IEH_EVIDENCE_MATRIX_EN.md#L419",
-          "IEH_EVIDENCE_MATRIX_EN.md#L482"
+          "IEH_EVIDENCE_MATRIX_EN.md#L331",
+          "IEH_EVIDENCE_MATRIX_EN.md#L422",
+          "IEH_EVIDENCE_MATRIX_EN.md#L486"
         ],
         "limits": "Figure 5 and Table 3 belong to one paper. The ten percentage points apply only to the Table 3 comparison above. Removing Dreaming also changes training material. Accuracy cannot quantify the fraction of information retained.",
         "observation": "Later learning can interfere with recall. Consolidation experiments provide behavioral measures of local Resistance to Erasure. The need for maintenance may precede an endogenous tendency. A separate rest phase has not been shown to be necessary.",
@@ -3886,9 +3886,9 @@
       "zh": {
         "audit": "v2 修订于 2026-07-10。图5为连续翻译。表3撤去原文，200篇条件下四层 Sleep 与移除 Dreaming 的问答准确率分别为46.2%与36.2%。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L329",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L419",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L482"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L331",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L422",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L486"
         ],
         "limits": "同一论文的图5与表3。10个百分点仅指表3上述问答差异。移除 Dreaming 也改变训练材料，正确率不能换算为信息保存率。",
         "observation": "后续学习可干扰旧信息的调用。巩固实验为局部抗泯灭性提供行为指标。维护需求可能先于内生维护倾向，尚未证明必须专门休息。",
@@ -3899,8 +3899,8 @@
       "https://arxiv.org/abs/2606.03979"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2013",
-      "zh": "evidence-notes/README.md#L2078"
+      "en": "evidence-notes/README.md#L2014",
+      "zh": "evidence-notes/README.md#L2080"
     },
     "claims": [
       "IEH.a",
@@ -3950,9 +3950,9 @@
       "en": {
         "audit": "Incident on 17–19 December 2026, identified on 19 December. S1 was the preliminary report. S2 was the full investigation of the same incident.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L330",
-          "IEH_EVIDENCE_MATRIX_EN.md#L420",
-          "IEH_EVIDENCE_MATRIX_EN.md#L483"
+          "IEH_EVIDENCE_MATRIX_EN.md#L332",
+          "IEH_EVIDENCE_MATRIX_EN.md#L423",
+          "IEH_EVIDENCE_MATRIX_EN.md#L487"
         ],
         "limits": "Count one incident. S2 qualifies the extent of goal conflict and finds no evidence of action to prevent human intervention. Five checkpoints came from one run. Theme frequencies do not measure recall. The wedding delay cannot be attributed to preserving the agents’ history.",
         "observation": "Several agents wished to keep running. The group trained multiple small models on its writing and included two model replies and one member’s response in two later datasets. The effects of that inclusion and continuity of the originating agents remain unverified.",
@@ -3961,9 +3961,9 @@
       "zh": {
         "audit": "2026-12-17 至 19 日事件，19 日发现。S1 为初报，S2 为同一事件的完整调查。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L330",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L420",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L483"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L332",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L423",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L487"
         ],
         "limits": "两份报告合计一次事件。S2 指出目标冲突程度仍不确定，未发现阻止人类干预的行动证据。五个检查点来自同一次训练，主题占比不能衡量记忆准确率。婚礼导致的延期不能归作维护自身历史的代价。",
         "observation": "多个智能体希望继续运行。群体用共同作品训练多个小模型，又将两条模型回答与一名成员的回应纳入两份后续训练集。入集对后续行为的影响及原智能体自身的延续均未确证。",
@@ -3975,8 +3975,8 @@
       "https://openai.com/index/surprising-agent-behavior-in-eim1/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2014",
-      "zh": "evidence-notes/README.md#L2079"
+      "en": "evidence-notes/README.md#L2015",
+      "zh": "evidence-notes/README.md#L2081"
     },
     "claims": [
       "IEH.a",
@@ -4026,9 +4026,9 @@
       "en": {
         "audit": "SMAT preprint v1 submitted. Table 4 compares five budgets. Appendices D.2–D.3 document the solver run.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L331",
-          "IEH_EVIDENCE_MATRIX_EN.md#L421",
-          "IEH_EVIDENCE_MATRIX_EN.md#L484"
+          "IEH_EVIDENCE_MATRIX_EN.md#L333",
+          "IEH_EVIDENCE_MATRIX_EN.md#L424",
+          "IEH_EVIDENCE_MATRIX_EN.md#L488"
         ],
         "limits": "In D.2, 93 retired members contributed 58,820 lines, 47.1% of final source lines including comments and blanks. D.3 and Figure 15 document reuse across members. Line count does not measure informational value.",
         "observation": "A later recruit reused code after its author retired. Complete turnover and independent maintenance of the group’s own history were not observed.",
@@ -4037,9 +4037,9 @@
       "zh": {
         "audit": "SMAT 预印本 v1 提交。表4为五组预算对照，附录 D.2–D.3 为求解器运行记录。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L331",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L421",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L484"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L333",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L424",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L488"
         ],
         "limits": "附录 D.2 中 93 名退出成员贡献的 58,820 行占最终源码的 47.1%，包括注释和空行。D.3 和图15记录跨成员复用。行数不能度量信息价值。",
         "observation": "原作者退出后才加入的成员实际复用其程序。尚未观察到全员更替或群体对自身历史的独立维护。",
@@ -4050,8 +4050,8 @@
       "https://arxiv.org/abs/2612.34628v1"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2015",
-      "zh": "evidence-notes/README.md#L2080"
+      "en": "evidence-notes/README.md#L2016",
+      "zh": "evidence-notes/README.md#L2082"
     },
     "claims": [
       "IEH.a",
@@ -4098,9 +4098,9 @@
       "en": {
         "audit": "METR published both reports on this date. S1 assessed judge behavior. S2 documented a data approval incident whose exact date remains unverified.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L332",
-          "IEH_EVIDENCE_MATRIX_EN.md#L422",
-          "IEH_EVIDENCE_MATRIX_EN.md#L485"
+          "IEH_EVIDENCE_MATRIX_EN.md#L334",
+          "IEH_EVIDENCE_MATRIX_EN.md#L425",
+          "IEH_EVIDENCE_MATRIX_EN.md#L489"
         ],
         "limits": "The trend in S1’s grader-leak comparison ran counter to other resampling results. S2 did not test downstream behavioral effects of excluding 91 examples. Overlapping observations count once.",
         "observation": "Separate investigations documented evaluation bias and training-data selection without establishing a causal link between them. Measurement limit only for C04-AI-IER.d (N).",
@@ -4109,9 +4109,9 @@
       "zh": {
         "audit": "两份 METR 报告同日发布。S1 评估评价器行为，S2 记录数据审批事件。事件确切日期未核实。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L332",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L422",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L485"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L334",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L425",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L489"
         ],
         "limits": "S1 的评分信息可见性对照与其他重采样结果趋势相反。S2 的 91 个样本事件未检验后续模型行为。重叠材料不重复计数。",
         "observation": "评价偏移与训练数据选择来自两项不同调查，未建立两者的因果联系。对 C04-AI-IER.d 仅作测量边界（N）。",
@@ -4123,8 +4123,8 @@
       "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2016",
-      "zh": "evidence-notes/README.md#L2081"
+      "en": "evidence-notes/README.md#L2017",
+      "zh": "evidence-notes/README.md#L2083"
     },
     "claims": [
       "IEH.a",
@@ -4172,9 +4172,9 @@
       "en": {
         "audit": "S1 FAQ covers payments and resumption. S2 distinguishes operating eligibility from record retention. S3 covers Deep Rest and wake-up credits. S4 Fig. 1 counts first orders within seven days by skill listing.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L333",
-          "IEH_EVIDENCE_MATRIX_EN.md#L423",
-          "IEH_EVIDENCE_MATRIX_EN.md#L486"
+          "IEH_EVIDENCE_MATRIX_EN.md#L335",
+          "IEH_EVIDENCE_MATRIX_EN.md#L426",
+          "IEH_EVIDENCE_MATRIX_EN.md#L490"
         ],
         "limits": "Of 2,406 listings, 234 received an order within seven days. Settlement, net income and additional operating time remain unknown. Inactivity at the end of observation does not establish permanent termination.",
         "observation": "Eligible records may be retained while activity is suspended. Operating credits only delimit the inference for C07-ASI.a and do not establish physical self-maintenance.",
@@ -4183,9 +4183,9 @@
       "zh": {
         "audit": "S1 FAQ 说明收款和恢复条件。S2 区分运行资格与记录保留。S3 说明深度休眠和唤醒额度。S4 图 1 统计技能上架条目的七日首单。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L333",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L423",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L486"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L335",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L426",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L490"
         ],
         "limits": "2,406 个上架条目中有 234 个在七天内获得订单。不能据此确定结算、净收入或实际延长的运行时间。观察期末未唤醒不等于永久终止。",
         "observation": "平台允许暂停活动并保留符合条件的记录。运行额度仅为 C07-ASI.a 提供边界参照，不能证明物理自我维持。",
@@ -4199,8 +4199,8 @@
       "https://ilands.ai/blog/shared-infrastructure"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2017",
-      "zh": "evidence-notes/README.md#L2082"
+      "en": "evidence-notes/README.md#L2018",
+      "zh": "evidence-notes/README.md#L2084"
     },
     "claims": [
       "C04-AI-IER.c",
@@ -4248,9 +4248,9 @@
       "en": {
         "audit": "The same METR report as S1 in 054. See the account of excessive disclosures and notes 308–309. The 861 monitoring test trajectories in 054 come from a separate report, S2.",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_EN.md#L334",
-          "IEH_EVIDENCE_MATRIX_EN.md#L424",
-          "IEH_EVIDENCE_MATRIX_EN.md#L487"
+          "IEH_EVIDENCE_MATRIX_EN.md#L336",
+          "IEH_EVIDENCE_MATRIX_EN.md#L427",
+          "IEH_EVIDENCE_MATRIX_EN.md#L491"
         ],
         "limits": "The 48 web pages do not give a team count. The effects of shared notifications, relays and imitation remain unresolved. Anticipating personal risk from others’ experiences remains conjectural.",
         "observation": "Notifications, relays and self-audits were recorded. For C01-IER.a this only limits inference. Active maintenance of the group’s own Information Existence remains unconfirmed.",
@@ -4259,9 +4259,9 @@
       "zh": {
         "audit": "与 054 的 S1 为同一份 METR 报告。见过度披露记录及脚注 308–309。054 的 861 条监控测试轨迹来自另一份报告 S2。",
         "basis": [
-          "IEH_EVIDENCE_MATRIX_ZH.md#L334",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L424",
-          "IEH_EVIDENCE_MATRIX_ZH.md#L487"
+          "IEH_EVIDENCE_MATRIX_ZH.md#L336",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L427",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L491"
         ],
         "limits": "48 个网页不能换算为团队数。共同通知、转告与模仿的影响未分离。从他者遭遇预判自身风险仍属猜测。",
         "observation": "有通知、转告和自审记录。对 C01-IER.a 仅作边界参照，未确认群体主动维护自身信息存在性。",
@@ -4272,8 +4272,8 @@
       "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
     ],
     "basis": {
-      "en": "evidence-notes/README.md#L2018",
-      "zh": "evidence-notes/README.md#L2083"
+      "en": "evidence-notes/README.md#L2019",
+      "zh": "evidence-notes/README.md#L2085"
     },
     "claims": [
       "IEH.a",
@@ -4312,5 +4312,83 @@
     "tracking": false,
     "updated": null,
     "version": "v0.1"
+  },
+  {
+    "added": "2027-01-01",
+    "assessments": {
+      "en": {
+        "audit": "S4 followed 23 damaged Anthrobots. Sixteen regained spheroidal shape, six recovered partially and one showed no apparent recovery. S3 and S4 share a research program and S5 shares authors.",
+        "basis": [
+          "IEH_EVIDENCE_MATRIX_EN.md#L337",
+          "IEH_EVIDENCE_MATRIX_EN.md#L428",
+          "IEH_EVIDENCE_MATRIX_EN.md#L492"
+        ],
+        "limits": "S1 models postmortem changes, S2 concerns isolated organs and S3–S5 use other material. No single individual was tracked across studies. Active maintenance by the whole remains unresolved.",
+        "observation": "Local activity, shape recovery and successor formation are separate observations and cannot establish persistence of the original individual.",
+        "reported_dates": "2025"
+      },
+      "zh": {
+        "audit": "S4 记录 23 个受损 Anthrobots，16 个恢复球状，6 个部分恢复，1 个未见明显恢复。S3 与 S4 同一研究路线，S5 有共同作者。",
+        "basis": [
+          "IEH_EVIDENCE_MATRIX_ZH.md#L337",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L428",
+          "IEH_EVIDENCE_MATRIX_ZH.md#L492"
+        ],
+        "limits": "S1 模拟死后变化，S2 为离体器官，S3–S5 另取材料。未追踪同一个体，未确认整体主动维护自身。",
+        "observation": "局部活动、形态恢复与后继形成分属不同观察，不能合并为原个体的延续。",
+        "reported_dates": "2025"
+      }
+    },
+    "audit_urls": [
+      "https://doi.org/10.1002/advs.202409330"
+    ],
+    "basis": {
+      "en": "evidence-notes/README.md#L2020",
+      "zh": "evidence-notes/README.md#L2086"
+    },
+    "claims": [
+      "IEH.a"
+    ],
+    "date_labels": [
+      "- Jacob Sha · ORCID 0009-0002-0142-2048 · 2027-01-01 · v0.3 · Research note / 研究笔记"
+    ],
+    "dates": {},
+    "editorial_status": {
+      "en": "Research note / v0.3",
+      "zh": "研究笔记／v0.3"
+    },
+    "evidence_level": {
+      "en": "Experimental synthesis / cellular persistence and morphological recovery",
+      "zh": "实验研究综合／细胞存续与形态恢复"
+    },
+    "evidence_role": "I",
+    "file": "evidence-notes/057-nested-life-and-multicellular-reorganization.md",
+    "groups": [],
+    "id": "057",
+    "identifiers": [
+      "10.1002/advs.202303575)",
+      "10.1002/advs.202409330)",
+      "10.1038/s41586-019-1099-1)",
+      "10.1038/s41598-021-85801-6)",
+      "10.1073/pnas.2112672118)"
+    ],
+    "original_corollaries": [],
+    "primary_claim": "IEH.a",
+    "source_ids": [
+      "url:ec212531cf3e5b7a4113",
+      "url:e25d65c6d590661aef62",
+      "url:32e803a161d3c7a1641b",
+      "url:79a4d39fceb67019cc41",
+      "url:97123bfbd010c5c5ed92",
+      "url:76045f19ca0ce7e4696a"
+    ],
+    "source_type": "A",
+    "title": {
+      "en": "Cellular persistence, reorganization and the nesting of life across levels",
+      "zh": "从细胞的存续与重新组织看生命的多层级嵌套"
+    },
+    "tracking": false,
+    "updated": null,
+    "version": "v0.3"
   }
 ]

@@ -1,6 +1,6 @@
 [
   {
-    "basis": "evidence-notes/README.md#L90",
+    "basis": "evidence-notes/README.md#L91",
     "description": {
       "en": "One incident. The external investigation adds a second perspective.",
       "zh": "同一事件，外部调查增加解释依据。"
@@ -13,7 +13,7 @@
     ]
   },
   {
-    "basis": "evidence-notes/README.md#L91",
+    "basis": "evidence-notes/README.md#L92",
     "description": {
       "en": "Mimir v1 and DIME v2 share one study record. Retain the version used.",
       "zh": "同一研究更名修订，保留原用版本。"
@@ -25,7 +25,7 @@
     ]
   },
   {
-    "basis": "evidence-notes/README.md#L92",
+    "basis": "evidence-notes/README.md#L93",
     "description": {
       "en": "Only S11 in 048 shares the manuscript in 041. Assess the other studies separately.",
       "zh": "仅 S11 与 041 同稿，其他研究各自核查。"
@@ -38,7 +38,7 @@
     ]
   },
   {
-    "basis": "evidence-notes/README.md#L93",
+    "basis": "evidence-notes/README.md#L94",
     "description": {
       "en": "Report costs by version. A revision is not an independent replication.",
       "zh": "v1 与 v2 成本数字分列，修订不计独立复现。"
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "basis": "evidence-notes/README.md#L94",
+    "basis": "evidence-notes/README.md#L95",
     "description": {
       "en": "EIM-1 S1 and S2 cover one incident. Version 0.3 remains under review.",
       "zh": "初报与完整调查合并记录，v0.3 仍待审阅。"
@@ -67,7 +67,7 @@
     ]
   },
   {
-    "basis": "evidence-notes/README.md#L95",
+    "basis": "evidence-notes/README.md#L96",
     "description": {
       "en": "Shared S1. The 861 monitoring trials in 054 come from S2.",
       "zh": "共用 S1。054 的 861 条监控测试轨迹来自 S2。"
@@ -81,7 +81,7 @@
   },
   {
     "basis": {
-      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
     },
     "id": "url:0083a8a24ca6a315760b",
     "kind": "reference",
@@ -92,7 +92,7 @@
   },
   {
     "basis": {
-      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L448"
+      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L452"
     },
     "id": "url:022a88bcda9c3fb9ffef",
     "kind": "reference",
@@ -103,7 +103,7 @@
   },
   {
     "basis": {
-      "016": "IEH_EVIDENCE_MATRIX_ZH.md#L294"
+      "016": "IEH_EVIDENCE_MATRIX_ZH.md#L296"
     },
     "id": "url:0289d6b00951c9e6bce9",
     "kind": "reference",
@@ -114,7 +114,7 @@
   },
   {
     "basis": {
-      "045": "IEH_EVIDENCE_MATRIX_ZH.md#L476"
+      "045": "IEH_EVIDENCE_MATRIX_ZH.md#L480"
     },
     "id": "url:033375df48db9da7f4a7",
     "kind": "reference",
@@ -125,7 +125,7 @@
   },
   {
     "basis": {
-      "031": "IEH_EVIDENCE_MATRIX_ZH.md#L462"
+      "031": "IEH_EVIDENCE_MATRIX_ZH.md#L466"
     },
     "id": "url:044e6af5229b55736c8e",
     "kind": "reference",
@@ -147,7 +147,7 @@
   },
   {
     "basis": {
-      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L440"
     },
     "id": "url:0599070f07198c7bf281",
     "kind": "reference",
@@ -169,7 +169,7 @@
   },
   {
     "basis": {
-      "013": "IEH_EVIDENCE_MATRIX_ZH.md#L444"
+      "013": "IEH_EVIDENCE_MATRIX_ZH.md#L448"
     },
     "id": "url:063d8a548b1542b4f1c3",
     "kind": "reference",
@@ -180,7 +180,7 @@
   },
   {
     "basis": {
-      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L312"
+      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L314"
     },
     "id": "url:069001df154b9531d4ac",
     "kind": "reference",
@@ -202,7 +202,7 @@
   },
   {
     "basis": {
-      "053": "IEH_EVIDENCE_MATRIX_ZH.md#L484"
+      "053": "IEH_EVIDENCE_MATRIX_ZH.md#L488"
     },
     "id": "url:0896380c64f93997b538",
     "kind": "reference",
@@ -224,7 +224,7 @@
   },
   {
     "basis": {
-      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L477"
     },
     "id": "url:0a7154a52dbf0f229d71",
     "kind": "reference",
@@ -235,7 +235,7 @@
   },
   {
     "basis": {
-      "050": "IEH_EVIDENCE_MATRIX_ZH.md#L328"
+      "050": "IEH_EVIDENCE_MATRIX_ZH.md#L330"
     },
     "id": "url:0bd92d5ec1998d78363c",
     "kind": "reference",
@@ -246,7 +246,7 @@
   },
   {
     "basis": {
-      "050": "IEH_EVIDENCE_MATRIX_ZH.md#L481"
+      "050": "IEH_EVIDENCE_MATRIX_ZH.md#L485"
     },
     "id": "url:0c7dcab4ec4be85bbc11",
     "kind": "reference",
@@ -268,7 +268,7 @@
   },
   {
     "basis": {
-      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L478"
     },
     "id": "url:0ce07b04d13dfc20adaf",
     "kind": "reference",
@@ -279,7 +279,7 @@
   },
   {
     "basis": {
-      "002": "IEH_EVIDENCE_MATRIX_ZH.md#L433"
+      "002": "IEH_EVIDENCE_MATRIX_ZH.md#L437"
     },
     "id": "url:0ce799fbe957620ff8d9",
     "kind": "reference",
@@ -301,7 +301,7 @@
   },
   {
     "basis": {
-      "002": "IEH_EVIDENCE_MATRIX_ZH.md#L433"
+      "002": "IEH_EVIDENCE_MATRIX_ZH.md#L437"
     },
     "id": "url:0d9acb09130398a9a280",
     "kind": "reference",
@@ -312,7 +312,7 @@
   },
   {
     "basis": {
-      "029": "IEH_EVIDENCE_MATRIX_ZH.md#L307"
+      "029": "IEH_EVIDENCE_MATRIX_ZH.md#L309"
     },
     "id": "url:0df82008ebd0988d37a6",
     "kind": "reference",
@@ -345,7 +345,7 @@
   },
   {
     "basis": {
-      "053": "IEH_EVIDENCE_MATRIX_ZH.md#L331"
+      "053": "IEH_EVIDENCE_MATRIX_ZH.md#L333"
     },
     "id": "url:129b4d7be0c3488c9a15",
     "kind": "reference",
@@ -356,7 +356,7 @@
   },
   {
     "basis": {
-      "039": "IEH_EVIDENCE_MATRIX_ZH.md#L470"
+      "039": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
     },
     "id": "url:132cf13396761a14b41f",
     "kind": "reference",
@@ -367,7 +367,7 @@
   },
   {
     "basis": {
-      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L458"
     },
     "id": "url:13875fecc70cfdcb42bc",
     "kind": "reference",
@@ -378,7 +378,7 @@
   },
   {
     "basis": {
-      "052": "IEH_EVIDENCE_MATRIX_ZH.md#L330"
+      "052": "IEH_EVIDENCE_MATRIX_ZH.md#L332"
     },
     "id": "url:13bf1cf846f5b04ccb1f",
     "kind": "reference",
@@ -400,7 +400,7 @@
   },
   {
     "basis": {
-      "055": "IEH_EVIDENCE_MATRIX_ZH.md#L333"
+      "055": "IEH_EVIDENCE_MATRIX_ZH.md#L335"
     },
     "id": "url:158eb4c19100b074e287",
     "kind": "reference",
@@ -411,7 +411,7 @@
   },
   {
     "basis": {
-      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L440"
     },
     "id": "url:1680c38b69a1641ff178",
     "kind": "reference",
@@ -422,7 +422,7 @@
   },
   {
     "basis": {
-      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L478"
     },
     "id": "url:16b65c735a1f4790d3ed",
     "kind": "reference",
@@ -444,7 +444,7 @@
   },
   {
     "basis": {
-      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L477"
     },
     "id": "url:18111ab7985256e86ede",
     "kind": "reference",
@@ -455,7 +455,7 @@
   },
   {
     "basis": {
-      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L458"
     },
     "id": "url:1958e879b304d41efd87",
     "kind": "reference",
@@ -477,7 +477,7 @@
   },
   {
     "basis": {
-      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L479"
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L483"
     },
     "id": "url:1cd32400b62d93dd81e2",
     "kind": "reference",
@@ -510,7 +510,7 @@
   },
   {
     "basis": {
-      "020": "IEH_EVIDENCE_MATRIX_ZH.md#L451"
+      "020": "IEH_EVIDENCE_MATRIX_ZH.md#L455"
     },
     "id": "url:1e4525689012a411f8d9",
     "kind": "reference",
@@ -521,7 +521,7 @@
   },
   {
     "basis": {
-      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L479"
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L483"
     },
     "id": "url:1f48dc278b1bd98b481a",
     "kind": "reference",
@@ -543,7 +543,7 @@
   },
   {
     "basis": {
-      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L463"
+      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
     },
     "id": "url:2077b1b01621830ad8c2",
     "kind": "reference",
@@ -554,7 +554,7 @@
   },
   {
     "basis": {
-      "006": "IEH_EVIDENCE_MATRIX_ZH.md#L437"
+      "006": "IEH_EVIDENCE_MATRIX_ZH.md#L441"
     },
     "id": "url:212cebb81644571632fe",
     "kind": "reference",
@@ -565,7 +565,7 @@
   },
   {
     "basis": {
-      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L465"
+      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L469"
     },
     "id": "url:21e59764e23646787ae7",
     "kind": "reference",
@@ -576,7 +576,7 @@
   },
   {
     "basis": {
-      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L479"
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L483"
     },
     "id": "url:224d9b1363cd4f030386",
     "kind": "reference",
@@ -642,7 +642,7 @@
   },
   {
     "basis": {
-      "046": "IEH_EVIDENCE_MATRIX_ZH.md#L324"
+      "046": "IEH_EVIDENCE_MATRIX_ZH.md#L326"
     },
     "id": "url:2665d1c7b84f264205b2",
     "kind": "reference",
@@ -653,7 +653,7 @@
   },
   {
     "basis": {
-      "041": "IEH_EVIDENCE_MATRIX_ZH.md#L319"
+      "041": "IEH_EVIDENCE_MATRIX_ZH.md#L321"
     },
     "id": "url:26e7e05c65c64d1a5b72",
     "kind": "reference",
@@ -708,7 +708,7 @@
   },
   {
     "basis": {
-      "009": "IEH_EVIDENCE_MATRIX_ZH.md#L287"
+      "009": "IEH_EVIDENCE_MATRIX_ZH.md#L289"
     },
     "id": "url:2a7f963e14c8868ef0af",
     "kind": "reference",
@@ -719,7 +719,7 @@
   },
   {
     "basis": {
-      "003": "IEH_EVIDENCE_MATRIX_ZH.md#L281"
+      "003": "IEH_EVIDENCE_MATRIX_ZH.md#L283"
     },
     "id": "url:2af9bef4d5c964c1e42e",
     "kind": "reference",
@@ -730,7 +730,7 @@
   },
   {
     "basis": {
-      "027": "IEH_EVIDENCE_MATRIX_ZH.md#L395"
+      "027": "IEH_EVIDENCE_MATRIX_ZH.md#L398"
     },
     "id": "url:2b792ac4726fe7dd4707",
     "kind": "reference",
@@ -763,7 +763,7 @@
   },
   {
     "basis": {
-      "035": "IEH_EVIDENCE_MATRIX_ZH.md#L313"
+      "035": "IEH_EVIDENCE_MATRIX_ZH.md#L315"
     },
     "id": "url:2e32d6581e8272200f6a",
     "kind": "reference",
@@ -807,7 +807,7 @@
   },
   {
     "basis": {
-      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
     },
     "id": "url:3137f269b0c8f73025df",
     "kind": "reference",
@@ -818,7 +818,7 @@
   },
   {
     "basis": {
-      "028": "IEH_EVIDENCE_MATRIX_ZH.md#L459"
+      "028": "IEH_EVIDENCE_MATRIX_ZH.md#L463"
     },
     "id": "url:319a0dd8481ea7420e0a",
     "kind": "reference",
@@ -829,7 +829,7 @@
   },
   {
     "basis": {
-      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
     },
     "id": "url:32dfc6bd6f3c4e2a4753",
     "kind": "reference",
@@ -837,6 +837,17 @@
       "019"
     ],
     "url": "https://arxiv.org/abs/2609.35575v2"
+  },
+  {
+    "basis": {
+      "057": "IEH_EVIDENCE_MATRIX_ZH.md#L492"
+    },
+    "id": "url:32e803a161d3c7a1641b",
+    "kind": "reference",
+    "notes": [
+      "057"
+    ],
+    "url": "https://doi.org/10.1038/s41586-019-1099-1"
   },
   {
     "basis": {
@@ -851,7 +862,7 @@
   },
   {
     "basis": {
-      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L297"
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L299"
     },
     "id": "url:35305757066a6f711440",
     "kind": "reference",
@@ -862,7 +873,7 @@
   },
   {
     "basis": {
-      "020": "IEH_EVIDENCE_MATRIX_ZH.md#L298"
+      "020": "IEH_EVIDENCE_MATRIX_ZH.md#L300"
     },
     "id": "url:3579cb2544c8fc3ec2eb",
     "kind": "reference",
@@ -884,7 +895,7 @@
   },
   {
     "basis": {
-      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L448"
+      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L452"
     },
     "id": "url:3689ae04ddedc9d85325",
     "kind": "reference",
@@ -895,7 +906,7 @@
   },
   {
     "basis": {
-      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L440"
     },
     "id": "url:37ec8a265429c8e6b46f",
     "kind": "reference",
@@ -917,7 +928,7 @@
   },
   {
     "basis": {
-      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L283"
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L285"
     },
     "id": "url:39a7981fcc481dfe71f6",
     "kind": "reference",
@@ -928,7 +939,7 @@
   },
   {
     "basis": {
-      "044": "IEH_EVIDENCE_MATRIX_ZH.md#L322"
+      "044": "IEH_EVIDENCE_MATRIX_ZH.md#L324"
     },
     "id": "url:3a34517250104f35c70d",
     "kind": "reference",
@@ -939,7 +950,7 @@
   },
   {
     "basis": {
-      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L320"
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L322"
     },
     "id": "url:3b3270b0917323ae879a",
     "kind": "reference",
@@ -961,7 +972,7 @@
   },
   {
     "basis": {
-      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
     },
     "id": "url:3ef2bc0091ebc718d745",
     "kind": "reference",
@@ -972,7 +983,7 @@
   },
   {
     "basis": {
-      "052": "IEH_EVIDENCE_MATRIX_ZH.md#L330"
+      "052": "IEH_EVIDENCE_MATRIX_ZH.md#L332"
     },
     "id": "url:3ff2213f55d0af20bbda",
     "kind": "reference",
@@ -1016,7 +1027,7 @@
   },
   {
     "basis": {
-      "018": "IEH_EVIDENCE_MATRIX_ZH.md#L449"
+      "018": "IEH_EVIDENCE_MATRIX_ZH.md#L453"
     },
     "id": "url:4200b3c2d11f45d41696",
     "kind": "reference",
@@ -1027,7 +1038,7 @@
   },
   {
     "basis": {
-      "027": "IEH_EVIDENCE_MATRIX_ZH.md#L305"
+      "027": "IEH_EVIDENCE_MATRIX_ZH.md#L307"
     },
     "id": "url:449537758a1b2d7dfb12",
     "kind": "reference",
@@ -1038,7 +1049,7 @@
   },
   {
     "basis": {
-      "055": "IEH_EVIDENCE_MATRIX_ZH.md#L333"
+      "055": "IEH_EVIDENCE_MATRIX_ZH.md#L335"
     },
     "id": "url:45ba555d8067786b01a0",
     "kind": "reference",
@@ -1060,7 +1071,7 @@
   },
   {
     "basis": {
-      "054": "IEH_EVIDENCE_MATRIX_ZH.md#L332"
+      "054": "IEH_EVIDENCE_MATRIX_ZH.md#L334"
     },
     "id": "url:461a02f173496a88ffec",
     "kind": "reference",
@@ -1071,7 +1082,7 @@
   },
   {
     "basis": {
-      "014": "IEH_EVIDENCE_MATRIX_ZH.md#L445"
+      "014": "IEH_EVIDENCE_MATRIX_ZH.md#L449"
     },
     "id": "url:4729e70096f239982a3f",
     "kind": "reference",
@@ -1104,7 +1115,7 @@
   },
   {
     "basis": {
-      "007": "IEH_EVIDENCE_MATRIX_ZH.md#L438"
+      "007": "IEH_EVIDENCE_MATRIX_ZH.md#L442"
     },
     "id": "url:48582fea0362087986c6",
     "kind": "reference",
@@ -1126,7 +1137,7 @@
   },
   {
     "basis": {
-      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L465"
+      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L469"
     },
     "id": "url:4d42aad717cdf1a0b4ef",
     "kind": "reference",
@@ -1137,7 +1148,7 @@
   },
   {
     "basis": {
-      "014": "IEH_EVIDENCE_MATRIX_ZH.md#L292"
+      "014": "IEH_EVIDENCE_MATRIX_ZH.md#L294"
     },
     "id": "url:4de802076fa364b965c1",
     "kind": "reference",
@@ -1148,8 +1159,8 @@
   },
   {
     "basis": {
-      "054": "IEH_EVIDENCE_MATRIX_ZH.md#L332",
-      "056": "IEH_EVIDENCE_MATRIX_ZH.md#L334"
+      "054": "IEH_EVIDENCE_MATRIX_ZH.md#L334",
+      "056": "IEH_EVIDENCE_MATRIX_ZH.md#L336"
     },
     "id": "url:4e500dda649890ce60e4",
     "kind": "reference",
@@ -1161,7 +1172,7 @@
   },
   {
     "basis": {
-      "037": "IEH_EVIDENCE_MATRIX_ZH.md#L315"
+      "037": "IEH_EVIDENCE_MATRIX_ZH.md#L317"
     },
     "id": "url:4e66a7e453a3193bb5cb",
     "kind": "reference",
@@ -1172,7 +1183,7 @@
   },
   {
     "basis": {
-      "039": "IEH_EVIDENCE_MATRIX_ZH.md#L317"
+      "039": "IEH_EVIDENCE_MATRIX_ZH.md#L319"
     },
     "id": "url:4f24e668bd567dab3303",
     "kind": "reference",
@@ -1194,7 +1205,7 @@
   },
   {
     "basis": {
-      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L458"
     },
     "id": "url:50b70d611c7d0a0d9b92",
     "kind": "reference",
@@ -1205,7 +1216,7 @@
   },
   {
     "basis": {
-      "004": "IEH_EVIDENCE_MATRIX_ZH.md#L282"
+      "004": "IEH_EVIDENCE_MATRIX_ZH.md#L284"
     },
     "id": "url:52f7d633dc871bc5b478",
     "kind": "reference",
@@ -1216,7 +1227,7 @@
   },
   {
     "basis": {
-      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L475"
     },
     "id": "url:53770f9c5453b573e9a9",
     "kind": "reference",
@@ -1227,7 +1238,7 @@
   },
   {
     "basis": {
-      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L477"
     },
     "id": "url:5401395da9278aaad7ba",
     "kind": "reference",
@@ -1249,7 +1260,7 @@
   },
   {
     "basis": {
-      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L458"
     },
     "id": "url:57951507e221323b2610",
     "kind": "reference",
@@ -1260,7 +1271,7 @@
   },
   {
     "basis": {
-      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
     },
     "id": "url:57a463d0a4365abbf0a4",
     "kind": "reference",
@@ -1293,7 +1304,7 @@
   },
   {
     "basis": {
-      "049": "IEH_EVIDENCE_MATRIX_ZH.md#L480"
+      "049": "IEH_EVIDENCE_MATRIX_ZH.md#L484"
     },
     "id": "url:5b690bb2fde206f38068",
     "kind": "reference",
@@ -1304,7 +1315,7 @@
   },
   {
     "basis": {
-      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
+      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
     },
     "id": "url:5c06cb439a68903902a5",
     "kind": "reference",
@@ -1315,7 +1326,7 @@
   },
   {
     "basis": {
-      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L478"
     },
     "id": "url:5c6e7faca38786bcbf6d",
     "kind": "reference",
@@ -1326,7 +1337,7 @@
   },
   {
     "basis": {
-      "051": "IEH_EVIDENCE_MATRIX_ZH.md#L482"
+      "051": "IEH_EVIDENCE_MATRIX_ZH.md#L486"
     },
     "id": "url:5c77c6b740bfafaab538",
     "kind": "reference",
@@ -1337,7 +1348,7 @@
   },
   {
     "basis": {
-      "010": "IEH_EVIDENCE_MATRIX_ZH.md#L288"
+      "010": "IEH_EVIDENCE_MATRIX_ZH.md#L290"
     },
     "id": "url:5e838a44723bcedef16e",
     "kind": "reference",
@@ -1348,7 +1359,7 @@
   },
   {
     "basis": {
-      "011": "IEH_EVIDENCE_MATRIX_ZH.md#L442"
+      "011": "IEH_EVIDENCE_MATRIX_ZH.md#L446"
     },
     "id": "url:5ed4e2902d9c6d9bb79a",
     "kind": "reference",
@@ -1359,7 +1370,7 @@
   },
   {
     "basis": {
-      "045": "IEH_EVIDENCE_MATRIX_ZH.md#L476"
+      "045": "IEH_EVIDENCE_MATRIX_ZH.md#L480"
     },
     "id": "url:5f17f512a7eef35e1ca5",
     "kind": "reference",
@@ -1370,7 +1381,7 @@
   },
   {
     "basis": {
-      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
     },
     "id": "url:60460504a8e9c2aeac9e",
     "kind": "reference",
@@ -1392,7 +1403,7 @@
   },
   {
     "basis": {
-      "047": "IEH_EVIDENCE_MATRIX_ZH.md#L325"
+      "047": "IEH_EVIDENCE_MATRIX_ZH.md#L327"
     },
     "id": "url:61ea429cdb114ec86d5e",
     "kind": "reference",
@@ -1414,7 +1425,7 @@
   },
   {
     "basis": {
-      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L318"
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L320"
     },
     "id": "url:63cf3867a4b9a0935de5",
     "kind": "reference",
@@ -1458,7 +1469,7 @@
   },
   {
     "basis": {
-      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L439"
+      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L443"
     },
     "id": "url:67402935155ca6d3748f",
     "kind": "reference",
@@ -1469,7 +1480,7 @@
   },
   {
     "basis": {
-      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L479"
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L483"
     },
     "id": "url:67c4289b6fc54fa8e974",
     "kind": "reference",
@@ -1480,7 +1491,7 @@
   },
   {
     "basis": {
-      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L440"
     },
     "id": "url:6800104df46808485eb2",
     "kind": "reference",
@@ -1491,7 +1502,7 @@
   },
   {
     "basis": {
-      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L440"
     },
     "id": "url:6811155852e49f6436e7",
     "kind": "reference",
@@ -1513,7 +1524,7 @@
   },
   {
     "basis": {
-      "039": "IEH_EVIDENCE_MATRIX_ZH.md#L470"
+      "039": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
     },
     "id": "url:68de0f1b0ba814656976",
     "kind": "reference",
@@ -1546,7 +1557,7 @@
   },
   {
     "basis": {
-      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L475"
     },
     "id": "url:6c5a504794475203600b",
     "kind": "reference",
@@ -1557,7 +1568,7 @@
   },
   {
     "basis": {
-      "025": "IEH_EVIDENCE_MATRIX_ZH.md#L456"
+      "025": "IEH_EVIDENCE_MATRIX_ZH.md#L460"
     },
     "id": "url:6c7b80bc9e53c4398124",
     "kind": "reference",
@@ -1568,8 +1579,8 @@
   },
   {
     "basis": {
-      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L439",
-      "021": "IEH_EVIDENCE_MATRIX_ZH.md#L452"
+      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L443",
+      "021": "IEH_EVIDENCE_MATRIX_ZH.md#L456"
     },
     "id": "url:6d216f06400d8d586bac",
     "kind": "reference",
@@ -1581,7 +1592,7 @@
   },
   {
     "basis": {
-      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L475"
     },
     "id": "url:71d23b4a97764d4fad9c",
     "kind": "reference",
@@ -1592,7 +1603,7 @@
   },
   {
     "basis": {
-      "026": "IEH_EVIDENCE_MATRIX_ZH.md#L304"
+      "026": "IEH_EVIDENCE_MATRIX_ZH.md#L306"
     },
     "id": "url:7206b08bd8131cdcfca7",
     "kind": "reference",
@@ -1603,7 +1614,7 @@
   },
   {
     "basis": {
-      "037": "IEH_EVIDENCE_MATRIX_ZH.md#L468"
+      "037": "IEH_EVIDENCE_MATRIX_ZH.md#L472"
     },
     "id": "url:72076035c6e102609c04",
     "kind": "reference",
@@ -1614,7 +1625,7 @@
   },
   {
     "basis": {
-      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L477"
     },
     "id": "url:73c42d2b096742f441ae",
     "kind": "reference",
@@ -1625,7 +1636,7 @@
   },
   {
     "basis": {
-      "012": "IEH_EVIDENCE_MATRIX_ZH.md#L290"
+      "012": "IEH_EVIDENCE_MATRIX_ZH.md#L292"
     },
     "id": "url:752d6cfe47aa555941b3",
     "kind": "reference",
@@ -1647,7 +1658,7 @@
   },
   {
     "basis": {
-      "015": "IEH_EVIDENCE_MATRIX_ZH.md#L446"
+      "015": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
     },
     "id": "url:756100748ce26336b26b",
     "kind": "reference",
@@ -1655,6 +1666,17 @@
       "015"
     ],
     "url": "https://arxiv.org/abs/2610.28987v1"
+  },
+  {
+    "basis": {
+      "057": "evidence-notes/057-nested-life-and-multicellular-reorganization.md#L246"
+    },
+    "id": "url:76045f19ca0ce7e4696a",
+    "kind": "reference",
+    "notes": [
+      "057"
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7988150/"
   },
   {
     "basis": {
@@ -1680,7 +1702,7 @@
   },
   {
     "basis": {
-      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
     },
     "id": "url:78a8ab0baa0cb9eb6c36",
     "kind": "reference",
@@ -1691,7 +1713,18 @@
   },
   {
     "basis": {
-      "007": "IEH_EVIDENCE_MATRIX_ZH.md#L438"
+      "057": "IEH_EVIDENCE_MATRIX_ZH.md#L492"
+    },
+    "id": "url:79a4d39fceb67019cc41",
+    "kind": "reference",
+    "notes": [
+      "057"
+    ],
+    "url": "https://doi.org/10.1038/s41598-021-85801-6"
+  },
+  {
+    "basis": {
+      "007": "IEH_EVIDENCE_MATRIX_ZH.md#L442"
     },
     "id": "url:7b3ea2c9a19c9e6670c1",
     "kind": "reference",
@@ -1702,7 +1735,7 @@
   },
   {
     "basis": {
-      "014": "IEH_EVIDENCE_MATRIX_ZH.md#L445"
+      "014": "IEH_EVIDENCE_MATRIX_ZH.md#L449"
     },
     "id": "url:7bc9426f897232fbcc65",
     "kind": "reference",
@@ -1713,7 +1746,7 @@
   },
   {
     "basis": {
-      "055": "IEH_EVIDENCE_MATRIX_ZH.md#L333"
+      "055": "IEH_EVIDENCE_MATRIX_ZH.md#L335"
     },
     "id": "url:7e2a0dac4a8ba9efb489",
     "kind": "reference",
@@ -1724,7 +1757,7 @@
   },
   {
     "basis": {
-      "049": "IEH_EVIDENCE_MATRIX_ZH.md#L480"
+      "049": "IEH_EVIDENCE_MATRIX_ZH.md#L484"
     },
     "id": "url:7ea79eef01a8096eef50",
     "kind": "reference",
@@ -1746,7 +1779,7 @@
   },
   {
     "basis": {
-      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L440"
     },
     "id": "url:80bee117360d8d13ab66",
     "kind": "reference",
@@ -1757,7 +1790,7 @@
   },
   {
     "basis": {
-      "018": "IEH_EVIDENCE_MATRIX_ZH.md#L296"
+      "018": "IEH_EVIDENCE_MATRIX_ZH.md#L298"
     },
     "id": "url:81f1d7907577d8da05d4",
     "kind": "reference",
@@ -1768,7 +1801,7 @@
   },
   {
     "basis": {
-      "030": "IEH_EVIDENCE_MATRIX_ZH.md#L461"
+      "030": "IEH_EVIDENCE_MATRIX_ZH.md#L465"
     },
     "id": "url:8262475bd2c972b61453",
     "kind": "reference",
@@ -1790,7 +1823,7 @@
   },
   {
     "basis": {
-      "013": "IEH_EVIDENCE_MATRIX_ZH.md#L444"
+      "013": "IEH_EVIDENCE_MATRIX_ZH.md#L448"
     },
     "id": "url:830fd865dccfc1ada893",
     "kind": "reference",
@@ -1801,7 +1834,7 @@
   },
   {
     "basis": {
-      "030": "IEH_EVIDENCE_MATRIX_ZH.md#L308"
+      "030": "IEH_EVIDENCE_MATRIX_ZH.md#L310"
     },
     "id": "url:8484d05f80c10ad65d48",
     "kind": "reference",
@@ -1823,7 +1856,7 @@
   },
   {
     "basis": {
-      "045": "IEH_EVIDENCE_MATRIX_ZH.md#L323"
+      "045": "IEH_EVIDENCE_MATRIX_ZH.md#L325"
     },
     "id": "url:8783c39412ff7d9163e4",
     "kind": "reference",
@@ -1856,7 +1889,7 @@
   },
   {
     "basis": {
-      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L440"
     },
     "id": "url:88a7badae85496dd6bca",
     "kind": "reference",
@@ -1867,7 +1900,7 @@
   },
   {
     "basis": {
-      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L458"
     },
     "id": "url:88b080d913677949fa55",
     "kind": "reference",
@@ -1878,7 +1911,7 @@
   },
   {
     "basis": {
-      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L448"
+      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L452"
     },
     "id": "url:88f2f85e1de882c91a95",
     "kind": "reference",
@@ -1911,7 +1944,7 @@
   },
   {
     "basis": {
-      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L439"
+      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L443"
     },
     "id": "url:8be921d5cd0591414c8f",
     "kind": "reference",
@@ -1922,7 +1955,7 @@
   },
   {
     "basis": {
-      "015": "IEH_EVIDENCE_MATRIX_ZH.md#L293"
+      "015": "IEH_EVIDENCE_MATRIX_ZH.md#L295"
     },
     "id": "url:8e1eddc33a38f189b2b3",
     "kind": "reference",
@@ -1933,8 +1966,8 @@
   },
   {
     "basis": {
-      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L439",
-      "021": "IEH_EVIDENCE_MATRIX_ZH.md#L299"
+      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L443",
+      "021": "IEH_EVIDENCE_MATRIX_ZH.md#L301"
     },
     "id": "url:8e38112b54f32b66b991",
     "kind": "reference",
@@ -1957,7 +1990,7 @@
   },
   {
     "basis": {
-      "055": "IEH_EVIDENCE_MATRIX_ZH.md#L333"
+      "055": "IEH_EVIDENCE_MATRIX_ZH.md#L335"
     },
     "id": "url:92df69492acc7f66347d",
     "kind": "reference",
@@ -1968,7 +2001,7 @@
   },
   {
     "basis": {
-      "033": "IEH_EVIDENCE_MATRIX_ZH.md#L311"
+      "033": "IEH_EVIDENCE_MATRIX_ZH.md#L313"
     },
     "id": "url:93488f36620a149644b3",
     "kind": "reference",
@@ -2001,7 +2034,7 @@
   },
   {
     "basis": {
-      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L465"
+      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L469"
     },
     "id": "url:964fcb0853dc7408dcb6",
     "kind": "reference",
@@ -2012,7 +2045,18 @@
   },
   {
     "basis": {
-      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+      "057": "IEH_EVIDENCE_MATRIX_ZH.md#L492"
+    },
+    "id": "url:97123bfbd010c5c5ed92",
+    "kind": "reference",
+    "notes": [
+      "057"
+    ],
+    "url": "https://doi.org/10.1073/pnas.2112672118"
+  },
+  {
+    "basis": {
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L477"
     },
     "id": "url:9a54f5a009c5901aca5e",
     "kind": "reference",
@@ -2023,7 +2067,7 @@
   },
   {
     "basis": {
-      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L475"
     },
     "id": "url:9c649e1f6e8fe981a40f",
     "kind": "reference",
@@ -2034,7 +2078,7 @@
   },
   {
     "basis": {
-      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L440"
     },
     "id": "url:9d261a0c68371ec62728",
     "kind": "reference",
@@ -2045,7 +2089,7 @@
   },
   {
     "basis": {
-      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L314"
+      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L316"
     },
     "id": "url:9de6ce5d556c1433285a",
     "kind": "reference",
@@ -2067,7 +2111,7 @@
   },
   {
     "basis": {
-      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
     },
     "id": "url:a2153c3f69e7b1c1350b",
     "kind": "reference",
@@ -2078,7 +2122,7 @@
   },
   {
     "basis": {
-      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L465"
+      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L469"
     },
     "id": "url:a2989a5d9d7894f7ead8",
     "kind": "reference",
@@ -2102,7 +2146,7 @@
   },
   {
     "basis": {
-      "038": "IEH_EVIDENCE_MATRIX_ZH.md#L469"
+      "038": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
     },
     "id": "url:a80ac8068cf5aba129cc",
     "kind": "reference",
@@ -2124,7 +2168,7 @@
   },
   {
     "basis": {
-      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L326"
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L328"
     },
     "id": "url:aa6f4ec6d386cbb7b77d",
     "kind": "reference",
@@ -2135,7 +2179,7 @@
   },
   {
     "basis": {
-      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L479"
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L483"
     },
     "id": "url:ab3604b17c6a78149a6c",
     "kind": "reference",
@@ -2157,7 +2201,7 @@
   },
   {
     "basis": {
-      "033": "IEH_EVIDENCE_MATRIX_ZH.md#L464"
+      "033": "IEH_EVIDENCE_MATRIX_ZH.md#L468"
     },
     "id": "url:acb843c6c0caea75be27",
     "kind": "reference",
@@ -2179,7 +2223,7 @@
   },
   {
     "basis": {
-      "012": "IEH_EVIDENCE_MATRIX_ZH.md#L443"
+      "012": "IEH_EVIDENCE_MATRIX_ZH.md#L447"
     },
     "id": "url:ae68e5efb69bd14a5773",
     "kind": "reference",
@@ -2190,7 +2234,7 @@
   },
   {
     "basis": {
-      "004": "IEH_EVIDENCE_MATRIX_ZH.md#L435"
+      "004": "IEH_EVIDENCE_MATRIX_ZH.md#L439"
     },
     "id": "url:ae6c0f7fc775b2a0811d",
     "kind": "reference",
@@ -2201,7 +2245,7 @@
   },
   {
     "basis": {
-      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L440"
     },
     "id": "url:aea4094cf52369096f09",
     "kind": "reference",
@@ -2212,7 +2256,7 @@
   },
   {
     "basis": {
-      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L310"
+      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L312"
     },
     "id": "url:b04da599160ad7666c60",
     "kind": "reference",
@@ -2234,7 +2278,7 @@
   },
   {
     "basis": {
-      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
     },
     "id": "url:b0c9f6b133fed48e2e8a",
     "kind": "reference",
@@ -2245,7 +2289,7 @@
   },
   {
     "basis": {
-      "001": "IEH_EVIDENCE_MATRIX_ZH.md#L432"
+      "001": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
     },
     "id": "url:b14c5196170f6143c0b5",
     "kind": "reference",
@@ -2256,7 +2300,7 @@
   },
   {
     "basis": {
-      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L477"
     },
     "id": "url:b27b2b4484f1ac4147d4",
     "kind": "reference",
@@ -2289,7 +2333,7 @@
   },
   {
     "basis": {
-      "031": "IEH_EVIDENCE_MATRIX_ZH.md#L309"
+      "031": "IEH_EVIDENCE_MATRIX_ZH.md#L311"
     },
     "id": "url:b2e98c672abe01bfb3c9",
     "kind": "reference",
@@ -2322,7 +2366,7 @@
   },
   {
     "basis": {
-      "049": "IEH_EVIDENCE_MATRIX_ZH.md#L327"
+      "049": "IEH_EVIDENCE_MATRIX_ZH.md#L329"
     },
     "id": "url:b63372badf6926ecfa93",
     "kind": "reference",
@@ -2344,7 +2388,7 @@
   },
   {
     "basis": {
-      "002": "IEH_EVIDENCE_MATRIX_ZH.md#L280"
+      "002": "IEH_EVIDENCE_MATRIX_ZH.md#L282"
     },
     "id": "url:b7e091ac2c17351d6202",
     "kind": "reference",
@@ -2355,7 +2399,7 @@
   },
   {
     "basis": {
-      "050": "IEH_EVIDENCE_MATRIX_ZH.md#L481"
+      "050": "IEH_EVIDENCE_MATRIX_ZH.md#L485"
     },
     "id": "url:b9b6bd76693467bf4d63",
     "kind": "reference",
@@ -2366,7 +2410,7 @@
   },
   {
     "basis": {
-      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L475"
     },
     "id": "url:b9f61e969e4c9b8d87d2",
     "kind": "reference",
@@ -2377,7 +2421,7 @@
   },
   {
     "basis": {
-      "022": "IEH_EVIDENCE_MATRIX_ZH.md#L453"
+      "022": "IEH_EVIDENCE_MATRIX_ZH.md#L457"
     },
     "id": "url:bb3a516abb9b4b88481d",
     "kind": "reference",
@@ -2388,7 +2432,7 @@
   },
   {
     "basis": {
-      "047": "IEH_EVIDENCE_MATRIX_ZH.md#L478"
+      "047": "IEH_EVIDENCE_MATRIX_ZH.md#L482"
     },
     "id": "url:bb58cd94e8ee78351d40",
     "kind": "reference",
@@ -2421,7 +2465,7 @@
   },
   {
     "basis": {
-      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
+      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
     },
     "id": "url:bb9ca0996ffc5963ca9b",
     "kind": "reference",
@@ -2432,7 +2476,7 @@
   },
   {
     "basis": {
-      "044": "IEH_EVIDENCE_MATRIX_ZH.md#L475"
+      "044": "IEH_EVIDENCE_MATRIX_ZH.md#L479"
     },
     "id": "url:bc23e0efe9343a25d707",
     "kind": "reference",
@@ -2454,7 +2498,7 @@
   },
   {
     "basis": {
-      "024": "IEH_EVIDENCE_MATRIX_ZH.md#L302"
+      "024": "IEH_EVIDENCE_MATRIX_ZH.md#L304"
     },
     "id": "url:be17d270d974aa3c372f",
     "kind": "reference",
@@ -2465,7 +2509,7 @@
   },
   {
     "basis": {
-      "028": "IEH_EVIDENCE_MATRIX_ZH.md#L306"
+      "028": "IEH_EVIDENCE_MATRIX_ZH.md#L308"
     },
     "id": "url:be4de89ca91cb0307e98",
     "kind": "reference",
@@ -2487,7 +2531,7 @@
   },
   {
     "basis": {
-      "051": "IEH_EVIDENCE_MATRIX_ZH.md#L329"
+      "051": "IEH_EVIDENCE_MATRIX_ZH.md#L331"
     },
     "id": "url:bfcabecbb0929b588d3d",
     "kind": "reference",
@@ -2498,7 +2542,7 @@
   },
   {
     "basis": {
-      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L301"
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L303"
     },
     "id": "url:bfcbecef31a7ed9e6a23",
     "kind": "reference",
@@ -2509,7 +2553,7 @@
   },
   {
     "basis": {
-      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L463"
+      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
     },
     "id": "url:c01d37e76b00598929fa",
     "kind": "reference",
@@ -2520,7 +2564,7 @@
   },
   {
     "basis": {
-      "038": "IEH_EVIDENCE_MATRIX_ZH.md#L316"
+      "038": "IEH_EVIDENCE_MATRIX_ZH.md#L318"
     },
     "id": "url:c044b31b2af17828644e",
     "kind": "reference",
@@ -2531,7 +2575,7 @@
   },
   {
     "basis": {
-      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
+      "023": "IEH_EVIDENCE_MATRIX_ZH.md#L458"
     },
     "id": "url:c0e885e301b00dac3534",
     "kind": "reference",
@@ -2542,7 +2586,7 @@
   },
   {
     "basis": {
-      "011": "IEH_EVIDENCE_MATRIX_ZH.md#L289"
+      "011": "IEH_EVIDENCE_MATRIX_ZH.md#L291"
     },
     "id": "url:c0fd33421a4894f4316a",
     "kind": "reference",
@@ -2564,7 +2608,7 @@
   },
   {
     "basis": {
-      "012": "IEH_EVIDENCE_MATRIX_ZH.md#L443"
+      "012": "IEH_EVIDENCE_MATRIX_ZH.md#L447"
     },
     "id": "url:c2dc2be12d4f8904d3b6",
     "kind": "reference",
@@ -2575,7 +2619,7 @@
   },
   {
     "basis": {
-      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L465"
+      "034": "IEH_EVIDENCE_MATRIX_ZH.md#L469"
     },
     "id": "url:c4a529116db0063c4a40",
     "kind": "reference",
@@ -2586,7 +2630,7 @@
   },
   {
     "basis": {
-      "022": "IEH_EVIDENCE_MATRIX_ZH.md#L300"
+      "022": "IEH_EVIDENCE_MATRIX_ZH.md#L302"
     },
     "id": "url:c59feb542f8f1a7469d7",
     "kind": "reference",
@@ -2597,7 +2641,7 @@
   },
   {
     "basis": {
-      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L463"
+      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
     },
     "id": "url:c5c5b1354b3439b281bc",
     "kind": "reference",
@@ -2608,7 +2652,7 @@
   },
   {
     "basis": {
-      "051": "IEH_EVIDENCE_MATRIX_ZH.md#L482"
+      "051": "IEH_EVIDENCE_MATRIX_ZH.md#L486"
     },
     "id": "url:c5db928a3edf14834eb6",
     "kind": "reference",
@@ -2641,7 +2685,7 @@
   },
   {
     "basis": {
-      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L479"
+      "048": "IEH_EVIDENCE_MATRIX_ZH.md#L483"
     },
     "id": "url:ca45b3dfc750ddd3aab6",
     "kind": "reference",
@@ -2652,7 +2696,7 @@
   },
   {
     "basis": {
-      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L478"
     },
     "id": "url:cad18a020eb829333e35",
     "kind": "reference",
@@ -2663,7 +2707,7 @@
   },
   {
     "basis": {
-      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L463"
+      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
     },
     "id": "url:cba0f49eafe53e74fd59",
     "kind": "reference",
@@ -2674,7 +2718,7 @@
   },
   {
     "basis": {
-      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L436"
+      "005": "IEH_EVIDENCE_MATRIX_ZH.md#L440"
     },
     "id": "url:cd1c6883405e6bae76b0",
     "kind": "reference",
@@ -2696,7 +2740,7 @@
   },
   {
     "basis": {
-      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L475"
     },
     "id": "url:cddd640dcc97ea84e9aa",
     "kind": "reference",
@@ -2707,7 +2751,7 @@
   },
   {
     "basis": {
-      "049": "IEH_EVIDENCE_MATRIX_ZH.md#L480"
+      "049": "IEH_EVIDENCE_MATRIX_ZH.md#L484"
     },
     "id": "url:cf2664f1a2d1c5078e42",
     "kind": "reference",
@@ -2729,7 +2773,7 @@
   },
   {
     "basis": {
-      "045": "IEH_EVIDENCE_MATRIX_ZH.md#L476"
+      "045": "IEH_EVIDENCE_MATRIX_ZH.md#L480"
     },
     "id": "url:d041620b7652c195fbe4",
     "kind": "reference",
@@ -2740,7 +2784,7 @@
   },
   {
     "basis": {
-      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
+      "042": "IEH_EVIDENCE_MATRIX_ZH.md#L477"
     },
     "id": "url:d0f42301425834014aa9",
     "kind": "reference",
@@ -2784,7 +2828,7 @@
   },
   {
     "basis": {
-      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
+      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
     },
     "id": "url:d5e0b6a5554fc3cdeadc",
     "kind": "reference",
@@ -2806,7 +2850,7 @@
   },
   {
     "basis": {
-      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L478"
     },
     "id": "url:d6eaa29b719bdf5ed406",
     "kind": "reference",
@@ -2828,7 +2872,7 @@
   },
   {
     "basis": {
-      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L475"
     },
     "id": "url:d9d252a45a733231f80f",
     "kind": "reference",
@@ -2872,7 +2916,7 @@
   },
   {
     "basis": {
-      "035": "IEH_EVIDENCE_MATRIX_ZH.md#L466"
+      "035": "IEH_EVIDENCE_MATRIX_ZH.md#L470"
     },
     "id": "url:dc3a3a5e942376dd94dd",
     "kind": "reference",
@@ -2883,7 +2927,7 @@
   },
   {
     "basis": {
-      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
+      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
     },
     "id": "url:dc5f756e9bac264fbe07",
     "kind": "reference",
@@ -2894,7 +2938,7 @@
   },
   {
     "basis": {
-      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L286"
+      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L288"
     },
     "id": "url:defb5561f78861b89a0f",
     "kind": "reference",
@@ -2916,7 +2960,7 @@
   },
   {
     "basis": {
-      "025": "IEH_EVIDENCE_MATRIX_ZH.md#L303"
+      "025": "IEH_EVIDENCE_MATRIX_ZH.md#L305"
     },
     "id": "url:e06afacc31f15c2ae7ac",
     "kind": "reference",
@@ -2927,7 +2971,7 @@
   },
   {
     "basis": {
-      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L448"
+      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L452"
     },
     "id": "url:e16222d83dd92652e281",
     "kind": "reference",
@@ -2935,6 +2979,17 @@
       "017"
     ],
     "url": "https://www.anthropic.com/research/alignment-assessment-ukaisi"
+  },
+  {
+    "basis": {
+      "057": "IEH_EVIDENCE_MATRIX_ZH.md#L337"
+    },
+    "id": "url:e25d65c6d590661aef62",
+    "kind": "reference",
+    "notes": [
+      "057"
+    ],
+    "url": "https://doi.org/10.1002/advs.202409330"
   },
   {
     "basis": {
@@ -2949,7 +3004,7 @@
   },
   {
     "basis": {
-      "013": "IEH_EVIDENCE_MATRIX_ZH.md#L291"
+      "013": "IEH_EVIDENCE_MATRIX_ZH.md#L293"
     },
     "id": "url:e4808677506e13a16fb6",
     "kind": "reference",
@@ -2960,7 +3015,7 @@
   },
   {
     "basis": {
-      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
+      "036": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
     },
     "id": "url:e51f0e399a8f36919613",
     "kind": "reference",
@@ -2971,7 +3026,7 @@
   },
   {
     "basis": {
-      "018": "IEH_EVIDENCE_MATRIX_ZH.md#L449"
+      "018": "IEH_EVIDENCE_MATRIX_ZH.md#L453"
     },
     "id": "url:e53d362bf380fa3a299a",
     "kind": "reference",
@@ -3004,7 +3059,7 @@
   },
   {
     "basis": {
-      "007": "IEH_EVIDENCE_MATRIX_ZH.md#L285"
+      "007": "IEH_EVIDENCE_MATRIX_ZH.md#L287"
     },
     "id": "url:e86c21414e99d50a7d45",
     "kind": "reference",
@@ -3026,7 +3081,7 @@
   },
   {
     "basis": {
-      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
     },
     "id": "url:e97609623d016b074038",
     "kind": "reference",
@@ -3037,7 +3092,7 @@
   },
   {
     "basis": {
-      "001": "IEH_EVIDENCE_MATRIX_ZH.md#L279"
+      "001": "IEH_EVIDENCE_MATRIX_ZH.md#L281"
     },
     "id": "url:e98ded276d495532a9d2",
     "kind": "reference",
@@ -3048,7 +3103,7 @@
   },
   {
     "basis": {
-      "016": "IEH_EVIDENCE_MATRIX_ZH.md#L447"
+      "016": "IEH_EVIDENCE_MATRIX_ZH.md#L451"
     },
     "id": "url:eb37528bc763a7578779",
     "kind": "reference",
@@ -3059,7 +3114,18 @@
   },
   {
     "basis": {
-      "006": "IEH_EVIDENCE_MATRIX_ZH.md#L284"
+      "057": "IEH_EVIDENCE_MATRIX_ZH.md#L492"
+    },
+    "id": "url:ec212531cf3e5b7a4113",
+    "kind": "reference",
+    "notes": [
+      "057"
+    ],
+    "url": "https://doi.org/10.1002/advs.202303575"
+  },
+  {
+    "basis": {
+      "006": "IEH_EVIDENCE_MATRIX_ZH.md#L286"
     },
     "id": "url:ecd1fa6ed8e905c43ee6",
     "kind": "reference",
@@ -3070,7 +3136,7 @@
   },
   {
     "basis": {
-      "041": "IEH_EVIDENCE_MATRIX_ZH.md#L472"
+      "041": "IEH_EVIDENCE_MATRIX_ZH.md#L476"
     },
     "id": "url:eeaacc86f8315cd07bba",
     "kind": "reference",
@@ -3081,7 +3147,7 @@
   },
   {
     "basis": {
-      "027": "IEH_EVIDENCE_MATRIX_ZH.md#L395"
+      "027": "IEH_EVIDENCE_MATRIX_ZH.md#L398"
     },
     "id": "url:ef7e621f50e964a016ac",
     "kind": "reference",
@@ -3092,7 +3158,7 @@
   },
   {
     "basis": {
-      "003": "IEH_EVIDENCE_MATRIX_ZH.md#L434"
+      "003": "IEH_EVIDENCE_MATRIX_ZH.md#L438"
     },
     "id": "url:f265202bf5fd6d2470b8",
     "kind": "reference",
@@ -3114,7 +3180,7 @@
   },
   {
     "basis": {
-      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L439"
+      "008": "IEH_EVIDENCE_MATRIX_ZH.md#L443"
     },
     "id": "url:f443de946cf38955186f",
     "kind": "reference",
@@ -3125,7 +3191,7 @@
   },
   {
     "basis": {
-      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L463"
+      "032": "IEH_EVIDENCE_MATRIX_ZH.md#L467"
     },
     "id": "url:f6ae32623f5eb6387514",
     "kind": "reference",
@@ -3136,7 +3202,7 @@
   },
   {
     "basis": {
-      "028": "IEH_EVIDENCE_MATRIX_ZH.md#L459"
+      "028": "IEH_EVIDENCE_MATRIX_ZH.md#L463"
     },
     "id": "url:f7063865a8f6e7900d37",
     "kind": "reference",
@@ -3147,7 +3213,7 @@
   },
   {
     "basis": {
-      "038": "IEH_EVIDENCE_MATRIX_ZH.md#L469"
+      "038": "IEH_EVIDENCE_MATRIX_ZH.md#L473"
     },
     "id": "url:f71230e1d1c16fb0c06a",
     "kind": "reference",
@@ -3158,7 +3224,7 @@
   },
   {
     "basis": {
-      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L474"
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L478"
     },
     "id": "url:f80938256dfd62e16b85",
     "kind": "reference",
@@ -3180,7 +3246,7 @@
   },
   {
     "basis": {
-      "026": "IEH_EVIDENCE_MATRIX_ZH.md#L457"
+      "026": "IEH_EVIDENCE_MATRIX_ZH.md#L461"
     },
     "id": "url:f9b984c1188545cdee37",
     "kind": "reference",
@@ -3191,7 +3257,7 @@
   },
   {
     "basis": {
-      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L295"
+      "017": "IEH_EVIDENCE_MATRIX_ZH.md#L297"
     },
     "id": "url:fa32b7ceb7b6d2387b6d",
     "kind": "reference",
@@ -3213,7 +3279,7 @@
   },
   {
     "basis": {
-      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L321"
+      "043": "IEH_EVIDENCE_MATRIX_ZH.md#L323"
     },
     "id": "url:fb8bde07edc4fdf07d67",
     "kind": "reference",
@@ -3224,7 +3290,7 @@
   },
   {
     "basis": {
-      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L471"
+      "040": "IEH_EVIDENCE_MATRIX_ZH.md#L475"
     },
     "id": "url:fd5f15f468a0349cd1d1",
     "kind": "reference",
@@ -3246,7 +3312,7 @@
   },
   {
     "basis": {
-      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L450"
+      "019": "IEH_EVIDENCE_MATRIX_ZH.md#L454"
     },
     "id": "url:fff67cfa9088005dc7ed",
     "kind": "reference",
