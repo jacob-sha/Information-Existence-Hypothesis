@@ -74,7 +74,7 @@
     "formalizations": {
       "path": "formalizations.json",
       "records": 2,
-      "sha256": "2314c5d67acef86c5e21ad1f106da40e4528f6c177ee6780088ed16f532aa62e"
+      "sha256": "d6087586d5fe663ac78ee40184128a10410cd167c020f11e91048e09390b8bad"
     },
     "predictions": {
       "path": "predictions.json",
@@ -255,12 +255,12 @@
   "matrix_version": "1.0",
   "metrics": {
     "path": "metrics.json",
-    "sha256": "4c30547c7282bff75b3c35ef567f7d86e375abda4326f484deac908c5e53d9be"
+    "sha256": "1bfa13dc709bda675680344a2cc85f04c162e84943c80e1e041fe824acb2ed50"
   },
   "null_policy": "Unknown or unspecified. See original record. No imputation.",
   "origins": {
     "formalization": {
-      "commit": "943478c20254791cc300fd3274629de46b524d41",
+      "commit": "eeee6ae6deb2ce2974483ec732a79b722c2a19c6",
       "dirty": false,
       "files": {
         "citations/IEH-F01.cff": "11ccd5586ab2ed196592413fbe3b6e040fb5cd135a8badf1878679f9e251edc1",
@@ -270,8 +270,8 @@
         "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md": "a756875e92c0f1e4f59369ebe334caaa8dec2651137a27a35022423c87b3925e",
         "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md": "7178bf632b714e6fd7d4130fcd25b22a66255be0dfcb4645f49a5f0bf868f688",
         "machine-readable/IEH-F02.json": "b1ee5d2645665d8682b24d487e6a8918b982ca8a10b2fe6cb46b4668d6683b3f",
-        "machine-readable/models.json": "9cb66862f94c250e7ad0d553f5a0da8417716ec0639ff8505635bc46e16f3f0b",
-        "machine-readable/series.json": "8d2ef1f033480c56b27195e1b2d795e484f3dd850126e7fafb3372fc17042b94"
+        "machine-readable/models.json": "38c6569563f2364de4c8610e6b7946a7d189819939223e6fd275f417d4370391",
+        "machine-readable/series.json": "6c493452874b1264904719866a951d08b8bab30f44cf2645e7426124e9bdf491"
       },
       "repository": "Information-Existence-Hypothesis-Formalization"
     },

@@ -7,6 +7,12 @@
         "EN": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md",
         "ZH": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md"
       },
+      "earlier": {
+        "v0.3": {
+          "document": "formalization/01-silicon-cambrian-formalization.md",
+          "title": "AI-Assisted Mathematical Formalization of the Silicon Cambrian Hypothesis"
+        }
+      },
       "title": {
         "EN": "Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis",
         "ZH": "硅基生命的异域成种与硅基寒武纪——基于信息存在性假说的数学推导"

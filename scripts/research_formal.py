@@ -164,6 +164,23 @@ def topic_match(text, paper):
             return item
 
 
+def former_version(text, paper):
+    """Resolve only exact former identifiers. Reused paths refer to the current paper."""
+    from research_search import clean
+    alias = paper.get("aliases", {})
+    names = [*alias.get("title", {}).values(), alias.get("bibtex_key", "")]
+    for path in alias.get("documents", {}).values():
+        if path not in paper["basis"].values():
+            names.extend((path, path.split("/")[-1]))
+    key = clean(text)
+    if any(key == clean(name) for name in names if name):
+        return alias["version"]
+    for version, draft in alias.get("earlier", {}).items():
+        path = draft["document"]
+        if key in (clean(draft["title"]), clean(path), clean(path.split("/")[-1])):
+            return version
+
+
 def route(query, data):
     from research_search import clean
     text = query.strip()
@@ -173,10 +190,7 @@ def route(query, data):
             return [paper["id"]], [], "formalization", []
         if clean(text) in [clean(q.split("/")[-1]) for q in paper["basis"].values()]:
             return [paper["id"]], [], "formalization", []
-        alias = paper.get("aliases", {})
-        if clean(text) in [clean(v) for v in [*alias.get("title", {}).values(),
-                              *[q.split("/")[-1] for q in alias.get("documents", {}).values()],
-                              alias.get("bibtex_key","")] if v]:
+        if former_version(text, paper):
             return [paper["id"]], [], "formalization_alias", []
     tokens = re.findall(r"(?<![a-z0-9])(?:IEH-)?F\d+(?:-[a-z0-9-]+)?(?![a-z0-9])", text, re.I)
     if not tokens:

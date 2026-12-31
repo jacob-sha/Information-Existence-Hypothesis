@@ -112,7 +112,7 @@ def trace(result, manifest, data, references):
 
     routes = {}
     for hit in result["results"]:
-        if result["match_mode"] == "formalization_topic":
+        if result["match_mode"] in ("formalization_topic", "formalization_alias"):
             nodes[hit["match"]]["references"].update(hit["citation_details"][hit["match"]])
         for edge in hit.get("formalization_links", []):
             routes[edge["id"]] = edge

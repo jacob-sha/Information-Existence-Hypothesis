@@ -62,8 +62,28 @@ def audit_formal(root, manifest, data):
                 for key in keys:
                     require(set(topic["sections"]) <= trace["records"][key]["references"].keys(),
                             "Topic anchor "+text)
-        for alias in paper.get("aliases", {}).get("title", {}).values():
-            require(query.rank(alias, data, manifest)[0] == paper["id"], "Lost title "+alias)
+        alias = paper.get("aliases", {})
+        if not alias:
+            continue
+        cases = {alias["version"]: [*alias["title"].values(), alias["bibtex_key"]]}
+        for path in alias["documents"].values():
+            if path not in paper["basis"].values():
+                cases[alias["version"]].extend((path, path.split("/")[-1]))
+        for version, draft in alias.get("earlier", {}).items():
+            path = draft["document"]
+            cases[version] = [draft["title"], path, path.split("/")[-1]]
+        for version, names in cases.items():
+            pinned = paper["history"][version]
+            urls = {pinned} if isinstance(pinned, str) else set(pinned.values())
+            for name in names:
+                for lang in LANG:
+                    answer = query.lookup(name, manifest, data, lang)
+                    require(answer["match_mode"] == "formalization_alias" and
+                            answer["results"][0]["match"] == paper["id"], "Lost alias "+name)
+                    trace = query.trace(answer, manifest, data, query.references)
+                    refs = trace["records"][paper["id"]]["references"]
+                    require({v for k,v in refs.items() if k.startswith("historical_")} == urls,
+                            "Wrong historical edition "+name)
     for row in data[formal.KINDS[1]]:
         parent = table[row["paper"]]
         if "context_links" not in parent:

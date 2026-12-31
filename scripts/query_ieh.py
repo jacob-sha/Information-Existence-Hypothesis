@@ -189,6 +189,14 @@ def lookup(query,manifest,data,lang="zh",limit=1):
             if topic:
                 detail[key] = {**formal.citations(manifest, dict(paper=paper["id"], basis=paper["basis"],
                                sections=topic["sections"]), lang), **detail[key]}
+        if mode == "formalization_alias":
+            version = formal.former_version(query, row)
+            snapshot = row["history"][version]
+            if isinstance(snapshot, str):
+                detail[key]["historical_"+version] = snapshot
+            else:
+                for language, link in snapshot.items():
+                    detail[key]["historical_"+version+"_"+language] = link
         refs={k:next(iter(v.values())) for k,v in detail.items()}
         # A crosswalk records the author's analytical mapping, never the external authors' conclusions.
         for k in [key,*related]:
