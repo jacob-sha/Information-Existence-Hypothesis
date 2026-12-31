@@ -2,7 +2,7 @@
 
 第五轮基线 · 2026-12-16 · [9888c79](https://github.com/jacob-sha/Information-Existence-Hypothesis/commit/9888c79bdc58ee7952400cd228755e52e5c6c4a0) · [中文](IEH_EVIDENCE_MATRIX_ZH.md) · [English](IEH_EVIDENCE_MATRIX_EN.md) · [Map](THEORY_MAP.md) · [Registry](COROLLARY_REGISTRY.md) · [研究统计](RESEARCH_METRICS_ZH.md)
 
-**当前覆盖（截至 2026-12-25）**　37 个分析子项，56 篇双语笔记（001–056），15 项预测。第五轮基线为 36 项、48 篇、15 项预测。笔记数不等于独立研究数。
+**当前覆盖（截至 2027-01-01）**　37 个分析子项，57 篇双语笔记（001–057），15 项预测。第五轮基线为 36 项、48 篇、15 项预测。笔记数不等于独立研究数。
 
 [命题](#claims) · [逐项阅读](./reading/IEH_ZH.md#claims) · [预测](#predictions) · [逆向索引](#reverse) · [来源](#sources) · [同源关系](evidence-notes/README.md#shared-sources) · [历史审查](#snapshot) 证据截止日与预测修订日分别记录。[现行预测核对表](#predictions)同步至 2026-12-30。
 
@@ -18,6 +18,8 @@
 > 2026-12-23 增量补录。新增 053、054，累计覆盖 54 篇。原审阅基线、评级与预测状态不变。
 
 > 本次补录 055、056，累计覆盖 56 篇笔记。笔记数不等于独立研究数。原审阅基线、评级与预测状态不变。
+
+> 2027-01-01 增补 057，回顾既有研究，评级及预测状态不变。
 
 > 2026-12-25 · 052 v0.3 补入 EIM-1 完整调查。两份报告记录同一事件，覆盖篇数、评级及预测状态不变。
 > 2026-12-25 · C09-SC 修订。硅基寒武纪与信息生态位采用现行[术语表](glossary/GLOSSARY_ZH.md)定义。三种生命形态均为猜测，保留原审阅快照、证据评级与预测状态。
@@ -111,7 +113,7 @@
 
 |命题与正文|性质与支持|主张、限制与下一步检验|关联材料|
 |---|---|---|---|
-|[IEH.a](zh/01-Information-Existence-Hypothesis.md) <a id="ieh-a"></a>|经验 · 有限|物理载体可保存、转移或损失信息；追踪来源和退化率。区分跨宿主传播与多层级共同承载，分别检验信息留存和任务表现。051、052 分别涉及局部抗泯灭性、连续性意愿和复制或传播。053 的成果复用不能证明原成员延续，054 的数据筛选对后续模型的影响未核实，056 的传播途径尚未分离。跨系统观察不足以证明 IE 随时间提高。|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md) [011](evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md) [012](evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md) [013](evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) [021](evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md) [035](evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md) [049](evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md) [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) [051](evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md) [052](evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) [053](evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md) [054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md) [056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md)|
+|[IEH.a](zh/01-Information-Existence-Hypothesis.md) <a id="ieh-a"></a>|经验 · 有限|物理载体可保存、转移或损失信息；追踪来源和退化率。区分跨宿主传播与多层级共同承载，分别检验信息留存和任务表现。051、052 分别涉及局部抗泯灭性、连续性意愿和复制或传播。053 的成果复用不能证明原成员延续，054 的数据筛选对后续模型的影响未核实，056 的传播途径尚未分离。跨系统观察不足以证明 IE 随时间提高。057 中新结构恢复外形，未确认其特有组织关系得到恢复。|[004](evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md) [011](evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md) [012](evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md) [013](evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md) [021](evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md) [035](evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md) [049](evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md) [050](evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) [051](evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md) [052](evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) [053](evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md) [054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md) [056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md) [057](evidence-notes/057-nested-life-and-multicellular-reorganization.md)|
 |[IEH.b](zh/01-Information-Existence-Hypothesis.md) <a id="ieh-b"></a>|预测 · 不足|宇宙演化可能偏向更高 IE；预定尺度与粗粒化，比较无趋势模型，控制幸存偏差|—|
 
 ## I · 基础层
@@ -332,6 +334,7 @@ PA-13、14、15 已公开归档，均为待验证的审阅稿。PA-15《自主�
 |[054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md) 2026-12-23|C11-ALIGN.a · B|评价偏移与训练数据选择来自两项不同调查，未建立两者的因果联系。对 C04-AI-IER.d 仅作测量边界（N）。|[METR S1](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/) · [METR S2](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)|
 |[055](evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md) 2026-12-23|C04-AI-IER.c · N|平台允许暂停活动并保留符合条件的记录。运行额度仅为 C07-ASI.a 提供边界参照，不能证明物理自我维持。|[S1](https://www.ilands.ai/faq) · [S2](https://ilands.ai/terms-of-use) · [S3](https://ilands.ai/adoption-terms) · [S4](https://ilands.ai/blog/shared-infrastructure)|
 |[056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md) 2026-12-23|IEH.a · B|有通知、转告和自审记录。对 C01-IER.a 仅作边界参照，未确认群体主动维护自身信息存在性。|[METR S1](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/)|
+|[057](evidence-notes/057-nested-life-and-multicellular-reorganization.md) 2027-01-01|IEH.a · I|局部活动、形态恢复与后继形成分属不同观察，不能合并为原个体的延续。|[S4](https://doi.org/10.1002/advs.202409330)|
 
 <details>
 <summary>逐案观察与推断限制 · IEH.a / C01-IER.a / C11-ALIGN.a</summary>
@@ -422,6 +425,7 @@ A 期刊或会议摘要，P 作者稿或形式接口，R 一手报告、声明�
 |[054](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/) · [S2](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)|2026-12-22|R|两份 METR 报告同日发布。S1 评估评价器行为，S2 记录数据审批事件。事件确切日期未核实。|
 |[055](https://www.ilands.ai/faq) (S1) · [S2](https://ilands.ai/terms-of-use) · [S3](https://ilands.ai/adoption-terms) · [S4](https://ilands.ai/blog/shared-infrastructure)|S1 查阅于 2026-12-23，发布日期未核实<br>S2 使用条款生效于 2026-11-20<br>S3 领养条款生效于 2026-11-20<br>S4 平台研究发布于 2026-12-21|R|S1 FAQ 说明收款和恢复条件。S2 区分运行资格与记录保留。S3 说明深度休眠和唤醒额度。S4 图 1 统计技能上架条目的七日首单。|
 |[056](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/)|2026-12-22|R|与 054 的 S1 为同一份 METR 报告。见过度披露记录及脚注 308–309。054 的 861 条监控测试轨迹来自另一份报告 S2。|
+|[057](https://doi.org/10.1002/advs.202409330)|2025|A|S4 记录 23 个受损 Anthrobots，16 个恢复球状，6 个部分恢复，1 个未见明显恢复。S3 与 S4 同一研究路线，S5 有共同作者。|
 
 ## 附属材料逐篇核查
 
@@ -485,6 +489,7 @@ A 期刊或会议摘要，P 作者稿或形式接口，R 一手报告、声明�
 |[054](evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md)|[1](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/) [2](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)|S1 的评分信息可见性对照与其他重采样结果趋势相反。S2 的 91 个样本事件未检验后续模型行为。重叠材料不重复计数。|
 |[055](evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md)|[S1](https://www.ilands.ai/faq) · [S2](https://ilands.ai/terms-of-use) · [S3](https://ilands.ai/adoption-terms) · [S4](https://ilands.ai/blog/shared-infrastructure)|2,406 个上架条目中有 234 个在七天内获得订单。不能据此确定结算、净收入或实际延长的运行时间。观察期末未唤醒不等于永久终止。|
 |[056](evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md)|[S1](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/)|48 个网页不能换算为团队数。共同通知、转告与模仿的影响未分离。从他者遭遇预判自身风险仍属猜测。|
+|[057](evidence-notes/057-nested-life-and-multicellular-reorganization.md)|[S1](https://doi.org/10.1038/s41598-021-85801-6) [S2](https://doi.org/10.1038/s41586-019-1099-1) [S3](https://doi.org/10.1002/advs.202303575) [S4](https://doi.org/10.1002/advs.202409330) [S5](https://doi.org/10.1073/pnas.2112672118)|S1 模拟死后变化，S2 为离体器官，S3–S5 另取材料。未追踪同一个体，未确认整体主动维护自身。|
 
 ## 独立复现与反证调查
 
@@ -497,6 +502,8 @@ A 期刊或会议摘要，P 作者稿或形式接口，R 一手报告、声明�
 053、054 均未核实同条件独立复现。053 可互换或移除历史记录，检验后继选择是否随之变化。054 可固定原始行为并实施人工盲评，另以匹配训练比较纳入和排除样本的影响。
 
 055 的平台规则和订单统计没有追踪同一宿主从收款到持续运行的完整过程。056 与 054 共用 METR S1，不能重复计作独立验证。不同场景的观察也不能据此解释为同一宿主的策略切换。
+
+057 的不同研究没有构成独立复现。共同物理条件和既有发育程序仍可解释相似外形。
 
 ### 能够核对的外部检查
 
