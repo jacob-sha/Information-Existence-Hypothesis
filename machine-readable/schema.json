@@ -327,6 +327,13 @@
             "minLength": 1,
             "type": "string"
           },
+          "scope": {
+            "required": [
+              "zh",
+              "en"
+            ],
+            "type": "object"
+          },
           "sections": {
             "type": "array"
           },
@@ -357,6 +364,9 @@
           "ai_assisted": {
             "type": "boolean"
           },
+          "aliases": {
+            "type": "object"
+          },
           "author": {
             "minLength": 1,
             "type": "string"
@@ -375,11 +385,20 @@
           "cited_papers": {
             "type": "array"
           },
+          "context_links": {
+            "type": "object"
+          },
           "corollaries": {
             "type": "array"
           },
+          "display_order": {
+            "type": "object"
+          },
           "entries": {
             "type": "array"
+          },
+          "history": {
+            "type": "object"
           },
           "id": {
             "minLength": 1,
@@ -416,6 +435,9 @@
           "record": {
             "minLength": 1,
             "type": "string"
+          },
+          "search_terms": {
+            "type": "array"
           },
           "title": {
             "required": [

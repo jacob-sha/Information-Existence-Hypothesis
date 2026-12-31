@@ -619,7 +619,7 @@ v1.3 · Active / unverified · revised · 2027–2035 · C09-SC · [Live index](
 - **Additional** —
 - **Conjecture** Five on exchange, isolation, evolutionary speed, aggregation and divergence
 
-Formalization · [IEH-F01 v0.4](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/a9f7a280734dbee239a39f0b50a95e93c1389114/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s08) · C09-SC.a, C09-SC.b. Conditional derivation only, no added empirical weight.
+Formalization · [IEH-F01 v1.0](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/27d7f474cc7f8e56ef84345fad3fe2e3a0653ddf/formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-EN.md#sec-6) · Historical edition [IEH-F01 v0.4](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/a9f7a280734dbee239a39f0b50a95e93c1389114/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s08) · C09-SC.a, C09-SC.b. Conditional derivation only, no added empirical weight.
 
 <a id="review-pa-02"></a>
 ### PA-02 · [Will the Evolution of Silicon-based Intelligence Bring Nonlinear Economic Prosperity to Canada?](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md)
@@ -675,7 +675,7 @@ v1.1 · Active / unverified · revised · 2026–2035 · C06-SPP · [Live index]
 - **Additional** —
 - **Conjecture** Five on capital functions, reinvestment, labor substitution, employment decoupling and subsistence
 
-Formalization · [IEH-F02 v0.1](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/a9f7a280734dbee239a39f0b50a95e93c1389114/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s7) · C06-SPP.a, C06-SPP.b, C06-SPP.c, C07-ASI.a, C07-ASI.b. Conditional derivation only, no added empirical weight.
+Formalization · [IEH-F02 v1.0](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/27d7f474cc7f8e56ef84345fad3fe2e3a0653ddf/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#part4) · Historical edition [IEH-F02 v0.1](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/a9f7a280734dbee239a39f0b50a95e93c1389114/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s7) · C06-SPP.a, C06-SPP.b, C06-SPP.c, C07-ASI.a, C07-ASI.b. Conditional derivation only, no added empirical weight.
 
 <a id="review-pa-08"></a>
 ### PA-08 · [Energy–Compute Coupling and Its Implications for the Evolution of Silicon-based Intelligence](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-08-Energy-Compute-Coupling-and-Evolution-EN.md)

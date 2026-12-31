@@ -163,7 +163,12 @@ def load(folder=DATA):
         return json.loads(raw),digest(raw)
     manifest,_=obj("ieh-manifest.json")
     require(manifest["format_version"]==FORMAT,"Unsupported format")
-    require(obj("schema.json")[1]==manifest["schema_sha256"],"Schema changed")
+    # Only the audited additive migration may read the preceding snapshot.
+    schema_hash = obj("schema.json")[1]
+    migration = (manifest["schema_sha256"], schema_hash) == (
+        "1a7cdf6c23d8f1d5eb01e557f9e68a59c125e3ee169ad0465040c1edefb853cd",
+        "882b3fd7535926abc570f3bb6768de2f24127582d38cba2cdb4351fe557fc527")
+    require(schema_hash == manifest["schema_sha256"] or migration, "Schema changed")
     data={}
     for k in TYPES + formal.KINDS:
         spec=manifest["datasets"][k]

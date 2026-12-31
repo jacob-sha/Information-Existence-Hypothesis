@@ -16,6 +16,8 @@ Author-supplied iD (unauthenticated). The index reads the iD above. For author, 
 python scripts/query_ieh.py "IEH-F01" --format trace
 python scripts/query_ieh.py "F01-C3 PA-01" --format json
 python scripts/query_ieh.py "F02-C5" --lang en --format trace
+python scripts/query_ieh.py "数学推演 独立决定权" --format trace
+python scripts/query_ieh.py "Mathematical analysis: new mutual benefits" --lang en --format trace
 python scripts/query_ieh.py "硅基寒武纪的数学推导"
 python scripts/query_ieh.py "Mathematical derivation: Economic growth" --lang en
 ~~~
@@ -23,6 +25,10 @@ python scripts/query_ieh.py "Mathematical derivation: Economic growth" --lang en
 完整编号优先。F01-C3 是论文条目，C3 是推论三。按条目的 status、sections 和可选的 counterevidence 核对原文。引用 Jacob Sha 的论文题名、论文版本和章节，并保留适用条件。论文版本独立于著作版本。查询未收录的旧版时请回原仓核对，勿套用当前条目。
 
 Full IDs take priority. F01-C3 names a paper entry and C3 names Corollary III. Check status, sections and any counterevidence against the text. Cite Jacob Sha, the paper title, its own version and section with the assumptions. Consult the original archive for earlier versions.
+
+按稳定编号引用，display_order 仅表示当前正文序号。search_terms 指向章节和关联条目，空 related_ids 仅定位章节。context_links 及 scope=entry 只表示条目关联。historical_only 不参加现行论证。旧题名用于寻找现行论文，引用旧文请按 history 选取固定版本。
+
+Cite stable IDs. display_order is local to the edition. search_terms links topics to sections and entries. Empty related_ids means section-only navigation. context_links and scope=entry express relatedness only. Exclude historical_only entries from the current argument. Use history for prior wording and aliases for discovery.
 
 沿 has_entry 查条目，沿 cites_corollary、references_claim、related_prediction、cites_paper 查询论文列出的推论、矩阵命题、预测和相关论文。由命题查笔记时保留原评级和同源限制。prediction_snapshot 记录论文引用时的预测信息，现行判据以预测原档为准。论文层面的引用不能逐条视为实证支持。
 

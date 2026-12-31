@@ -89,6 +89,11 @@ def impact(data, archive, focus, quarterly=False):
             papers.add(key)
         if key in t["formalization-claims"]:
             papers.add(t["formalization-claims"][key]["paper"])
+    for paper in t["formalizations"].values():
+        for entry, ctx in paper.get("context_links", {}).items():
+            if entry in focus or paper["id"] in focus:
+                claims.update(ctx["theory"])
+                predictions.update(ctx["predictions"])
     for key in list(papers):
         paper = t["formalizations"][key]
         predictions.add(paper["prediction"])
@@ -122,7 +127,9 @@ def impact(data, archive, focus, quarterly=False):
     if quarterly:
         prediction_ids.update(t["predictions"])
     for r in data["formalizations"]:
-        if r["prediction"] in predictions or claims.intersection(r["matrix"]):
+        linked = any(claims.intersection(ctx["theory"]) or predictions.intersection(ctx["predictions"])
+                     for ctx in r.get("context_links", {}).values())
+        if linked or r["prediction"] in predictions or claims.intersection(r["matrix"]):
             papers.add(r["id"])
     return dict(focus=sorted(focus), notes=sorted(direct_notes), related_notes=sorted(notes-direct_notes),
                 matrix=sorted(claims), primary_corollary=primary,

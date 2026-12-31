@@ -111,6 +111,8 @@ def lookup(query,manifest,data,lang="zh",limit=1):
         routes = formal.context(key,row,edges)
         for edge in routes:
             add(edge["source"])
+            if edge["scope"] == "entry":
+                add(records[edge["source"]]["paper"])
             if edge["relation"] == "references_claim":
                 claim(edge["target"])
             elif edge["relation"] != "has_entry":
@@ -181,6 +183,12 @@ def lookup(query,manifest,data,lang="zh",limit=1):
         keys={key,*related}
         links=[e for e in edges if e["source"] in keys and e["target"] in keys]
         detail={k:references(manifest,records[k],lang) for k in [key,*related]}
+        if mode == "formalization_topic":
+            paper = records[row.get("paper", key)]
+            topic = formal.topic_match(query, paper)
+            if topic:
+                detail[key] = {**formal.citations(manifest, dict(paper=paper["id"], basis=paper["basis"],
+                               sections=topic["sections"]), lang), **detail[key]}
         refs={k:next(iter(v.values())) for k,v in detail.items()}
         # A crosswalk records the author's analytical mapping, never the external authors' conclusions.
         for k in [key,*related]:
@@ -194,6 +202,9 @@ def lookup(query,manifest,data,lang="zh",limit=1):
     warnings = []
     if any(h.get("formalization_links") for h in results):
         warnings.append(formal.WARNING[lang])
+    if mode == "formalization_alias":
+        warnings.append("旧名指向现行论文。引用旧文请查历史快照。" if lang == "zh" else
+                        "Former title. This points to the current paper. Cite historical wording from its snapshot.")
     notices = {
         "different_work": ("近名作品，不能归入 IEH。", "Similar title, distinct work. Do not attribute it to IEH."),
         "unknown_author": ("作者与 IEH 署名不符。", "Author does not match IEH."),
@@ -277,7 +288,8 @@ def render(result):
             continue
         context={key:row,**hit["related"]}
         if hit.get("formalization_links"):
-            papers = list(dict.fromkeys(e["source"] for e in hit["formalization_links"]))
+            papers = list(dict.fromkeys(context[e["source"]].get("paper",e["source"])
+                                        for e in hit["formalization_links"]))
             for ref in papers:
                 print(t("相关数学论文","Related paper"), ref, context[ref]["version"], hit["citations"][ref])
         if "entries" in row or "paper" in row:
@@ -287,6 +299,10 @@ def render(result):
             print(paper["author"], paper["orcid"], paper["manuscript_type"])
             if "paper" in row:
                 print(key, row["status"][l], row["claim"][l])
+                if "scope" in row:
+                    print(t("适用范围", "Scope"), row["scope"][l])
+                if key in paper.get("display_order", {}):
+                    print(t("正文命题序号", "Displayed proposition"), paper["display_order"][key])
                 if "counterevidence" in row:
                     print(t("反证条件","Counterevidence"),row["counterevidence"][l])
             else:

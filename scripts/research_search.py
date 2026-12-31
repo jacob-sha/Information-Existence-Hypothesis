@@ -127,7 +127,15 @@ def resolve(query, data, manifest=None):
     if math is not None:
         if manifest:
             from research_editions import attribution_error
-            error = attribution_error("ieh " + text, manifest)
+            # "governed by a single will" is part of the registered title, not a byline.
+            subject = text
+            for paper in data.get("formalizations", []):
+                registered = [*paper["title"].values(), *[t["EN"] for t in paper.get("search_terms", [])]]
+                for value in registered:
+                    if text == clean(value) or text.endswith(" " + clean(value)):
+                        subject = text.removesuffix(clean(value))
+                        break
+            error = attribution_error("ieh " + subject, manifest)
             if error:
                 return [], [], error, [text]
         ids, _, mode, missing = math

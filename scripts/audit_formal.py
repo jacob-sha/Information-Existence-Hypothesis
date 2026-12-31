@@ -51,6 +51,36 @@ def audit_formal(root, manifest, data):
                 targets.add(link)
             count += 1
 
+    for paper in data[formal.KINDS[0]]:
+        for topic in paper.get("search_terms", []):
+            for lang, prefix in (("zh", "数学推演 "), ("en", "Mathematical analysis: ")):
+                text = prefix + topic[lang.upper()]
+                results = query.lookup(text, manifest, data, lang, limit=len(table))
+                keys = topic["related_ids"] or [paper["id"]]
+                require([hit["match"] for hit in results["results"]] == keys, "Topic "+text)
+                trace = query.trace(results, manifest, data, query.references)
+                for key in keys:
+                    require(set(topic["sections"]) <= trace["records"][key]["references"].keys(),
+                            "Topic anchor "+text)
+        for alias in paper.get("aliases", {}).get("title", {}).values():
+            require(query.rank(alias, data, manifest)[0] == paper["id"], "Lost title "+alias)
+    for row in data[formal.KINDS[1]]:
+        parent = table[row["paper"]]
+        if "context_links" not in parent:
+            continue
+        ctx = parent["context_links"][row["id"]]
+        entry_targets = set(ctx["theory"] + ctx["predictions"])
+        for lang in LANG:
+            answer = query.lookup(row["id"], manifest, data, lang)
+            node = query.trace(answer, manifest, data, query.references)["records"][row["id"]]
+            require(node["entry_context"] == ctx and node.get("scope") == row.get("scope", {}).get(lang)
+                    and node.get("display_order") == parent["display_order"].get(row["id"]), "Entry fields")
+            actual = {e["target"] for e in answer["results"][0]["formalization_links"]
+                      if e["scope"] == "entry" and e["source"] == row["id"]}
+            require(actual == entry_targets, "Entry targets "+row["id"])
+        for target in entry_targets:
+            reverse = query.lookup(target, manifest, data)["results"][0]
+            require(row["id"] in reverse["related"], "Missing entry backlink "+target)
     invalid = ("F99-C3", "F01-C999", "IEH-F02 v99.9", "F01-C3 by John Doe",
                "IEH-F02 0000-0000-0000-0000", "IEH-F01 doi:10.1234/unknown")
     for q in invalid:

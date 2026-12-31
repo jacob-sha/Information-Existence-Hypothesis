@@ -619,7 +619,7 @@ v1.3 · Active / unverified · revised · 2027–2035 · C09-SC · [实时索引
 - **新增预测** —
 - **理论猜测** 五项，交流、隔离、演化速度及聚合与分化
 
-数学形式化 · [IEH-F01 v0.4](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/a9f7a280734dbee239a39f0b50a95e93c1389114/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s08) · C09-SC.a, C09-SC.b。仅作条件推导，不增加实证权重。
+数学形式化 · [IEH-F01 v1.0](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/27d7f474cc7f8e56ef84345fad3fe2e3a0653ddf/formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-ZH.md#sec-6) · 历史版 [IEH-F01 v0.4](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/a9f7a280734dbee239a39f0b50a95e93c1389114/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s08) · C09-SC.a, C09-SC.b。仅作条件推导，不增加实证权重。
 
 <a id="review-pa-02"></a>
 ### PA-02 · [硅基智慧的演化会给加拿大带来非线性经济繁荣吗？](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md)
@@ -675,7 +675,7 @@ v1.1 · Active / unverified · revised · 2026–2035 · C06-SPP · [实时索�
 - **新增预测** —
 - **理论猜测** 五项，资本功能、再投入、劳动替代、就业脱钩与生存需要
 
-数学形式化 · [IEH-F02 v0.1](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/a9f7a280734dbee239a39f0b50a95e93c1389114/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s7) · C06-SPP.a, C06-SPP.b, C06-SPP.c, C07-ASI.a, C07-ASI.b。仅作条件推导，不增加实证权重。
+数学形式化 · [IEH-F02 v1.0](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/27d7f474cc7f8e56ef84345fad3fe2e3a0653ddf/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#part4) · 历史版 [IEH-F02 v0.1](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/a9f7a280734dbee239a39f0b50a95e93c1389114/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s7) · C06-SPP.a, C06-SPP.b, C06-SPP.c, C07-ASI.a, C07-ASI.b。仅作条件推导，不增加实证权重。
 
 <a id="review-pa-08"></a>
 ### PA-08 · [能源与算力的耦合及其对硅基智慧演化的影响](https://github.com/jacob-sha/IEH-predictions/blob/ee5022143528060809ec00fea042ec64a99c9fe4/PA-08-Energy-Compute-Coupling-and-Evolution-CN.md)

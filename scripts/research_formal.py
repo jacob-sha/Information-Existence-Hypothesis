@@ -57,6 +57,11 @@ def project(root, data, identity):
                            prediction=pa, prediction_snapshot=snapshot, matrix=matrix,
                            corollaries=cor, cited_papers=cited, entries=list(doc["claims"]), **who))
         texts = {l:get(q) for l,q in papers[-1]["basis"].items()}
+        for field in ("history", "aliases", "search_terms", "display_order", "context_links"):
+            papers[-1][field] = doc[field]
+        for term in doc["search_terms"]:
+            require(term["sections"] and all(t.count('id="'+anchor+'"') == 1
+                    for t in texts.values() for anchor in term["sections"]), "Invalid topic anchor "+key)
         for code, row in doc["claims"].items():
             sections = row["sections"]
             require(re.fullmatch(key[4:]+r"-[MDC][1-9]\d*", code) and sections and
@@ -83,11 +88,39 @@ def edges(data):
                            scope="paper", basis=paper["record"])
 
 
+        for code, ctx in sorted(paper.get("context_links", {}).items()):
+            for kind, relation in (("theory", "references_claim"), ("predictions", "related_prediction")):
+                for target in ctx[kind]:
+                    yield dict(id="/".join((code, relation, target)), source=code, target=target,
+                               relation=relation, scope="entry", basis=paper["record"],
+                               limit="related_only_no_empirical_support")
+
+
 def validate_graph(data):
     if KINDS[0] not in data:
         require(not any(e["relation"] in REL for e in data["relationships"]), "Missing paper dataset")
         return
     rows = {r["id"]:r for name in data if name != "relationships" for r in data[name]}
+    for paper in data[KINDS[0]]:
+        if "context_links" not in paper:  # frozen pre-migration snapshot
+            require(not {"aliases","history","search_terms","display_order"}.intersection(paper),
+                    "Missing entry mappings")
+            continue
+        codes = set(paper["entries"])
+        require(set(paper["context_links"]) == codes, "Incomplete entry mappings")
+        for code, ctx in paper["context_links"].items():
+            require(ctx["role"] in ("historical_only", "related_only") and
+                    (ctx["role"] == "historical_only") == (not ctx["theory"] and not ctx["predictions"]),
+                    "Invalid entry context "+code)
+        numbers = paper["display_order"]
+        if numbers:
+            require(set(numbers) == {k for k in codes if "-M" in k} and
+                    sorted(numbers.values()) == list(range(1,len(numbers)+1)), "Invalid display order")
+        for t in paper["search_terms"]:
+            require(all(t[lang.upper()].strip() for lang in LANG) and t["sections"]
+                    and set(t["related_ids"]) <= codes and all(
+                    paper["context_links"][k]["role"] == "related_only" for k in t["related_ids"]),
+                    "Invalid topic mapping")
     expected = list(edges(data))
     require([e for e in data["relationships"] if e["relation"] in REL] == expected,
             "Formalization relationship drift")
@@ -104,7 +137,7 @@ def validate_graph(data):
                 row["id"].startswith(parent["id"][4:]+"-") and
                 row["basis"] == {l:q+"#"+row["sections"][0] for l,q in parent["basis"].items()},
                 "Orphan entry or stale citation")
-        for field in ("claim","status","counterevidence"):
+        for field in ("claim","status","counterevidence","scope"):
             if field in row:
                 require(set(row[field]) == set(LANG) and all(row[field].values()), "Missing translation")
 
@@ -119,6 +152,18 @@ def records(data):
     return {r["id"]:r for k in KINDS for r in data.get(k, [])}
 
 
+def topic_match(text, paper):
+    from research_search import clean
+    topic = re.sub(r"数学推导|数学推演|数学形式化|formalization|mathematical (?:derivation|analysis)",
+                   "", clean(text), flags=re.I)
+    term = topic.strip(" :：?？的")
+    for item in paper.get("search_terms", []):
+        if any(term == clean(item[l.upper()]) or
+               (topic != clean(text) and len(term) >= 4 and item[l.upper()].startswith(term))
+               for l in LANG):
+            return item
+
+
 def route(query, data):
     from research_search import clean
     text = query.strip()
@@ -126,16 +171,30 @@ def route(query, data):
     for paper in data.get(KINDS[0], []):
         if clean(text) in [clean(t) for t in paper["title"].values()]:
             return [paper["id"]], [], "formalization", []
+        if clean(text) in [clean(q.split("/")[-1]) for q in paper["basis"].values()]:
+            return [paper["id"]], [], "formalization", []
+        alias = paper.get("aliases", {})
+        if clean(text) in [clean(v) for v in [*alias.get("title", {}).values(),
+                              *[q.split("/")[-1] for q in alias.get("documents", {}).values()],
+                              alias.get("bibtex_key","")] if v]:
+            return [paper["id"]], [], "formalization_alias", []
     tokens = re.findall(r"(?<![a-z0-9])(?:IEH-)?F\d+(?:-[a-z0-9-]+)?(?![a-z0-9])", text, re.I)
     if not tokens:
         # Keywords suggest papers only when the reader explicitly asks for mathematics.
-        topic = re.sub(r"数学推导|数学形式化|formalization|mathematical derivation", "", text, flags=re.I)
+        topic = re.sub(r"数学推导|数学推演|数学形式化|formalization|mathematical (?:derivation|analysis)", "", text, flags=re.I)
         if topic != text:
             term = topic.strip(" :：?？的")
             hits = [r["id"] for r in data.get(KINDS[0], []) if any(
                 term.casefold() == v.casefold() for terms in r["keywords"].values() for v in terms)]
             if hits:
                 return hits, [], "formalization_topic", []
+        if topic == text and any(clean(text) == clean(v) for r in data.get("predictions", [])
+                                 for kw in r.get("keywords", []) for v in kw.values()):
+            return None
+        for paper in data.get(KINDS[0], []):
+            item = topic_match(text, paper)
+            if item:
+                return item["related_ids"] or [paper["id"]], [], "formalization_topic", []
         return None
     keys = []
     for token in tokens:
@@ -168,4 +227,5 @@ def citations(manifest, row, lang):
 def context(key, row, edges):
     targets = {key, *row.get("claims", [])}
     return [e for e in edges if e["relation"] in REL and
-            (e["target"] in targets or e["source"] == row.get("paper", key))]
+            (e["target"] in targets or e["source"] == row.get("paper", key)
+             or e["source"] == key)]

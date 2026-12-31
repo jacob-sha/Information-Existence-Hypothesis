@@ -626,3 +626,9 @@ Update source records and both matrices first. Advance the prediction review dat
 按 review_tracks 逐项核查原始判据、后加预测和理论猜测。对照原始版本、窗口与证伪条件，先复核全部笔记及双语矩阵，再读外部原文。逐条记录 test_id、判据生效日、观察和公开日、来源、事件重叠、替代解释、反证、缺口和作者决定。未核查的项目保留待办。核准后先更新预测仓第七节、修订记录与[双语进展](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#progress)，再同步索引。
 
 Use the quarterly command above. Save a fresh handoff outside Git and resume from the previous file. Compare source_changes against the index and since_handoff against the prior queue. No baseline means unknown. Check unchanged URLs manually for revisions and review contrary findings, corrections or retractions promptly. A scan is not a substantive review. Follow each track against dated criteria, windows and falsifiers. Review all notes and both matrices, then original external sources. Record dates, attribution, overlap, alternatives, adverse results, gaps and author decisions per test. Carry open items forward. After approval update Section VII, history and progress before rebuilding the index.
+
+## 提交说明 / Commit messages
+
+摘要说明读者可见的变化。正文记录原因、跨仓固定提交、核验结果和待办。保留既有提交历史。
+
+Use a reader-facing summary. Record rationale, pinned revisions, checks and pending work in the description. Preserve earlier commits.

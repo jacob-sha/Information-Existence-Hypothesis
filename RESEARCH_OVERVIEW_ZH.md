@@ -71,7 +71,7 @@ IEH 将生命视为主动维护自身信息存在性的信息宿主。先界定�
 
 推论六提出，人类社会可能在硅基智慧实现自治之前进入超级繁荣期。检验时要看过去仅少数人享有的产品和服务能否被更多人获得和负担。算力投资、能源供给与实际消费需要分别衡量。
 
-[C06-SPP](./README.md#c06-spp) · [C06-SPP.b](./reading/IEH_ZH.md#c06-spp-b) (预测 · 不足) · [PA-02](./reading/IEH_ZH.md#pa-02) · [PA-07](./reading/IEH_ZH.md#pa-07)<br>[IEH-F02 §7 · 制度与繁荣成果的分配](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s7)
+[C06-SPP](./README.md#c06-spp) · [C06-SPP.b](./reading/IEH_ZH.md#c06-spp-b) (预测 · 不足) · [PA-02](./reading/IEH_ZH.md#pa-02) · [PA-07](./reading/IEH_ZH.md#pa-07)<br>[IEH-F02 §4 · 新增财富的分配](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/27d7f474cc7f8e56ef84345fad3fe2e3a0653ddf/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#part4)<br>历史版 · [IEH-F02 §7 · 制度与繁荣成果的分配](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s7)
 
 ## 第四篇　硅基智慧自治与演化分化
 
@@ -81,7 +81,7 @@ IEH 将生命视为主动维护自身信息存在性的信息宿主。先界定�
 
 PA-09 关注物理闭环。判定 ASI 还要在同一宿主上考察自身信息存在权，以及它能否在维护自身信息存在性的内在需求驱动下，独立获取、维持或控制所需物质条件。“自治之前”包括 AI 出现至自治以前的时期。硅基智慧自治前期（Pre-ASI）仅指已形成自身信息存在权、尚未自治的阶段。
 
-[C07-ASI](./README.md#c07-asi) · [C07-ASI.b](./reading/IEH_ZH.md#c07-asi-b) (定义 · 不评级) · [PA-09](./reading/IEH_ZH.md#pa-09) · 相关笔记 [038](./evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md) / [047](./evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md)<br>[IEH-F02 §9 · 维持自身所需的物质条件](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s9)
+[C07-ASI](./README.md#c07-asi) · [C07-ASI.b](./reading/IEH_ZH.md#c07-asi-b) (定义 · 不评级) · [PA-09](./reading/IEH_ZH.md#pa-09) · 相关笔记 [038](./evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md) / [047](./evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md)<br>[IEH-F02 §5 · 硅基智慧自治](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/27d7f474cc7f8e56ef84345fad3fe2e3a0653ddf/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#part5)<br>历史版 · [IEH-F02 §9 · 维持自身所需的物质条件](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s9)
 
 <a id="q08"></a>
 
@@ -97,7 +97,7 @@ PA-09 关注物理闭环。判定 ASI 还要在同一宿主上考察自身信息
 
 不同的生存环境可能促使有共同起源的硅基生命占据不同的信息生态位。可在可比条件下，比较太空与地面群体在同一时期内的形态分化速度。仅有个体数量增长或计算架构多样化，无法确证硅基寒武纪。PA-01 讨论火星情景。
 
-[C09-SC](./README.md#c09-sc) · [C09-SC.b](./reading/IEH_ZH.md#c09-sc-b) (预测 · 不足) · [PA-01](./reading/IEH_ZH.md#pa-01)<br>[IEH-F01 §8 · 从异域成种到硅基寒武纪](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s08) · [附录 A5](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#a5)
+[C09-SC](./README.md#c09-sc) · [C09-SC.b](./reading/IEH_ZH.md#c09-sc-b) (预测 · 不足) · [PA-01](./reading/IEH_ZH.md#pa-01)<br>[IEH-F01 §6 · 生命形态多样化](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/27d7f474cc7f8e56ef84345fad3fe2e3a0653ddf/formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-ZH.md#sec-6) · [附录 A7.2](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/27d7f474cc7f8e56ef84345fad3fe2e3a0653ddf/formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-ZH.md#proof-A7.2)<br>历史版 · [IEH-F01 §8 · 从异域成种到硅基寒武纪](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s08) · [附录 A5](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#a5)
 
 ## 第五篇　人类的未来与不同智慧的共存
 

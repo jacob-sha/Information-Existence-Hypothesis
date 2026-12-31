@@ -29,6 +29,13 @@ def trace(result, manifest, data, references):
         elif "paper" in row:
             item.update(layer="formalization_entry",paper=row["paper"],claim=row["claim"][lang],
                         status=row["status"][lang],sections=row["sections"])
+            parent = rows[row["paper"]]
+            if "scope" in row:
+                item["scope"] = row["scope"][lang]
+            if key in parent.get("display_order", {}):
+                item["display_order"] = parent["display_order"][key]
+            if key in parent.get("context_links", {}):
+                item["entry_context"] = parent["context_links"][key]
             if "counterevidence" in row:
                 item["counterevidence"] = row["counterevidence"][lang]
         elif "definition" in row:
@@ -105,9 +112,13 @@ def trace(result, manifest, data, references):
 
     routes = {}
     for hit in result["results"]:
+        if result["match_mode"] == "formalization_topic":
+            nodes[hit["match"]]["references"].update(hit["citation_details"][hit["match"]])
         for edge in hit.get("formalization_links", []):
             routes[edge["id"]] = edge
             emit(edge["source"])
+            if edge["scope"] == "entry":
+                emit(rows[edge["source"]]["paper"])
             if edge["relation"] == "references_claim":
                 claim(edge["target"], True)
             elif edge["relation"] != "has_entry":
