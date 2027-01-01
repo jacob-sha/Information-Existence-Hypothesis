@@ -97,6 +97,24 @@ python -B scripts/maintain_ieh.py note --draft PATH --source URL --claim ID
 
 Replace PATH, URL and ID with a draft path, canonical report URL and matrix item. Supply multiple --source values for comparison. The read-only scaffold uses the first URL. Review all brace-marked fields, additional reports, dates, source scope, §18, topic links and current coverage counts. A matching URL is a lead. Different URLs can report one event. Follow §2A before assigning a permanent number.
 
+<a id="note-sync"></a>
+### 证据笔记新增与修订 / Evidence maintenance
+
+先读[收录判断](evidence-notes/README.md#evidence-decision)、§2A 和 §5.6。按上方 note 命令查重。记录原始观察、具体子项、支持或限制、竞争解释、同源范围及增量，给出新建、增补、观察或舍弃的理由。仅做评估时到此为止。以下为维护核对项，正文可自由组织。
+
+| 情形 / Change | 复核范围 / Review |
+|---|---|
+| 新建 / New | 核准编号及文件名，双语原档、署名、日期、版本、评级依据、修订记录。目录两种语言的 §18、主题、计数、状态、同源及跟踪范围。两版矩阵的覆盖数与截止日、命题正向链接、逆向行、首次 Git 新增日期、来源审计、附属材料、限制与反证。逐项核对全部原始来源。 / Check ID, bilingual note, attribution, history, guide entries and counts, both matrices, first Git date, all sources and limits. |
+| 润色 / Copy edit | 对照双语原意、版本与目录，核实两版摘要仍准确，记录无需同步的具体理由。保留首次入库日期。 / Check meaning, version, index and both summaries. Explain unchanged rows. |
+| 实质修订 / Revision | 比对旧判断，列出新增研究、更正、撤稿、复现、反例和来源重叠。同步受影响的双语段落、版本、修订记录、目录及两版矩阵的映射、观察、来源和限制。保留原始记录及审定评级。 / Reconcile findings, contrary results, overlaps, version history, guide and affected rows in both languages. Preserve original records and ratings. |
+| 涉及预测 / Prediction impact | 对照原判据、生效时间、观察窗口及反证，区分原始预测、新增预测与猜测。按三仓复核流程报作者裁定，获准后同步预测仓第七、十节、双语进展及主仓引用。分别记录观察、公开、入库、证据截止及实际预测复核日期。 / Check original tests and dates. Obtain author decisions before updating the archive, progress or review dates. |
+
+改动前在仓外已有目录保存 review --save PATH。改后执行 review --resume PATH，核对 note_sync，逐项阅读两种语言所列的矩阵行和目录。即使两版都改过也要核对实际含义。跨会话时另看 previous_note_sync 和 pending，复核完成后在仓外交接副本中移除已解决的提醒，保留 review_log。将 note_id、子项、原始观察、增量、反证、两版行号、已同步或无需修改及原因、实际测试与待办记入仓外交接副本的 review_log。用 --pending 记录未决事项，--save 另选新文件。恢复时核对 review_log 和漂移，复核后再关闭待办。新会话找不到旧交接时，查最近一次相关提交及正式快照，明确标注缺失的人工记录。
+
+Use a private pre-edit snapshot and resume it after edits. Inspect note_sync and both sets of rows, record decisions with reasons in review_log, carry unresolved items via --pending and save to a new path. Compare history if the prior handoff is unavailable. Row changes are prompts for human judgment. Even matching translations can repeat an outdated conclusion.
+
+结构不全时先依 review 的提示修复缺项再生成交接。按三仓同步顺序执行 plan、refresh --preview、audit --preview。获得提交授权后提交源文件，正式 refresh、audit，再分别用编号、双语题名和原始 DOI 检索，核对理论归属、历史固定链接、统计、阅读页和机器索引差异，单独提交派生文件。推送须获授权。/ Resolve incomplete inputs first. Preview and audit, then follow the approved source and derived commit sequence. Verify bilingual retrieval, source attribution, counts and pinned citations.
+
 - **Predictions / 预测**　Edit the original pair and archive index together. Preserve historical conditions and separate review dates from deadlines. 同步两版原档和档案索引，核对窗口、三类映射、反证条款及历史记录。
 - **Theory / 理论**　Edit the paired chapters, review shared terms and check the projected books. 先改章源，检查双语和术语，再看全文差异。新推论还要同步阅读顺序、两版目录、研究导览、理论地图、注册表、矩阵及预测映射。章源文件须与 build_fulltext.GROUPS 逐一对应。
 - **Release / 发布**　Read the release from CITATION.cff, pending labels from both books and the review baseline from both matrices. Match CITATION.cff against the latest formal CHANGELOG.md heading (## IEH vX.Y) and its Released: YYYY-MM-DD line. 版本切换须另经作者批准。引用信息须与更新日志中首个正式版本标题及其发布日期一致。历史审阅基线不得被当前计数替换。

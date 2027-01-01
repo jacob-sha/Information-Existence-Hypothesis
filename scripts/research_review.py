@@ -245,6 +245,64 @@ def save(path, roots, result):
         out.write(encode(result))
 
 
+def matrix_rows(docs):
+    index = {}
+    for lang in ("ZH", "EN"):
+        file = "IEH_EVIDENCE_MATRIX_"+lang+".md"
+        for n, row in b.rows(docs[file]):
+            for no in set(re.findall(r"\[(\d{3})\]\(", "|".join(row))):
+                index.setdefault(no, {}).setdefault(lang, []).append((n, row))
+    return index
+
+
+def row_hashes(index):
+    return {no: {lang: digest(encode([row for _, row in entries]))
+                 for lang, entries in pair.items()} for no, pair in index.items()}
+
+
+def note_sync(docs, baseline, index, previous):
+    """Compare note-specific rows, even if an unrelated matrix entry changed."""
+    result = {}
+    pattern = re.compile(r"evidence-notes/(\d{3})-.*\.md$")
+    ids = {m[1] for path in set(baseline) | set(docs)
+           if (m := pattern.fullmatch(path)) and
+           baseline.get(path) != (digest(docs[path].encode()) if path in docs else None)}
+    hashes = row_hashes(index)
+    for no in sorted(ids):
+        paths = [p for p in docs if p.startswith("evidence-notes/"+no+"-")]
+        if len(paths) != 1:
+            result[no] = dict(action="check_path", paths=paths)
+            continue
+        path = paths[0]
+        added = not any(p.startswith("evidence-notes/"+no+"-") for p in baseline)
+        item = dict(action="add" if added else "revise", path=path,
+                    check=[], matrices={}, decision="pending human review")
+        rows = [n for n,r in b.rows(docs[b.GUIDE]) if r[0]==no]
+        item["directory_rows"] = rows
+        if len(rows)!=2:
+            item["check"].append("bilingual directory / 双语目录")
+        for lang in ("ZH","EN"):
+            file = "IEH_EVIDENCE_MATRIX_"+lang+".md"
+            relevant = index.get(no, {}).get(lang, [])
+            claims = [r[1] for i,r in relevant if r[0].startswith("["+no+"](evidence-notes/") and " · " in r[1]]
+            item["matrices"][lang] = dict(file=file, lines=[n for n,r in relevant], mapping=claims)
+            if len(claims)!=1 or len(relevant)<4:
+                item["check"].append(lang+" check links, reverse, sources and limits / 核对正逆索引、来源及限制")
+            if previous.get(no, {}).get(lang) == hashes.get(no, {}).get(lang) or baseline.get(file)==digest(docs[file].encode()):
+                item["check"].append(lang+" matrix unchanged / 矩阵未变")
+        if item["matrices"]["ZH"]["mapping"] != item["matrices"]["EN"]["mapping"]:
+            item["check"].append("mapping mismatch / 双语映射不一致")
+        result[no]=item
+    return result
+
+
+def print_sync(items):
+    for no,item in items.items():
+        print("Note sync / 笔记同步",no,item["action"],*item.get("check",[]))
+        for lang,entry in item.get("matrices",{}).items():
+            print(entry["file"],*entry["mapping"],"lines",*entry["lines"])
+        print("Record sync or explain unchanged rows in review_log / 逐项记录已同步或无需修改的理由，核实两版摘要、反证与同源关系。")
+
 def review(root, pred, args):
     import check_research_index as check
     folder=root/"machine-readable"
@@ -257,7 +315,38 @@ def review(root, pred, args):
     if args.resume:
         prior=json.loads(Path(args.resume).read_bytes())
         require(prior["format"]==FORMAT and set(prior["repos"])==set(repos),"Wrong handoff format")
-    output=b.package(root,pred,folder)
+    docs = b.files(root)
+    baseline = manifest["origins"]["main"]["files"]
+    index = matrix_rows(docs)
+    before = {}
+    if any(path.startswith("evidence-notes/") and path != b.GUIDE
+           and baseline.get(path) != (digest(docs[path].encode()) if path in docs else None)
+           for path in set(baseline) | set(docs)):
+        origin = manifest["origins"]["main"]
+        revision = origin["commit"]
+        require(re.fullmatch("[0-9a-f]{40}",revision), "Bad evidence baseline")
+        saved = {file:git(root,"show",revision+":"+file) for file in docs
+                 if file.startswith("IEH_EVIDENCE_MATRIX_")}
+        before = row_hashes(matrix_rows(saved))
+    sync = note_sync(docs,baseline,index,before)
+    if prior and "source_files" in prior:
+        delta = note_sync(docs,prior["source_files"]["main"]["files"],index,
+                          prior.get("matrix_row_hashes",{}))
+        for no, item in delta.items():
+            if no in sync:
+                sync[no] = item
+            else:
+                sync[no]["since_handoff"] = item.get("check",[])
+                sync[no]["check"] = sorted(set(sync[no].get("check",[])+item.get("check",[])))
+    if not args.json:
+        print_sync(sync)
+    try:
+        output=b.package(root,pred,folder)
+    except (ValueError, AssertionError, RuntimeError, KeyError, IndexError):
+        if args.json and sync:
+            import sys
+            print(json.dumps({"note_sync":sync}, ensure_ascii=False),file=sys.stderr)
+        raise
     current=json.loads(output["ieh-manifest.json"])
     data={k:json.loads(output[k+".json"]) for k in current["datasets"]}
     focus=list(args.focus)
@@ -282,6 +371,9 @@ def review(root, pred, args):
                 focus.append(paper["id"])
     result=report(manifest,old,current,data,b.files(pred,True),focus,quarterly)
     result["source_files"]={k:{"files":v["files"]} for k,v in current["origins"].items()}
+    result["matrix_row_hashes"] = row_hashes(index)
+    result["note_sync"] = sync
+    result["previous_note_sync"] = prior.get("note_sync",{}) if prior else {}
     result["changed_since_handoff"]=since
     result.update(format=FORMAT,created_utc=datetime.now(timezone.utc).isoformat(),repos=start,
                   origins={k:v["commit"] for k,v in current["origins"].items()},
@@ -299,6 +391,10 @@ def review(root, pred, args):
         result["pending"]=list(dict.fromkeys(prior["pending"]+args.pending))
         result["previous_candidates"]=sorted(set(prior["review_queue"])|set(prior.get("previous_candidates",[])))
     result["review_log"] = prior.get("review_log",[]) if prior else []
+    if sync:
+        result["pending"] = list(dict.fromkeys(result["pending"] + [
+            no+" review both matrices and explain edits or unchanged rows / 核对两版矩阵并说明同步或免改理由"
+            for no in sync]))
     result["steps"] = [
         "Verify repository state and scope / 复核三仓与授权边界",
         "Read all notes and both matrices before a PA review / 预测初审须通读全部证据笔记与双语矩阵",

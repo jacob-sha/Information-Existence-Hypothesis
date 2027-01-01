@@ -2225,3 +2225,12 @@ not from the volume of links or the visibility of the original headline.
 
 
 **2026-11-02 — Interpretation correction / 解释修正：** 034 v0.4 replaces EIC negative-direction grading with log-integrity observations and boundary-test design; 033 v0.2 separates complete copying, checkpoint recovery and reconstruction, without inferring original-subject continuity from sole authority. Source facts and verification cutoffs are unchanged. / 034 v0.4撤下EIC负向证据定级，改为日志完整性观察与边界检验设计；033 v0.2区分完整复制、检查点恢复与重建，不从唯一权限推断原主体延续。来源事实及核验截止日不变。
+
+<a id="evidence-decision"></a>
+## 收录判断 / Admission decision
+
+先核对原始出处。用自己的话说明原始观察在什么条件下至少部分支持 IEH 哪个具体判断，或限制、削弱了哪一步推断。指出替代解释、反向结果与尚缺的观察。已有命题中的边界与反证按原有规则保留。若只能提供类比、热点或未来实验方法，先列入观察，说明什么新结果会改变决定。查无可靠出处或没有增量的重复报道可舍弃。
+
+按§2A 优先增补同一问题，独立问题才考虑新建。修订触发条件见 §5.6，入库和双语复核见[维护清单](../WORKFLOW.md#note-sync)。这些问题用于作出判断和交接，正文沿用各篇适合的结构。分别说明作者的发现、独立复核、Jacob Sha 的理论解释与待检验猜测。共同出处按实际重叠范围计算。
+
+Verify primary sources. Identify the precise IEH claim partly supported or constrained by the observation, conditions, alternatives, counterevidence and gaps. Keep boundary and contrary findings. Hold analogies or proposed tests for observation with a trigger for reconsideration. Discard untraceable leads or duplicates without an increment. Apply §2A to choose a supplement or a distinct note and §5.6 to revisit earlier work. Follow the linked checklist. Keep each note’s structure flexible. Distinguish reported results, independent checks, Jacob Sha’s interpretation and conjectures. Count overlapping sources according to shared scope.

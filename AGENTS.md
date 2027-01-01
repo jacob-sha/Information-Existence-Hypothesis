@@ -2,6 +2,12 @@
 
 Read WORKFLOW.md and the machine data guide. Preserve approved text, definitions and ratings. Keep the evidence format flexible. / 保留正文、术语定义、评级及证据笔记的现有灵活格式。
 
+## Evidence notes / 证据笔记
+
+评估材料、新增或修订时，先读 [收录判断](evidence-notes/README.md#evidence-decision)、§2A、§5.6 和 [同步清单](WORKFLOW.md#note-sync)。运行 `python -B scripts/maintain_ieh.py note` 查重，说明原始观察能支持或限制哪个具体命题、增量及替代解释。每次对照双语矩阵，逐项报告同步结果或无需修改的理由。交接使用改动前的仓外 review 快照，接手先恢复待办。仅评估时给出判断，保持笔记原有写法。
+
+For intake and revisions, follow the linked decision and sync checklist, including §2A and §5.6. Check overlap, state the observation, claim, increment and alternatives. Compare both matrices and explain each decision in the private handoff. Resume from the pre-edit review. Preserve flexible prose and respect review-only scope.
+
 ## Three-repository handoff / 三仓交接
 
 Read the [IEH workflow](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/WORKFLOW.md#three-repo-review) or the sibling theory checkout's WORKFLOW.md. From the theory root run `python -B scripts/maintain_ieh.py review`. Compare an existing private handoff with `--resume PATH`. Verify all three worktrees and approvals. Report drift, tests actually run, open questions and the next authorized action. Do not infer permission from a previous session.

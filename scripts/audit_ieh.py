@@ -178,7 +178,31 @@ def exercise_note(docs,pa,data):
 
 
 def drills(docs,pa,data,manifest):
+    from research_review import note_sync, matrix_rows, row_hashes
+    baseline = {q:b.digest(s.encode()) for q,s in docs.items()}
+    previous = row_hashes(matrix_rows(docs))
+
+    def reminders(inputs):
+        return note_sync(inputs,baseline,matrix_rows(inputs),previous)
+
+    require(not reminders(docs),"Unchanged notes queued")
     new=exercise_note(docs,pa,data)
+    no = f"{len(data['evidence'])+1:03d}"
+    added = reminders(new)[no]
+    require(added["action"]=="add" and not added["check"],"Check complete bilingual intake")
+    missing = new.copy()
+    missing["IEH_EVIDENCE_MATRIX_EN.md"] = docs["IEH_EVIDENCE_MATRIX_EN.md"]
+    require("EN" in " ".join(reminders(missing)[no]["check"]), "Missing EN matrix warning")
+    last = data["evidence"][-1]
+    copy_edit = docs.copy()
+    copy_edit[last["file"]] += "\n"
+    for language in ("EN","ZH"):
+        key = "IEH_EVIDENCE_MATRIX_"+language+".md"
+        copy_edit[key] += "\nUnrelated edit\n"
+    item = reminders(copy_edit)[last["id"]]
+    require(len(item["check"])==2 and item["decision"].startswith("pending"),"Review unchanged rows")
+    require(reminders(copy_edit)[last["id"]]["action"]=="revise","Copy edit created a note")
+    print("OK note intake, missing translation and unchanged rows after unrelated edits")
     require(new!=docs,"Note drill produced no change")
     altered=docs.copy()
     record=data["evidence"][-1]
