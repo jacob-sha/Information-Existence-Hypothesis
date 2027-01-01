@@ -255,7 +255,7 @@
   "matrix_version": "1.0",
   "metrics": {
     "path": "metrics.json",
-    "sha256": "99ffa0dc042f293db2f8431e72f9e297a00941e7d8b4deee33a5a012d66d7cb0"
+    "sha256": "635e748bbdd8b42262bc84d89a34ee675e76b6f78aa8ae8e18580372de7efda2"
   },
   "null_policy": "Unknown or unspecified. See original record. No imputation.",
   "origins": {
@@ -276,7 +276,7 @@
       "repository": "Information-Existence-Hypothesis-Formalization"
     },
     "main": {
-      "commit": "ee5967dbf7c52b05ddd8876a415dd7c4aff375ff",
+      "commit": "5e9804ad39f3ac38940cf938b77835f9b4ef3674",
       "dirty": false,
       "files": {
         "COROLLARY_REGISTRY.md": "6ec320240be9c32e07259fc8cc461a4927a989c12b8735bb06734a299117d4be",
@@ -356,7 +356,7 @@
         "evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md": "ef3b90841797402d52e1c095606a3c5d1420d86159032d0f361f8caa047c444a",
         "evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md": "4583cd731d64dfa663d155a97307072365219b2ed4adc6028c8c6578bb5f6489",
         "evidence-notes/057-nested-life-and-multicellular-reorganization.md": "744156e192aa8f979ef484b32f49ecf9687b795e9e0383986ba77e2e2675fb96",
-        "evidence-notes/README.md": "765192c1868452d5439cd125da2c4ed5402f6be8d02bf79f33986e838ba037ad",
+        "evidence-notes/README.md": "842e26e6f7eb47813cf6e3ecceffddc88d15def4182c5f47315cace84fbeda8d",
         "glossary/ABBREVIATIONS.md": "3bca359452148dc71bf829051106d418d865b9daa9474b278a932d39ca480719",
         "glossary/GLOSSARY_EN.md": "47dca60cfa0ae39e01a1fe775c9389f0873143092042b772a6ff3cc83cbe9a8d",
         "glossary/GLOSSARY_ZH.md": "5b1c9fa2769c33b8ef3c42fec5425b9f516f39969a523ab9b5bce6adc40f1154",
