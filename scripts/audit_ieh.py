@@ -50,6 +50,13 @@ QUESTIONS = (
 
 def search_suite(manifest,data,docs,pa):
     lines={k:v.splitlines() for k,v in {**docs,**pa}.items()}
+    for note in data["evidence"]:
+        for lang,title in note["title"].items():
+            require(note["id"] in query.resolve(title,data,manifest)[0],"Note title "+title)
+        for name,loc in note.get("mentions",{}).items():
+            path,line=loc.rsplit("#L",1)
+            require(path==note["file"] and name in lines[path][int(line)-1],"Broken mention "+loc)
+            require(note["id"] in query.resolve(name,data,manifest)[0],"Missing name "+name)
     targets=set()
     total=0
     for kind in TYPES[:-1]:
@@ -140,6 +147,7 @@ def exercise_note(docs,pa,data):
     rows=scaffold(number,name,"IEH.a",source,{"en":"Test","zh":"演练"})
     modified=docs.copy()
     modified["evidence-notes/"+name]=f"# Evidence Note {number} · Test\n# 证据笔记 {number} · 演练\n\nv0.1\n{source}\n"
+    modified["evidence-notes/"+name]+=f"[DrillStudy: A synthetic paper title]({source})\n"
     guide=docs[b.GUIDE]
     replacements={}
     for lang in LANG:
@@ -174,6 +182,14 @@ def exercise_note(docs,pa,data):
     check.validate(out,info,modified,pa)
     require(out["evidence"][-1]["id"]==number and len(out["evidence"])==len(notes)+1,"New note lost")
     require(source in out["evidence"][-1]["audit_urls"],"Source lost")
+    for term in ("drillstudy","Drill Study","Drill-Study","DrillStudy: A synthetic paper title"):
+        require(query.resolve(term,out)[0]==[number],"New study lookup "+term)
+    require(number not in query.resolve("DrillStudyFake",out)[0],"False study match")
+    # Supplement the same file without replacing its earlier source.
+    path="evidence-notes/"+name
+    revised=modified[path]+"\n*LaterStudy: A second synthetic title*\n"
+    mentions=b.evidence_mentions(path,revised)
+    require({"LaterStudy","DrillStudy"}<=mentions.keys(),"Supplement lost an earlier source")
     return modified
 
 

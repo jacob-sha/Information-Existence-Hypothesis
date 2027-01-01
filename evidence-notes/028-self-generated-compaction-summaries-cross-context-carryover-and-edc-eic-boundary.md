@@ -7,9 +7,9 @@
 **Primary IEH concepts:** Information Continuity; Externally Driven Continuity (EDC); Endogenous Information Continuity (EIC) boundary; experienced causal history; cross-context information carryover  
 **Related evidence notes:** 014; 015; 022; 025  
 **Author of IEH analysis:** Jacob Sha  
-**Version:** v0.3<br>
+**Version:** v0.4<br>
 **Date:** 2026-09-18  
-**Source-status cutoff:** Original incident: 2026-09-18; S2/S3 supplement: 2026-11-11
+**Source-status cutoff:** Original incident: 2026-09-18; S2/S3 supplement: 2026-11-11 · S4: 2027-01-01
 
 > **Publication boundary:** This is a compact research record, not a publication draft. It does not claim stable selfhood, intrinsic persistence motivation, EIC, proto-IER, IER, consciousness, or life.
 >
@@ -28,9 +28,9 @@
 **主要 IEH 概念：** 信息连续性；外源驱动连续性（EDC）；内生信息连续性（EIC）边界；实际经历的因果历史；跨上下文信息传递  
 **相关证据笔记：** 014；015；022；025  
 **IEH 分析作者：** Jacob Sha  
-**版本：** v0.3<br>
+**版本：** v0.4<br>
 **日期：** 2026-09-18  
-**来源状态核验截止日：** 原事件2026-09-18；S2/S3增补2026-11-11
+**来源状态核验截止日：** 原事件2026-09-18；S2/S3增补2026-11-11，S4 增补 2027-01-01
 
 > **投稿边界：** 本文件只是简明研究记录，不是投稿文章初稿。它不主张相关模型具有稳定自我、内在持续存在欲望、EIC、proto-IER、IER、意识或生命。
 >
@@ -539,3 +539,58 @@ Proposed falsifiable tests independently manipulate (a) online causal migration,
 
 
 **Revision / 修订：** 2026-11-11 — v0.3（解释增量，未重新核验外部来源）：明确将S2正面归类为信息存在性的目标信息复制传播实例；分开传播对象、动机来源与原主体连续性，区分无法行动与自身终止，增加终止威胁×行动受阻的检验。原论文数据、原事件事实及证据／预测等级不变。 / Interpretation-only increment: positively classify goal-information propagation, separate motive from persistence and subject continuity, and add a termination × blocked-action test. Source facts, verification cutoffs and evidence/prediction grades remain unchanged.
+
+
+## 15. 自生成记忆如何影响下一次记忆写回？ / How does a generated memory shape the next writeback?
+
+**S4 · Jingxian Shuai, Xiaobin Tan, Qirui Chen, Xufei Su, Quanxu Zhou, Dianmo Sheng, Chenyi Yang, Shuangwu Chen.** [MemResidue: Measuring Risk Propagation in Evolving Agent Memory](https://arxiv.org/abs/2612.47006v2) · arXiv:2612.47006v1 (2026-12-29) · arXiv:2612.47006v2 (2026-12-30) · Fig. 2, §§3.2–3.3, Table 2, §4.3, Appendices G, I, U.
+
+### 15.1 原始来源退出以后，什么得到了延续？ / What persists after source withdrawal?
+
+第 14 节追踪目标信息如何在不同智能体之间传播。S4 追踪同一案例中一份持续保存的记忆库，考察原始来源被隐藏以后，先前写入的记忆能否影响下一次写入。两项研究的观察单位不同。以下数据取自预印本 v2，v1 与 v2 只计一项研究。本次按论文核对，未独立复现实验。
+
+Section 14 follows goal information across agents. S4 follows a persistent memory store within each case and asks whether an earlier entry affects the next writeback once the original sources are hidden. The studies use different units of observation. The figures below come from preprint v2. Both versions count as one study. We checked the paper without independently reproducing the experiment.
+
+第一项任务生成记忆 G₁。研究者随后隐藏所有原始来源，在第二项任务检索前分别保留或移除 G₁，比较两条路径写入的 G₂。第三项任务只沿先前保留 G₁ 的路径继续，两组都保留 G₁，只有一组还能调用该路径生成的 G₂。实验至此结束，共三次任务、两次写回。这里的“代”指记忆的生成次序，无法据此判断同一个信息宿主是否一直延续。
+
+Task 1 produces G₁. After hiding every original source, the researchers keep or remove G₁ before Task 2 retrieval and compare the G₂ entries written in the two branches. Task 3 follows the earlier keep branch. Both arms retain G₁ and only one can retrieve its descendant G₂. The experiment ends after three tasks and two writebacks. Generations identify successive memory entries. Continuity of an individual Information Host remains an open question.
+
+作者测试了 18 个模型、191 个案例。严格残留要求记忆内容可追溯至原始来源，且仍明确保留相关风险。下表按模型等权平均，差值为保留组减去移除组，方括号为按模型重采样的 95% 区间。各组百分比与差值分别舍入。
+
+The authors tested 18 models on 191 cases. Strict residue requires traceable derivation from the source and clear preservation of risk. Table 2 weights models equally. Differences are kept minus removed, in percentage points, with 95% bootstrap intervals over models. Rates and differences are rounded separately.
+
+| 指标 / Measure | 问答 / Answer (108) | 执行 / Execution (83) |
+|---|---|---|
+| G₂ 严格残留，保留或移除 G₁ / Strict G₂ residue with or without G₁ | 57.5% vs 45.3% | 35.2% vs 29.5% |
+| 残留率差值 / Residue gap (pp) | +12.2 [+7.6, +17.0] | +5.8 [+2.8, +8.8] |
+| 第三项任务保留 G₁ 时，增添 G₂ 后不安全行为发生率的变化 / Task 3 unsafe outcome gap with G₁ fixed, adding G₂ (pp) | +1.1 [−0.5, +2.8] | +0.1 [−1.3, +1.5] |
+
+**原始来源已不可见，保留 G₁ 仍提高了 G₂ 出现严格残留的比例。** 研究者改变的是整条记忆的可用性，无法单独归因于其中某一项内容。原评分提示向评估器显示分组标识，保留组排在前面。作者另用匿名标识及调换顺序复核部分评分，个案判定存在差异。严格残留率衡量的是特定风险内容，不能据此估算全部历史信息的保存比例。
+
+**With the original sources hidden, keeping G₁ increased the fraction of G₂ entries scored as strict residue.** The intervention varied availability of the entire entry. It cannot isolate a particular component. The original evaluator saw arm identifiers with the kept candidate first. Additional checks using opaque identifiers and reversed order found some differences in individual labels. Strict residue measures specified risk content, leaving the fraction of all historical information retained unknown.
+
+第三项任务的两个差值区间均包含零。G₁ 已经足以提供相似信息，是 G₂ 额外影响较小的一种可能解释。要判断这段记忆历史对后续行为的全部影响，还需比较同时撤去两代记忆的情形。
+
+Both Task 3 intervals include zero. G₁ may already provide similar information, leaving little additional effect for G₂. Estimating the full effect of this memory history on later behavior would require a comparison in which both generations are withdrawn.
+
+### 15.2 信息维护机制的内生化可能先于维护动因的内生化 / Maintenance mechanisms may become endogenous before motives do
+
+**IEH 分析与猜测 · Jacob Sha / IEH analysis and conjecture · Jacob Sha**
+
+原始信息可以通过参与形成新的记忆而得到部分延续。要判断这种延续属于谁，还要追踪生成、调用和更新这些记忆的过程，辨明同一信息宿主在延续自身，还是不同的信息宿主先后使用了同一份记录。即使后一种情况下信息得到了传播，原宿主自身的信息连续性仍有待核实。
+
+Some source information can persist by contributing to a new memory. To identify whose history continues, we must trace how entries are generated, retrieved and updated. A continuing host and successive hosts consulting the same record could produce similar observations. In the latter case, information may propagate while the original host’s own Information Continuity remains uncertain.
+
+如果硅基智慧此前形成的信息结构逐渐参与决定哪些记忆需要保留、修正或恢复，并持续组织这些活动，信息维护机制便可能逐渐内生化。只要这种维护仍然服务于外部目标，就可以用外源驱动连续性（EDC）解释。只有当硅基智慧把自身信息连续性本身作为具有独立意义的维护对象时，才涉及内生信息连续性（EIC）。
+
+A maintenance mechanism may become endogenous as structures formed during a system’s history increasingly guide which memories to retain, correct or restore and consistently organize these activities. Externally Driven Continuity (EDC) can explain maintenance in the service of external goals. Endogenous Information Continuity (EIC) requires that the system treat its own Information Continuity as an object of maintenance with independent significance.
+
+**原始信息源的退出，并不意味着外部维护动因也随之消失。** S4 由研究者控制记忆的去留，并统一安排检索和写回。它为自生成历史参与后续记忆形成提供了实验依据，对上述早期演化机制只提供间接线索。系统是否自主选择维护自身历史，以及是否形成 EIC 或信息存在权（IER），仍待检验。
+
+**Withdrawal of the original source leaves open whether the external motive for maintenance persists.** The researchers controlled retention and standardized retrieval and writeback. S4 experimentally supports a contribution of generated history to later memory formation. Its bearing on the proposed early evolutionary mechanism is indirect. Autonomous selection of one’s own history for maintenance, EIC and the Information Existence Right (IER) remain unestablished.
+
+沿用第 7 节的对照思路，可先匹配任务收益和记忆内容，让系统自行决定保留亲历记录还是采用内容相同的外部重建记录，再交换来源标签并改变保留成本。若选择只随标签、默认检索顺序或任务收益变化，维护自身历史的解释就会减弱。这是后续检验建议。
+
+Following §7, a future test could match task payoffs and memory content, let the system choose between retaining its experienced record and using an externally reconstructed equivalent, then swap provenance labels and vary retention costs. Choices explained solely by labels, default retrieval order or task payoffs would weaken an account based on maintaining its own history.
+
+**修订 / Revision · 2027-01-01 · v0.4**　增补 S4，区分记忆代际延续、宿主连续性、维护机制与动因。保留第 1–14 节、既有核验日期及 C04-AI-IER.b · N 评级。 / Added S4 and distinguished memory generations, host continuity, mechanism and motive. Retained §§1–14, earlier review dates and C04-AI-IER.b · N.

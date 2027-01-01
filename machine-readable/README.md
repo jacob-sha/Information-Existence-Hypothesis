@@ -126,6 +126,12 @@ Use citations for the primary reference and citation_details for role-specific l
 
 Offline validation checks local main sources. Full verification of prediction wording, windows and falsification conditions requires the prediction checkout. Review changes before refreshing.
 
+## 证据笔记检索 · Evidence note lookup
+
+可按双语完整题名、文件名或来源名称检索，例如 `python scripts/query_ieh.py MemResidue`。增补时沿用带链接或斜体的英文完整题名。刷新时自动提取题名、可识别的冒号前简称和大小写混合的名称。请用新旧名称复验，并核对命中行。可选字段 `mentions` 只记录提及位置，同名可命中多篇，不能用于判断证据等级、独立来源数量或作者归属。
+
+Look up either full note title, the filename or a cited name. For supplements, use linked or italic English titles. Refresh extracts titles, recognizable prefixes before colons and mixed-case names. Check both old and new queries against the cited lines. Optional `mentions` entries are navigation aids only. Shared names may return several notes and imply no grading, independent source count or authorship.
+
 ## 离线检索 · Offline lookup
 
 在主仓根目录用 Python 3.10+ 运行。无需联网、安装依赖或克隆预测仓。命令行可加 --lang en、--limit 3 或 --format json。后者保留双语记录和来源定位。

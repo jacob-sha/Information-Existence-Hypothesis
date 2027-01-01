@@ -168,6 +168,10 @@ def load(folder=DATA):
     migration = (manifest["schema_sha256"], schema_hash) == (
         "1a7cdf6c23d8f1d5eb01e557f9e68a59c125e3ee169ad0465040c1edefb853cd",
         "882b3fd7535926abc570f3bb6768de2f24127582d38cba2cdb4351fe557fc527")
+    # Optional, line-addressed evidence mentions. No other schema drift is allowed.
+    migration = migration or (manifest["schema_sha256"], schema_hash) == (
+        "882b3fd7535926abc570f3bb6768de2f24127582d38cba2cdb4351fe557fc527",
+        "a9af6e57776ccb75735a930e62941dd1bf4a062fa02d2d7658621576364b46fb")
     require(schema_hash == manifest["schema_sha256"] or migration, "Schema changed")
     data={}
     for k in TYPES + formal.KINDS:

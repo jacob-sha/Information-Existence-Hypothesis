@@ -455,6 +455,31 @@ def predictions(g,pa):
             require(expected==set(reverse[key][i]),"Reverse mapping "+key)
 
 
+def evidence_mentions(path, body):
+    """Navigation only. Keep a source line, preferring an explicit citation to prose."""
+    terms={}
+    for i,line in enumerate(body.splitlines(),1):
+        titles=re.findall(r"\[([^\[\]]{5,250})\]\(https?://",line)
+        prose=re.sub(r"\b(?:PA-\d+|IEH-F\d+)\s*\(\*[^*]+\*\)","",line)
+        titles+=re.findall(r"(?<!\*)\*([A-Z][^*]{11,249})\*(?!\*)",prose)
+        head=re.match(r"^# (?:Evidence Note|证据笔记)\s+\d+\s*[:：·]\s*(.+)",line)
+        if head:
+            terms.setdefault(head[1].strip(),at(path,i))
+        for title in titles:
+            title=title.strip(" *")
+            if len(title.split())>=4 and not re.search(
+                    r"https?://|github\.com| / |^(?:original |versioned |full text|official report|technical report)",title,re.I):
+                terms.setdefault(title,at(path,i))
+                prefix=re.split(r"[:：]",title,1)[0]
+                if prefix!=title and re.fullmatch(r"[A-Za-z](?:[\w-]{3,39}|\d[A-Za-z])",prefix) and not prefix.islower():
+                    terms.setdefault(prefix,at(path,i))
+    for i,line in enumerate(body.splitlines(),1):
+        visible=re.sub(r"https?://[^\s)]+|\]\([^)]*\)"," ",line)
+        for name in re.findall(r"(?<![A-Za-z0-9])[A-Z][a-z]+[A-Z][A-Za-z0-9]+(?![A-Za-z0-9])",visible):
+            terms.setdefault(name,at(path,i))
+    return terms
+
+
 def evidence(g,data,archive):
     entries=collections.defaultdict(list)
     groups={}
@@ -551,6 +576,7 @@ def evidence(g,data,archive):
             role="audit_source" if url in record["audit_urls"] else "reference"
             g.edge(no,role,sid,loc,limit="link_not_independent_validation")
         record["groups"]=[k for k,v in groups.items() if no in v["notes"]]
+        record["mentions"]=evidence_mentions(q,s)
         g.add("evidence",no,**record)
     require(found=={q for q in data if q.startswith("evidence-notes/") and q!=GUIDE},"Unindexed note")
     for sid,obj in source_records.items():g.add("sources",sid,**obj)

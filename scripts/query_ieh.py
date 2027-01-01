@@ -7,7 +7,7 @@ from urllib.parse import quote
 from build_research_index import ROOT, INDEX, LANG, TYPES
 from check_research_index import load, fresh, validate
 
-from research_search import norm, resolve
+from research_search import norm, resolve, mention_line
 from research_trace import trace
 
 
@@ -183,6 +183,8 @@ def lookup(query,manifest,data,lang="zh",limit=1):
         keys={key,*related}
         links=[e for e in edges if e["source"] in keys and e["target"] in keys]
         detail={k:references(manifest,records[k],lang) for k in [key,*related]}
+        if mode == "evidence_mention":
+            detail[key]["mention"]=url(manifest,mention_line(query,row))
         if mode == "formalization_topic":
             paper = records[row.get("paper", key)]
             topic = formal.topic_match(query, paper)
@@ -226,6 +228,11 @@ def lookup(query,manifest,data,lang="zh",limit=1):
         "unknown_version": ("版本未登记或题名不符。", "Unknown edition or mismatched title."),
         "unknown_orcid": ("未识别该 ORCID。", "No matching ORCID."),
     }
+    if mode=="evidence_mention":
+        warnings.append(("以下笔记提及该名称，不能据此认定证据支持或研究归属。",
+                         "Name mentioned in these notes. No implication of support or authorship.")[LANG.index(lang)])
+        if len(candidates)>len(chosen):
+            warnings.append(("全部匹配编号 " if lang=="zh" else "All matching IDs ")+", ".join(candidates))
     if mode in notices:
         warnings.append(notices[mode][LANG.index(lang)])
     if any(hit.get("boundaries") for hit in results) or any(
@@ -294,6 +301,8 @@ def render(result):
             print("ORCID", row["orcid"], t("（作者提供，可与公开出版记录交叉核验）", "(author supplied, cross-check against public publication records)"))
             print(row["theory_names"][l], "(IEH)")
             continue
+        if result["match_mode"]=="evidence_mention":
+            print(key, result["query"], hit["citation_details"][key]["mention"])
         context={key:row,**hit["related"]}
         if hit.get("formalization_links"):
             papers = list(dict.fromkeys(context[e["source"]].get("paper",e["source"])

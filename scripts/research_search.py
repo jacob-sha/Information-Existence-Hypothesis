@@ -1,6 +1,7 @@
 """Deterministic bilingual routing. Search aliases confer no theoretical status."""
 import re
 import unicodedata
+from functools import lru_cache
 
 # Each pathway points to the approved guide or glossary. Never create evidence edges here.
 PATHS = {
@@ -119,10 +120,47 @@ def comparison(text, data):
             return row["id"]
 
 
+@lru_cache(maxsize=8192)
+def note_key(value):
+    value=norm(value)
+    return value.replace("-", "") if re.fullmatch(r"[a-z]+(?:-[a-z]+)*",value) else value
+
+
+def mention_line(query, row):
+    key=note_key(query)
+    return next((loc for name,loc in row.get("mentions",{}).items() if note_key(name)==key),None)
+
+
+def evidence_match(text, data):
+    # Exact only. Never convert a mention into a claim mapping or a source identity.
+    if len(text)<2 or re.search(r"https?://|^doi:|^arxiv:|^(?:ieh-)?(?:pa-|f)\d+(?![a-z0-9])",text):
+        return
+    notes=data.get("evidence",[])
+    key=note_key(text)
+    ids=[r["id"] for r in notes if text==clean(r["file"].split("/")[-1])
+         or any(key==note_key(t) for t in r["title"].values())]
+    if ids:
+        return ids, [], "evidence_title", []
+    if any(text==clean(c.get("abbreviation") or "") for c in data.get("concepts",[])):
+        return
+    ids=[r["id"] for r in notes if mention_line(text,r)]
+    if ids:
+        # A citation inside a note must not displace the prediction it names.
+        for row in data.get("predictions",[]):
+            titles=[*row["title"].values(),*[v[7:] for v in (row.get("original_labels") or "").split("; ")
+                                            if v.startswith("Title: ")]]
+            if any(note_key(t)==key for t in titles):
+                return [row["id"], *ids], [], "title", []
+        return ids, [], "evidence_mention", []
+
+
 def resolve(query, data, manifest=None):
     """Preserve citation and identity routes. Topic matches are navigation only."""
     from research_formal import route
     text = clean(query)
+    exact = evidence_match(text, data)
+    if exact:
+        return exact
     math = route(text, data)
     if math is not None:
         if manifest:

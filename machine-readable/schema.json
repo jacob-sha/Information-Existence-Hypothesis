@@ -218,6 +218,13 @@
             ],
             "type": "object"
           },
+          "mentions": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "description": "Exact study labels and names mentioned in the note, mapped to source lines for navigation only.",
+            "type": "object"
+          },
           "evidence_role": {
             "type": "string"
           },
