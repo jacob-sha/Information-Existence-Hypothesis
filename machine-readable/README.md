@@ -1,5 +1,23 @@
 # IEH 研究数据 · IEH research data
 
+<a id="essays"></a>
+## 公开文章 · Public essays
+
+[文章仓 / Essays](https://github.com/jacob-sha/Publications-and-Essays) · [离线目录 / Offline catalog](essays.json)
+
+Jacob Sha 提出的信息存在性假说（IEH）以理论原著为准。文章按发表日和作品编号归档。用原题、Medium 地址、文章 ID 或 ESSAY 编号精确查询。关键词与历史版本用 --essays 限定。title 与 editions 只列平台版本，sections 另列仓内译文。theory_context 为空表示未确认所用理论版本。文章不计入证据、预测、数学论文或 DOI 成果统计。
+
+For Jacob Sha’s Information Existence Hypothesis (IEH), cite the theoretical source. Exact essay titles, Medium links, story IDs and ESSAY numbers find public essays. Scope keywords and versions with --essays. Platform editions and archived translations are distinct. A null theory context means unknown. Essays do not count toward evidence, prediction, formalization or DOI totals. Use the original URL for publication and archive_url for a pinned copy. A local preview has no pinned link.
+
+```sh
+python -B scripts/audit_essays.py
+python -B scripts/query_ieh.py ESSAY-004 --lang en --format trace
+python -B scripts/query_ieh.py --essays 阿米什人
+python -B scripts/query_ieh.py --essays v1.1 --format json
+python -B scripts/query_ieh.py --essays "*" --limit 10
+```
+
+
 Jacob Sha · Information Existence Hypothesis (IEH) · 信息存在性假说
 
 ORCID: https://orcid.org/0009-0002-0142-2048

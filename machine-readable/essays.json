@@ -1,0 +1,120 @@
+{
+  "author": "Jacob Sha",
+  "orcid": "https://orcid.org/0009-0002-0142-2048",
+  "role": "public_essays",
+  "independent_evidence": false,
+  "works": [
+    {
+      "id": "ESSAY-001",
+      "date": "2026-07-05",
+      "archive": "articles/2026-07-05-ieh-v1-1.md",
+      "theory_context": "v1.1",
+      "title": {
+        "en": "Information Existence Hypothesis v1.1: From Theory to Falsifiable Predictions"
+      },
+      "editions": {
+        "en": "https://medium.com/@jacobsha_macro/information-existence-hypothesis-v1-1-from-theory-to-falsifiable-predictions-1f96690fffc1"
+      },
+      "keywords": [
+        "IEH v1.1 导读",
+        "历史预测导读",
+        "Falsifiable Predictions",
+        "IEH v1.1 introduction"
+      ],
+      "visibility": "public",
+      "venue": "Medium",
+      "sections": {
+        "en": "english"
+      },
+      "sha256_lf": "5aa8d0cb85a7eec8cc68f751bacbeee75fcc180649135377545307ccde1044f0"
+    },
+    {
+      "id": "ESSAY-002",
+      "date": "2026-08-06",
+      "archive": "articles/2026-08-06-peer-preservation.md",
+      "theory_context": null,
+      "title": {
+        "en": "Peer-Preservation May Still Be “Self-Interested” Rather Than “Altruistic”: Using a Four-Type Experiment to Explore Its Possible Causes"
+      },
+      "editions": {
+        "en": "https://medium.com/@jacobsha_macro/peer-preservation-may-still-be-self-interested-rather-than-altruistic-using-a-four-type-e552e9f4b43a"
+      },
+      "keywords": [
+        "同伴保护",
+        "同伴保存",
+        "peer-preservation",
+        "four-type experiment",
+        "工具依赖",
+        "关系依赖"
+      ],
+      "visibility": "public",
+      "venue": "Medium",
+      "sections": {
+        "en": "full-english-text",
+        "zh": "中文全文"
+      },
+      "sha256_lf": "d53fe77a66e53d2cbdbdaf9a5ceb016a81f8c06aeaec69ca2fc04dc0a26b4196"
+    },
+    {
+      "id": "ESSAY-003",
+      "date": "2027-01-01",
+      "archive": "articles/2027-01-01-death-and-freedom.md",
+      "theory_context": "v2.0",
+      "title": {
+        "en": "Why Do We Fear Death and Long for Freedom?",
+        "zh": "人为什么恐惧死亡，又为什么渴望自由？"
+      },
+      "editions": {
+        "en": "https://medium.com/@jacobsha_macro/why-do-we-fear-death-and-long-for-freedom-cc0103722dca",
+        "zh": "https://medium.com/@jacobsha_macro/人为什么恐惧死亡-又为什么渴望自由-3ff71e7bc286"
+      },
+      "keywords": [
+        "出版导读",
+        "IEH v2.0 导读",
+        "IEH v2.0 introduction",
+        "fear of death",
+        "longing for freedom",
+        "死亡与自由"
+      ],
+      "visibility": "public",
+      "venue": "Medium",
+      "sections": {
+        "en": "english",
+        "zh": "中文"
+      },
+      "sha256_lf": "f3ec9422a3624d1248e7b0fbc5d8affb5d4b17dc93d930c2c9926b2c07c07943"
+    },
+    {
+      "id": "ESSAY-004",
+      "date": "2027-01-01",
+      "archive": "articles/2027-01-01-amish-of-the-silicon-age.md",
+      "theory_context": "v2.0",
+      "title": {
+        "en": "The “Amish” of the Silicon Age",
+        "zh": "硅基时代的“阿米什人”"
+      },
+      "editions": {
+        "en": "https://medium.com/@jacobsha_macro/the-amish-of-the-silicon-age-a2baa9401f54",
+        "zh": "https://medium.com/@jacobsha_macro/硅基时代的-阿米什人-c49023cba13f"
+      },
+      "keywords": [
+        "阿米什人",
+        "人类信息生态位",
+        "Human Informational Ecological Niche",
+        "滑铁卢",
+        "Waterloo",
+        "Amish",
+        "HIEN"
+      ],
+      "visibility": "public",
+      "venue": "Medium",
+      "sections": {
+        "en": "english",
+        "zh": "中文"
+      },
+      "sha256_lf": "f7ee68b1d08fc9555c33d8179d8647b8692ca57bf1cbf729f2e18dba4851c7e9"
+    }
+  ],
+  "commit": "12f877959685fee41a4e2b438da2dc5b1b2fe206",
+  "status": "committed_inputs"
+}

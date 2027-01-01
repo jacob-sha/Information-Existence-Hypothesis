@@ -733,7 +733,7 @@ def package(main, pred, contract):
 def install(output,target):
     # Stage the entire directory beside the destination. Restore it if switching fails.
     require(not target.is_symlink(),"Refusing a linked output directory")
-    preserved = ["README.md", "schema.json", "editions.json", "publications.json", "publications.sha256"]
+    preserved = ["essays.json", "README.md", "schema.json", "editions.json", "publications.json", "publications.sha256"]
     if any((target/q).exists() for q in preserved[-2:]):
         from publication_lookup import catalog
         catalog(target/"publications.json")

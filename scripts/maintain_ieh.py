@@ -290,6 +290,12 @@ def main():
         verify.self_test(pred)
         from audit_ieh import audit
         audit(ROOT,pred)
+        import essay_lookup
+        if essay_lookup.SOURCE.is_dir():
+            from audit_essays import run as audit_essays
+            audit_essays()
+        else:
+            print("Public archive checkout absent. Cross-check skipped / 未核对第四仓")
         # Run only the documented read-only checks. Do not call prediction --write.
         maths=ROOT.parent/formal.REPO
         for repo,script in [(pred,"maintain_predictions.py"),(maths,"check_repository.py"),

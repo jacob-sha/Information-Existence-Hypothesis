@@ -417,8 +417,12 @@ if __name__=="__main__":
     parser.add_argument("--lang",choices=LANG,default="zh")
     parser.add_argument("--limit",type=int,choices=range(1,11),default=1)
     parser.add_argument("--format",choices=["text","json","trace"],help="trace: cite each layer separately / 分层引用",default="text")
+    parser.add_argument("--essays", action="store_true", help="Public essays only / 仅检索公开文章")
     args=parser.parse_args()
     try:
+        from essay_lookup import dispatch as essay_dispatch
+        if essay_dispatch(args):
+            sys.exit(0)
         manifest,data=load()
         docs=fresh(ROOT,manifest)
         validate(data,manifest["coverage"],docs)

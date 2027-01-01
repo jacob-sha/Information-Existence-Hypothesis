@@ -27,6 +27,8 @@ DOI [10.5281/zenodo.25715447](https://doi.org/10.5281/zenodo.25715447) · [中�
 
 [中文实证矩阵](./IEH_EVIDENCE_MATRIX_ZH.md) · [Evidence matrix](./IEH_EVIDENCE_MATRIX_EN.md) · [证据笔记](./evidence-notes/) · [预测档案](https://github.com/jacob-sha/IEH-predictions)
 
+**公开文章**　从[死亡与自由](https://medium.com/@jacobsha_macro/人为什么恐惧死亡-又为什么渴望自由-3ff71e7bc286)读懂 IEH，或从[硅基时代的“阿米什人”](https://medium.com/@jacobsha_macro/硅基时代的-阿米什人-c49023cba13f)了解人类与 AI 共存的问题。 [文章检索](machine-readable/README.md#essays)
+
 扩展阅读　[作者公开作品](https://github.com/jacob-sha/Publications-and-Essays) · [数学形式化研究](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization) · [硅基生命的聚合与分化](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/27d7f474cc7f8e56ef84345fad3fe2e3a0653ddf/formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-ZH.md) · [硅基智慧与经济增长](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/27d7f474cc7f8e56ef84345fad3fe2e3a0653ddf/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md)
 
 ---

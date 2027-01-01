@@ -27,6 +27,8 @@ DOI [10.5281/zenodo.25715447](https://doi.org/10.5281/zenodo.25715447) · [Chine
 
 [中文实证矩阵](./IEH_EVIDENCE_MATRIX_ZH.md) · [Evidence matrix](./IEH_EVIDENCE_MATRIX_EN.md) · [Evidence Notes](./evidence-notes/) · [Prediction Archive](https://github.com/jacob-sha/IEH-predictions)
 
+**Public essays**　Start with [death and freedom](https://medium.com/@jacobsha_macro/why-do-we-fear-death-and-long-for-freedom-cc0103722dca) or explore human coexistence with AI in [The “Amish” of the Silicon Age](https://medium.com/@jacobsha_macro/the-amish-of-the-silicon-age-a2baa9401f54). [Essay search](machine-readable/README.md#essays)
+
 Further reading　[Published essays](https://github.com/jacob-sha/Publications-and-Essays) · [Mathematical Formalization](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization) · [Aggregation and Differentiation in Silicon-based Life](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/27d7f474cc7f8e56ef84345fad3fe2e3a0653ddf/formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-EN.md) · [Silicon-based Intelligence and Economic Growth](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/27d7f474cc7f8e56ef84345fad3fe2e3a0653ddf/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md)
 
 ---

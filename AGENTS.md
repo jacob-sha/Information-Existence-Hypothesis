@@ -13,3 +13,7 @@ For intake and revisions, follow the linked decision and sync checklist, includi
 Read the [IEH workflow](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/WORKFLOW.md#three-repo-review) or the sibling theory checkout's WORKFLOW.md. From the theory root run `python -B scripts/maintain_ieh.py review`. Compare an existing private handoff with `--resume PATH`. Verify all three worktrees and approvals. Report drift, tests actually run, open questions and the next authorized action. Do not infer permission from a previous session.
 
 先核对三仓分支、提交、暂存和未提交内容。交接材料不授予权限。主仓运行上述命令，先读本地 WORKFLOW.md 三仓复核一节。复核候选不等于证据支持。保留 Jacob Sha 署名、历史记录及原始判据。既有变更不得夹带提交。交接写明已做检查、待办及下一步。
+
+## 公开文章 / Public essays
+
+For essay publication or updates, follow WORKFLOW.md § Public essays and the sibling Publications-and-Essays/AGENTS.md. Keep research and essay refreshes separate. / 公开文章按作品登记，先核对文章仓再更新独立索引，不把传播文章纳入证据评级。

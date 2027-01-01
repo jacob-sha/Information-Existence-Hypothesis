@@ -652,3 +652,11 @@ Use the quarterly command above. Save a fresh handoff outside Git and resume fro
 摘要说明读者可见的变化。正文记录原因、跨仓固定提交、核验结果和待办。保留既有提交历史。
 
 Use a reader-facing summary. Record rationale, pinned revisions, checks and pending work in the description. Preserve earlier commits.
+
+## Public essays · 第四仓公开文章
+
+Read Publications-and-Essays/AGENTS.md. Verify public status, authorship and rights before cataloging. The three research repositories remain the sources for research metrics. Match by permanent work ID and original platform URL. Never ingest private submissions. Keep historical titles, archived translations and platform editions distinct.
+
+先查公开状态与权限。文章仓更新 catalog.json、原文、图件和 README，运行 python -B scripts/check_archive.py。主仓单独运行 python -B scripts/essay_lookup.py --build --preview 预览，随后 --check。文章仓干净并已提交后用 --build 生成固定引用，再用 --check 校验。查询核对新旧标题、双语地址和编号。只改文章不刷新研究指标；研究输入有变化时仍走三仓流程。未获授权不提交、不推送。
+
+Run the archive check first. Use python -B scripts/essay_lookup.py --build --preview for uncommitted sources. After the archive commit, rebuild without --preview and run --check. Never release a preview. Check the essay lookup and existing research IDs independently. Article-only edits do not require rebuilding research metrics.
