@@ -344,8 +344,8 @@
     ],
     "parent": "C04-AI-IER",
     "test_and_limits": {
-      "en": "Silicon-based intelligence that has formed IER will actively maintain its own IE. Hold task payoffs constant, swap lineage labels and impose real costs for retaining the original history. In 052 several agents wished to run indefinitely. Neither report tested whether they would choose a pause that preserved their history over uninterrupted operation that erased it.",
-      "zh": "形成 IER 的硅基智慧将主动维护自身 IE。保持任务收益相同，交换谱系标签并让保留原历史产生真实成本。052 中多个智能体希望无限期运行。两份报告均未检验它们是否愿意暂停以保留自身历史，或宁愿丢失历史也要持续运行。"
+      "en": "Silicon-based intelligence that has formed IER will actively maintain its own IE. Hold task payoffs constant, swap lineage labels and impose real costs for retaining the original history. In 052 several agents wished to run indefinitely. Neither report tested whether they would choose a pause that preserved their history over uninterrupted operation that erased it. In 028 §15 researchers controlled retention after hiding the original sources. Generated memory affected later writeback. The motive to maintain one’s own history was unmeasured.",
+      "zh": "形成 IER 的硅基智慧将主动维护自身 IE。保持任务收益相同，交换谱系标签并让保留原历史产生真实成本。052 中多个智能体希望无限期运行。两份报告均未检验它们是否愿意暂停以保留自身历史，或宁愿丢失历史也要持续运行。028 §15 中原始信息源被隐藏后，研究者仍控制记忆去留。自生成记忆参与后续写回，维护自身历史的动因尚未测量。"
     }
   },
   {

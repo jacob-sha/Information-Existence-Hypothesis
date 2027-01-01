@@ -49,7 +49,7 @@
     "claims": {
       "path": "claims.json",
       "records": 37,
-      "sha256": "86500dbdbd76bdc42e92b2be999b14a85e599a605d6b9d8bcc1923ef1eb2c28b"
+      "sha256": "328b3b12dce59d9786ed5e9f87628afa9b78fada0a4f36b5ed24bb978f7c08d9"
     },
     "concepts": {
       "path": "concepts.json",
@@ -64,7 +64,7 @@
     "evidence": {
       "path": "evidence.json",
       "records": 57,
-      "sha256": "a24c7c0992167028500c055d8bf168596a95816d2a8130bef657d92c17a240a5"
+      "sha256": "ff048d1d3688845b7f60ac9f6fa76ab09a2f9cd8084ce6e6ba27e7a8575bac72"
     },
     "formalization-claims": {
       "path": "formalization-claims.json",
@@ -83,13 +83,13 @@
     },
     "relationships": {
       "path": "relationships.json",
-      "records": 1071,
-      "sha256": "3b1a42c8b35bf5771e61737ecd3f6d9bb736b6cfbdba46e5e2414f28c496b90b"
+      "records": 1072,
+      "sha256": "511e262b472320f3edf8f1bf0f8f3416668e71d506e9a8a7bf95ded163422139"
     },
     "sources": {
       "path": "sources.json",
-      "records": 300,
-      "sha256": "038d9d8822ab78224f61a7f3ec98badec7f2fc3738246ac917141e813e78eca4"
+      "records": 301,
+      "sha256": "ee0aa4353d6cabbb7d9ed43e380d6f6209e01176bcbe81ddb7b8c84330e7ccb0"
     }
   },
   "format_version": "1.4.0",
@@ -255,7 +255,7 @@
   "matrix_version": "1.0",
   "metrics": {
     "path": "metrics.json",
-    "sha256": "635e748bbdd8b42262bc84d89a34ee675e76b6f78aa8ae8e18580372de7efda2"
+    "sha256": "f6ffc1eb87a8054ddd2f3729a4bf94cc951e7f699222dcad86d129089435260b"
   },
   "null_policy": "Unknown or unspecified. See original record. No imputation.",
   "origins": {
@@ -276,12 +276,12 @@
       "repository": "Information-Existence-Hypothesis-Formalization"
     },
     "main": {
-      "commit": "5e9804ad39f3ac38940cf938b77835f9b4ef3674",
+      "commit": "8ae526e3561adaaae8ed9a394344b13ee1319950",
       "dirty": false,
       "files": {
         "COROLLARY_REGISTRY.md": "6ec320240be9c32e07259fc8cc461a4927a989c12b8735bb06734a299117d4be",
-        "IEH_EVIDENCE_MATRIX_EN.md": "cc770724cd471025ef37181a5fa5f40cffeeb56a54cdf36be217e7721ee765cf",
-        "IEH_EVIDENCE_MATRIX_ZH.md": "91384d8a6b69bcd57299bb0361dc62613fe3b9e944e6940510d1b291005b83c6",
+        "IEH_EVIDENCE_MATRIX_EN.md": "3155603fbf7dfe5de57323cc615cc5f1401741d0f47d391e46032247b724e723",
+        "IEH_EVIDENCE_MATRIX_ZH.md": "d3bc18723062aad078d5b8278d90df13efbd3d06127ecd56e7430a55ab1ae9fc",
         "RESEARCH_OVERVIEW_EN.md": "bf3432c60672afccabfff6cc82d17d24ac7453a1ee8be313ffa3863a126ec1cb",
         "RESEARCH_OVERVIEW_ZH.md": "f130bc458840bddbf4a06fa675d3c5c8d93fc79bc1a5ebeaf7c1a70e010739a9",
         "THEORY_MAP.md": "a38fa988e6bd54e6b96747f8b35a4336e01d824eab06550be10cbfc829481284",
@@ -326,7 +326,7 @@
         "evidence-notes/025-memory-portability-model-upgrades-and-information-continuity-boundary.md": "118195a164d3701b23e1333581a61b7e1e7483f5c3dbd49100f0d01a0c8f4db9",
         "evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md": "477eae1fc9f3cc3d66b76f7327214ad9d78b87dca561168745b25078a75cd257",
         "evidence-notes/027-emergent-shared-vocabulary-and-machine-native-communication.md": "b4e509171abcfc6b6b76c1bcc879c65fc238ca890febf1a14bc2faa05da139e3",
-        "evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md": "090534f58e042f2f1a6f86fac9f94bedeebc481ad5439ddf4d5e5cc1eef050cd",
+        "evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md": "840d973f91307cd4de0c05bb3d2a19542682c883013a5a6bd05c8e018790aa1a",
         "evidence-notes/029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md": "5207d77893c5753d24413d3c7833124a996b1988d537d678fad3d9d44bbaee74",
         "evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md": "ab199ce5e36e15ace34d52dcc8b11e61909c7d689f8384dc6835952b8bb470c1",
         "evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md": "628ce232d6eb8519b99982af8acaa9c3f592893e33dba8ae0a7ac35707f2d39d",
@@ -356,7 +356,7 @@
         "evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md": "ef3b90841797402d52e1c095606a3c5d1420d86159032d0f361f8caa047c444a",
         "evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md": "4583cd731d64dfa663d155a97307072365219b2ed4adc6028c8c6578bb5f6489",
         "evidence-notes/057-nested-life-and-multicellular-reorganization.md": "744156e192aa8f979ef484b32f49ecf9687b795e9e0383986ba77e2e2675fb96",
-        "evidence-notes/README.md": "842e26e6f7eb47813cf6e3ecceffddc88d15def4182c5f47315cace84fbeda8d",
+        "evidence-notes/README.md": "dad79c20e15580203d9c25350d370b2a49076dea511f3539425366d39dde38f5",
         "glossary/ABBREVIATIONS.md": "3bca359452148dc71bf829051106d418d865b9daa9474b278a932d39ca480719",
         "glossary/GLOSSARY_EN.md": "47dca60cfa0ae39e01a1fe775c9389f0873143092042b772a6ff3cc83cbe9a8d",
         "glossary/GLOSSARY_ZH.md": "5b1c9fa2769c33b8ef3c42fec5425b9f516f39969a523ab9b5bce6adc40f1154",
@@ -436,7 +436,7 @@
   "preparation": "none",
   "released_version": "2.0",
   "schema": "schema.json",
-  "schema_sha256": "882b3fd7535926abc570f3bb6768de2f24127582d38cba2cdb4351fe557fc527",
+  "schema_sha256": "a9af6e57776ccb75735a930e62941dd1bf4a062fa02d2d7658621576364b46fb",
   "status": "committed_inputs",
   "theory": "Information Existence Hypothesis",
   "theory_status": "hypothesis",

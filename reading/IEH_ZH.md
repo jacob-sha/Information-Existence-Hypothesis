@@ -199,7 +199,7 @@ CWM 在外部环境和行动后果之外，持续表示自身信息历史、运�
 
 **条件 · 未确证**
 
-形成 IER 的硅基智慧将主动维护自身 IE。保持任务收益相同，交换谱系标签并让保留原历史产生真实成本。052 中多个智能体希望无限期运行。两份报告均未检验它们是否愿意暂停以保留自身历史，或宁愿丢失历史也要持续运行。
+形成 IER 的硅基智慧将主动维护自身 IE。保持任务收益相同，交换谱系标签并让保留原历史产生真实成本。052 中多个智能体希望无限期运行。两份报告均未检验它们是否愿意暂停以保留自身历史，或宁愿丢失历史也要持续运行。028 §15 中原始信息源被隐藏后，研究者仍控制记忆去留。自生成记忆参与后续写回，维护自身历史的动因尚未测量。
 
 关联笔记　[002](../evidence-notes/002-anthropic-agentic-misalignment-and-ieh.md) [008](../evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md) [009](../evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md) [010](../evidence-notes/010-kimi-k3-sandbox-boundary-exploitation-and-externally-driven-continuity.md) [014](../evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md) [017](../evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md) [022](../evidence-notes/022-stale-plan-persistence-self-generated-history-and-edc-eic-boundary.md) [028](../evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md) [032](../evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md) [034](../evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md) [045](../evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md) [046](../evidence-notes/046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md) [047](../evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md) [052](../evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md)
 

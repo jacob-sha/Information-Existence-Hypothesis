@@ -90,7 +90,7 @@
     "placeholder_corollaries": 3,
     "prediction_note_pairs": 156,
     "predictions": 15,
-    "references": 294,
+    "references": 295,
     "scope_records": 6,
     "testable": 31,
     "testable_with_notes": 16
@@ -184,7 +184,7 @@
       "dirty": false
     },
     "main": {
-      "commit": "5e9804ad39f3ac38940cf938b77835f9b4ef3674",
+      "commit": "8ae526e3561adaaae8ed9a394344b13ee1319950",
       "dirty": false
     },
     "predictions": {

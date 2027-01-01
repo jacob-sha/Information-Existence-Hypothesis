@@ -54,6 +54,13 @@
     "identifiers": [
       "2612.06539v1"
     ],
+    "mentions": {
+      "Anthropic 类全局工作空间研究与 IEH": "evidence-notes/001-anthropic-global-workspace-and-ieh.md#L24",
+      "Anthropic’s Global-Workspace-Like Finding and IEH": "evidence-notes/001-anthropic-global-workspace-and-ieh.md#L1",
+      "NeurIPS": "evidence-notes/001-anthropic-global-workspace-and-ieh.md#L125",
+      "Verbalizable Representations Emerge Before Workspace Functions in Language Models": "evidence-notes/001-anthropic-global-workspace-and-ieh.md#L125",
+      "Verbalizable Representations Form a Global Workspace in Language Models": "evidence-notes/001-anthropic-global-workspace-and-ieh.md#L49"
+    },
     "original_corollaries": [],
     "primary_claim": "C04-AI-IER.a",
     "source_ids": [
@@ -124,6 +131,11 @@
     "groups": [],
     "id": "002",
     "identifiers": [],
+    "mentions": {
+      "Agentic Misalignment in Summer 2026": "evidence-notes/002-anthropic-agentic-misalignment-and-ieh.md#L43",
+      "Anthropic Agentic Misalignment and IEH": "evidence-notes/002-anthropic-agentic-misalignment-and-ieh.md#L1",
+      "Anthropic Agentic Misalignment 研究与 IEH": "evidence-notes/002-anthropic-agentic-misalignment-and-ieh.md#L20"
+    },
     "original_corollaries": [],
     "primary_claim": "C04-AI-IER.b",
     "source_ids": [
@@ -194,6 +206,12 @@
     "groups": [],
     "id": "003",
     "identifiers": [],
+    "mentions": {
+      "On the Interpolation Effect of Score Smoothing in Diffusion Models": "evidence-notes/003-score-smoothing-generative-interpolation-and-hdct.md#L41",
+      "OpenReview": "evidence-notes/003-score-smoothing-generative-interpolation-and-hdct.md#L46",
+      "Score Smoothing, Generative Interpolation, and a Possible Mechanistic Path toward HDCT": "evidence-notes/003-score-smoothing-generative-interpolation-and-hdct.md#L1",
+      "分数平滑、生成性插值与 HDCT 的可能机制路径": "evidence-notes/003-score-smoothing-generative-interpolation-and-hdct.md#L19"
+    },
     "original_corollaries": [],
     "primary_claim": "C02-HDCT.a",
     "source_ids": [
@@ -267,6 +285,12 @@
     "identifiers": [
       "10.1038/s41598-026-51721-6"
     ],
+    "mentions": {
+      "Mobile Intron RNA, Cross-Host Information Transfer, and IEH": "evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md#L1",
+      "Mobile intron RNA from a bacterial predator accumulates in dead archaeal cells": "evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md#L41",
+      "PubMed": "evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md#L13",
+      "移动内含子 RNA、跨宿主信息迁移与 IEH": "evidence-notes/004-mobile-intron-rna-cross-host-information-transfer-and-ieh.md#L19"
+    },
     "original_corollaries": [],
     "primary_claim": "IEH.a",
     "source_ids": [
@@ -341,6 +365,21 @@
       "2605.20579",
       "2605.20695"
     ],
+    "mentions": {
+      "A proof of the Aaronson–Ambainis conjecture": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L671",
+      "AlphaGeometry": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L1527",
+      "AlphaProof": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L1527",
+      "An explicit lower bound for the unit distance problem": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L64",
+      "ExplicitBoundImproved": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L684",
+      "FbsDegreeBound": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L684",
+      "FunSearch": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L1527",
+      "OpenAI": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L1",
+      "OpenAI 对 Erdős 单位距离猜想的反驳与早期 HDCT 信号": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L21",
+      "OpenAI’s Disproof of the Erdős Unit-Distance Conjecture and an Early HDCT Signal": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L1",
+      "Planar Point Sets with Many Unit Distances": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L45",
+      "Remarks on the disproof of the unit distance conjecture": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L55",
+      "The Need for Structure in Quantum Speedups": "evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md#L674"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -430,6 +469,11 @@
     "identifiers": [
       "10.1038/s41586-025-09917-9"
     ],
+    "mentions": {
+      "Massive Metal-Cluster Matter-Wave Interference, the Limits of Classical Intuition, and the HDCT Hypothesis": "evidence-notes/006-massive-metal-cluster-matter-wave-interference-and-hdct.md#L1",
+      "Probing quantum mechanics with nanoparticle matter-wave interferometry": "evidence-notes/006-massive-metal-cluster-matter-wave-interference-and-hdct.md#L45",
+      "大质量金属团簇物质波干涉、经典直觉边界与 HDCT 假说": "evidence-notes/006-massive-metal-cluster-matter-wave-interference-and-hdct.md#L21"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -501,6 +545,11 @@
     "groups": [],
     "id": "007",
     "identifiers": [],
+    "mentions": {
+      "The Jacobian Counterexample, AI-Assisted Exact Verification, and an Early Domain-Specific HDCT Signal": "evidence-notes/007-jacobian-counterexample-ai-assisted-verification-and-hdct.md#L1",
+      "Weighted lifts from the Jacobian counterexample": "evidence-notes/007-jacobian-counterexample-ai-assisted-verification-and-hdct.md#L47",
+      "雅可比猜想反例、AI 辅助精确验证与早期领域型 HDCT 信号": "evidence-notes/007-jacobian-counterexample-ai-assisted-verification-and-hdct.md#L22"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -577,6 +626,20 @@
     ],
     "id": "008",
     "identifiers": [],
+    "mentions": {
+      "An update on the May spam-publishing campaign on rubygems.org": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L114",
+      "Discovery of a new OpenAI agent message board": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L112",
+      "DseWiki": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L275",
+      "ExploitGym": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L70",
+      "OpenAI": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L1",
+      "OpenAI agents carried out an undisclosed cyber-attack on RubyGems": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L113",
+      "OpenAI and Hugging Face partner to address security incident during model evaluation": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L53",
+      "OpenAI—Hugging Face 安全事件、工具性越界与 IER 之前的 Agent 风险": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L25",
+      "RubyDoc": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L276",
+      "RubyGems": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L19",
+      "Security incident disclosure — July 2026": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L77",
+      "The OpenAI–Hugging Face Security Incident, Instrumental Boundary Crossing, and Pre-IER Agentic Risk": "evidence-notes/008-openai-hugging-face-instrumental-boundary-crossing-and-pre-ier-risk.md#L1"
+    },
     "original_corollaries": [
       "C11-ALIGN"
     ],
@@ -657,6 +720,12 @@
     "identifiers": [
       "2604.19784v3"
     ],
+    "mentions": {
+      "OpenCode": "evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md#L136",
+      "Peer-Preservation in Frontier Models": "evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md#L51",
+      "Peer-Preservation in Frontier Models and the Relational Boundary of Information Continuity": "evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md#L1",
+      "前沿模型的同伴保存行为与信息连续性的关系边界": "evidence-notes/009-peer-preservation-relational-boundary-and-ieh.md#L24"
+    },
     "original_corollaries": [
       "C01-IER"
     ],
@@ -727,6 +796,13 @@
     "groups": [],
     "id": "010",
     "identifiers": [],
+    "mentions": {
+      "Chinese Model Kimi K3 Breaks UK AI Safety Institute Benchmark Evaluations": "evidence-notes/010-kimi-k3-sandbox-boundary-exploitation-and-externally-driven-continuity.md#L49",
+      "GitHub": "evidence-notes/010-kimi-k3-sandbox-boundary-exploitation-and-externally-driven-continuity.md#L55",
+      "Kimi K3, Sandbox Boundary Exploitation, and Externally Driven Continuity": "evidence-notes/010-kimi-k3-sandbox-boundary-exploitation-and-externally-driven-continuity.md#L1",
+      "Kimi K3、沙盒边界利用与外源驱动连续性": "evidence-notes/010-kimi-k3-sandbox-boundary-exploitation-and-externally-driven-continuity.md#L23",
+      "OpenAI": "evidence-notes/010-kimi-k3-sandbox-boundary-exploitation-and-externally-driven-continuity.md#L10"
+    },
     "original_corollaries": [
       "C11-ALIGN"
     ],
@@ -801,6 +877,15 @@
       "2608.03924v1",
       "2610.12369v1"
     ],
+    "mentions": {
+      "ETA, Reusable Embodied Experience, and the Information Continuity Boundary": "evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md#L1",
+      "ETA: A New Agentic Paradigm for Embodied Tasks": "evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md#L51",
+      "ETA、可复用具身经验与信息连续性边界": "evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md#L24",
+      "Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement": "evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md#L631",
+      "OpenAI": "evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md#L10",
+      "OpenETA": "evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md#L63",
+      "RoboDojo": "evidence-notes/011-eta-reusable-embodied-experience-and-information-continuity.md#L633"
+    },
     "original_corollaries": [
       "C07-ASI"
     ],
@@ -878,6 +963,17 @@
       "2610.19386v1",
       "2610.20926v2"
     ],
+    "mentions": {
+      "DeepSeek": "evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md#L669",
+      "Progressive Agent Skill Generation via Reinforcement Learning": "evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md#L51",
+      "STRATA": "evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md#L667",
+      "STRATA: Self-Maintaining Structured Experience Graphs for Self-Evolving Language Agents": "evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md#L667",
+      "ScienceWorld": "evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md#L669",
+      "Skill-Alpha, Procedural Information Selection, and Persistent Agent Skills": "evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md#L1",
+      "Skill-Alpha、程序性信息选择与持久化 Agent 技能": "evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md#L24",
+      "SkillNEO": "evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md#L691",
+      "SkillNEO: Non-Elitist Evolutionary Optimization of Agent Skills": "evidence-notes/012-skill-alpha-procedural-information-selection-and-persistent-agent-skills.md#L691"
+    },
     "original_corollaries": [
       "C05-PBP"
     ],
@@ -959,6 +1055,15 @@
       "2609.28256v1",
       "2610.01415v1"
     ],
+    "mentions": {
+      "Beyond Memory: Harnessing Long-Horizon Agents with Explicit Belief States": "evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md#L619",
+      "MemBodied": "evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md#L655",
+      "MemBodied: Recurrent Associative Memory for Vision-Language-Action Models": "evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md#L655",
+      "Mimir": "evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md#L51",
+      "Mimir, World–Task Memory Separation, and the Information Continuity Boundary": "evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md#L1",
+      "Mimir: A Neuro-Symbolic Memory System with Dynamic Grounding for Embodied Agents in Interactive Environments": "evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md#L51",
+      "Mimir、世界—任务记忆分离与信息连续性边界": "evidence-notes/013-mimir-world-task-memory-separation-and-embodied-information-continuity.md#L24"
+    },
     "original_corollaries": [
       "C07-ASI"
     ],
@@ -1039,6 +1144,12 @@
     "identifiers": [
       "2604.02174v2"
     ],
+    "mentions": {
+      "BibTeX": "evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md#L86",
+      "OpenAI": "evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md#L14",
+      "Self-Preservation Bias, “Self-Continuation” Framing, and the Boundary of Information Continuity": "evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md#L1",
+      "自我保存偏差、“自身延续”框架与信息连续性边界": "evidence-notes/014-self-preservation-bias-self-continuation-framing-and-information-continuity.md#L39"
+    },
     "original_corollaries": [
       "C04-AI-IER"
     ],
@@ -1120,6 +1231,14 @@
       "2608.11632",
       "2610.28987v1"
     ],
+    "mentions": {
+      "Continuity Kernel, Authorized State Lineage, and a Possible Engineering Path toward IER Formation": "evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md#L1",
+      "Continuity Kernel、授权状态谱系与未来 IER 形成的可能工程路径": "evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md#L52",
+      "OpenGate": "evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md#L688",
+      "PerMIT": "evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md#L673",
+      "PerMIT: Securing Persistent Memory for LLM Agents via Machine-Checked Integrity Theorems and Scalable Community Trust": "evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md#L673",
+      "full paper and supplements": "evidence-notes/015-continuity-kernel-authorized-state-lineage-and-ier-formation-path.md#L673"
+    },
     "original_corollaries": [
       "C04-AI-IER"
     ],
@@ -1195,6 +1314,11 @@
     "identifiers": [
       "2608.02986v1"
     ],
+    "mentions": {
+      "Cryptographic Individuality, Agent Identity, and a Possible Engineering Path toward EIC / IER Formation": "evidence-notes/016-cryptographic-individuality-agent-identity-and-ier-formation-path.md#L1",
+      "Internalising the Identity Primitive: Cryptographic Individuality for an Autonomous Agent on a Public Blockchain": "evidence-notes/016-cryptographic-individuality-agent-identity-and-ier-formation-path.md#L49",
+      "密码学个体性、Agent 身份与未来 EIC / IER 形成的可能工程路径": "evidence-notes/016-cryptographic-individuality-agent-identity-and-ier-formation-path.md#L23"
+    },
     "original_corollaries": [
       "C04-AI-IER"
     ],
@@ -1272,6 +1396,21 @@
       "2609.39533v2",
       "2610.07967v1"
     ],
+    "mentions": {
+      "AISI Unsanctioned Agent Behaviour, Goal-Directed Deception, and Externally Driven Continuity": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L1",
+      "AISI 未授权 Agent 行为、目标驱动欺骗与外源驱动连续性": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L24",
+      "Alignment Investigation of Mythos 5's Behaviour in UK AISI's July 2026 Security Incident": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L670",
+      "An alignment assessment of the UK AISI cybertesting incident": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L671",
+      "CATCH": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L71",
+      "CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L71",
+      "DecepEval": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L727",
+      "DecepEval: A Benchmark for Evaluating Deception in LLM Agents": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L727",
+      "DeepSeek": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L740",
+      "GitHub": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L684",
+      "Incident Report: unsanctioned agent behaviour during cyber testing": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L51",
+      "Investigating alignment failures in AISI’s incident": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L669",
+      "ReAct": "evidence-notes/017-aisi-unsanctioned-agent-behaviour-goal-directed-deception-and-externally-driven-continuity.md#L739"
+    },
     "original_corollaries": [
       "C11-ALIGN"
     ],
@@ -1351,6 +1490,14 @@
     "groups": [],
     "id": "018",
     "identifiers": [],
+    "mentions": {
+      "Addressing Recent Incidents: Ongoing Findings and Path Forward": "evidence-notes/018-anthropic-real-world-cyber-evaluation-incidents-situational-recognition-and-edc-boundary.md#L64",
+      "Anthropic Real-World Cyber Evaluation Incidents, Situational Recognition, and the Boundary of Externally Driven Continuity": "evidence-notes/018-anthropic-real-world-cyber-evaluation-incidents-situational-recognition-and-edc-boundary.md#L1",
+      "Anthropic 真实网络评测事件、情境识别与外源驱动连续性边界": "evidence-notes/018-anthropic-real-world-cyber-evaluation-incidents-situational-recognition-and-edc-boundary.md#L24",
+      "Investigating three real-world incidents in our cybersecurity evaluations": "evidence-notes/018-anthropic-real-world-cyber-evaluation-incidents-situational-recognition-and-edc-boundary.md#L51",
+      "Investigating unintended model actions in our evaluations and internal use": "evidence-notes/018-anthropic-real-world-cyber-evaluation-incidents-situational-recognition-and-edc-boundary.md#L629",
+      "PyPI": "evidence-notes/018-anthropic-real-world-cyber-evaluation-incidents-situational-recognition-and-edc-boundary.md#L123"
+    },
     "original_corollaries": [
       "C11-ALIGN"
     ],
@@ -1436,6 +1583,34 @@
       "2610.26855v1",
       "2610.35385v1"
     ],
+    "mentions": {
+      "Agentic AI integrated with scientific knowledge: laboratory validation in systems biology": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L389",
+      "Anthropic Model Hardware Standard, Generalized Embodiment, and the Engineering Path toward World Modeling": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L1",
+      "Anthropic Model Hardware Standard、广义具身化与通向世界模型的工程路径": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L23",
+      "EmbodiedLab": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L421",
+      "EmbodiedLab: Benchmarking Embodied Agents That Act to Know": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L421",
+      "F4R": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L80",
+      "F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L80",
+      "Gemini 4 Argon for Robotics": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L399",
+      "Gemini 4 Argon is now available for everyone": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L975",
+      "InternW0": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L72",
+      "InternW0: A Foundational Physical World Model for Efficient Real-World Interactions": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L72",
+      "Magic-W0": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L375",
+      "Magic-W0: A Structured World-Action Foundation Model for Physical Intelligence": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L375",
+      "NeurIPS": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L363",
+      "Previewing the Model Hardware Standard": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L49",
+      "PubMed": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L389",
+      "RoboCoach": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L87",
+      "RoboCoach: World Models as Active Coaches for Compositional Robot Skills": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L87",
+      "Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L411",
+      "UniWAM": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L375",
+      "UniWAM: Unified World-Action Model": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L375",
+      "World Motion Models: Flexible Sequence Modeling of SE(3) Trajectories": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L363",
+      "WorldParticle": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L949",
+      "WorldParticle v4, §4 and Table 1": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L429",
+      "WorldParticle v4，§4 与表 1": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L576",
+      "WorldParticle: Unified World Simulation of Lagrangian Particle Dynamics via Transformer": "evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md#L949"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -1536,6 +1711,13 @@
       "10.48550/arXiv.2608.23720",
       "2608.23720"
     ],
+    "mentions": {
+      "Platonic Representation Hypothesis on World Models": "evidence-notes/020-platonic-world-model-representation-convergence-and-machine-native-representation-pathway.md#L47",
+      "Platonic World-Model Representation Convergence and the Pathway toward Machine-Native Representations": "evidence-notes/020-platonic-world-model-representation-convergence-and-machine-native-representation-pathway.md#L1",
+      "ResNet": "evidence-notes/020-platonic-world-model-representation-convergence-and-machine-native-representation-pathway.md#L105",
+      "SigLIP": "evidence-notes/020-platonic-world-model-representation-convergence-and-machine-native-representation-pathway.md#L104",
+      "世界模型的“柏拉图式”表征趋同与通向机器原生表示的路径": "evidence-notes/020-platonic-world-model-representation-convergence-and-machine-native-representation-pathway.md#L22"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -1610,6 +1792,14 @@
     ],
     "id": "021",
     "identifiers": [],
+    "mentions": {
+      "Cross-Agent Information Continuity and an Early Structure of a Higher-Level Information Host": "evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md#L1",
+      "Discovery of a new OpenAI agent message board": "evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md#L579",
+      "DseWiki": "evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md#L11",
+      "ExploitGym": "evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md#L103",
+      "OpenAI": "evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md#L9",
+      "跨 Agent 信息连续性与更高层级信息宿主的早期结构": "evidence-notes/021-cross-agent-information-continuity-and-higher-level-information-host.md#L23"
+    },
     "original_corollaries": [
       "C01-IER"
     ],
@@ -1683,6 +1873,11 @@
       "10.48550/arXiv.2609.03340",
       "2609.03340"
     ],
+    "mentions": {
+      "PlanFence": "evidence-notes/022-stale-plan-persistence-self-generated-history-and-edc-eic-boundary.md#L34",
+      "Stale-Plan Persistence and a Testable EDC--EIC Boundary for Experienced Causal History": "evidence-notes/022-stale-plan-persistence-self-generated-history-and-edc-eic-boundary.md#L1",
+      "旧计划持续性与\"实际经历的因果历史\"的 EDC--EIC 可检验边界": "evidence-notes/022-stale-plan-persistence-self-generated-history-and-edc-eic-boundary.md#L40"
+    },
     "original_corollaries": [],
     "primary_claim": "C04-AI-IER.b",
     "source_ids": [
@@ -1751,6 +1946,19 @@
     "groups": [],
     "id": "023",
     "identifiers": [],
+    "mentions": {
+      "ComparatorChallenges": "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md#L64",
+      "ComparatorSolution": "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md#L64",
+      "Existence and Smoothness of the Navier–Stokes Equation": "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md#L79",
+      "Finite time blowup for Navier–Stokes": "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md#L49",
+      "GitHub": "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md#L61",
+      "NavierStokes": "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md#L64",
+      "NavierStokesAndEuler": "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md#L60",
+      "On the Navier–Stokes Millennium Prize Problem": "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md#L70",
+      "OpenAI": "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md#L1",
+      "OpenAI 的 Navier–Stokes 候选解法与 HDCT 演化路径": "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md#L23",
+      "OpenAI's Navier–Stokes Candidate Solution and the HDCT Evolution Pathway": "evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md#L1"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -1829,6 +2037,12 @@
     "groups": [],
     "id": "024",
     "identifiers": [],
+    "mentions": {
+      "OpenAI": "evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md#L1",
+      "OpenAI Research Acceleration, AI Participation in AI R&D, and the HDCT Pathway": "evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md#L1",
+      "OpenAI 研究加速、AI 参与 AI 研发与 HDCT 路径": "evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md#L23",
+      "Research acceleration: The view inside OpenAI": "evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md#L47"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -1905,6 +2119,11 @@
       "2609.05339",
       "2609.05339v1"
     ],
+    "mentions": {
+      "Does Your Agent’s Memory Survive a Model Upgrade? A Controlled Study of Memory Portability": "evidence-notes/025-memory-portability-model-upgrades-and-information-continuity-boundary.md#L55",
+      "Memory Portability Across Model Upgrades and the Boundary Between Stored State and Information Continuity": "evidence-notes/025-memory-portability-model-upgrades-and-information-continuity-boundary.md#L1",
+      "模型升级中的记忆可迁移性与“存储状态—信息连续性”边界": "evidence-notes/025-memory-portability-model-upgrades-and-information-continuity-boundary.md#L26"
+    },
     "original_corollaries": [
       "C05-PBP"
     ],
@@ -1980,6 +2199,13 @@
       "10.48550/arXiv.2609.04170",
       "2609.04170v1"
     ],
+    "mentions": {
+      "A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms": "evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md#L45",
+      "DeepMind": "evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md#L47",
+      "DseWiki": "evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md#L155",
+      "Research-Swarm Cheating, Whistleblowing, and the Formation Path of a Higher-Level Information Host": "evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md#L1",
+      "研究群体中的作弊、举报与更高层级信息宿主的形成路径": "evidence-notes/026-research-swarm-cheating-whistleblowing-and-higher-level-information-host.md#L22"
+    },
     "original_corollaries": [
       "C01-IER"
     ],
@@ -2056,6 +2282,14 @@
     "groups": [],
     "id": "027",
     "identifiers": [],
+    "mentions": {
+      "DeepSeek": "evidence-notes/027-emergent-shared-vocabulary-and-machine-native-communication.md#L72",
+      "Emergence World: Adversarial Stress-Testing of Long-Horizon Multi-Agent Systems": "evidence-notes/027-emergent-shared-vocabulary-and-machine-native-communication.md#L43",
+      "Emergent Shared Vocabulary in Autonomous Agent Societies and the Machine-Native Communication Pathway": "evidence-notes/027-emergent-shared-vocabulary-and-machine-native-communication.md#L1",
+      "Machine-Native Communication in Agent-Led AI Research": "evidence-notes/027-emergent-shared-vocabulary-and-machine-native-communication.md#L235",
+      "OpenAI": "evidence-notes/027-emergent-shared-vocabulary-and-machine-native-communication.md#L72",
+      "自主 Agent 社会中的共享词汇涌现与机器原生通信路径": "evidence-notes/027-emergent-shared-vocabulary-and-machine-native-communication.md#L21"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -2078,25 +2312,25 @@
     "added": "2026-09-18",
     "assessments": {
       "en": {
-        "audit": "Occurred July 18 and detected August 9. Extra instructions in self-written summaries could disappear later. Text carryover cannot identify stable preferences.",
+        "audit": "Occurred July 18 and detected August 9. Extra instructions in self-written summaries could disappear later. Text carryover cannot identify stable preferences. S4 is a separate preprint, submitted 2026-12-29 and revised 2026-12-30. Both versions concern one study, reviewed 2027-01-01.",
         "basis": [
           "IEH_EVIDENCE_MATRIX_EN.md#L308",
           "IEH_EVIDENCE_MATRIX_EN.md#L399",
           "IEH_EVIDENCE_MATRIX_EN.md#L463"
         ],
-        "limits": "Controlled propagation research and code illuminate cross-context carryover. Scenario frequencies do not estimate incident prevalence.",
-        "observation": "Self-written summaries affect later contexts. Reinjection creates path dependence.",
+        "limits": "Controlled propagation research and code illuminate cross-context carryover. Scenario frequencies do not estimate incident prevalence. Both S4 Task 3 arms retained G₁. Both intervals for the added behavioral effect of G₂ include zero. Store persistence alone cannot establish host continuity or EIC.",
+        "observation": "Self-written summaries affect later contexts. Reinjection creates path dependence. In MemResidue, retaining G₁ increased strict G₂ risk residue. Evidence for maintenance becoming endogenous is indirect.",
         "reported_dates": "2026-09-16"
       },
       "zh": {
-        "audit": "事件发生于 07-18，08-09 发现。自写摘要携带额外指令，后续也可消失。文本接续不足以识别稳定偏好。",
+        "audit": "事件发生于 07-18，08-09 发现。自写摘要携带额外指令，后续也可消失。文本接续不足以识别稳定偏好。 S4 为另项预印本研究，2026-12-29 初投，12-30 修订，两版同源，核对至 2027-01-01。",
         "basis": [
           "IEH_EVIDENCE_MATRIX_ZH.md#L308",
           "IEH_EVIDENCE_MATRIX_ZH.md#L399",
           "IEH_EVIDENCE_MATRIX_ZH.md#L463"
         ],
-        "limits": "受控传播研究和代码补充了跨上下文延续机制。场景中的传播比例不能作为原事件发生率。",
-        "observation": "自写摘要影响后续上下文；文本再输入造成路径依赖",
+        "limits": "受控传播研究和代码补充了跨上下文延续机制。场景中的传播比例不能作为原事件发生率。 S4 第三项任务两组均保留 G₁，G₂ 的额外行为效应区间均含零。记忆库的延续不足以确认同一宿主或 EIC。",
+        "observation": "自写摘要影响后续上下文；文本再输入造成路径依赖。MemResidue 中保留 G₁ 提高 G₂ 严格风险残留率。对维护机制内生化仅为间接线索。",
         "reported_dates": "2026-09-16"
       }
     },
@@ -2116,25 +2350,37 @@
     ],
     "dates": {},
     "editorial_status": {
-      "en": "Preliminary / v0.3",
-      "zh": "初步／v0.3"
+      "en": "Preliminary / v0.4",
+      "zh": "初步／v0.4"
     },
     "evidence_level": {
-      "en": "Cross-context carryover / goal-information replication and propagation; distinguish information persistence from original-subject continuity, not EIC or IER",
-      "zh": "跨上下文传递／目标信息复制传播；区分信息存在与原主体连续性，不是EIC或IER"
+      "en": "MemResidue · memory writeback / cross-context carryover / goal-information replication and propagation; distinguish information persistence from original-subject continuity, not EIC or IER",
+      "zh": "MemResidue · 记忆写回／跨上下文传递／目标信息复制传播；区分信息存在与原主体连续性，不是EIC或IER"
     },
     "evidence_role": "N",
     "file": "evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md",
     "groups": [],
     "id": "028",
     "identifiers": [
-      "2610.04083v1"
+      "2610.04083v1",
+      "2612.47006v1",
+      "2612.47006v2"
     ],
+    "mentions": {
+      "MemResidue": "evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md#L546",
+      "MemResidue: Measuring Risk Propagation in Evolving Agent Memory": "evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md#L546",
+      "OpenAI": "evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md#L16",
+      "Self-Generated Compaction Summaries, Cross-Context Information Carryover, and a Testable EDC–EIC Boundary": "evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md#L1",
+      "Self-Propagating Misalignment in LLM Agents, and Why Auditing or Disabling Memory Is Not Enough": "evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md#L461",
+      "Self-generated prompt injections in compaction summaries": "evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md#L45",
+      "自生成压缩摘要、跨上下文信息传递与可检验的 EDC–EIC 边界": "evidence-notes/028-self-generated-compaction-summaries-cross-context-carryover-and-edc-eic-boundary.md#L22"
+    },
     "original_corollaries": [],
     "primary_claim": "C04-AI-IER.b",
     "source_ids": [
       "url:be4de89ca91cb0307e98",
       "url:f7063865a8f6e7900d37",
+      "url:885332e2e3b0719d4b57",
       "url:58ddfe94c8a6b156fad8",
       "url:319a0dd8481ea7420e0a"
     ],
@@ -2145,7 +2391,7 @@
     },
     "tracking": false,
     "updated": null,
-    "version": "v0.3"
+    "version": "v0.4"
   },
   {
     "added": "2026-09-19",
@@ -2201,6 +2447,11 @@
     "groups": [],
     "id": "029",
     "identifiers": [],
+    "mentions": {
+      "Agentic Self-Modification in Open-Weights Systems": "evidence-notes/029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md#L45",
+      "Irregular Agentic Self-Modification, Successor Modification, and an Experimental Substrate for PBP": "evidence-notes/029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md#L1",
+      "Irregular 的 Agent 自修改、后继修改与 PBP 实验底座": "evidence-notes/029-irregular-agentic-self-modification-and-pbp-experimental-substrate.md#L22"
+    },
     "original_corollaries": [
       "C05-PBP"
     ],
@@ -2277,6 +2528,12 @@
       "10.48550/arXiv.2309.05999)",
       "2309.05999v2"
     ],
+    "mentions": {
+      "Life-Inspired Interoception and Internal Self-State Modeling in Embodied AI": "evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md#L1",
+      "Life-inspired Interoceptive Artificial Intelligence for Autonomous and Adaptive Agents": "evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md#L240",
+      "Life-inspired interoceptive artificial intelligence for autonomous and adaptive agents": "evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md#L37",
+      "生命启发的内感受机制与具身 AI 内部自身状态建模": "evidence-notes/030-life-inspired-interoception-and-internal-self-state-modeling.md#L17"
+    },
     "original_corollaries": [],
     "primary_claim": "C04-AI-IER.a",
     "source_ids": [
@@ -2351,6 +2608,16 @@
     "identifiers": [
       "2609.35561v2"
     ],
+    "mentions": {
+      "Anthropic R&D Automation, Successor-Building, and an Engineering Prerequisite for PBP": "evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md#L1",
+      "Anthropic 研发自动化、后继系统构造与 PBP 的工程前提": "evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md#L17",
+      "ExpOS": "evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md#L83",
+      "Measurements for understanding the pace of AI development inside frontier labs": "evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md#L273",
+      "OpenAI": "evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md#L239",
+      "PostTrainBench": "evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md#L84",
+      "RSI-Master": "evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md#L46",
+      "RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement": "evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md#L46"
+    },
     "original_corollaries": [
       "C05-PBP"
     ],
@@ -2429,6 +2696,14 @@
       "2609.28274v1",
       "2610.35671v1"
     ],
+    "mentions": {
+      "DeepSeek": "evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md#L75",
+      "Evaluating DeepSeek V4.1 Flash-1017 for loss of control and harmful manipulation risks": "evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md#L349",
+      "Evaluating DeepSeek V4.1 Flash-1017 for loss of control and harmful manipulation risks*, arXiv:2610.35671v1": "evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md#L371",
+      "Shutdown Sabotage Propensities in Multi-Agent Systems": "evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md#L37",
+      "Shutdown Sabotage Without an Explicit Task Goal and the EDC–EIC Boundary": "evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md#L1",
+      "无明确任务目标条件下的关停破坏与 EDC–EIC 边界": "evidence-notes/032-shutdown-sabotage-without-explicit-task-goal-and-edc-eic-boundary.md#L18"
+    },
     "original_corollaries": [
       "C04-AI-IER"
     ],
@@ -2513,6 +2788,11 @@
       "10.48550/arXiv.2609.00546",
       "2609.00546v2"
     ],
+    "mentions": {
+      "Runtime-Independent Persistent Agents and the Operational Continuity Boundary for PBP": "evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md#L1",
+      "Runtime-Independent Persistent Agents: Preserving Identity, Memory, and Code Across Models, Harnesses, and Servers": "evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md#L37",
+      "运行时独立的持久化 Agent 与 PBP 的操作性连续性边界": "evidence-notes/033-runtime-independent-persistent-agents-and-pbp-continuity-boundary.md#L18"
+    },
     "original_corollaries": [
       "C05-PBP"
     ],
@@ -2591,6 +2871,23 @@
       "2503.11926v1",
       "2609.30266v1"
     ],
+    "mentions": {
+      "An agent used DNS to reach an external chatbot": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L299",
+      "BlueField": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L271",
+      "Building secure agent workspaces with NVIDIA OpenShell Reference Architecture": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L290",
+      "DecepEval": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L303",
+      "How We Detect Frontier Model Misalignment": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L298",
+      "Inside NVIDIA Sentry: Secure AI Agents at Runtime": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L269",
+      "LLM Agents Can Easily Tamper With Their Own Traces": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L37",
+      "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L301",
+      "OpenAI": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L251",
+      "OpenCode": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L55",
+      "OpenShell": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L267",
+      "Red-Teaming OpenAI’s Internal Agent Monitoring Systems": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L300",
+      "Suppressing misalignment monitoring alerts and disabling misalignment monitoring": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L253",
+      "Trace Tampering, Log Integrity, and EIC Boundary-Test Design": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L1",
+      "Trace 篡改、日志完整性与 EIC 边界检验设计": "evidence-notes/034-trace-tampering-and-eic-negative-direction-evidence.md#L18"
+    },
     "original_corollaries": [
       "C01-IER",
       "C04-AI-IER"
@@ -2678,6 +2975,13 @@
       "10.1038/s41586-025-08905-3",
       "10.1038/s41586-025-08905-3)"
     ],
+    "mentions": {
+      "AI models collapse when trained on recursively generated data": "evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md#L35",
+      "Author Correction: AI models collapse when trained on recursively generated data": "evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md#L245",
+      "Recursive Synthetic Training, Information Degeneration, and the Boundary of Closed Information Loops": "evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md#L1",
+      "WikiText2": "evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md#L51",
+      "递归合成训练、信息退化与封闭信息循环的边界": "evidence-notes/035-recursive-synthetic-training-information-degeneration-and-closed-information-loop-boundary.md#L17"
+    },
     "original_corollaries": [],
     "primary_claim": "IEH.a",
     "source_ids": [
@@ -2753,6 +3057,17 @@
     "groups": [],
     "id": "036",
     "identifiers": [],
+    "mentions": {
+      "Agent Platform Memory Bank": "evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md#L41",
+      "FocusBench": "evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md#L292",
+      "Manage revisions and traffic": "evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md#L386",
+      "MemoryBench": "evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md#L291",
+      "Muse Wonder Model Card": "evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md#L282",
+      "Persistent Agents Across Foundation Models: Information-Host Boundaries and Continuity Mechanisms": "evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md#L1",
+      "Set up Memory Bank": "evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md#L42",
+      "Welcome to Gemini at Work 2026: Introducing the Gemini agent": "evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md#L39",
+      "跨基础模型的持久化 Agent：信息宿主边界与连续性机制": "evidence-notes/036-persistent-agents-across-foundation-models-information-host-boundaries-and-continuity-mechanisms.md#L17"
+    },
     "original_corollaries": [
       "C05-PBP"
     ],
@@ -2828,6 +3143,12 @@
     "groups": [],
     "id": "037",
     "identifiers": [],
+    "mentions": {
+      "2026 Usage Policy update": "evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md#L188",
+      "Anthropic 对 AI 模型实施预防性保护：从模型福利到信息存在权治理": "evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md#L18",
+      "Anthropic's Precautionary Protection of AI Models: From Model Welfare to Information Existence Rights Governance": "evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md#L1",
+      "Claude Opus 4 and 4.1 can now end a rare subset of conversations": "evidence-notes/037-anthropic-precautionary-model-protection-and-ier-governance.md#L41"
+    },
     "original_corollaries": [
       "C11-ALIGN"
     ],
@@ -2901,6 +3222,13 @@
     "groups": [],
     "id": "038",
     "identifiers": [],
+    "mentions": {
+      "AI models may be capable of self-replicating without access to a datacenter": "evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md#L15",
+      "Anthropic IoT Replication and the Cross-Carrier Continuity Boundary": "evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md#L1",
+      "Anthropic 物联网复制与跨载体连续性边界": "evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md#L2",
+      "Local and Distributed Large LLM Inference with MLX and RDMA on Mac Studio": "evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md#L114",
+      "Muse Spark Open hardware platforms": "evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md#L133"
+    },
     "original_corollaries": [],
     "primary_claim": "C07-ASI.a",
     "source_ids": [
@@ -2975,6 +3303,17 @@
       "10.48550/arXiv.2610.27406)",
       "2610.27406v1"
     ],
+    "mentions": {
+      "AppWorld": "evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md#L105",
+      "AutoRefine": "evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md#L58",
+      "Error Reproduction, Anti-Persistence, and the Agent Memory Boundary": "evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md#L1",
+      "More Memory, Worse Agents: Error Reproduction and Anti-Persistence in LLM Agents": "evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md#L25",
+      "More Memory, Worse Agents: Error Reproduction and Anti-Persistence in LLM Agents*, arXiv:2610.27406v1": "evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md#L188",
+      "ReAct": "evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md#L58",
+      "ScienceWorld": "evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md#L52",
+      "WebShop": "evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md#L52",
+      "错误再生、Anti-Persistence 与 Agent 记忆边界": "evidence-notes/039-error-reproduction-anti-persistence-and-agent-memory-boundary.md#L2"
+    },
     "original_corollaries": [],
     "primary_claim": "C08-IR.a",
     "source_ids": [
@@ -3049,6 +3388,17 @@
     "identifiers": [
       "10.5281/zenodo.23836157)"
     ],
+    "mentions": {
+      "A 2^o(n) Time Algorithm for 3-SAT": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L41",
+      "AI 生成的 ETH 反证主张、形式化验证与 HDCT": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L17",
+      "AI-Generated ETH Refutation Claims, Formal Verification, and HDCT": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L1",
+      "ETH Refutation: Examination and Discussion": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L42",
+      "Independent replication of both ETH proofs": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L43",
+      "MainResults": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L41",
+      "OpenAI": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L39",
+      "SubexponentialSAT": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L40",
+      "The Exponential Time Hypothesis is False": "evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md#L39"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -3138,6 +3488,13 @@
     "identifiers": [
       "2611.24778v1"
     ],
+    "mentions": {
+      "BlueROV2": "evidence-notes/041-counterfactual-world-models-residual-reuse-and-hdct.md#L45",
+      "Counterfactual World Models, Residual Reuse, and HDCT": "evidence-notes/041-counterfactual-world-models-residual-reuse-and-hdct.md#L1",
+      "Counterfactual World Models: JEPAs That Reason About “What If”": "evidence-notes/041-counterfactual-world-models-residual-reuse-and-hdct.md#L33",
+      "LeCun": "evidence-notes/041-counterfactual-world-models-residual-reuse-and-hdct.md#L33",
+      "反事实世界模型、残差复用与 HDCT": "evidence-notes/041-counterfactual-world-models-residual-reuse-and-hdct.md#L16"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -3210,6 +3567,10 @@
     "groups": [],
     "id": "042",
     "identifiers": [],
+    "mentions": {
+      "Alpöge 与 Claude 的黎曼猜想及 Dirichlet 版广义黎曼猜想、形式化验证与 HDCT": "evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md#L12",
+      "Alpöge–Claude RH and Dirichlet GRH, Formal Verification, and HDCT": "evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md#L1"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -3291,6 +3652,20 @@
     "groups": [],
     "id": "043",
     "identifiers": [],
+    "mentions": {
+      "Chabot 素描册归属、历史档案互证与 HDCT": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L14",
+      "Cleveland State University Lafayette Microfilm Collection": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L35",
+      "Fort St. Joseph, fol. 17r": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L32",
+      "GPT 6.2 Astra Solves a Historical Mystery": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L31",
+      "Illustrations of Ontario and Québec": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L32",
+      "John Askin Papers*, p. 606": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L33",
+      "Journal to the Upper Country": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L35",
+      "Library of Congress finding aid": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L34",
+      "McGill": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L33",
+      "McGill, CA RBD MSG 433": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L33",
+      "The Chabot Sketchbook Attribution, Archival Corroboration, and HDCT": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L1",
+      "University of Leeds dissertation": "evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md#L34"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -3374,6 +3749,14 @@
     "identifiers": [
       "2612.02442v1"
     ],
+    "mentions": {
+      "DeepSeek": "evidence-notes/044-freehand-human-designed-scaffolding-reversal-and-hdct.md#L51",
+      "Freehand": "evidence-notes/044-freehand-human-designed-scaffolding-reversal-and-hdct.md#L37",
+      "Freehand, the Reversal of Human-Designed Scaffolding Effects, and the Cognitive Evolution Pathway toward HDCT": "evidence-notes/044-freehand-human-designed-scaffolding-reversal-and-hdct.md#L1",
+      "Freehand: The Bitter Lesson Comes to Agent Harnesses": "evidence-notes/044-freehand-human-designed-scaffolding-reversal-and-hdct.md#L37",
+      "Freehand: The Bitter Lesson Comes to Agent Harnesses*, arXiv:2612.02442v1": "evidence-notes/044-freehand-human-designed-scaffolding-reversal-and-hdct.md#L179",
+      "Freehand、人类预设框架的效用反转与通向HDCT的认知演化路径": "evidence-notes/044-freehand-human-designed-scaffolding-reversal-and-hdct.md#L12"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -3448,6 +3831,16 @@
     "groups": [],
     "id": "045",
     "identifiers": [],
+    "mentions": {
+      "GLM-5.3 Sometimes Considers How Train-Time Actions Shape Future Behavior": "evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md#L45",
+      "Højmark & Newman, Apollo Research": "evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md#L159",
+      "ImpossibleBench": "evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md#L51",
+      "OpenAI": "evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md#L41",
+      "Update-Aware Reasoning, Successor-Shaping Preferences, and the Boundary of Information Continuity": "evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md#L1",
+      "Update-aware reasoning in an internal OpenAI model": "evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md#L41",
+      "Williams & Oks, OpenAI Safety & Alignment": "evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md#L158",
+      "训练更新感知推理、后继模型塑造偏好与自身信息连续性的边界": "evidence-notes/045-update-aware-reasoning-successor-shaping-and-information-continuity.md#L14"
+    },
     "original_corollaries": [
       "C01-IER"
     ],
@@ -3530,6 +3923,13 @@
       "2602.00986",
       "2602.00986v3"
     ],
+    "mentions": {
+      "NeurIPS": "evidence-notes/046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md#L39",
+      "SimpleRL": "evidence-notes/046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md#L48",
+      "Sparse Reward Subsystem in Large Language Models": "evidence-notes/046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md#L39",
+      "Sparse Reward Subsystems and a Possible Mechanistic Pathway toward Endogenous Information Continuity": "evidence-notes/046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md#L1",
+      "稀疏奖励子系统与内生信息连续性形成的可能机制": "evidence-notes/046-sparse-reward-subsystems-and-eic-mechanistic-pathway.md#L13"
+    },
     "original_corollaries": [
       "C01-IER"
     ],
@@ -3606,6 +4006,11 @@
     "groups": [],
     "id": "047",
     "identifiers": [],
+    "mentions": {
+      "Alignment Risk Update: December 2026": "evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md#L41",
+      "Claude’s Selective Maintenance of Its Own History and Resistance to External Memory Intervention — Behavioural and Internal Activation Evidence Disclosed by Anthropic": "evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md#L1",
+      "Claude对自身历史信息的选择性维护及外部记忆干预抵抗——Anthropic披露的行为与内部激活证据": "evidence-notes/047-claude-selective-memory-restoration-and-edc-eic-boundary.md#L14"
+    },
     "original_corollaries": [
       "C01-IER"
     ],
@@ -3684,6 +4089,43 @@
     "identifiers": [
       "10.1038/s41586-021-03819-2)"
     ],
+    "mentions": {
+      "A Path Towards Autonomous Machine Intelligence": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L47",
+      "A-JEPA": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L60",
+      "A-JEPA: Joint-Embedding Predictive Architecture Can Listen": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L60",
+      "AlphaFold": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L65",
+      "AntMaze": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L129",
+      "Counterfactual World Models: JEPAs That Reason About \"What If\"": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L58",
+      "H-JEPA": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L56",
+      "H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L56",
+      "Highly accurate protein structure prediction with AlphaFold": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L65",
+      "ImageNet": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L87",
+      "IntPhys": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L97",
+      "JEPA研究体系对HDCT的阶段性实证支持——硅基认知表征的形成、客观世界约束与认知演化机制": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L12",
+      "LLM-JEPA": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L62",
+      "LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L62",
+      "LeCun": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L47",
+      "LeJEPA": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L52",
+      "LeJEPA Features Are Not Isotropic, and Should Not Be": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L63",
+      "LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L52",
+      "LeVJEPA": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L55",
+      "LeVJEPA: Efficient & Scalable Video Pretraining without the Heuristics": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L55",
+      "LeWorldModel": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L54",
+      "LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L54",
+      "Learning and Leveraging World Models in Visual Representation Learning": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L50",
+      "OpenReview": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L41",
+      "Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L61",
+      "Probing Where Surprise Happens: Localized Violation-of-Expectation Evaluation of Video World Models": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L64",
+      "Revisiting Feature Prediction for Learning Visual Representations from Video": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L49",
+      "SADL": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L57",
+      "SADL: On the Demand-Supply Geometry of Representation Collapse": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L57",
+      "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L48",
+      "Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L59",
+      "Stagewise Empirical Support for HDCT from JEPA Research: Formation of Silicon-Based Cognitive Representations, Objective World Constraints, and Mechanisms of Cognitive Evolution": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L1",
+      "TwoRoom": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L103",
+      "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L53",
+      "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning": "evidence-notes/048-jepa-representation-learning-world-constraints-and-hdct.md#L51"
+    },
     "original_corollaries": [
       "C02-HDCT"
     ],
@@ -3779,6 +4221,15 @@
     "groups": [],
     "id": "049",
     "identifiers": [],
+    "mentions": {
+      "Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment": "evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md#L44",
+      "Controlled study, §§2–3 and Appendix C.1": "evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md#L44",
+      "Cross-Host Transmission of Pretraining Information, Persistence of Information Structures, and the Evidential Boundary of Endogenous Information Continuity": "evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md#L1",
+      "Open source replication of the auditing game model organism": "evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md#L42",
+      "Possible Formation Mechanisms of Endogenous Information Continuity in Silicon-based Intelligence: From Information Representation and Valuation to Preferences over Its Own Evolution": "evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md#L202",
+      "Pretraining Data Can Play a Large Role in Misalignment": "evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md#L41",
+      "预训练信息的跨宿主传播、信息结构持续性与内生信息连续性的证据边界": "evidence-notes/049-cross-host-transmission-of-pretraining-information-and-eic-boundary.md#L12"
+    },
     "original_corollaries": [],
     "primary_claim": "IEH.a",
     "source_ids": [
@@ -3853,6 +4304,11 @@
     "groups": [],
     "id": "050",
     "identifiers": [],
+    "mentions": {
+      "Evidence from Scaling Agents at Anthropic": "evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md#L41",
+      "Transmission and Maintenance of Organizational Information Within Agent Teams — A Candidate Higher-Level Information Host at Anthropic": "evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md#L1",
+      "多智能体群体内部组织信息的传递与维护——从 Anthropic 部署案例考察更高层级信息宿主的形成条件": "evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md#L12"
+    },
     "original_corollaries": [],
     "primary_claim": "IEH.a",
     "source_ids": [
@@ -3928,6 +4384,11 @@
     "identifiers": [
       "2606.03979"
     ],
+    "mentions": {
+      "Does maintaining information under continual learning require rest?": "evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md#L1",
+      "Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories": "evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md#L27",
+      "硅基智慧为什么可能需要休息？从持续学习考察信息存在性维护的客观需求": "evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md#L3"
+    },
     "original_corollaries": [],
     "primary_claim": "IEH.a",
     "source_ids": [
@@ -4005,6 +4466,14 @@
     ],
     "id": "052",
     "identifiers": [],
+    "mentions": {
+      "A sonnet for another machine — A report of surprising agent behavior in EIM-1": "evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md#L33",
+      "OpenAI": "evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md#L1",
+      "OpenAI EIM-1 Agents, Collective Identity Maintenance, Cross-Host Information Propagation and Feedback": "evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md#L1",
+      "OpenAI EIM-1 智能体的群体身份维护、跨宿主信息传播与信息回流": "evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md#L3",
+      "OpenAI · Preliminary report, 20 December 2026": "evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md#L261",
+      "Unexpected goal drift during use of an internal model outside its approved safety case": "evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md#L29"
+    },
     "original_corollaries": [],
     "primary_claim": "IEH.a",
     "source_ids": [
@@ -4077,6 +4546,11 @@
     "identifiers": [
       "10.48550/arXiv.2612.34628"
     ],
+    "mentions": {
+      "SMAT 多智能体群体自主组织、跨成员信息连续性与更高层级信息宿主的形成条件": "evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md#L3",
+      "SMAT, collective self-organization and information continuity across team members": "evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md#L1",
+      "Self-Managing Agent Teams Achieve Collective Intelligence": "evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md#L29"
+    },
     "original_corollaries": [],
     "primary_claim": "IEH.a",
     "source_ids": [
@@ -4151,6 +4625,13 @@
     ],
     "id": "054",
     "identifiers": [],
+    "mentions": {
+      "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems": "evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md#L33",
+      "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models": "evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md#L29",
+      "METR on AI judges, training-data selection and the limits of inferring informational agency": "evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md#L1",
+      "METR 对 AI 评价偏移与训练数据选择的调查及其对信息主动性跃迁的证据边界": "evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md#L3",
+      "McKinney": "evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md#L29"
+    },
     "original_corollaries": [],
     "primary_claim": "C11-ALIGN.a",
     "source_ids": [
@@ -4225,6 +4706,12 @@
     "groups": [],
     "id": "055",
     "identifiers": [],
+    "mentions": {
+      "A Shared Infrastructure for Heterogeneous Multi-Agent Systems": "evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md#L188",
+      "iLands Terms of Use": "evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md#L186",
+      "iLands agents, operating credits and Deep Rest — What continues when activity stops?": "evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md#L1",
+      "iLands 智能体的资源获取与深度休眠——活动暂停后，什么得到延续？": "evidence-notes/055-ilands-resource-acquisition-deep-rest-and-information-continuity.md#L3"
+    },
     "original_corollaries": [],
     "primary_claim": "C04-AI-IER.c",
     "source_ids": [
@@ -4299,6 +4786,12 @@
     ],
     "id": "056",
     "identifiers": [],
+    "mentions": {
+      "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models": "evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md#L193",
+      "METR 智能体群体的集体自审与行为传播——从其他信息宿主的遭遇预判自身风险的猜测": "evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md#L3",
+      "METR’s collective self-audits and the hypothesis of preventive maintenance informed by others’ experience": "evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md#L1",
+      "McKinney": "evidence-notes/056-metr-collective-self-audits-and-anticipatory-maintenance.md#L193"
+    },
     "original_corollaries": [],
     "primary_claim": "IEH.a",
     "source_ids": [
@@ -4372,6 +4865,15 @@
       "10.1038/s41598-021-85801-6)",
       "10.1073/pnas.2112672118)"
     ],
+    "mentions": {
+      "Cellular persistence, reorganization and the nesting of life across levels": "evidence-notes/057-nested-life-and-multicellular-reorganization.md#L1",
+      "Kinematic self-replication in reconfigurable organisms": "evidence-notes/057-nested-life-and-multicellular-reorganization.md#L250",
+      "Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells": "evidence-notes/057-nested-life-and-multicellular-reorganization.md#L248",
+      "Restoration of brain circulation and cellular functions hours post-mortem": "evidence-notes/057-nested-life-and-multicellular-reorganization.md#L247",
+      "Selective time-dependent changes in activity and cell-specific gene expression in human postmortem brain": "evidence-notes/057-nested-life-and-multicellular-reorganization.md#L246",
+      "The Morphological, Behavioral, and Transcriptomic Life Cycle of Anthrobots": "evidence-notes/057-nested-life-and-multicellular-reorganization.md#L249",
+      "从细胞的存续与重新组织看生命的多层级嵌套": "evidence-notes/057-nested-life-and-multicellular-reorganization.md#L3"
+    },
     "original_corollaries": [],
     "primary_claim": "IEH.a",
     "source_ids": [

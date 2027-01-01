@@ -13,7 +13,7 @@ Counts cover archives and distinct ID pairs. Citations do not establish validati
 | Active corollaries | 11 |
 | Analytical items including placeholders | 37 |
 | Bilingual notes | 57 |
-| Reference records | 294 |
+| Reference records | 295 |
 | Bilingual prediction archives | 15 |
 | Formalization papers | 2 |
 | Formal entries | 49 |
