@@ -255,12 +255,12 @@
   "matrix_version": "1.0",
   "metrics": {
     "path": "metrics.json",
-    "sha256": "fedc02f4c7298182f722018ba42c19d2e04e45a953147e3d7b44dbda7ac3c0df"
+    "sha256": "c07b7bead13d554cd08f98f265ef8e150d82b7e7b39555be8d20090a7f3370ba"
   },
   "null_policy": "Unknown or unspecified. See original record. No imputation.",
   "origins": {
     "formalization": {
-      "commit": "eeee6ae6deb2ce2974483ec732a79b722c2a19c6",
+      "commit": "cd0a1f0ab11cddb642727676e48e7296544379fb",
       "dirty": false,
       "files": {
         "citations/IEH-F01.cff": "11ccd5586ab2ed196592413fbe3b6e040fb5cd135a8badf1878679f9e251edc1",
@@ -276,7 +276,7 @@
       "repository": "Information-Existence-Hypothesis-Formalization"
     },
     "main": {
-      "commit": "e8c307cbc0273127abc7a4389222b4ea131b2832",
+      "commit": "d33f61c42919bd93b489b70067846e15b2edf1d4",
       "dirty": false,
       "files": {
         "COROLLARY_REGISTRY.md": "6ec320240be9c32e07259fc8cc461a4927a989c12b8735bb06734a299117d4be",
@@ -378,7 +378,7 @@
       "repository": "Information-Existence-Hypothesis"
     },
     "predictions": {
-      "commit": "a5fe2ab232768a2de535303de37d8ad56d9751ff",
+      "commit": "49c7ecf2a07e26aac7ad26e775405ab41070742f",
       "dirty": false,
       "files": {
         "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md": "055bdde5d4089e18320d977897c83393b61da371cfaf07b667777220e6985708",
