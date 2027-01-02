@@ -64,7 +64,7 @@
     "evidence": {
       "path": "evidence.json",
       "records": 57,
-      "sha256": "ff048d1d3688845b7f60ac9f6fa76ab09a2f9cd8084ce6e6ba27e7a8575bac72"
+      "sha256": "35e8f49df23561c3f78adc5336bd02922f2e909f68e187c4d49e626c8f5b2a7b"
     },
     "formalization-claims": {
       "path": "formalization-claims.json",
