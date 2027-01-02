@@ -455,6 +455,18 @@ def predictions(g,pa):
             require(expected==set(reverse[key][i]),"Reverse mapping "+key)
 
 
+# Index only visible occurrences. No hard-coded note numbers or evidence edges.
+_ENTITY_NAMES = (
+    "Gemini", "Gemini Agent", "Gemini Enterprise Agent Platform", "Memory Bank",
+    "Kimi K3", "Skill-Alpha", "DIME", "Continuity Kernel", "EIM-1", "SMAT",
+    "Anthrobots", "Xenobots", "iLands", "Deep Rest", "Feynman-0", "JEPA",
+    "PlanFence", "MemResidue", "Mimir", "Freehand", "Model Collapse",
+)
+_ENTITY = re.compile(r"(?<![a-z0-9])(?:" +
+                     "|".join(map(re.escape,sorted(_ENTITY_NAMES,key=len,reverse=True))) +
+                     r")(?![a-z0-9])", re.I)
+
+
 def evidence_mentions(path, body):
     """Navigation only. Keep a source line, preferring an explicit citation to prose."""
     terms={}
@@ -477,6 +489,11 @@ def evidence_mentions(path, body):
         visible=re.sub(r"https?://[^\s)]+|\]\([^)]*\)"," ",line)
         for name in re.findall(r"(?<![A-Za-z0-9])[A-Z][a-z]+[A-Z][A-Za-z0-9]+(?![A-Za-z0-9])",visible):
             terms.setdefault(name,at(path,i))
+        for match in _ENTITY.finditer(visible):
+            name = match[0]
+            terms.setdefault(name, at(path,i))
+            if name.casefold().startswith("gemini "):
+                terms.setdefault(name[:6], at(path,i))
     return terms
 
 

@@ -126,8 +126,22 @@ def note_key(value):
     return value.replace("-", "") if re.fullmatch(r"[a-z]+(?:-[a-z]+)*",value) else value
 
 
+@lru_cache(maxsize=256)
+def mention_subject(query):
+    """Strip lookup phrasing only. Never guess from a substring of a sentence."""
+    s = clean(query).strip(" ?？。")
+    s = re.sub(r"^(?:请)?(?:帮我)?(?:查找|查一下|检索|搜索|查询|找一下) *|^(?:find|search for|look up) +", "", s)
+    s = re.sub(r"^(?:哪些|哪一?篇|哪几篇)(?:证据)?笔记(?:中)?(?:提到过?|提及|收录了?) *", "", s)
+    s = re.sub(r"^which (?:evidence )?notes? mentions? +", "", s)
+    s = re.sub(r" *(?:在(?:哪些|哪一?篇|哪几篇)(?:证据)?笔记(?:中|里)?|的(?:相关)?证据笔记)$", "", s)
+    aliases = {"google gemini agent": "gemini agent", "谷歌gemini智能体": "gemini agent",
+               "gemini智能体": "gemini agent", "模型坍塌": "model collapse",
+               "模型崩塌": "model collapse", "记忆残留": "memresidue"}
+    return aliases.get(s, aliases.get(norm(s), s))
+
+
 def mention_line(query, row):
-    key=note_key(query)
+    key=note_key(mention_subject(query))
     return next((loc for name,loc in row.get("mentions",{}).items() if note_key(name)==key),None)
 
 
@@ -143,7 +157,30 @@ def evidence_match(text, data):
         return ids, [], "evidence_title", []
     if any(text==clean(c.get("abbreviation") or "") for c in data.get("concepts",[])):
         return
+    subject = mention_subject(text)
+    if subject != text and any(subject==clean(c.get("abbreviation") or "") for c in data.get("concepts",[])):
+        return
+    # Version renames are recorded in the shared-source register, not necessarily
+    # in the note itself. Route to the register without inventing a note line.
+    for group in data.get("sources",[]):
+        if group.get("kind") != "shared_scope":
+            continue
+        desc = group["description"]["en"]
+        rename = re.match(r"(\S+) v(\d+) and (\S+) v(\d+) share one study record\b",desc)
+        if rename:
+            first,v1,second,v2 = rename.groups()
+            if subject in {clean(second), clean(second+" v"+v2), clean(first+" v"+v1)}:
+                return [group["id"]], [], "shared_version", []
     ids=[r["id"] for r in notes if mention_line(text,r)]
+    if len(ids)>1:
+        # Prefer the note that names the entity in its title or cites related
+        # product names. Retain every other match in source order.
+        def relevance(row):
+            title = any(norm(subject) in norm(t) for t in row["title"].values())
+            names = sum(bool(re.search(pattern(subject), clean(n))) for n in row["mentions"])
+            return title,names
+        ids=[r["id"] for r in sorted((r for r in notes if r["id"] in ids),
+                                    key=relevance,reverse=True)]
     if ids:
         # A citation inside a note must not displace the prediction it names.
         for row in data.get("predictions",[]):

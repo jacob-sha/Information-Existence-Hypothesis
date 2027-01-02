@@ -228,6 +228,10 @@ def lookup(query,manifest,data,lang="zh",limit=1):
         "unknown_version": ("版本未登记或题名不符。", "Unknown edition or mismatched title."),
         "unknown_orcid": ("未识别该 ORCID。", "No matching ORCID."),
     }
+    if mode=="shared_version":
+        warnings.append(("同一研究有不同题名，请按实际使用的版本引用。关联笔记 ",
+                         "One study under different titles. Cite the version used. Notes ")[LANG.index(lang)]
+                        + ", ".join(records[candidates[0]]["notes"]))
     if mode=="evidence_mention":
         warnings.append(("以下笔记提及该名称，不能据此认定证据支持或研究归属。",
                          "Name mentioned in these notes. No implication of support or authorship.")[LANG.index(lang)])

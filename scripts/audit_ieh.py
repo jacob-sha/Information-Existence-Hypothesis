@@ -57,6 +57,22 @@ def search_suite(manifest,data,docs,pa):
             path,line=loc.rsplit("#L",1)
             require(path==note["file"] and name in lines[path][int(line)-1],"Broken mention "+loc)
             require(note["id"] in query.resolve(name,data,manifest)[0],"Missing name "+name)
+    for term,expected in (
+        ("Gemini Agent","036"),("Google Gemini Agent","036"),("Memory Bank","036"),
+        ("哪些笔记提到 Gemini Agent？","036"),("Which notes mention MemResidue?","028"),
+        ("模型坍塌","035"),("Anthrobots","057"),("SMAT","053"),("iLands","055"),
+        ("DIME v2","group:013"),("Mimir v1","group:013"),
+    ):
+        ids,_,mode,_=query.resolve(term,data,manifest)
+        require(expected in ids, "Missing evidence alias "+term)
+        for lang in LANG:
+            hit=query.lookup(term,manifest,data,lang)["results"][0]
+            require(hit["match"] in ids, "Lookup mismatch "+term)
+            if mode=="evidence_mention":
+                require("#L" in hit["citation_details"][hit["match"]]["mention"], "Missing line "+term)
+    require({"019","036"} <= set(query.resolve("Gemini",data,manifest)[0]), "Ambiguous entity lost")
+    for term in ("GeminiAgentFake","Memory Banker","xMemResidue","Gemini Agent 999","DIME v3"):
+        require(not query.resolve(term,data,manifest)[0],"False entity hit "+term)
     targets=set()
     total=0
     for kind in TYPES[:-1]:

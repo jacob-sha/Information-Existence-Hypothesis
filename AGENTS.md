@@ -2,6 +2,11 @@
 
 Read WORKFLOW.md and the machine data guide. Preserve approved text, definitions and ratings. Keep the evidence format flexible. / 保留正文、术语定义、评级及证据笔记的现有灵活格式。
 
+## 授权与复核 / Authority and review
+
+未经作者逐项明确同意，不得改动理论正文及镜像、Glossary、所有预测及判据、证据笔记及评级历史。同步、生成和格式整理同样受限。定期复核只在对话报告。先读 [定期复核](WORKFLOW.md#recurring-review)，核查本轮权限与已有差异。未获授权时，下面的维护流程仅用于分析。
+Theory and mirrors, Glossary, predictions and criteria, notes and rating history are read-only without explicit author approval for the specific change. Scheduled reviews report in chat only. Check the [review procedure](WORKFLOW.md#recurring-review) before acting.
+
 ## Evidence notes / 证据笔记
 
 评估材料、新增或修订时，先读 [收录判断](evidence-notes/README.md#evidence-decision)、§2A、§5.6 和 [同步清单](WORKFLOW.md#note-sync)。运行 `python -B scripts/maintain_ieh.py note` 查重，说明原始观察能支持或限制哪个具体命题、增量及替代解释。每次对照双语矩阵，逐项报告同步结果或无需修改的理由。交接使用改动前的仓外 review 快照，接手先恢复待办。仅评估时给出判断，保持笔记原有写法。

@@ -639,6 +639,18 @@ For uncommitted sources use refresh and audit with `--preview` only. Do not publ
 
 Update source records and both matrices first. Advance the prediction review date only after substantive review, independently of the evidence cutoff. Run review, plan, refresh and audit as above. For uncommitted sources use refresh --preview and audit --preview. Do not edit generated pages. Review new bilingual labels and codes before extending scripts/research_metrics.py. Check shared sources, adverse findings, paired links and count changes. No rating is inferred.
 
+<a id="recurring-review"></a>
+### 定期复核 · Recurring reviews
+
+**先读后报。** 只读检查来源、版本和 Git 差异。理论正文与镜像、Glossary、全部预测及判据、证据笔记及评级历史须作者逐项明确授权才可改动。下列周期是操作约定，仓库自身不启动任务。
+
+- 月度对照上个自然月和上次未决项。先看 Git 变更、当前未提交差异及上一份交接，再按本文运行 plan、check 和 review。索引已刷新时仍须比对原始历史。逐项对照笔记、双语索引、矩阵、Metrics、评级与命题映射。对变化项查版本、同源、独立复现、反证与更正。按编号列出受影响预测，重大反例不等季末。
+- 季度沿用下节全量复核，按原始预测、追加预测和猜测分别记录。每项列原判据、时间窗、支持材料、反向材料、替代解释及待核点。区分直接观察与笔记引用。无网络时只报告离线检查。定期任务不写交接文件，手动留档另需授权。
+- 每次在对话交接截止日、已核版本、实际完成范围、失败项、待核 ID、下一步和权限。找不到上一份交接时标记基线未知，重查完整窗口。外部研究归原作者，IEH 理论分析归 Jacob Sha。
+- 检索例子用 `python -B scripts/query_ieh.py "哪些笔记提到 Gemini Agent？"`。别名仅用于定位，查重还须核原始标识、正文和同源范围。新名称在 build_research_index.py 登记可见词形，译名在 research_search.py 对照。不得硬编码笔记编号。先运行 plan，再按授权预览并测试。
+
+**Read-only reviews.** Check recent history and open items even after an index refresh. Monthly, compare notes, both matrices, ratings, provenance and correction records. Quarterly, review every prediction against dated criteria, separating original claims, additions and conjectures. Report scope, versions, contrary findings, missing baselines, unresolved IDs and permissions in chat. No automatic edits. Aliases locate passages only. Check full text and original identifiers before deciding novelty or support.
+
 ### 季度预测复核 · Quarterly prediction review
 
 从主仓运行 `python -B scripts/maintain_ieh.py review --quarterly --json`。在仓外用 `--save PATH` 保存新交接，下一次运行加 `--resume PATH`，另选新文件保存。先看 source_changes（相对已保存索引）与 since_handoff（相对上次交接，无基线为 null）。两者仅报告链接增减，同一网址的内容变更须人工核验。反例、更正或撤稿可随时触发复核。不要把运行日期当作实质审查日期。
