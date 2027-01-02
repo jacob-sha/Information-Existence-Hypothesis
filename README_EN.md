@@ -14,6 +14,8 @@
 
 DOI [10.5281/zenodo.25715447](https://doi.org/10.5281/zenodo.25715447) · [Chinese and English PDFs](https://zenodo.org/records/25715447) · [Cite this book](./CITATION.cff) · [Jacob Sha’s Information Existence Hypothesis (IEH) · Five parts, eleven corollaries · All three publications and earlier editions](./ANNOUNCEMENT.md)
 
+[Academic homepage](https://jacob-sha.github.io/) · [Theory overview](https://jacob-sha.github.io/theory-en.html) · [Publications](https://jacob-sha.github.io/publications-en.html)
+
 🌐 English Version | [中文版](./README.md)
 
 ---

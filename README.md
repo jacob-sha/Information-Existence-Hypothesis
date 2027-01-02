@@ -14,6 +14,8 @@
 
 DOI [10.5281/zenodo.25715447](https://doi.org/10.5281/zenodo.25715447) · [中英文 PDF](https://zenodo.org/records/25715447) · [学术引用](./CITATION.cff) · [Jacob Sha 提出的信息存在性假说（IEH）· 五篇、十一项正式推论 · 三份成果与历史版本](./ANNOUNCEMENT.md)
 
+[学术主页](https://jacob-sha.github.io/home-zh.html) · [理论概览](https://jacob-sha.github.io/theory-zh.html) · [正式出版成果](https://jacob-sha.github.io/publications-zh.html)
+
 🌐 中文版 | [English Version](./README_EN.md)
 
 ---
