@@ -12,7 +12,7 @@
 
 **Published · v2.0 · 2026-12-31** · [ORCID](https://orcid.org/0009-0002-0142-2048)
 
-DOI [10.5281/zenodo.25715447](https://doi.org/10.5281/zenodo.25715447) · [Chinese and English PDFs](https://zenodo.org/records/25715447) · [Cite this book](./CITATION.cff) · [All three publications](./ANNOUNCEMENT.md)
+DOI [10.5281/zenodo.25715447](https://doi.org/10.5281/zenodo.25715447) · [Chinese and English PDFs](https://zenodo.org/records/25715447) · [Cite this book](./CITATION.cff) · [Jacob Sha’s Information Existence Hypothesis (IEH) · Five parts, eleven corollaries · All three publications and earlier editions](./ANNOUNCEMENT.md)
 
 🌐 English Version | [中文版](./README.md)
 

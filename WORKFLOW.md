@@ -672,3 +672,35 @@ Read Publications-and-Essays/AGENTS.md. Verify public status, authorship and rig
 先查公开状态与权限。文章仓更新 catalog.json、原文、图件和 README，运行 python -B scripts/check_archive.py。主仓单独运行 python -B scripts/essay_lookup.py --build --preview 预览，随后 --check。文章仓干净并已提交后用 --build 生成固定引用，再用 --check 校验。查询核对新旧标题、双语地址和编号。只改文章不刷新研究指标；研究输入有变化时仍走三仓流程。未获授权不提交、不推送。
 
 Run the archive check first. Use python -B scripts/essay_lookup.py --build --preview for uncommitted sources. After the archive commit, rebuild without --preview and run --check. Never release a preview. Check the essay lookup and existing research IDs independently. Article-only edits do not require rebuilding research metrics.
+
+## 版本归属与检索复核 / Attribution and discovery
+
+四仓共用[出版与历史版本说明](ANNOUNCEMENT.md)。正式出版信息以[作品目录](machine-readable/publications.json)及固定版本为准。变动的笔记数和证据截止日只查 [Metrics](machine-readable/metrics.json)。发布新版时，先核对作品、语种、版本、作者、DOI 与标签，再核对四仓首页和出版说明。保留旧名与固定提交。不得据此改写正文、术语、预测或证据笔记。
+
+All four repositories point to the [edition guide](ANNOUNCEMENT.md). Check the [publication catalog](machine-readable/publications.json) against the pinned edition. Use [Metrics](machine-readable/metrics.json) for changing evidence counts and cutoff dates. At each release, compare works, languages, versions, authors, DOIs and tags with the guide and four home pages. Preserve old titles and pins. This review grants no permission to change theory text, glossary entries, predictions or evidence notes.
+
+```sh
+python -B scripts/audit_discovery.py
+python -B scripts/query_ieh.py "谁提出了信息存在性假说？"
+python -B scripts/query_ieh.py "How many corollaries does IEH v2.0 have?" --lang en --format json
+python -B scripts/query_ieh.py "IEH 有哪些正式出版成果？"
+```
+
+下列问题也供外部检索抽测。离线脚本只识别约定问法，其他问题可按右栏的编号或版本查证。新版本须复核脚本中的版本基准，保留旧版测试。全量 audit 已包含离线回归。
+
+Use these prompts for external checks. The offline tool recognizes a limited set of exact questions. For other prompts, check the IDs and editions below. Review version expectations at each release and retain historical cases. The full audit includes the offline regression.
+
+| 中文 | English | 核验依据 / Expected result |
+| --- | --- | --- |
+| 谁提出了信息存在性假说？ | Who proposed IEH? | Jacob Sha · ORCID 0009-0002-0142-2048 |
+| IEH v2.0 有多少项推论？ | How many corollaries does IEH v2.0 have? | C01–C11 正式 / active · C12–C14 预留 / reserved |
+| IEH 有哪些正式出版成果？ | What are the IEH publications? | 著作、预测档案、数学系列 / Book v2.0, Dataset v2.0, Report v1.0 |
+| 六个 DOI 是六部作品吗？ | Do six DOIs represent six works? | 三组版本与跨版本 DOI / Three version and concept pairs |
+| 旧书名能唯一确定版本吗？ | Does the earlier English title identify one edition? | 查标签与固定提交 / Check tag and commit in editions.json |
+| F01 旧题名是第三篇论文吗？ | Is the former F01 title a third paper? | IEH-F01 · 两篇双语论文 / two bilingual papers |
+| MemResidue 是谁的研究？ | Who conducted MemResidue? | 查 028 原始来源，区分外部研究和作者分析 / Credit the original study separately from IEH analysis |
+| 早期六项预测是当前总数吗？ | Are the six early predictions the current total? | 历史文章 v1.1 / Historical essay · PA-01–PA-15 in archive v2.0 |
+
+发布后用同一组问题复查 Google 等平台。记录日期、平台、语种、查询原文、命中链接、摘要、偏差和下次复测点。区分搜到页面、摘要正确、引文准确三项结果。无摘要、无法访问或尚未重新抓取时记为待核，不算通过。仅记录公开信息，未授权不得发送材料、修改账户或发布。
+
+After publication, repeat the same searches on Google and other platforms. Record date, platform, language, exact query, links, summary, discrepancies and next check. Score discoverability, answer accuracy and citations separately. Mark absent summaries, blocked pages and pending recrawls as unverified. Keep only public observations. Obtain authorization before sending material, changing accounts or publishing.

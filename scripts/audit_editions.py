@@ -60,6 +60,8 @@ def audit_publications(root, manifest, data):
 
 def audit_editions(root, pred, manifest, data):
     audit_publications(root, manifest, data)
+    from audit_discovery import run
+    run(root, manifest, data)
     entries = manifest["identity"]["editions"]
     checked = 0
     for repo, directory in ((MAIN, root), (PA, pred), (FORMAL, root.parent / FORMAL)):

@@ -252,6 +252,17 @@ def lookup(query,manifest,data,lang="zh",limit=1):
     if any(hit["match"] == "C04-AI-IER" for hit in results):
         warnings.append("仅凭规避关停的行为，不能判定主观意识或信息存在权已经形成。" if lang == "zh" else
                         "Shutdown avoidance alone establishes neither subjective consciousness nor Information Existence Right.")
+    if edition:
+        from research_search import clean
+        entries = manifest["identity"]["editions"]
+        repo = edition.get("repository")
+        family = [e for e in entries if e["repository"] == repo]
+        if family and edition["tag"] != max(family, key=lambda e: tuple(map(int, e["version"].split("."))))["tag"]:
+            warnings.append(("历史版本。现行版本及引用见 ANNOUNCEMENT.md。", "Historical edition. See ANNOUNCEMENT.md for current citations.")[LANG.index(lang)])
+            shared = [e["tag"] for e in family if any(clean(t) == clean(query) for t in e["titles"].values())]
+            if len(shared) > 1:
+                warnings.append(("多个版本同名，默认显示其中较新版。请指定标签 " if lang == "zh" else
+                                 "Shared title. Showing the latest matching edition. Specify a tag ") + ", ".join(shared))
     if edition and edition.get("inherited_cff"):
         warnings.append("此标签沿用旧版 CFF，不能将其版本或日期用于本标签。" if lang == "zh" else
                         "This tag inherits an earlier CFF. Do not reuse its version or date for this tag.")
@@ -438,6 +449,14 @@ if __name__=="__main__":
                 print(metrics.render(saved,data,args.lang).decode())
             else:
                 print(json.dumps(saved,ensure_ascii=False,indent=2))
+            sys.exit(0)
+        import ieh_discovery
+        summary = ieh_discovery.answer(args.query, args.lang, ROOT, manifest, data)
+        if summary:
+            if args.format == "text":
+                ieh_discovery.display(summary)
+            else:
+                print(json.dumps(summary, ensure_ascii=False, indent=2))
             sys.exit(0)
         from publication_lookup import dispatch,show
         publication=dispatch(ROOT,args)
