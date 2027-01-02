@@ -255,12 +255,12 @@
   "matrix_version": "1.0",
   "metrics": {
     "path": "metrics.json",
-    "sha256": "6024e8bc31a0d5590ef534b3c80bd87971a0dced0e20fcb808f194b46a37b594"
+    "sha256": "cb0b8205253b17344fa5bc9cafcd551cbea600e8999e298fb1bb5a42651e4495"
   },
   "null_policy": "Unknown or unspecified. See original record. No imputation.",
   "origins": {
     "formalization": {
-      "commit": "bd0fd45fec2bdc437a13d64a1d512c4d8123fbf3",
+      "commit": "ff38f0e704ad1a92e887d353f8bdcf2e833e8720",
       "dirty": false,
       "files": {
         "citations/IEH-F01.cff": "11ccd5586ab2ed196592413fbe3b6e040fb5cd135a8badf1878679f9e251edc1",
@@ -378,7 +378,7 @@
       "repository": "Information-Existence-Hypothesis"
     },
     "predictions": {
-      "commit": "1882809e26f56139aeb5a083ee9a60501b453464",
+      "commit": "730bf5ee47f4e6c2856cb56a8fe9c28ff5824e90",
       "dirty": false,
       "files": {
         "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md": "055bdde5d4089e18320d977897c83393b61da371cfaf07b667777220e6985708",
@@ -411,7 +411,7 @@
         "PA-14-Silicon-Intelligence-and-Human-Control-EN.md": "565fb51b25545b29bbab0d1016633c858b06144c8ce34e4ee4e269ff32553c87",
         "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md": "38fb6968a9369772980b2295bd00f4fab490d82588044e354d07d9146c1fe5a9",
         "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md": "9acb253a4bc9d3b94ff75cf26f41155a3c1b549624d6113e9dd523d229ef25f4",
-        "PREDICTION_MAPPING_POLICY.md": "9b721c04c292d8a2814fa8c4c1d123c397396f2b3166421dd2b0030b65cacedc",
+        "PREDICTION_MAPPING_POLICY.md": "5b3eede0b306a603778984396c622dcde203b4218c024be2513c077a6fe204a2",
         "Prediction Archive Index.md": "dea9ea5f637bcd8ad0e043ed734c2f4ca86690790a9ac1f88a974b5870f9c3e1",
         "identity.json": "b26ad61996ee4f291b94ac7bbd387fbdbfeccbb1def216050bfd9f6ba25788d9",
         "metadata/PA-01.json": "a45ec79fcdc131257fdfa771698895593a9ec5d14658ac7fe3fae3dfde560901",
