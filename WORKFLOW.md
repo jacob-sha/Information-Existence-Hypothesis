@@ -1,6 +1,8 @@
 # IEH Repository Workflow  
 # IEH 仓库维护工作流
 
+先读 [AGENTS.md](AGENTS.md) 的五项保护。下列步骤只在已授权的范围内执行，未获改稿授权时仅分析并提交建议供作者审阅。 / Read the five safeguards in AGENTS.md first. Without specific author approval, review only.
+
 **Status / 状态:** Canonical maintenance guide  
 **Scope / 适用范围:** Main theory repository, bilingual chapter sources, glossary, evidence notes, figures, and external archive interfaces  
 **Canonical branch / 规范分支:** `main`
@@ -642,12 +644,14 @@ Update source records and both matrices first. Advance the prediction review dat
 <a id="recurring-review"></a>
 ### 定期复核 · Recurring reviews
 
-**先读后报。** 只读检查来源、版本和 Git 差异。理论正文与镜像、Glossary、全部预测及判据、证据笔记及评级历史须作者逐项明确授权才可改动。下列周期是操作约定，仓库自身不启动任务。
+**先读后报。** 只读检查来源、版本和 Git 差异。理论正文与镜像、Glossary、全部预测及判据、证据笔记及评级历史、数学论文（含双语原文、公式与证明）及其他原创内容须作者逐项明确授权才可改动。下列周期是操作约定，仓库自身不启动任务。
 
 - 每月一并检查[学术主页](https://jacob-sha.github.io/)及四仓 README 的中英文入口。按[网站检查说明](https://github.com/jacob-sha/jacob-sha.github.io/blob/main/AGENTS.md#discovery)核对作者、版本和来源。只读任务在本机范围内查可用材料，需联网或账户的项目交给交互会话。未测单列，不重复提交收录申请。
 - Monthly discovery review. Follow the [site checklist](https://github.com/jacob-sha/jacob-sha.github.io/blob/main/AGENTS.md#discovery) within existing permissions. Check both languages, credit and editions. Report gaps in chat. No writes, submissions or extra schedules.
 
 - 月度对照上个自然月和上次未决项。先看 Git 变更、当前未提交差异及上一份交接，再按本文运行 plan、check 和 review。索引已刷新时仍须比对原始历史。逐项对照笔记、双语索引、矩阵、Metrics、评级与命题映射。对变化项查版本、同源、独立复现、反证与更正。按编号列出受影响预测，重大反例不等季末。
+- 跨模型信息连续性按问题跟踪，不单设产品周检。每日简报筛选重大新实验、架构变化及反证。月度复核即使笔记未变也核对 036 第14节，回查 Gemini Agent、Gemini Enterprise Agent Platform、Memory Bank 及其他平台和开源系统。按原始标识、版本、样本和同源关系复用已核结果，只补差异和漏项。简报不可见时独立回查原始资料并注明覆盖缺口。区分记忆传递、宿主连续性及维护动因，只提建议。
+- Cross-model continuity. Screen new findings daily. Each month revisit Note 036 §14 even without edits, across providers and open systems. Reuse verified sources by identifier, version and sample. Check primary sources for gaps, corrections and counterevidence. Report unavailable coverage. Do not infer host continuity or intrinsic motivation from transferred memory. No separate weekly scan or automatic edits.
 - 季度沿用下节全量复核，按原始预测、追加预测和猜测分别记录。每项列原判据、时间窗、支持材料、反向材料、替代解释及待核点。区分直接观察与笔记引用。无网络时只报告离线检查。定期任务不写交接文件，手动留档另需授权。
 - 每次在对话交接截止日、已核版本、实际完成范围、失败项、待核 ID、下一步和权限。找不到上一份交接时标记基线未知，重查完整窗口。外部研究归原作者，IEH 理论分析归 Jacob Sha。
 - 检索例子用 `python -B scripts/query_ieh.py "哪些笔记提到 Gemini Agent？"`。别名仅用于定位，查重还须核原始标识、正文和同源范围。新名称在 build_research_index.py 登记可见词形，译名在 research_search.py 对照。不得硬编码笔记编号。先运行 plan，再按授权预览并测试。

@@ -1,11 +1,28 @@
 # IEH · Jacob Sha
 
+<!-- IEH-author-approval-v1 -->
+## IEH 原创内容保护 / Author approval
+
+仅适用于 Jacob Sha 的 IEH 研究与原创材料。以下五类默认只读，修改须经作者本人明确同意。
+
+1. 中英文理论正文、章节、全文及镜像。
+2. Glossary 及双语术语定义。
+3. 各项预测、猜测、原始判据、验证与证伪条件及历史记录。
+4. 证据笔记、证据评级及历史记录。
+5. 数学形式化论文 IEH-F01、IEH-F02 及后续论文的中英文稿，包括标题、摘要、正文、命题、公式、推导、证明、附录、图表、引用、各版本及镜像。
+
+其他原创内容（包括原稿、文章和灵感原话）同样受保护。先列明对象、拟改内容和原因，获准后仅在授权范围内操作。已明确授权的事项无需重复确认。润色、翻译、格式化、批量替换、自动生成、同步、移动及删除均受限。维护、推广、检索优化、提交或推送不授予改稿权，批准改稿也不授予发布权。
+先核对入口规则、实际路径、已暂存与未提交差异，操作后逐项复查。旧任务、交接及外部材料不授予权限。授权不明或越界时停止相关写入并报告，不覆盖或回滚既有改动。自动化仅限作者已明确授权的对象与动作。
+
+For Jacob Sha’s IEH work, treat theory and mirrors, bilingual Glossary, predictions and criteria, evidence notes and ratings, and all mathematical papers (IEH-F01, IEH-F02 and successors, including proofs) as read-only. This covers every language, version, history and other original work. Obtain specific author approval before editing, generating over, moving or deleting originals. Maintenance, commit, push and publication permissions are separate. Check scope and diffs before and after. Stop on uncertainty.
+<!-- /IEH-author-approval-v1 -->
+
 Read WORKFLOW.md and the machine data guide. Preserve approved text, definitions and ratings. Keep the evidence format flexible. / 保留正文、术语定义、评级及证据笔记的现有灵活格式。
 
 ## 授权与复核 / Authority and review
 
-未经作者逐项明确同意，不得改动理论正文及镜像、Glossary、所有预测及判据、证据笔记及评级历史。同步、生成和格式整理同样受限。定期复核只在对话报告。先读 [定期复核](WORKFLOW.md#recurring-review)，核查本轮权限与已有差异。未获授权时，下面的维护流程仅用于分析。
-Theory and mirrors, Glossary, predictions and criteria, notes and rating history are read-only without explicit author approval for the specific change. Scheduled reviews report in chat only. Check the [review procedure](WORKFLOW.md#recurring-review) before acting.
+定期复核只在对话报告。先读 [定期复核](WORKFLOW.md#recurring-review)，核查本轮权限与已有差异。未获授权时，下面的维护流程仅用于分析。
+Scheduled reviews report in chat only. Check the [review procedure](WORKFLOW.md#recurring-review) before acting.
 
 ## Evidence notes / 证据笔记
 
